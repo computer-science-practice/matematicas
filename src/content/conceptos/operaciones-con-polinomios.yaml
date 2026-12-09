@@ -1,0 +1,13 @@
+nombre: { es: "Operaciones con polinomios", en: "Operations with polynomials" }
+tipo: metodo
+definicion:
+  es: 'Para sumar o restar polinomios se juntan los términos del mismo grado. Para multiplicarlos se multiplica cada término del primero por cada término del segundo y se agrupan los resultados del mismo grado.'
+  en: 'To add or subtract polynomials, combine the terms of the same degree. To multiply them, multiply each term of the first by each term of the second and group the results of the same degree.'
+ejemplo:
+  es: '$(x + 2)(x^2 - 3x + 1) = x^3 - 3x^2 + x + 2x^2 - 6x + 2 = x^3 - x^2 - 5x + 2$.'
+  en: '$(x + 2)(x^2 - 3x + 1) = x^3 - 3x^2 + x + 2x^2 - 6x + 2 = x^3 - x^2 - 5x + 2$.'
+alias: { es: ["suma de polinomios", "resta de polinomios", "producto de polinomios", "multiplicación de polinomios", "polinomio opuesto", "sacar factor común"], en: ["polynomial addition", "polynomial subtraction", "polynomial multiplication", "common factor"] }
+relacionados: [polinomio, identidades-notables, division-de-polinomios]
+errores:
+  - es: 'Al restar, cambiar de signo solo el primer término del sustraendo: $-(x^2 - 3x)$ es $-x^2 + 3x$.'
+    en: 'When subtracting, changing the sign of only the first term: $-(x^2 - 3x)$ is $-x^2 + 3x$.'

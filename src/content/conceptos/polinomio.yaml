@@ -1,0 +1,14 @@
+nombre: { es: "Polinomio", en: "Polynomial" }
+tipo: definicion
+definicion:
+  es: 'Una suma de términos de la forma $a x^n$, con $a$ un número (el coeficiente) y $n$ un natural. El grado es el mayor exponente con coeficiente distinto de $0$; el término sin $x$ es el término independiente.'
+  en: 'A sum of terms of the form $a x^n$, where $a$ is a number (the coefficient) and $n$ a natural number. The degree is the largest exponent with a nonzero coefficient; the term without $x$ is the constant term.'
+formula: '$p(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0, \quad a_n \ne 0$'
+ejemplo:
+  es: '$p(x) = 2x^3 - x + 5$ tiene grado $3$, coeficiente principal $2$ y término independiente $5$; su valor numérico en $x = 2$ es $p(2) = 16 - 2 + 5 = 19$.'
+  en: '$p(x) = 2x^3 - x + 5$ has degree $3$, leading coefficient $2$ and constant term $5$; its value at $x = 2$ is $p(2) = 16 - 2 + 5 = 19$.'
+alias: { es: ["grado de un polinomio", "coeficiente principal", "término independiente", "monomio", "binomio", "trinomio", "valor numérico de un polinomio", "polinomio completo", "polinomio ordenado"], en: ["degree of a polynomial", "leading coefficient", "constant term", "monomial", "binomial", "trinomial", "value of a polynomial"] }
+relacionados: [expresion-algebraica, operaciones-con-polinomios, raiz-de-un-polinomio]
+errores:
+  - es: 'Confundir el grado con el número de términos: $x^5 + 1$ tiene dos términos, pero grado $5$.'
+    en: 'Confusing the degree with the number of terms: $x^5 + 1$ has two terms but degree $5$.'

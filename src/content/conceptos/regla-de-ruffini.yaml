@@ -1,0 +1,13 @@
+nombre: { es: "Regla de Ruffini", en: "Synthetic division" }
+tipo: metodo
+definicion:
+  es: 'Un atajo para dividir un polinomio entre $x - a$ usando solo sus coeficientes: se baja el primero y, en cada paso, se multiplica por $a$ y se suma al siguiente. El último número es el resto; los demás, los coeficientes del cociente.'
+  en: 'A shortcut for dividing a polynomial by $x - a$ using only its coefficients: bring down the first one and, at each step, multiply by $a$ and add to the next. The last number is the remainder; the others are the coefficients of the quotient.'
+ejemplo:
+  es: '$(2x^3 - 3x^2 + 4) : (x - 2)$: coeficientes $2, -3, 0, 4$; se obtiene $2, 1, 2 \mid 8$. Cociente $2x^2 + x + 2$, resto $8$.'
+  en: '$(2x^3 - 3x^2 + 4) \div (x - 2)$: coefficients $2, -3, 0, 4$; you get $2, 1, 2 \mid 8$. Quotient $2x^2 + x + 2$, remainder $8$.'
+alias: { es: ["Ruffini", "división sintética"], en: ["Ruffini's rule", "Ruffini"] }
+relacionados: [division-de-polinomios, teorema-del-resto, factorizacion-de-polinomios]
+errores:
+  - es: 'Usar el signo cambiado: para dividir entre $x + 3$ se pone $a = -3$, no $3$.'
+    en: 'Using the wrong sign: to divide by $x + 3$ you use $a = -3$, not $3$.'

@@ -1,0 +1,14 @@
+nombre: { es: "Fracción algebraica", en: "Rational expression" }
+tipo: definicion
+definicion:
+  es: 'Un cociente de dos polinomios. Se opera como las fracciones numéricas: se simplifica dividiendo por factores comunes y, para sumar, se busca un denominador común con el mínimo común múltiplo de los denominadores factorizados.'
+  en: 'A quotient of two polynomials. It works like numerical fractions: simplify by dividing out common factors and, to add, find a common denominator with the least common multiple of the factorised denominators.'
+formula: '$\dfrac{p(x)}{q(x)}, \quad q(x) \ne 0$'
+ejemplo:
+  es: '$\dfrac{x^2 - 4}{x^2 + 2x} = \dfrac{(x + 2)(x - 2)}{x(x + 2)} = \dfrac{x - 2}{x}$.'
+  en: '$\dfrac{x^2 - 4}{x^2 + 2x} = \dfrac{(x + 2)(x - 2)}{x(x + 2)} = \dfrac{x - 2}{x}$.'
+alias: { es: ["fracciones algebraicas", "simplificar fracciones algebraicas", "fracciones algebraicas equivalentes"], en: ["algebraic fraction", "rational function expression", "simplifying rational expressions"] }
+relacionados: [factorizacion-de-polinomios, operaciones-con-fracciones, ecuacion-racional]
+errores:
+  - es: 'Simplificar sumandos en lugar de factores: en $\dfrac{x + 2}{x}$ no se puede tachar la $x$.'
+    en: 'Cancelling terms instead of factors: in $\dfrac{x + 2}{x}$ you cannot cancel the $x$.'

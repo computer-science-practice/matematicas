@@ -1,0 +1,13 @@
+nombre: { es: "Raíz de un polinomio", en: "Root of a polynomial" }
+tipo: definicion
+definicion:
+  es: 'Un número $a$ es raíz de $p(x)$ si $p(a) = 0$; entonces $x - a$ divide a $p(x)$. Un polinomio de grado $n$ tiene como mucho $n$ raíces reales, y las raíces enteras están entre los divisores del término independiente.'
+  en: 'A number $a$ is a root of $p(x)$ if $p(a) = 0$; then $x - a$ divides $p(x)$. A polynomial of degree $n$ has at most $n$ real roots, and its integer roots are among the divisors of the constant term.'
+ejemplo:
+  es: '$2$ es raíz de $x^3 - 3x - 2$ porque $8 - 6 - 2 = 0$, así que $x - 2$ es un factor.'
+  en: '$2$ is a root of $x^3 - 3x - 2$ because $8 - 6 - 2 = 0$, so $x - 2$ is a factor.'
+alias: { es: ["cero de un polinomio", "multiplicidad", "raíz doble", "raíz múltiple", "raíces enteras", "raíces racionales", "suma y producto de raíces"], en: ["zero of a polynomial", "multiplicity", "double root", "repeated root", "integer roots", "rational roots", "sum and product of roots"] }
+relacionados: [teorema-del-resto, factorizacion-de-polinomios, ecuacion-de-segundo-grado]
+errores:
+  - es: 'Buscar raíces enteras entre divisores del coeficiente principal: son los del término independiente.'
+    en: 'Looking for integer roots among divisors of the leading coefficient: they are those of the constant term.'

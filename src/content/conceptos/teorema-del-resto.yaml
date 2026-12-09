@@ -1,0 +1,14 @@
+nombre: { es: "Teorema del resto", en: "Remainder theorem" }
+tipo: teorema
+definicion:
+  es: 'El resto de dividir un polinomio $p(x)$ entre $x - a$ es su valor numérico en $a$. En particular, la división es exacta justo cuando $p(a) = 0$.'
+  en: 'The remainder of dividing a polynomial $p(x)$ by $x - a$ is its value at $a$. In particular, the division is exact exactly when $p(a) = 0$.'
+formula: '$p(x) = (x - a) \cdot C(x) + p(a)$'
+ejemplo:
+  es: 'El resto de $(x^3 - 2x + 5) : (x + 1)$ es $p(-1) = -1 + 2 + 5 = 6$, sin hacer la división.'
+  en: 'The remainder of $(x^3 - 2x + 5) \div (x + 1)$ is $p(-1) = -1 + 2 + 5 = 6$, without dividing.'
+alias: { es: ["teorema del residuo", "teorema del factor"], en: ["factor theorem"] }
+relacionados: [regla-de-ruffini, raiz-de-un-polinomio, division-de-polinomios]
+errores:
+  - es: 'Sustituir por el número con el signo del divisor: para $x + 1$ se calcula $p(-1)$, no $p(1)$.'
+    en: 'Substituting the number with the sign shown in the divisor: for $x + 1$ you compute $p(-1)$, not $p(1)$.'

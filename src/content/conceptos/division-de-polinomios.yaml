@@ -1,0 +1,14 @@
+nombre: { es: "División de polinomios", en: "Polynomial division" }
+tipo: metodo
+definicion:
+  es: 'Dividir $D(x)$ entre $d(x)$ es encontrar un cociente $C(x)$ y un resto $R(x)$ de grado menor que el divisor con $D = d \cdot C + R$. Se hace como la división larga de números: se divide el término de mayor grado, se multiplica, se resta y se repite.'
+  en: 'Dividing $D(x)$ by $d(x)$ means finding a quotient $C(x)$ and a remainder $R(x)$ of lower degree than the divisor with $D = d \cdot C + R$. It works like long division of numbers: divide the leading term, multiply, subtract and repeat.'
+formula: '$D(x) = d(x) \cdot C(x) + R(x)$'
+ejemplo:
+  es: '$(x^3 + 2x^2 - x + 3) : (x^2 + 1)$ da cociente $x + 2$ y resto $-2x + 1$.'
+  en: '$(x^3 + 2x^2 - x + 3) \div (x^2 + 1)$ gives quotient $x + 2$ and remainder $-2x + 1$.'
+alias: { es: ["dividendo", "divisor de un polinomio", "cociente", "resto", "división exacta", "división larga"], en: ["dividend", "quotient", "remainder", "exact division", "long division"] }
+relacionados: [regla-de-ruffini, teorema-del-resto, operaciones-con-polinomios]
+errores:
+  - es: 'No dejar hueco para los grados que faltan en el dividendo: $x^3 - 1$ se escribe $x^3 + 0x^2 + 0x - 1$.'
+    en: 'Not leaving room for the missing degrees in the dividend: $x^3 - 1$ is written $x^3 + 0x^2 + 0x - 1$.'

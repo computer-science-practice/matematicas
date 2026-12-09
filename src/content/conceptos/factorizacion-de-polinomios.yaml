@@ -1,0 +1,14 @@
+nombre: { es: "Factorización de polinomios", en: "Polynomial factorisation" }
+tipo: metodo
+definicion:
+  es: 'Escribir un polinomio como producto de factores de grado lo más bajo posible. Se saca factor común, se reconocen identidades notables, se resuelven las ecuaciones de segundo grado y se buscan raíces con Ruffini.'
+  en: 'Writing a polynomial as a product of factors of the lowest possible degree. Take out common factors, spot special products, solve quadratic equations and look for roots with synthetic division.'
+formula: '$p(x) = a_n (x - r_1)(x - r_2) \cdots (x - r_n)$'
+ejemplo:
+  es: '$2x^3 - 2x = 2x(x^2 - 1) = 2x(x + 1)(x - 1)$.'
+  en: '$2x^3 - 2x = 2x(x^2 - 1) = 2x(x + 1)(x - 1)$.'
+alias: { es: ["descomposición de polinomios", "factorizar", "descomponer en factores", "polinomio irreducible"], en: ["factoring", "factorization", "irreducible polynomial"] }
+relacionados: [raiz-de-un-polinomio, regla-de-ruffini, identidades-notables, fraccion-algebraica]
+errores:
+  - es: 'Olvidar el coeficiente principal: $2x^2 - 2$ es $2(x + 1)(x - 1)$, no $(x + 1)(x - 1)$.'
+    en: 'Forgetting the leading coefficient: $2x^2 - 2$ is $2(x + 1)(x - 1)$, not $(x + 1)(x - 1)$.'

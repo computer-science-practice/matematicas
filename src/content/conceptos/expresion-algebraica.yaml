@@ -7,7 +7,7 @@ ejemplo:
   es: 'En $3x^2 - 2xy + 5$, para $x = 1$ e $y = 2$ el valor numérico es $3 - 4 + 5 = 4$.'
   en: 'In $3x^2 - 2xy + 5$, for $x = 1$ and $y = 2$ the numerical value is $3 - 4 + 5 = 4$.'
 alias: { es: ["variable", "valor numérico", "monomio", "término", "coeficiente", "términos semejantes"], en: ["variable", "numerical value", "monomial", "term", "coefficient", "like terms"] }
-relacionados: [ecuacion]
+relacionados: [ecuacion, polinomio]
 errores:
   - es: 'Sumar términos que no son semejantes: $3x + 2x^2$ no se puede juntar en $5x^3$.'
     en: 'Adding terms that are not alike: $3x + 2x^2$ cannot be merged into $5x^3$.'

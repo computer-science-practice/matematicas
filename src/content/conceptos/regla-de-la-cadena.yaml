@@ -1,0 +1,14 @@
+nombre: { es: "Regla de la cadena", en: "Chain rule" }
+tipo: regla
+definicion:
+  es: 'La derivada de una composición: se deriva la función de fuera, evaluada en la de dentro, y se multiplica por la derivada de la de dentro.'
+  en: 'The derivative of a composition: differentiate the outer function, evaluated at the inner one, and multiply by the derivative of the inner one.'
+formula: '$\bigl(g(f(x))\bigr)'' = g''\bigl(f(x)\bigr) \cdot f''(x)$'
+ejemplo:
+  es: '$\bigl(\operatorname{sen}(x^2)\bigr)'' = \cos(x^2) \cdot 2x$, $(e^{3x})'' = 3e^{3x}$ y $\bigl(\ln(x^2 + 1)\bigr)'' = \dfrac{2x}{x^2 + 1}$.'
+  en: '$\bigl(\operatorname{sen}(x^2)\bigr)'' = \cos(x^2) \cdot 2x$, $(e^{3x})'' = 3e^{3x}$ and $\bigl(\ln(x^2 + 1)\bigr)'' = \dfrac{2x}{x^2 + 1}$.'
+alias: { es: ["derivada de una función compuesta", "derivada de la composición", "cadena"], en: ["derivative of a composite function", "composite rule"] }
+relacionados: [reglas-de-derivacion, composicion-de-funciones, tabla-de-derivadas]
+errores:
+  - es: 'Olvidar multiplicar por la derivada de dentro: $(e^{3x})'' = 3e^{3x}$, no $e^{3x}$.'
+    en: 'Forgetting to multiply by the inner derivative: $(e^{3x})'' = 3e^{3x}$, not $e^{3x}$.'

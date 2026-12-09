@@ -1,0 +1,13 @@
+nombre: { es: "Curvatura y puntos de inflexión", en: "Concavity and inflection points" }
+tipo: metodo
+definicion:
+  es: 'Si $f''''(x) > 0$, la gráfica se curva hacia arriba, en forma de $\cup$; si $f''''(x) < 0$, hacia abajo, en forma de $\cap$. Un punto de inflexión es donde cambia la curvatura; se busca entre los puntos con $f''''(x) = 0$.'
+  en: 'If $f''''(x) > 0$, the graph bends upwards, like $\cup$; if $f''''(x) < 0$, downwards, like $\cap$. An inflection point is where the bending changes; look for it among the points with $f''''(x) = 0$.'
+ejemplo:
+  es: '$f(x) = x^3 - 3x$ tiene $f''''(x) = 6x$: forma $\cap$ en $(-\infty, 0)$, forma $\cup$ en $(0, +\infty)$ e inflexión en $(0, 0)$.'
+  en: '$f(x) = x^3 - 3x$ has $f''''(x) = 6x$: $\cap$ shape on $(-\infty, 0)$, $\cup$ shape on $(0, +\infty)$ and inflection at $(0, 0)$.'
+alias: { es: ["concavidad", "convexidad", "cóncava", "convexa", "punto de inflexión", "curvatura"], en: ["concave", "convex", "concave up", "concave down", "inflection point", "curvature"] }
+relacionados: [monotonia-y-extremos, estudio-de-una-funcion]
+errores:
+  - es: 'Fiarse de las palabras «cóncava» y «convexa»: cada libro las usa al revés. Es más seguro decir hacia arriba ($\cup$) o hacia abajo ($\cap$).'
+    en: 'Relying on the words “concave” and “convex”: books use them in opposite ways. It is safer to say upwards ($\cup$) or downwards ($\cap$).'

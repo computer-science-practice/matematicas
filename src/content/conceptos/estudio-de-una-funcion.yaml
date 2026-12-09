@@ -1,0 +1,10 @@
+nombre: { es: "Representación de una función", en: "Curve sketching" }
+tipo: metodo
+definicion:
+  es: 'Dibujar la gráfica de una función a partir de su fórmula, reuniendo todo lo estudiado: dominio, cortes con los ejes, simetrías, asíntotas, crecimiento y extremos (con $f''$) y curvatura e inflexiones (con $f''''$).'
+  en: 'Drawing the graph of a function from its formula, putting together everything studied: domain, intercepts, symmetry, asymptotes, increasing intervals and extrema (with $f''$) and concavity and inflections (with $f''''$).'
+alias: { es: ["estudio de una función", "representación gráfica", "dibujar una función", "estudio completo"], en: ["sketching a function", "graphing a function", "full study of a function"] }
+relacionados: [monotonia-y-extremos, concavidad, asintota, dominio]
+errores:
+  - es: 'Dibujar a partir de una tabla de valores sin estudiar asíntotas ni extremos: se pierden los rasgos importantes.'
+    en: 'Drawing from a table of values without studying asymptotes or extrema: the important features get lost.'

@@ -1,0 +1,14 @@
+nombre: { es: "Reglas de derivación", en: "Differentiation rules" }
+tipo: regla
+definicion:
+  es: 'La derivada de una suma es la suma de las derivadas y los números que multiplican se mantienen. El producto y el cociente tienen sus propias reglas, que no son el producto ni el cociente de las derivadas.'
+  en: 'The derivative of a sum is the sum of the derivatives, and constant factors stay. Products and quotients have their own rules, which are not the product or quotient of the derivatives.'
+formula: '$(f \cdot g)'' = f''g + fg'' \qquad \left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$'
+ejemplo:
+  es: '$(x^2 \operatorname{sen} x)'' = 2x \operatorname{sen} x + x^2 \cos x$ y $\left(\dfrac{x}{x + 1}\right)'' = \dfrac{(x + 1) - x}{(x + 1)^2} = \dfrac{1}{(x + 1)^2}$.'
+  en: '$(x^2 \operatorname{sen} x)'' = 2x \operatorname{sen} x + x^2 \cos x$ and $\left(\dfrac{x}{x + 1}\right)'' = \dfrac{(x + 1) - x}{(x + 1)^2} = \dfrac{1}{(x + 1)^2}$.'
+alias: { es: ["derivada de una suma", "derivada de un producto", "regla del producto", "derivada de un cociente", "regla del cociente"], en: ["sum rule", "product rule", "quotient rule", "constant multiple rule"] }
+relacionados: [tabla-de-derivadas, regla-de-la-cadena]
+errores:
+  - es: 'Derivar un producto multiplicando las derivadas: $(fg)'' \ne f''g''$.'
+    en: 'Differentiating a product by multiplying the derivatives: $(fg)'' \ne f''g''$.'

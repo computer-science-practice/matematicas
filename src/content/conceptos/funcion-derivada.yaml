@@ -1,0 +1,11 @@
+nombre: { es: "Función derivada", en: "Derivative function" }
+tipo: definicion
+definicion:
+  es: 'La función $f''$ que a cada $x$ le asigna la derivada de $f$ en ese punto. También se escribe $\frac{df}{dx}$. Derivándola otra vez se obtiene la derivada segunda, $f''''$, y así sucesivamente.'
+  en: 'The function $f''$ that assigns to each $x$ the derivative of $f$ at that point. It is also written $\frac{df}{dx}$. Differentiating it again gives the second derivative, $f''''$, and so on.'
+formula: '$f''(x) = \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h}$'
+alias: { es: ["derivada de una función", "derivada segunda", "derivadas sucesivas", "notación de Leibniz", "derivar"], en: ["derivative of a function", "second derivative", "higher derivatives", "Leibniz notation", "differentiate"] }
+relacionados: [derivada-en-un-punto, tabla-de-derivadas, reglas-de-derivacion]
+errores:
+  - es: 'Confundir $f''''(x)$ con $(f''(x))^2$: la derivada segunda es derivar dos veces.'
+    en: 'Confusing $f''''(x)$ with $(f''(x))^2$: the second derivative means differentiating twice.'

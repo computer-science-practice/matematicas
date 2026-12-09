@@ -1,0 +1,14 @@
+nombre: { es: "Derivada en un punto", en: "Derivative at a point" }
+tipo: definicion
+definicion:
+  es: 'La tasa de variación instantánea de $f$ en $a$: el límite de la tasa de variación media en $[a, a + h]$ cuando $h$ tiende a $0$. Es la pendiente de la recta tangente a la gráfica en $(a, f(a))$. Si el límite existe, $f$ es derivable en $a$.'
+  en: 'The instantaneous rate of change of $f$ at $a$: the limit of the average rate of change on $[a, a + h]$ as $h$ tends to $0$. It is the slope of the tangent line to the graph at $(a, f(a))$. If the limit exists, $f$ is differentiable at $a$.'
+formula: '$f''(a) = \lim_{h \to 0} \dfrac{f(a + h) - f(a)}{h}$'
+ejemplo:
+  es: 'Para $f(x) = x^2$ en $a = 3$: $\lim_{h \to 0} \dfrac{(3 + h)^2 - 9}{h} = \lim_{h \to 0} (6 + h) = 6$.'
+  en: 'For $f(x) = x^2$ at $a = 3$: $\lim_{h \to 0} \dfrac{(3 + h)^2 - 9}{h} = \lim_{h \to 0} (6 + h) = 6$.'
+alias: { es: ["derivada", "derivable", "derivabilidad", "tasa de variación instantánea", "velocidad instantánea", "función derivable", "punto anguloso"], en: ["derivative", "differentiable", "differentiability", "instantaneous rate of change", "instantaneous velocity", "corner point"] }
+relacionados: [tasa-de-variacion-media, recta-tangente, funcion-derivada, limite]
+errores:
+  - es: 'Pensar que toda función continua es derivable: $|x|$ es continua en $0$, pero tiene un pico y no es derivable ahí.'
+    en: 'Thinking every continuous function is differentiable: $|x|$ is continuous at $0$, but has a corner and is not differentiable there.'

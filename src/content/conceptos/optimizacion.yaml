@@ -1,0 +1,13 @@
+nombre: { es: "Optimización", en: "Optimisation" }
+tipo: metodo
+definicion:
+  es: 'Encontrar el valor máximo o mínimo de una magnitud: se escribe como función de una sola variable (usando las condiciones del problema), se busca dónde se anula la derivada, se comprueba que es un máximo o un mínimo y se responde a lo que se pregunta.'
+  en: 'Finding the largest or smallest value of a quantity: write it as a function of a single variable (using the conditions of the problem), find where the derivative is zero, check it is a maximum or minimum and answer the question asked.'
+ejemplo:
+  es: 'Con una chapa de $12 \times 12$ cm, cortando cuadrados de lado $x$ en las esquinas se hace una caja de volumen $V(x) = x(12 - 2x)^2$, máximo en $x = 2$: $128$ cm³.'
+  en: 'From a $12 \times 12$ cm sheet, cutting squares of side $x$ at the corners makes a box of volume $V(x) = x(12 - 2x)^2$, maximum at $x = 2$: $128$ cm³.'
+alias: { es: ["problemas de optimización", "máximos y mínimos absolutos", "maximizar", "minimizar"], en: ["optimization", "optimisation problems", "global maxima and minima", "maximise", "minimise"] }
+relacionados: [monotonia-y-extremos, vertice-de-la-parabola]
+errores:
+  - es: 'No comprobar los extremos del intervalo: el máximo absoluto puede estar en un borde y no donde $f''(x) = 0$.'
+    en: 'Not checking the ends of the interval: the global maximum may be at an end point rather than where $f''(x) = 0$.'

@@ -1,0 +1,11 @@
+nombre: { es: "Derivadas de las funciones elementales", en: "Derivatives of elementary functions" }
+tipo: regla
+definicion:
+  es: 'Las derivadas que conviene saber de memoria: las potencias, las raíces, las exponenciales, los logaritmos y las funciones trigonométricas. Con ellas y las reglas de derivación se derivan todas las demás.'
+  en: 'The derivatives worth knowing by heart: powers, roots, exponentials, logarithms and trigonometric functions. With them and the differentiation rules, everything else can be differentiated.'
+formula: '$(x^n)'' = n x^{n-1} \quad (e^x)'' = e^x \quad (\ln x)'' = \dfrac{1}{x} \quad (\operatorname{sen} x)'' = \cos x \quad (\cos x)'' = -\operatorname{sen} x$'
+alias: { es: ["tabla de derivadas", "derivadas inmediatas", "derivada de una potencia", "derivada de una constante", "derivada de la exponencial", "derivada del logaritmo", "derivada del seno"], en: ["table of derivatives", "basic derivatives", "power rule", "derivative of a constant", "derivative of the exponential", "derivative of the logarithm", "derivative of sine"] }
+relacionados: [reglas-de-derivacion, regla-de-la-cadena, funcion-derivada]
+errores:
+  - es: 'Derivar $e^x$ como una potencia: $(e^x)'' = e^x$, no $x e^{x - 1}$.'
+    en: 'Differentiating $e^x$ like a power: $(e^x)'' = e^x$, not $x e^{x - 1}$.'

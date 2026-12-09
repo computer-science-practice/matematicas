@@ -1,0 +1,14 @@
+nombre: { es: "Recta tangente", en: "Tangent line" }
+tipo: metodo
+definicion:
+  es: 'La recta que toca a la gráfica en $(a, f(a))$ con su misma inclinación. Su pendiente es $f''(a)$, así que su ecuación sale de la ecuación punto-pendiente.'
+  en: 'The line that touches the graph at $(a, f(a))$ with the same steepness. Its slope is $f''(a)$, so its equation comes from the point-slope form.'
+formula: '$y - f(a) = f''(a)(x - a)$'
+ejemplo:
+  es: 'Para $f(x) = x^2$ en $a = 1$: $f(1) = 1$, $f''(1) = 2$, y la tangente es $y - 1 = 2(x - 1)$, es decir, $y = 2x - 1$.'
+  en: 'For $f(x) = x^2$ at $a = 1$: $f(1) = 1$, $f''(1) = 2$, and the tangent is $y - 1 = 2(x - 1)$, that is, $y = 2x - 1$.'
+alias: { es: ["tangente a una curva", "ecuación de la recta tangente", "recta normal"], en: ["tangent to a curve", "equation of the tangent line", "normal line"] }
+relacionados: [derivada-en-un-punto, pendiente-de-una-recta]
+errores:
+  - es: 'Usar la función derivada en vez de su valor: la pendiente es el número $f''(a)$, no la expresión $f''(x)$.'
+    en: 'Using the derivative function instead of its value: the slope is the number $f''(a)$, not the expression $f''(x)$.'

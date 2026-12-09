@@ -1,0 +1,14 @@
+nombre: { es: "Tasa de variación media", en: "Average rate of change" }
+tipo: definicion
+definicion:
+  es: 'Lo que cambia la función, por unidad, entre dos puntos: el cociente entre la variación de $f$ y la variación de $x$. Es la pendiente de la recta que une los dos puntos de la gráfica.'
+  en: 'How much the function changes, per unit, between two points: the ratio between the change in $f$ and the change in $x$. It is the slope of the line joining the two points of the graph.'
+formula: '$\dfrac{f(b) - f(a)}{b - a}$'
+ejemplo:
+  es: 'Para $f(x) = x^2$ en $[1, 3]$: $\dfrac{9 - 1}{3 - 1} = 4$. Si $f$ es la posición, es la velocidad media.'
+  en: 'For $f(x) = x^2$ on $[1, 3]$: $\dfrac{9 - 1}{3 - 1} = 4$. If $f$ is a position, it is the average velocity.'
+alias: { es: ["TVM", "tasa de variación", "variación media", "velocidad media", "recta secante"], en: ["rate of change", "average change", "average velocity", "secant line", "difference quotient"] }
+relacionados: [derivada-en-un-punto, pendiente-de-una-recta]
+errores:
+  - es: 'Dividir solo $f(b) - f(a)$ sin dividir entre la longitud del intervalo.'
+    en: 'Taking just $f(b) - f(a)$ without dividing by the length of the interval.'

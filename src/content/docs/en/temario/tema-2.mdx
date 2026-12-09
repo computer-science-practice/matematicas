@@ -1,0 +1,353 @@
+---
+title: 'Topic 2. Equations and inequalities'
+description: Algebraic expressions, linear and quadratic equations, the discriminant, biquadratic, radical and rational equations, and linear and quadratic inequalities.
+sidebar:
+  label: '2. Equations and inequalities'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+In topic 1 we operated with known numbers. Now numbers appear that we **do not know** and want to
+find out: the unknowns. An equation is a clue about them («twice a number plus one is seven») and
+solving it means working out which numbers fit that clue. Almost every engineering problem ends
+up, at some point, in an equation or an inequality.
+
+## Algebraic expressions
+
+<Explica concepto="expresion-algebraica">
+
+An **algebraic expression** combines numbers and letters with operations: $3x^2 - 2xy + 5$,
+$\frac{a + b}{2}$ or $2\pi r$. The letters are called **variables** and stand for any numbers.
+Giving each one a value yields the **numerical value** of the expression: for $x = 1$ and $y = 2$,
+
+$$
+3x^2 - 2xy + 5 = 3 \cdot 1^2 - 2 \cdot 1 \cdot 2 + 5 = 3 - 4 + 5 = 4
+$$
+
+Each part being added is a **term**. A term made of a number (the **coefficient**) multiplying
+letters with natural exponents is a **monomial**: in $-2xy$, the coefficient is $-2$. Two terms
+are **like terms** if they have the same letters with the same exponents, and only those can be
+added:
+
+$$
+3x^2 + 5x - x^2 + 2x = 2x^2 + 7x
+$$
+
+On the other hand, $3x + 2x^2$ cannot be merged into a single term.
+
+To manipulate expressions, the same rules as with numbers apply: the distributive property to
+remove brackets, $2(x - 3) = 2x - 6$, and, the other way round, **taking out a common factor**,
+$6x^2 - 4x = 2x(3x - 2)$. The special products from topic 1 help in both directions.
+
+</Explica>
+
+## Equations
+
+<Explica concepto="ecuacion">
+
+An **equation** is an equality between two algebraic expressions that is only true for some
+values of the letters. Those letters are the **unknowns**, and the values that make the equality
+true, the **solutions**. The two expressions are the **sides** of the equation.
+
+$$
+\underbrace{2x + 1}_{\text{left side}} = \underbrace{7}_{\text{right side}}
+$$
+
+$x = 3$ is a solution because $2 \cdot 3 + 1 = 7$; $x = 2$ is not. **Solving** an equation means
+finding **all** its solutions, and anything can happen:
+
+- one solution: $2x + 1 = 7$;
+- several: $x^2 = 9$ has two, $x = 3$ and $x = -3$;
+- no real one: $x^2 = -1$;
+- infinitely many: $x + 1 = x + 1$ holds for every $x$. Such an equality is called an
+  **identity**, and it is not really an equation.
+
+The **degree** of an equation with one unknown is the highest exponent of the unknown once
+simplified: $2x + 1 = 7$ is of first degree (linear) and $x^2 - 5x + 6 = 0$, of second degree
+(quadratic).
+
+</Explica>
+
+<Explica concepto="ecuaciones-equivalentes">
+
+Two equations are **equivalent** if they have exactly the same solutions. Solving consists of
+turning the equation into simpler and simpler equivalent ones, until reaching something like
+$x = 3$. Only two transformations are allowed:
+
+1. **Adding or subtracting** the same expression on both sides.
+2. **Multiplying or dividing** both sides by the same non-zero number.
+
+$$
+2x + 1 = 7 \;\xrightarrow{\;-1\;}\; 2x = 6 \;\xrightarrow{\;:2\;}\; x = 3
+$$
+
+What is often called «moving a term to the other side» is just a shortcut for these rules: what
+is added moves across subtracting, and what multiplies moves across dividing.
+
+Be careful when multiplying or dividing by an expression containing the unknown, because it may
+be $0$. In $x^2 = 3x$, dividing by $x$ leaves $x = 3$ and **loses** the solution $x = 0$.
+
+</Explica>
+
+## Linear equations
+
+<Explica concepto="ecuacion-de-primer-grado">
+
+An equation is **linear** (of first degree) if, once simplified, it becomes
+
+$$
+ax + b = 0, \qquad a \ne 0
+$$
+
+and then it has a **single solution**, $x = -\frac{b}{a}$. If $x$ disappears when simplifying, it
+is not linear: either an identity remains ($0 = 0$, infinitely many solutions) or a false
+equality ($0 = 5$, no solution).
+
+The process, step by step:
+
+1. **Clear the denominators**, multiplying both sides by the $\operatorname{mcm}$ (lcm) of all of
+   them.
+2. **Remove the brackets**.
+3. **Gather**: terms with $x$ on one side and numbers on the other.
+4. **Simplify** each side.
+5. **Isolate** $x$ by dividing by its coefficient.
+6. **Check** the solution in the original equation.
+
+**Example.** We solve
+
+$$
+3x + \frac{-2(x + 4)}{3} = \frac{5x}{-2} + \frac{11}{6}
+$$
+
+The $\operatorname{mcm}$ of $3$, $2$ and $6$ is $6$. We multiply each term by $6$ (the
+denominator $-2$ is like $2$ with the sign in front):
+
+$$
+18x - 4(x + 4) = -15x + 11
+$$
+
+We remove the brackets, gather and isolate:
+
+$$
+18x - 4x - 16 = -15x + 11 \;\Rightarrow\; 29x = 27 \;\Rightarrow\; x = \frac{27}{29}
+$$
+
+The step where most mistakes happen is the bracket: the $-4$ multiplies **both** terms of
+$(x + 4)$.
+
+</Explica>
+
+## Quadratic equations
+
+<Explica concepto="ecuacion-de-segundo-grado">
+
+An equation is **quadratic** (of second degree) if it can be written as
+
+$$
+ax^2 + bx + c = 0, \qquad a \ne 0
+$$
+
+Its solutions come from the **quadratic formula**:
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
+The $\pm$ means the calculation is done twice, once with $+$ and once with $-$. For example, in
+$x^2 - 5x + 6 = 0$ we have $a = 1$, $b = -5$ and $c = 6$:
+
+$$
+x = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm 1}{2} \quad\Longrightarrow\quad x_1 = 3, \quad x_2 = 2
+$$
+
+Before applying the formula, the equation must be **set equal to zero** with its terms gathered.
+
+**Incomplete equations.** If a term is missing, there are quicker routes:
+
+- **No $x$ term** ($b = 0$): isolate $x^2$ and take the root, without forgetting the minus sign.
+  $2x^2 - 18 = 0 \Rightarrow x^2 = 9 \Rightarrow x = \pm 3$.
+- **No constant term** ($c = 0$): take out the common factor $x$. A product is $0$ only if some
+  factor is $0$:
+
+$$
+x^2 - 3x = 0 \;\Rightarrow\; x(x - 3) = 0 \;\Rightarrow\; x = 0 \ \text{ or } \ x = 3
+$$
+
+**Sum and product of the solutions.** If $x_1$ and $x_2$ are the solutions, then
+$x_1 + x_2 = -\frac{b}{a}$ and $x_1 \cdot x_2 = \frac{c}{a}$. This is useful to check the result
+and to set up problems: two numbers that add up to $13$ and multiply to $36$ are the solutions of
+$x^2 - 13x + 36 = 0$, that is, $4$ and $9$.
+
+</Explica>
+
+<Explica concepto="discriminante">
+
+The part inside the root decides how many solutions there are. It is called the
+**discriminant**:
+
+$$
+\Delta = b^2 - 4ac
+$$
+
+| Discriminant | Real solutions |
+|---|---|
+| $\Delta > 0$ | two different ones |
+| $\Delta = 0$ | one (called a **double** solution) |
+| $\Delta < 0$ | none (the root of a negative number is not real) |
+
+This answers questions without solving the equation. For which value of $c$ does
+$2x^2 - 8x + c = 0$ have a single solution? When the discriminant is zero:
+
+$$
+\Delta = (-8)^2 - 4 \cdot 2 \cdot c = 64 - 8c = 0 \;\Rightarrow\; c = 8
+$$
+
+And then the solution is $x = \frac{8}{4} = 2$.
+
+</Explica>
+
+## Other equations that reduce to these
+
+<Explica concepto="ecuacion-bicuadrada">
+
+A **biquadratic** equation has the form $ax^4 + bx^2 + c = 0$: only $x^4$, $x^2$ and numbers
+appear. Since $x^4 = (x^2)^2$, the **substitution** $t = x^2$ turns it into a quadratic:
+
+$$
+x^4 - 5x^2 + 4 = 0 \;\xrightarrow{\;t = x^2\;}\; t^2 - 5t + 4 = 0 \;\Rightarrow\; t = 4, \ t = 1
+$$
+
+Then the substitution must be **undone**: $x^2 = 4$ gives $x = \pm 2$ and $x^2 = 1$ gives
+$x = \pm 1$. The equation has four solutions. If some $t$ is negative, it gives no real $x$,
+because no square is negative.
+
+</Explica>
+
+<Explica concepto="ecuacion-irracional">
+
+In a **radical** equation the unknown is inside a root. To get rid of it:
+
+1. **Isolate the root** on one side.
+2. Square **both sides**.
+3. Solve the resulting equation.
+4. **Check** every solution in the original equation.
+
+The last step is compulsory, because squaring does not give an equivalent equation: $2 = -2$ is
+false, but $2^2 = (-2)^2$ is true. Solutions may appear that are not real solutions.
+
+$$
+\sqrt{x + 3} = x - 3 \;\Rightarrow\; x + 3 = x^2 - 6x + 9 \;\Rightarrow\; x^2 - 7x + 6 = 0 \;\Rightarrow\; x = 6, \ x = 1
+$$
+
+Checking: with $x = 6$, $\sqrt{9} = 3 = 6 - 3$. Yes. With $x = 1$, $\sqrt{4} = 2$, but
+$1 - 3 = -2$. No. The only solution is $x = 6$.
+
+Careful when squaring: the right side is a binomial, so $(x - 3)^2 = x^2 - 6x + 9$, not
+$x^2 + 9$.
+
+</Explica>
+
+<Explica concepto="ecuacion-racional">
+
+In a **rational** equation the unknown appears in some denominator. Multiply both sides by the
+$\operatorname{mcm}$ of the denominators, just as with numbers, and solve what remains. Finally,
+discard any solution that makes a denominator zero, because with it the original equation makes
+no sense.
+
+$$
+\frac{1}{x} + \frac{1}{x - 1} = \frac{3}{2}
+$$
+
+The $\operatorname{mcm}$ of the denominators is $2x(x - 1)$. Multiplying:
+
+$$
+2(x - 1) + 2x = 3x(x - 1) \;\Rightarrow\; 3x^2 - 7x + 2 = 0 \;\Rightarrow\; x = 2, \ x = \frac{1}{3}
+$$
+
+Neither of them makes $x$ or $x - 1$ zero, so both are valid.
+
+</Explica>
+
+## Inequalities
+
+<Explica concepto="inecuacion">
+
+An **inequality** is like an equation, but with an inequality sign instead of the equals sign:
+
+| Symbol | Read as |
+|:-:|---|
+| $<$ | less than |
+| $\le$ | less than or equal to |
+| $>$ | greater than |
+| $\ge$ | greater than or equal to |
+
+It usually has infinitely many solutions, forming one or more **intervals**. It is solved with the
+same transformations as an equation, with **a single difference**: when multiplying or dividing
+both sides by a **negative** number, the inequality **changes direction**. This is the rule we saw
+with integers: from $2 < 5$ we get $-2 > -5$.
+
+$$
+-3x + 2 > 8 \;\Rightarrow\; -3x > 6 \;\xrightarrow{\;:(-3)\;}\; x < -2
+$$
+
+The solution is the interval $(-\infty, -2)$, open because $-2$ does not satisfy the strict
+inequality.
+
+**Example with fractions.** We solve $-5x > -\frac{3}{5}x - 2$. We multiply by $5$, which is
+positive:
+
+$$
+-25x > -3x - 10 \;\Rightarrow\; -22x > -10 \;\xrightarrow{\;:(-22)\;}\; x < \frac{10}{22} = \frac{5}{11}
+$$
+
+Dividing by $-22$ has turned $>$ into $<$. The solution is $\left(-\infty, \frac{5}{11}\right)$.
+A quick check: $x = 0$ must satisfy it, and indeed $0 > -2$.
+
+</Explica>
+
+<Explica concepto="inecuacion-de-segundo-grado">
+
+A **quadratic** inequality, such as $x^2 - 20x + 99 > 0$, cannot be solved by isolating $x$
+directly. Instead, reason with the **sign**:
+
+1. Solve the equation $x^2 - 20x + 99 = 0$. Its solutions, $9$ and $11$, are the only points
+   where the expression is $0$, so they split the line into intervals where the sign does not
+   change.
+2. Test any number from each interval:
+
+| Interval | Test point | Value of $x^2 - 20x + 99$ | Sign |
+|---|:-:|:-:|:-:|
+| $(-\infty, 9)$ | $0$ | $99$ | $+$ |
+| $(9, 11)$ | $10$ | $-1$ | $-$ |
+| $(11, +\infty)$ | $12$ | $3$ | $+$ |
+
+3. Choose the intervals with the sign the inequality asks for. Here, positive:
+
+$$
+x \in (-\infty, 9) \cup (11, +\infty)
+$$
+
+The symbol $\cup$ (union) joins the two intervals: the values of $x$ less than $9$ **or** greater
+than $11$ work. The endpoints are left out because the inequality is strict; with $\ge$ they
+would be included, and the solution would be $(-\infty, 9] \cup [11, +\infty)$. The number $10$,
+for example, is **not** a solution.
+
+There is a shortcut: if the coefficient of $x^2$ is positive, the expression is positive
+**outside** the roots and negative **between** them. If it is negative, the other way round. Topic
+7 shows why, when drawing the parabola.
+
+If the equation has no real solutions ($\Delta < 0$), the expression always has the same sign:
+either every $x$ satisfies it, or none does. $x^2 + 1 > 0$ holds for all $x$.
+
+</Explica>
+
+## Practice
+
+- Solve $\frac{x - 2}{4} - \frac{2x + 1}{6} = 1$.
+- Solve $3x^2 + 5x - 2 = 0$ and check that the sum of the solutions is $-\frac{5}{3}$.
+- For which values of $k$ does $x^2 + kx + 4 = 0$ have no real solutions?
+- Solve the biquadratic equation $x^4 - 13x^2 + 36 = 0$.
+- Solve $\sqrt{2x + 7} = x + 2$ and check the solutions.
+- Solve $4 - 2x \le 3x + 19$ and write the solution as an interval.
+- Solve $-x^2 + 4x + 5 \ge 0$.

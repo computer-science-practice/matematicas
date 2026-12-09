@@ -1,0 +1,353 @@
+---
+title: 'Tema 2. Ecuaciones e inecuaciones'
+description: Expresiones algebraicas, ecuaciones de primer y segundo grado, discriminante, ecuaciones bicuadradas, irracionales y racionales, e inecuaciones de primer y segundo grado.
+sidebar:
+  label: '2. Ecuaciones e inecuaciones'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+En el tema 1 operábamos con números conocidos. Ahora aparecen números que **no conocemos** y
+queremos averiguar: las incógnitas. Una ecuación es una pista sobre ellas («el doble de un
+número más uno es siete») y resolverla es deducir qué números cumplen esa pista. Casi cualquier
+problema de ingeniería acaba, en algún momento, en una ecuación o en una inecuación.
+
+## Expresiones algebraicas
+
+<Explica concepto="expresion-algebraica">
+
+Una **expresión algebraica** combina números y letras con operaciones: $3x^2 - 2xy + 5$,
+$\frac{a + b}{2}$ o $2\pi r$. Las letras se llaman **variables** y representan números
+cualesquiera. Si se da un valor a cada una, se obtiene el **valor numérico** de la expresión:
+para $x = 1$ e $y = 2$,
+
+$$
+3x^2 - 2xy + 5 = 3 \cdot 1^2 - 2 \cdot 1 \cdot 2 + 5 = 3 - 4 + 5 = 4
+$$
+
+Cada sumando es un **término**. Un término formado por un número (el **coeficiente**) que
+multiplica a letras con exponentes naturales es un **monomio**: en $-2xy$, el coeficiente es
+$-2$. Dos términos son **semejantes** si tienen las mismas letras con los mismos exponentes, y
+solo esos se pueden sumar:
+
+$$
+3x^2 + 5x - x^2 + 2x = 2x^2 + 7x
+$$
+
+En cambio, $3x + 2x^2$ no se puede juntar en un solo término.
+
+Para manipular expresiones valen las mismas reglas que con números: la propiedad distributiva
+para quitar paréntesis, $2(x - 3) = 2x - 6$, y, al revés, **sacar factor común**,
+$6x^2 - 4x = 2x(3x - 2)$. Las identidades notables del tema 1 ayudan en los dos sentidos.
+
+</Explica>
+
+## Ecuaciones
+
+<Explica concepto="ecuacion">
+
+Una **ecuación** es una igualdad entre dos expresiones algebraicas que solo es cierta para
+algunos valores de las letras. Esas letras son las **incógnitas**, y los valores que hacen cierta
+la igualdad, las **soluciones**. Las dos expresiones son los **miembros** de la ecuación.
+
+$$
+\underbrace{2x + 1}_{\text{primer miembro}} = \underbrace{7}_{\text{segundo miembro}}
+$$
+
+$x = 3$ es solución porque $2 \cdot 3 + 1 = 7$; $x = 2$ no lo es. **Resolver** una ecuación es
+encontrar **todas** sus soluciones, y puede pasar cualquier cosa:
+
+- una solución: $2x + 1 = 7$;
+- varias: $x^2 = 9$ tiene dos, $x = 3$ y $x = -3$;
+- ninguna real: $x^2 = -1$;
+- infinitas: $x + 1 = x + 1$ la cumple cualquier $x$. Una igualdad así se llama **identidad**, y
+  no es propiamente una ecuación.
+
+El **grado** de una ecuación con una incógnita es el mayor exponente de la incógnita una vez
+simplificada: $2x + 1 = 7$ es de primer grado y $x^2 - 5x + 6 = 0$, de segundo.
+
+</Explica>
+
+<Explica concepto="ecuaciones-equivalentes">
+
+Dos ecuaciones son **equivalentes** si tienen exactamente las mismas soluciones. Resolver
+consiste en ir transformando la ecuación en otras equivalentes cada vez más sencillas, hasta
+llegar a algo como $x = 3$. Las transformaciones permitidas son dos:
+
+1. **Sumar o restar** la misma expresión a los dos miembros.
+2. **Multiplicar o dividir** los dos miembros por el mismo número distinto de $0$.
+
+$$
+2x + 1 = 7 \;\xrightarrow{\;-1\;}\; 2x = 6 \;\xrightarrow{\;:2\;}\; x = 3
+$$
+
+Lo que se suele llamar «pasar al otro miembro» es solo un atajo de estas reglas: lo que suma pasa
+restando, y lo que multiplica pasa dividiendo.
+
+Hay que tener cuidado al multiplicar o dividir por una expresión con la incógnita, porque puede
+valer $0$. En $x^2 = 3x$, dividir entre $x$ deja $x = 3$ y **pierde** la solución $x = 0$.
+
+</Explica>
+
+## Ecuaciones de primer grado
+
+<Explica concepto="ecuacion-de-primer-grado">
+
+Una ecuación es de **primer grado** si, una vez simplificada, queda de la forma
+
+$$
+ax + b = 0, \qquad a \ne 0
+$$
+
+y entonces tiene una **única solución**, $x = -\frac{b}{a}$. Si al simplificar desaparece la $x$,
+no es de primer grado: o queda una identidad ($0 = 0$, infinitas soluciones) o una igualdad falsa
+($0 = 5$, ninguna solución).
+
+El proceso, paso a paso:
+
+1. **Quitar denominadores**, multiplicando los dos miembros por el $\operatorname{mcm}$ de todos
+   ellos.
+2. **Quitar paréntesis**.
+3. **Agrupar**: términos con $x$ en un miembro y números en el otro.
+4. **Simplificar** cada miembro.
+5. **Despejar** la $x$ dividiendo por su coeficiente.
+6. **Comprobar** la solución en la ecuación original.
+
+**Ejemplo.** Resolvemos
+
+$$
+3x + \frac{-2(x + 4)}{3} = \frac{5x}{-2} + \frac{11}{6}
+$$
+
+El $\operatorname{mcm}$ de $3$, $2$ y $6$ es $6$. Multiplicamos cada término por $6$ (el
+denominador $-2$ es como $2$ con el signo delante):
+
+$$
+18x - 4(x + 4) = -15x + 11
+$$
+
+Quitamos paréntesis, agrupamos y despejamos:
+
+$$
+18x - 4x - 16 = -15x + 11 \;\Rightarrow\; 29x = 27 \;\Rightarrow\; x = \frac{27}{29}
+$$
+
+El paso donde más se falla es el del paréntesis: el $-4$ multiplica a los **dos** términos de
+$(x + 4)$.
+
+</Explica>
+
+## Ecuaciones de segundo grado
+
+<Explica concepto="ecuacion-de-segundo-grado">
+
+Una ecuación es de **segundo grado** si se puede escribir como
+
+$$
+ax^2 + bx + c = 0, \qquad a \ne 0
+$$
+
+Sus soluciones se obtienen con la **fórmula general**:
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
+El $\pm$ indica que hay que hacer la cuenta dos veces, una con $+$ y otra con $-$. Por ejemplo,
+en $x^2 - 5x + 6 = 0$ tenemos $a = 1$, $b = -5$ y $c = 6$:
+
+$$
+x = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm 1}{2} \quad\Longrightarrow\quad x_1 = 3, \quad x_2 = 2
+$$
+
+Antes de aplicar la fórmula, la ecuación tiene que estar **igualada a cero** y con los términos
+agrupados.
+
+**Ecuaciones incompletas.** Si falta algún término, hay caminos más rápidos:
+
+- **Sin término en $x$** ($b = 0$): se despeja $x^2$ y se hace la raíz, sin olvidar el signo
+  menos. $2x^2 - 18 = 0 \Rightarrow x^2 = 9 \Rightarrow x = \pm 3$.
+- **Sin término independiente** ($c = 0$): se saca factor común $x$. Un producto vale $0$ solo si
+  algún factor vale $0$:
+
+$$
+x^2 - 3x = 0 \;\Rightarrow\; x(x - 3) = 0 \;\Rightarrow\; x = 0 \ \text{ o } \ x = 3
+$$
+
+**Suma y producto de las soluciones.** Si $x_1$ y $x_2$ son las soluciones, se cumple
+$x_1 + x_2 = -\frac{b}{a}$ y $x_1 \cdot x_2 = \frac{c}{a}$. Sirve para comprobar el resultado y
+para plantear problemas: dos números que suman $13$ y multiplican $36$ son las soluciones de
+$x^2 - 13x + 36 = 0$, es decir, $4$ y $9$.
+
+</Explica>
+
+<Explica concepto="discriminante">
+
+La parte de dentro de la raíz decide cuántas soluciones hay. Se llama **discriminante**:
+
+$$
+\Delta = b^2 - 4ac
+$$
+
+| Discriminante | Soluciones reales |
+|---|---|
+| $\Delta > 0$ | dos distintas |
+| $\Delta = 0$ | una (se dice que es **doble**) |
+| $\Delta < 0$ | ninguna (la raíz de un negativo no es real) |
+
+Así se pueden contestar preguntas sin resolver la ecuación. ¿Para qué valor de $c$ tiene
+$2x^2 - 8x + c = 0$ una única solución? Cuando el discriminante es cero:
+
+$$
+\Delta = (-8)^2 - 4 \cdot 2 \cdot c = 64 - 8c = 0 \;\Rightarrow\; c = 8
+$$
+
+Y la solución es entonces $x = \frac{8}{4} = 2$.
+
+</Explica>
+
+## Otras ecuaciones que se reducen a estas
+
+<Explica concepto="ecuacion-bicuadrada">
+
+Una ecuación **bicuadrada** tiene la forma $ax^4 + bx^2 + c = 0$: solo aparecen $x^4$, $x^2$ y
+números. Como $x^4 = (x^2)^2$, el **cambio de variable** $t = x^2$ la convierte en una de segundo
+grado:
+
+$$
+x^4 - 5x^2 + 4 = 0 \;\xrightarrow{\;t = x^2\;}\; t^2 - 5t + 4 = 0 \;\Rightarrow\; t = 4, \ t = 1
+$$
+
+Después hay que **deshacer el cambio**: $x^2 = 4$ da $x = \pm 2$ y $x^2 = 1$ da $x = \pm 1$. La
+ecuación tiene cuatro soluciones. Si alguna $t$ sale negativa, no da ninguna $x$ real, porque
+ningún cuadrado es negativo.
+
+</Explica>
+
+<Explica concepto="ecuacion-irracional">
+
+En una ecuación **irracional** la incógnita está dentro de una raíz. Para quitarla:
+
+1. Se **aísla la raíz** en un miembro.
+2. Se elevan **los dos miembros** al cuadrado.
+3. Se resuelve la ecuación que queda.
+4. Se **comprueban** todas las soluciones en la ecuación original.
+
+El último paso es obligatorio, porque elevar al cuadrado no da una ecuación equivalente: $2 = -2$
+es falso, pero $2^2 = (-2)^2$ es cierto. Pueden aparecer soluciones que no lo son.
+
+$$
+\sqrt{x + 3} = x - 3 \;\Rightarrow\; x + 3 = x^2 - 6x + 9 \;\Rightarrow\; x^2 - 7x + 6 = 0 \;\Rightarrow\; x = 6, \ x = 1
+$$
+
+Comprobamos: con $x = 6$, $\sqrt{9} = 3 = 6 - 3$. Sí. Con $x = 1$, $\sqrt{4} = 2$, pero
+$1 - 3 = -2$. No. La única solución es $x = 6$.
+
+Ojo al elevar: el miembro de la derecha es un binomio, así que $(x - 3)^2 = x^2 - 6x + 9$, no
+$x^2 + 9$.
+
+</Explica>
+
+<Explica concepto="ecuacion-racional">
+
+En una ecuación **racional** la incógnita aparece en algún denominador. Se multiplican los dos
+miembros por el $\operatorname{mcm}$ de los denominadores, igual que con números, y se resuelve lo
+que queda. Al final se descartan las soluciones que anulan algún denominador, porque con ellas la
+ecuación original no tiene sentido.
+
+$$
+\frac{1}{x} + \frac{1}{x - 1} = \frac{3}{2}
+$$
+
+El $\operatorname{mcm}$ de los denominadores es $2x(x - 1)$. Al multiplicar:
+
+$$
+2(x - 1) + 2x = 3x(x - 1) \;\Rightarrow\; 3x^2 - 7x + 2 = 0 \;\Rightarrow\; x = 2, \ x = \frac{1}{3}
+$$
+
+Ninguna de las dos anula $x$ ni $x - 1$, así que las dos son válidas.
+
+</Explica>
+
+## Inecuaciones
+
+<Explica concepto="inecuacion">
+
+Una **inecuación** es como una ecuación, pero con una desigualdad en lugar del signo igual:
+
+| Símbolo | Se lee |
+|:-:|---|
+| $<$ | menor que |
+| $\le$ | menor o igual que |
+| $>$ | mayor que |
+| $\ge$ | mayor o igual que |
+
+Normalmente tiene infinitas soluciones, que forman uno o varios **intervalos**. Se resuelve con
+las mismas transformaciones que una ecuación, con **una única diferencia**: al multiplicar o
+dividir los dos miembros por un número **negativo**, la desigualdad **cambia de sentido**. Es la
+regla que vimos con los enteros: de $2 < 5$ se pasa a $-2 > -5$.
+
+$$
+-3x + 2 > 8 \;\Rightarrow\; -3x > 6 \;\xrightarrow{\;:(-3)\;}\; x < -2
+$$
+
+La solución es el intervalo $(-\infty, -2)$, abierto porque el $-2$ no cumple la desigualdad
+estricta.
+
+**Ejemplo con fracciones.** Resolvemos $-5x > -\frac{3}{5}x - 2$. Multiplicamos por $5$, que es
+positivo:
+
+$$
+-25x > -3x - 10 \;\Rightarrow\; -22x > -10 \;\xrightarrow{\;:(-22)\;}\; x < \frac{10}{22} = \frac{5}{11}
+$$
+
+Al dividir por $-22$ el $>$ se ha convertido en $<$. La solución es $\left(-\infty, \frac{5}{11}\right)$.
+Una comprobación rápida: $x = 0$ debe cumplirla, y en efecto $0 > -2$.
+
+</Explica>
+
+<Explica concepto="inecuacion-de-segundo-grado">
+
+Para una inecuación de **segundo grado**, como $x^2 - 20x + 99 > 0$, no se puede despejar
+directamente. Se razona con el **signo**:
+
+1. Se resuelve la ecuación $x^2 - 20x + 99 = 0$. Sus soluciones, $9$ y $11$, son los únicos
+   puntos donde la expresión vale $0$, así que parten la recta en intervalos donde el signo no
+   cambia.
+2. Se prueba un número cualquiera de cada intervalo:
+
+| Intervalo | Punto de prueba | Valor de $x^2 - 20x + 99$ | Signo |
+|---|:-:|:-:|:-:|
+| $(-\infty, 9)$ | $0$ | $99$ | $+$ |
+| $(9, 11)$ | $10$ | $-1$ | $-$ |
+| $(11, +\infty)$ | $12$ | $3$ | $+$ |
+
+3. Se eligen los intervalos con el signo que pide la inecuación. Aquí, positivo:
+
+$$
+x \in (-\infty, 9) \cup (11, +\infty)
+$$
+
+El símbolo $\cup$ (unión) junta los dos intervalos: valen los $x$ menores que $9$ **o** mayores
+que $11$. Los extremos quedan fuera porque la desigualdad es estricta; con $\ge$ entrarían, y la
+solución sería $(-\infty, 9] \cup [11, +\infty)$. El $10$, por ejemplo, **no** es solución.
+
+Hay un atajo: si el coeficiente de $x^2$ es positivo, la expresión es positiva **fuera** de las
+raíces y negativa **entre** ellas. Si es negativo, al revés. En el tema 7 se verá por qué, al
+dibujar la parábola.
+
+Si la ecuación no tiene soluciones reales ($\Delta < 0$), la expresión tiene siempre el mismo
+signo: o la cumple cualquier $x$, o ninguno. $x^2 + 1 > 0$ es cierta para todo $x$.
+
+</Explica>
+
+## Para practicar
+
+- Resuelve $\frac{x - 2}{4} - \frac{2x + 1}{6} = 1$.
+- Resuelve $3x^2 + 5x - 2 = 0$ y comprueba que la suma de las soluciones es $-\frac{5}{3}$.
+- ¿Para qué valores de $k$ no tiene soluciones reales $x^2 + kx + 4 = 0$?
+- Resuelve la ecuación bicuadrada $x^4 - 13x^2 + 36 = 0$.
+- Resuelve $\sqrt{2x + 7} = x + 2$ y comprueba las soluciones.
+- Resuelve $4 - 2x \le 3x + 19$ y escribe la solución como intervalo.
+- Resuelve $-x^2 + 4x + 5 \ge 0$.

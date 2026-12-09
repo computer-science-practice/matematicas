@@ -26,7 +26,7 @@ Each topic builds on the previous ones: if this is your first time, start with t
 ### Numbers and algebra
 
 1. [Numbers](temario/tema-1/) · [summary](resumen/tema-1/)
-2. Equations and inequalities
+2. [Equations and inequalities](temario/tema-2/) · [summary](resumen/tema-2/)
 3. Systems of equations
 4. Polynomials
 5. Matrices

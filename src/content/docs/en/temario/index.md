@@ -11,7 +11,7 @@ A full explanation of each topic of the course. The topics will be published one
 ## Numbers and algebra
 
 1. [Numbers](tema-1/)
-2. Equations and inequalities
+2. [Equations and inequalities](tema-2/)
 3. Systems of equations
 4. Polynomials
 5. Matrices

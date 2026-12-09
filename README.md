@@ -1,2 +1,9 @@
-# matematicas
-Matemáticas para la ingeniería de Computer Science Practice: repaso de las matemáticas básicas (números, ecuaciones, matrices, funciones, derivadas e integrales) con temario, conceptos, ejercicios y exámenes.
+# Matemáticas para la Ingeniería
+
+Asignatura de Matemáticas para la Ingeniería de **Computer Science Practice**: repaso de las
+matemáticas básicas del Grado en Ingeniería Informática, con temario, conceptos y resúmenes.
+
+Web: https://computer-science-practice.github.io/matematicas/
+
+- 🇪🇸 [Información completa en español](README.es.md)
+- 🇬🇧 [Full information in English](README.en.md)

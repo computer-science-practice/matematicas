@@ -1,0 +1,8 @@
+nombre: { es: "Sistema de ecuaciones", en: "System of equations" }
+tipo: definicion
+definicion:
+  es: 'Un conjunto de ecuaciones que deben cumplirse a la vez. Una solución da un valor a cada incógnita que hace ciertas todas las ecuaciones. Es lineal si todas son de primer grado.'
+  en: 'A set of equations that must hold at the same time. A solution gives each unknown a value that makes every equation true. It is linear if all of them are of first degree.'
+formula: '$\begin{cases} x + 2y = 7 \\ 3x - y = 7 \end{cases} \;\Rightarrow\; (x, y) = (3, 2)$'
+alias: { es: ["sistema lineal", "solución de un sistema", "sistemas equivalentes"], en: ["linear system", "simultaneous equations", "solution of a system"] }
+relacionados: [ecuacion, metodo-de-sustitucion, metodo-de-reduccion, clasificacion-de-sistemas]

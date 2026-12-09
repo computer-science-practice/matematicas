@@ -1,0 +1,9 @@
+nombre: { es: "Método de sustitución", en: "Substitution method" }
+tipo: metodo
+definicion:
+  es: 'Se despeja una incógnita en una ecuación y se sustituye su expresión en la otra, que queda con una sola incógnita.'
+  en: 'Isolate one unknown in one equation and substitute its expression into the other, which is left with a single unknown.'
+ejemplo:
+  es: 'En $x + 2y = 7$, $x = 7 - 2y$. En $3x - y = 7$: $3(7 - 2y) - y = 7$, de donde $y = 2$ y $x = 3$.'
+  en: 'In $x + 2y = 7$, $x = 7 - 2y$. In $3x - y = 7$: $3(7 - 2y) - y = 7$, so $y = 2$ and $x = 3$.'
+relacionados: [sistema-de-ecuaciones, metodo-de-igualacion, metodo-de-reduccion]

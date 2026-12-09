@@ -1,0 +1,10 @@
+nombre: { es: "Método de reducción", en: "Elimination method" }
+tipo: metodo
+definicion:
+  es: 'Se multiplican las ecuaciones por números adecuados para que una incógnita tenga coeficientes opuestos y, al sumarlas, desaparezca.'
+  en: 'Multiply the equations by suitable numbers so that one unknown has opposite coefficients and, when they are added, disappears.'
+ejemplo:
+  es: '$x + 2y = 7$ y $3x - y = 7$: la segunda por $2$ da $6x - 2y = 14$; sumando con la primera, $7x = 21$ y $x = 3$.'
+  en: '$x + 2y = 7$ and $3x - y = 7$: the second times $2$ gives $6x - 2y = 14$; adding the first, $7x = 21$ and $x = 3$.'
+alias: { es: ["reducción", "eliminación"], en: ["reduction method", "addition method"] }
+relacionados: [sistema-de-ecuaciones, metodo-de-gauss]

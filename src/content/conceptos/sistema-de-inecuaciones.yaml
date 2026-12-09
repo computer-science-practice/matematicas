@@ -1,0 +1,13 @@
+nombre: { es: "Sistema de inecuaciones", en: "System of inequalities" }
+tipo: metodo
+definicion:
+  es: 'Varias inecuaciones que deben cumplirse a la vez. Se resuelve cada una por separado y la solución del sistema es la intersección (la parte común) de todas las soluciones.'
+  en: 'Several inequalities that must hold at the same time. Solve each one separately; the solution of the system is the intersection (the common part) of all the solutions.'
+ejemplo:
+  es: '$2x - 1 > 3$ da $x > 2$ y $x + 4 \le 10$ da $x \le 6$. La solución es $(2, 6]$.'
+  en: '$2x - 1 > 3$ gives $x > 2$ and $x + 4 \le 10$ gives $x \le 6$. The solution is $(2, 6]$.'
+alias: { es: ["intersección de intervalos"], en: ["intersection of intervals"] }
+relacionados: [inecuacion, inecuacion-de-segundo-grado, intervalo]
+errores:
+  - es: 'Unir las soluciones en lugar de quedarse con la parte común: un sistema pide que se cumplan todas.'
+    en: 'Joining the solutions instead of keeping the common part: a system requires all of them to hold.'

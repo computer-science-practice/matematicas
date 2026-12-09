@@ -1,0 +1,11 @@
+nombre: { es: "Método de Gauss", en: "Gaussian elimination" }
+tipo: metodo
+definicion:
+  es: 'Transformar un sistema en otro equivalente escalonado (cada ecuación con una incógnita menos que la anterior) usando reducción, y resolverlo de abajo arriba. Sirve para cualquier número de ecuaciones e incógnitas.'
+  en: 'Turn a system into an equivalent one in echelon form (each equation with one unknown fewer than the previous one) using elimination, and solve it from the bottom up. It works for any number of equations and unknowns.'
+formula: '$\begin{cases} x + y + z = 6 \\ 2x - y + z = 3 \\ x + 2y - z = 2 \end{cases} \;\to\; \begin{cases} x + y + z = 6 \\ -3y - z = -9 \\ -7z = -21 \end{cases}$'
+alias: { es: ["sistema escalonado", "forma escalonada", "sistema triangular", "transformaciones elementales"], en: ["echelon form", "row reduction", "elementary operations"] }
+relacionados: [metodo-de-reduccion, clasificacion-de-sistemas, sistema-de-ecuaciones]
+errores:
+  - es: 'Operar solo el primer miembro de una ecuación: la transformación se aplica también al término independiente.'
+    en: 'Operating on only the left side of an equation: the operation also applies to the constant term.'

@@ -1,0 +1,13 @@
+nombre: { es: "Clasificación de sistemas", en: "Classification of systems" }
+tipo: definicion
+definicion:
+  es: 'Un sistema es compatible determinado si tiene una única solución, compatible indeterminado si tiene infinitas e incompatible si no tiene ninguna.'
+  en: 'A system is consistent and determined (independent) if it has a single solution, consistent and undetermined (dependent) if it has infinitely many, and inconsistent if it has none.'
+ejemplo:
+  es: 'Con dos incógnitas, cada ecuación es una recta: si se cortan en un punto, compatible determinado; si son la misma recta, indeterminado; si son paralelas, incompatible.'
+  en: 'With two unknowns, each equation is a line: if they cross at one point, determined; if they are the same line, undetermined; if they are parallel, inconsistent.'
+alias: { es: ["compatible determinado", "compatible indeterminado", "incompatible", "SCD", "SCI", "SI"], en: ["consistent", "inconsistent", "independent system", "dependent system"] }
+relacionados: [sistema-de-ecuaciones, metodo-de-gauss]
+errores:
+  - es: 'Confundir $0 = 0$ con $0 = 5$: la primera indica una ecuación que sobra (puede ser indeterminado); la segunda, una contradicción (incompatible).'
+    en: 'Confusing $0 = 0$ with $0 = 5$: the first means a redundant equation (it may be undetermined); the second, a contradiction (inconsistent).'

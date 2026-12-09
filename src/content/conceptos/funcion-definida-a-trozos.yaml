@@ -1,0 +1,13 @@
+nombre: { es: "Función definida a trozos", en: "Piecewise function" }
+tipo: definicion
+definicion:
+  es: 'Una función que usa una fórmula distinta en cada parte de su dominio. Para calcular una imagen, primero se mira en qué trozo está $x$ y después se aplica su fórmula.'
+  en: 'A function that uses a different formula on each part of its domain. To compute an image, first check which piece $x$ is in and then apply its formula.'
+ejemplo:
+  es: 'En $f(x) = \begin{cases} x + 2 & \text{si } x < 0 \\ x^2 & \text{si } x \ge 0 \end{cases}$, $f(-1) = 1$ y $f(3) = 9$.'
+  en: 'In $f(x) = \begin{cases} x + 2 & \text{if } x < 0 \\ x^2 & \text{if } x \ge 0 \end{cases}$, $f(-1) = 1$ and $f(3) = 9$.'
+alias: { es: ["función a trozos", "función por partes", "función definida por partes", "función valor absoluto"], en: ["piecewise-defined function", "function defined by cases", "absolute value function"] }
+relacionados: [funcion, valor-absoluto, dominio]
+errores:
+  - es: 'Usar la fórmula equivocada en los extremos de los trozos: hay que mirar dónde va el $\le$ o el $<$.'
+    en: 'Using the wrong formula at the ends of the pieces: check where the $\le$ or the $<$ is.'

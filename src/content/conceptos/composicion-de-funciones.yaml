@@ -1,0 +1,14 @@
+nombre: { es: "Composición de funciones", en: "Function composition" }
+tipo: definicion
+definicion:
+  es: 'Aplicar una función y, al resultado, otra. $g \circ f$ (se lee «$g$ compuesta con $f$») es $g(f(x))$: primero actúa $f$ y después $g$. En general, $g \circ f \ne f \circ g$.'
+  en: 'Applying one function and then another to the result. $g \circ f$ (read “$g$ composed with $f$”) is $g(f(x))$: $f$ acts first and then $g$. In general, $g \circ f \ne f \circ g$.'
+formula: '$(g \circ f)(x) = g(f(x))$'
+ejemplo:
+  es: 'Con $f(x) = x + 1$ y $g(x) = x^2$: $(g \circ f)(x) = (x + 1)^2$ y $(f \circ g)(x) = x^2 + 1$.'
+  en: 'With $f(x) = x + 1$ and $g(x) = x^2$: $(g \circ f)(x) = (x + 1)^2$ and $(f \circ g)(x) = x^2 + 1$.'
+alias: { es: ["función compuesta", "componer funciones", "compuesta"], en: ["composite function", "composing functions", "composition"] }
+relacionados: [funcion-inversa, operaciones-con-funciones]
+errores:
+  - es: 'Leer $g \circ f$ de izquierda a derecha: la que actúa primero es la de la derecha, $f$.'
+    en: 'Reading $g \circ f$ from left to right: the one that acts first is the one on the right, $f$.'

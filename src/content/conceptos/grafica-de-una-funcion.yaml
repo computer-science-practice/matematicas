@@ -1,0 +1,10 @@
+nombre: { es: "Gráfica de una función", en: "Graph of a function" }
+tipo: definicion
+definicion:
+  es: 'El conjunto de puntos $(x, f(x))$ del plano. Una curva es la gráfica de una función si ninguna recta vertical la corta en más de un punto.'
+  en: 'The set of points $(x, f(x))$ in the plane. A curve is the graph of a function if no vertical line meets it in more than one point.'
+alias: { es: ["gráfica", "representación gráfica", "criterio de la recta vertical", "ejes de coordenadas", "eje de abscisas", "eje de ordenadas", "plano cartesiano"], en: ["graph", "plotting a function", "vertical line test", "coordinate axes", "x-axis", "y-axis", "Cartesian plane"] }
+relacionados: [funcion, cortes-con-los-ejes, crecimiento-y-decrecimiento]
+errores:
+  - es: 'Unir con rectas unos pocos puntos de la tabla: entre ellos la curva puede hacer cosas que la tabla no muestra.'
+    en: 'Joining a few table points with straight lines: between them the curve may do things the table does not show.'

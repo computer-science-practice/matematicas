@@ -1,0 +1,11 @@
+nombre: { es: "Operaciones con funciones", en: "Operations with functions" }
+tipo: definicion
+definicion:
+  es: 'Dos funciones se suman, restan, multiplican y dividen operando sus imágenes punto a punto. El dominio es la parte común de los dominios, y en el cociente se quitan además los ceros del denominador.'
+  en: 'Two functions are added, subtracted, multiplied and divided by operating on their images point by point. The domain is the common part of the domains, and for the quotient the zeros of the denominator are also removed.'
+formula: '$(f + g)(x) = f(x) + g(x) \qquad (f \cdot g)(x) = f(x) \cdot g(x) \qquad \left(\dfrac{f}{g}\right)(x) = \dfrac{f(x)}{g(x)}$'
+alias: { es: ["suma de funciones", "producto de funciones", "cociente de funciones"], en: ["sum of functions", "product of functions", "quotient of functions"] }
+relacionados: [composicion-de-funciones, dominio]
+errores:
+  - es: 'Olvidar en el cociente los puntos donde se anula el denominador.'
+    en: 'Forgetting, in a quotient, the points where the denominator is zero.'

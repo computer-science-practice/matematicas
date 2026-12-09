@@ -1,0 +1,13 @@
+nombre: { es: "Dominio", en: "Domain" }
+tipo: definicion
+definicion:
+  es: 'El conjunto de valores de $x$ para los que la función se puede calcular, $\operatorname{Dom} f$. Se quitan los que anulan un denominador, los que dejan negativo el radicando de una raíz de índice par y los que no dejan positivo el argumento de un logaritmo.'
+  en: 'The set of values of $x$ for which the function can be computed, $\operatorname{Dom} f$. Remove those that make a denominator zero, those that leave the radicand of an even root negative and those that do not leave the argument of a logarithm positive.'
+ejemplo:
+  es: '$f(x) = \dfrac{1}{x - 2}$ tiene dominio $\mathbb{R} \setminus \{2\}$; $g(x) = \sqrt{x + 3}$, $[-3, +\infty)$.'
+  en: '$f(x) = \dfrac{1}{x - 2}$ has domain $\mathbb{R} \setminus \{2\}$; $g(x) = \sqrt{x + 3}$, $[-3, +\infty)$.'
+alias: { es: ["dominio de una función", "dominio de definición", "campo de existencia"], en: ["domain of a function", "domain of definition"] }
+relacionados: [funcion, recorrido]
+errores:
+  - es: 'Quitar del dominio los valores que anulan el numerador: $\dfrac{x}{x - 1}$ sí existe en $x = 0$.'
+    en: 'Removing the values that make the numerator zero: $\dfrac{x}{x - 1}$ does exist at $x = 0$.'

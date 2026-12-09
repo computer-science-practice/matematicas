@@ -1,0 +1,13 @@
+nombre: { es: "Función inversa", en: "Inverse function" }
+tipo: definicion
+definicion:
+  es: 'La función $f^{-1}$ que deshace lo que hace $f$: si $f(a) = b$, entonces $f^{-1}(b) = a$, y $f^{-1} \circ f$ es la identidad. Solo existe si $f$ es inyectiva (valores distintos tienen imágenes distintas). Se calcula despejando $x$ en $y = f(x)$ y cambiando los nombres.'
+  en: 'The function $f^{-1}$ that undoes what $f$ does: if $f(a) = b$, then $f^{-1}(b) = a$, and $f^{-1} \circ f$ is the identity. It only exists if $f$ is one-to-one (different values have different images). It is found by solving $y = f(x)$ for $x$ and swapping the names.'
+ejemplo:
+  es: '$y = 2x + 3 \Rightarrow x = \dfrac{y - 3}{2}$, así que $f^{-1}(x) = \dfrac{x - 3}{2}$. Su gráfica es la simétrica de la de $f$ respecto de la recta $y = x$.'
+  en: '$y = 2x + 3 \Rightarrow x = \dfrac{y - 3}{2}$, so $f^{-1}(x) = \dfrac{x - 3}{2}$. Its graph is the mirror image of that of $f$ in the line $y = x$.'
+alias: { es: ["inversa", "función recíproca", "función inyectiva", "inyectiva"], en: ["inverse", "one-to-one function", "injective function", "injective"] }
+relacionados: [composicion-de-funciones, funcion]
+errores:
+  - es: 'Confundir $f^{-1}(x)$ con $\dfrac{1}{f(x)}$: el $-1$ no es un exponente.'
+    en: 'Confusing $f^{-1}(x)$ with $\dfrac{1}{f(x)}$: the $-1$ is not an exponent.'

@@ -1,0 +1,13 @@
+nombre: { es: "Función", en: "Function" }
+tipo: definicion
+definicion:
+  es: 'Una regla que asigna a cada número $x$ de un conjunto (la variable independiente) un único número $y = f(x)$ (la variable dependiente), que se llama su imagen.'
+  en: 'A rule that assigns to each number $x$ in a set (the independent variable) exactly one number $y = f(x)$ (the dependent variable), called its image.'
+ejemplo:
+  es: 'Con $f(x) = x^2 - 1$, la imagen de $3$ es $f(3) = 8$, y $3$ es una antiimagen de $8$ (también lo es $-3$).'
+  en: 'With $f(x) = x^2 - 1$, the image of $3$ is $f(3) = 8$, and $3$ is a preimage of $8$ (so is $-3$).'
+alias: { es: ["funciones", "imagen", "antiimagen", "preimagen", "variable independiente", "variable dependiente", "correspondencia", "aplicación", "expresión analítica", "tabla de valores"], en: ["functions", "image", "preimage", "independent variable", "dependent variable", "correspondence", "mapping", "formula of a function", "table of values"] }
+relacionados: [dominio, recorrido, grafica-de-una-funcion]
+errores:
+  - es: 'Llamar función a una regla que da dos valores para el mismo $x$, como $y = \pm\sqrt{x}$.'
+    en: 'Calling a rule that gives two values for the same $x$ a function, such as $y = \pm\sqrt{x}$.'

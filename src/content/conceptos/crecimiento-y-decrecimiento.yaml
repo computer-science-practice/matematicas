@@ -1,0 +1,10 @@
+nombre: { es: "Crecimiento y extremos", en: "Increasing, decreasing and extrema" }
+tipo: definicion
+definicion:
+  es: 'Una función es creciente en un intervalo si al aumentar $x$ aumenta $f(x)$, y decreciente si disminuye. Donde pasa de crecer a decrecer tiene un máximo relativo, y donde pasa de decrecer a crecer, un mínimo relativo.'
+  en: 'A function is increasing on an interval if $f(x)$ goes up as $x$ goes up, and decreasing if it goes down. Where it changes from increasing to decreasing it has a local maximum, and where it changes from decreasing to increasing, a local minimum.'
+alias: { es: ["creciente", "decreciente", "monotonía", "intervalos de crecimiento", "máximo", "mínimo", "máximo relativo", "mínimo relativo", "máximo absoluto", "mínimo absoluto", "extremos relativos", "extremos"], en: ["increasing", "decreasing", "monotonicity", "maximum", "minimum", "local maximum", "local minimum", "global maximum", "global minimum", "extrema", "turning point"] }
+relacionados: [grafica-de-una-funcion, simetria-de-una-funcion]
+errores:
+  - es: 'Dar los intervalos de crecimiento en el eje $Y$: se dan con valores de $x$.'
+    en: 'Giving the intervals of increase on the $y$-axis: they are given with values of $x$.'

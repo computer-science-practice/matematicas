@@ -1,0 +1,13 @@
+nombre: { es: "Cortes con los ejes", en: "Intercepts" }
+tipo: metodo
+definicion:
+  es: 'El corte con el eje $Y$ es el punto $(0, f(0))$, si $0$ está en el dominio. Los cortes con el eje $X$ son los puntos $(x, 0)$ con $f(x) = 0$: las soluciones de esa ecuación.'
+  en: 'The $y$-intercept is the point $(0, f(0))$, if $0$ is in the domain. The $x$-intercepts are the points $(x, 0)$ with $f(x) = 0$: the solutions of that equation.'
+ejemplo:
+  es: '$f(x) = x^2 - 4x + 3$ corta al eje $Y$ en $(0, 3)$ y al eje $X$ en $(1, 0)$ y $(3, 0)$.'
+  en: '$f(x) = x^2 - 4x + 3$ meets the $y$-axis at $(0, 3)$ and the $x$-axis at $(1, 0)$ and $(3, 0)$.'
+alias: { es: ["puntos de corte", "corte con el eje X", "corte con el eje Y", "ceros de una función", "ordenada en el origen", "signo de una función"], en: ["x-intercept", "y-intercept", "zeros of a function", "sign of a function"] }
+relacionados: [grafica-de-una-funcion, raiz-de-un-polinomio]
+errores:
+  - es: 'Cambiar los papeles: para el corte con el eje $X$ se iguala $f(x)$ a $0$, no $x$.'
+    en: 'Swapping the roles: for the $x$-intercepts you set $f(x)$ to $0$, not $x$.'

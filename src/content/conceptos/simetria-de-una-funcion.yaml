@@ -1,0 +1,13 @@
+nombre: { es: "Simetría y periodicidad", en: "Symmetry and periodicity" }
+tipo: definicion
+definicion:
+  es: 'Una función es par si $f(-x) = f(x)$ (simétrica respecto del eje $Y$) e impar si $f(-x) = -f(x)$ (simétrica respecto del origen). Es periódica de periodo $T$ si $f(x + T) = f(x)$ para todo $x$.'
+  en: 'A function is even if $f(-x) = f(x)$ (symmetric about the $y$-axis) and odd if $f(-x) = -f(x)$ (symmetric about the origin). It is periodic with period $T$ if $f(x + T) = f(x)$ for every $x$.'
+ejemplo:
+  es: '$x^2$ y $x^4 - 3$ son pares; $x^3$ y $\dfrac{1}{x}$ son impares; $x^2 + x$ no es ni par ni impar.'
+  en: '$x^2$ and $x^4 - 3$ are even; $x^3$ and $\dfrac{1}{x}$ are odd; $x^2 + x$ is neither.'
+alias: { es: ["función par", "función impar", "simetría", "función periódica", "periodo"], en: ["even function", "odd function", "symmetry", "periodic function", "period"] }
+relacionados: [crecimiento-y-decrecimiento, grafica-de-una-funcion]
+errores:
+  - es: 'Pensar que toda función es par o impar: la mayoría no es ninguna de las dos.'
+    en: 'Thinking every function is either even or odd: most are neither.'

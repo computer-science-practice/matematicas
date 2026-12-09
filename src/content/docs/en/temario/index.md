@@ -21,7 +21,7 @@ A full explanation of each topic of the course. The topics will be published one
 6. [Functions](tema-6/)
 7. [Polynomial functions](tema-7/)
 8. [Trigonometry](tema-8/)
-9. Exponentials and logarithms
+9. [Exponentials and logarithms](tema-9/)
 
 ## Calculus
 

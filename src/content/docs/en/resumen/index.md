@@ -22,7 +22,7 @@ topic.
 6. [Functions](tema-6/)
 7. [Polynomial functions](tema-7/)
 8. [Trigonometry](tema-8/)
-9. Exponentials and logarithms
+9. [Exponentials and logarithms](tema-9/)
 
 ## Calculus
 

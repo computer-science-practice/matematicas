@@ -22,7 +22,7 @@ tema.
 6. [Funciones](tema-6/)
 7. [Funciones polinómicas](tema-7/)
 8. [Trigonometría](tema-8/)
-9. Exponenciales y logaritmos
+9. [Exponenciales y logaritmos](tema-9/)
 
 ## Cálculo
 

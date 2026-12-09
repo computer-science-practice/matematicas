@@ -1,0 +1,250 @@
+---
+title: 'Tema 9. Exponenciales y logaritmos'
+description: Función exponencial, el número e, logaritmos y sus propiedades, función logarítmica y ecuaciones exponenciales y logarítmicas.
+sidebar:
+  label: '9. Exponenciales y logaritmos'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../components/Grafica.astro';
+
+Hay cantidades que no crecen sumando siempre lo mismo, sino **multiplicando** siempre por lo
+mismo: una población de bacterias que se duplica cada hora, un capital que gana un $3\,\%$ al año,
+un material radiactivo que pierde la mitad de su masa cada cierto tiempo. Estas cantidades se
+describen con **funciones exponenciales**. Los **logaritmos** son la operación inversa: responden a
+preguntas como «¿cuánto tiempo tarda en duplicarse?».
+
+## La función exponencial
+
+<Explica concepto="funcion-exponencial">
+
+Una **función exponencial** es de la forma
+
+$$
+f(x) = a^x, \qquad a > 0, \ a \ne 1.
+$$
+
+La diferencia con las funciones polinómicas es que la variable está **en el exponente**. El número
+$a$ es la **base**: se excluyen las bases negativas (no se podría calcular, por ejemplo, $(-2)^{1/2}$)
+y la base $1$, que daría la función constante $1$.
+
+Con las propiedades de las potencias del tema 1 se calcula cualquier valor:
+$2^3 = 8$, $2^0 = 1$, $2^{-1} = \frac{1}{2}$, $2^{1/2} = \sqrt{2}$.
+
+<Grafica
+	descripcion="Las exponenciales y = 2 elevado a x, creciente, e y = (1/2) elevado a x, decreciente, simétricas respecto del eje Y; las dos pasan por (0, 1) y se acercan al eje X sin tocarlo."
+	x={[-4, 4]} y={[-1, 8]}
+	curvas={[
+		{ f: (x) => 2 ** x, etiqueta: '$y = 2^x$' },
+		{ f: (x) => 0.5 ** x, etiqueta: '$y = \\left(\\frac{1}{2}\\right)^x$', color: 1 },
+	]}
+	puntos={[{ x: 0, y: 1, color: 2 }]}
+/>
+
+Sus características:
+
+- **Dominio** $\mathbb{R}$ y **recorrido** $(0, +\infty)$: una exponencial nunca es negativa ni
+  cero.
+- Pasa siempre por $(0, 1)$, porque $a^0 = 1$, y por $(1, a)$.
+- Si $a > 1$ es **creciente**, y crece muy deprisa: más que cualquier polinomio. Si $0 < a < 1$ es
+  **decreciente**.
+- El eje $X$ es una **asíntota horizontal**: por un lado, la gráfica se acerca a él tanto como se
+  quiera sin llegar a tocarlo.
+- Las gráficas de $a^x$ y $\left(\frac{1}{a}\right)^x$ son simétricas respecto del eje $Y$, porque
+  $\left(\frac{1}{a}\right)^x = a^{-x}$.
+
+**Crecimiento y decrecimiento exponencial.** Una cantidad inicial $C_0$ que se multiplica por $a$
+en cada unidad de tiempo vale $C(t) = C_0 \cdot a^t$. Un capital de $1000$ € al $3\,\%$ anual vale
+$C(t) = 1000 \cdot 1{,}03^t$ al cabo de $t$ años. Una sustancia de $80$ g que pierde la mitad cada
+$5$ años tiene $m(t) = 80 \cdot \left(\frac{1}{2}\right)^{t/5}$ gramos.
+
+</Explica>
+
+<Explica concepto="numero-e">
+
+**El número $e$.** Entre todas las bases, hay una que aparece de forma natural en la ciencia y la
+ingeniería: el número
+
+$$
+e \approx 2{,}71828\ldots,
+$$
+
+un número irracional, como $\pi$. Sale, por ejemplo, al calcular el interés de un capital que se
+capitaliza de forma continua: $\left(1 + \frac{1}{n}\right)^n$ se acerca a $e$ cuando $n$ es cada
+vez mayor (es un límite, del tema 10).
+
+La función $e^x$ se llama **exponencial natural** (en las calculadoras, $\exp$ o $e^x$). Su
+propiedad más importante se verá en el tema 11: es la única función cuya derivada es ella misma. Por
+eso describe los procesos en los que la velocidad de cambio es proporcional a la cantidad: el
+crecimiento de una población, la desintegración radiactiva, la carga y descarga de un condensador.
+Así, $N(t) = N_0 e^{kt}$ crece si $k > 0$ y decrece si $k < 0$.
+
+</Explica>
+
+## Logaritmos
+
+<Explica concepto="logaritmo">
+
+El **logaritmo** en base $a$ de un número $x$ es el **exponente** al que hay que elevar $a$ para
+obtener $x$:
+
+$$
+\log_a x = y \iff a^y = x.
+$$
+
+Es decir, el logaritmo deshace la potencia. Algunos ejemplos:
+
+$$
+\log_2 8 = 3 \ (2^3 = 8), \qquad \log_3 \tfrac{1}{9} = -2 \ \left(3^{-2} = \tfrac{1}{9}\right), \qquad
+\log_5 \sqrt{5} = \tfrac{1}{2}.
+$$
+
+- Como $a^y$ siempre es positivo, **solo existe el logaritmo de números positivos**: $\log_2(-4)$ y
+  $\log_2 0$ no existen.
+- En cualquier base, $\log_a 1 = 0$ y $\log_a a = 1$.
+- Los logaritmos más usados tienen nombre propio: el **decimal**, de base $10$, que se escribe
+  $\log$ ($\log 1000 = 3$), y el **neperiano** o natural, de base $e$, que se escribe $\ln$
+  ($\ln e = 1$). Son los que tiene la calculadora.
+
+Logaritmo y potencia se anulan mutuamente: $\log_a (a^x) = x$ y $a^{\log_a x} = x$.
+
+</Explica>
+
+<Explica concepto="propiedades-de-los-logaritmos">
+
+**Propiedades.** Como los logaritmos son exponentes, las propiedades de las potencias se traducen
+en propiedades de los logaritmos (para $x, y > 0$):
+
+| Propiedad | Viene de… |
+|---|---|
+| $\log_a (x \cdot y) = \log_a x + \log_a y$ | $a^m \cdot a^n = a^{m+n}$ |
+| $\log_a \dfrac{x}{y} = \log_a x - \log_a y$ | $a^m : a^n = a^{m-n}$ |
+| $\log_a x^n = n \log_a x$ | $(a^m)^n = a^{mn}$ |
+
+Sirven para simplificar expresiones en las dos direcciones:
+
+$$
+\log \frac{x}{10000} = \log x - \log 10^4 = \log x - 4, \qquad
+4 \log x = \log x^4, \qquad
+\log x + 4 = \log(10000 x).
+$$
+
+No hay ninguna propiedad para el logaritmo de una suma: $\log(x + y)$ **no** se puede separar.
+
+**Cambio de base.** La calculadora solo tiene $\log$ y $\ln$. Para cualquier otra base:
+
+$$
+\log_a x = \frac{\ln x}{\ln a} = \frac{\log x}{\log a}.
+$$
+
+Por ejemplo, $\log_3 20 = \frac{\ln 20}{\ln 3} \approx \frac{2{,}996}{1{,}099} \approx 2{,}73$. Tiene
+sentido: $3^2 = 9$ y $3^3 = 27$, así que el exponente está entre $2$ y $3$.
+
+</Explica>
+
+## La función logarítmica
+
+<Explica concepto="funcion-logaritmica">
+
+La función **logarítmica** $f(x) = \log_a x$ es la **inversa** de la exponencial $a^x$. Por eso su
+gráfica es la simétrica de la exponencial respecto de la recta $y = x$, y se intercambian dominio y
+recorrido:
+
+<Grafica
+	descripcion="La exponencial y = 2 elevado a x y su inversa, y = logaritmo en base 2 de x, simétricas respecto de la recta y = x; el logaritmo pasa por (1, 0) y baja hacia menos infinito al acercarse al eje Y."
+	x={[-3, 6]} y={[-3, 6]}
+	curvas={[
+		{ f: (x) => Math.log2(x), etiqueta: '$y = \\log_2 x$' },
+		{ f: (x) => 2 ** x, etiqueta: '$y = 2^x$', color: 1 },
+		{ f: (x) => x, etiqueta: '$y = x$', discontinua: true, color: 3 },
+	]}
+	puntos={[{ x: 1, y: 0 }, { x: 0, y: 1, color: 1 }]}
+/>
+
+- **Dominio** $(0, +\infty)$ y **recorrido** $\mathbb{R}$.
+- Pasa por $(1, 0)$, porque $\log_a 1 = 0$, y por $(a, 1)$.
+- Si $a > 1$ es **creciente**, pero crece muy despacio: $\log x$ solo llega a $6$ en $x = 1\,000\,000$.
+  Si $0 < a < 1$ es decreciente.
+- El eje $Y$ es una **asíntota vertical**: al acercarse $x$ a $0$, el logaritmo se va a $-\infty$
+  (si $a > 1$).
+
+Con las traslaciones del tema 7, $\ln(x - 5)$ es la gráfica de $\ln x$ movida $5$ a la derecha, y
+su dominio es $(5, +\infty)$; $\ln x + 5$ es la misma gráfica subida $5$, con el mismo dominio
+$(0, +\infty)$. Para hallar el dominio de una función con logaritmos, se exige que su argumento sea
+**positivo**: $\ln(x^2 - 4)$ necesita $x^2 - 4 > 0$, es decir, $x \in (-\infty, -2) \cup (2, +\infty)$.
+
+</Explica>
+
+## Ecuaciones exponenciales
+
+<Explica concepto="ecuacion-exponencial">
+
+En una **ecuación exponencial** la incógnita está en un exponente. Hay tres estrategias, según el
+aspecto de la ecuación.
+
+**1. Igualar bases.** Si los dos miembros se pueden escribir como potencias de la misma base, se
+igualan los exponentes:
+
+$$
+2^{x+1} = 32 = 2^5 \;\Rightarrow\; x + 1 = 5 \;\Rightarrow\; x = 4.
+$$
+
+**2. Cambio de variable.** Si aparecen varias potencias de la misma base, se escriben todas en
+función de $a^x$ y se llama $t = a^x$:
+
+$$
+3^{2x} - 4 \cdot 3^x + 3 = 0 \;\xrightarrow{\;t = 3^x\;}\; t^2 - 4t + 3 = 0 \;\Rightarrow\; t = 1 \text{ o } t = 3.
+$$
+
+Se deshace el cambio: $3^x = 1$ da $x = 0$ y $3^x = 3$ da $x = 1$. Si alguna solución en $t$ fuera
+negativa o cero, se descartaría, porque $3^x$ siempre es positivo. Expresiones como $3^{x+1}$ o
+$9^x$ se pasan a $t$ con las propiedades de las potencias: $3^{x+1} = 3 \cdot 3^x = 3t$ y
+$9^x = (3^x)^2 = t^2$.
+
+**3. Tomar logaritmos.** Si no se pueden igualar las bases, se toma el logaritmo de los dos
+miembros y se baja el exponente:
+
+$$
+5^x = 12 \;\Rightarrow\; x \ln 5 = \ln 12 \;\Rightarrow\; x = \frac{\ln 12}{\ln 5} \approx 1{,}544.
+$$
+
+**Problemas.** ¿Cuánto tarda en duplicarse un capital al $3\,\%$ anual? Hay que resolver
+$1{,}03^t = 2$: $t = \frac{\ln 2}{\ln 1{,}03} \approx 23{,}4$ años. Y la sustancia de $80$ g que pierde
+la mitad cada $5$ años, ¿cuándo tendrá $10$ g? $\left(\frac{1}{2}\right)^{t/5} = \frac{1}{8} = \left(\frac{1}{2}\right)^3$,
+así que $\frac{t}{5} = 3$ y $t = 15$ años.
+
+</Explica>
+
+## Ecuaciones logarítmicas
+
+<Explica concepto="ecuacion-logaritmica">
+
+En una **ecuación logarítmica** la incógnita está dentro de logaritmos. Se usan las propiedades
+para juntar los logaritmos y llegar a una de estas dos formas:
+
+- $\log_a A = c$, que por la definición significa $A = a^c$.
+- $\log_a A = \log_a B$, que significa $A = B$.
+
+**Ejemplo 1.** $\log_2(x + 3) = 4 \Rightarrow x + 3 = 2^4 = 16 \Rightarrow x = 13$.
+
+**Ejemplo 2.** $\log x + \log(x - 3) = 1$. Se juntan los logaritmos: $\log[x(x - 3)] = 1$, así
+que $x(x - 3) = 10^1$, es decir, $x^2 - 3x - 10 = 0$, con soluciones $x = 5$ y $x = -2$.
+
+**Comprobar siempre.** Como en las ecuaciones irracionales del tema 2, al transformar pueden
+aparecer soluciones falsas. Con $x = -2$, $\log(-2)$ no existe, así que se descarta. La única
+solución es $x = 5$: $\log 5 + \log 2 = \log 10 = 1$.
+
+**Ejemplo 3.** $2 \log x = \log(x + 6)$. Se sube el $2$ como exponente: $\log x^2 = \log(x + 6)$,
+así que $x^2 = x + 6$, con soluciones $3$ y $-2$. Solo vale $x = 3$.
+
+</Explica>
+
+## Para practicar
+
+- Calcula sin calculadora $\log_2 64$, $\log_3 \frac{1}{27}$, $\log 0{,}001$ y $\ln \sqrt{e}$.
+- Escribe como un solo logaritmo $2\log x - \log y + 3$, y desarrolla $\ln \dfrac{x^3 \sqrt{y}}{z}$.
+- Halla el dominio de $f(x) = \ln(3 - x)$ y de $g(x) = \log(x^2 - 9)$, y dibuja $f$ a partir de $\ln x$.
+- Resuelve $4^{x} = 8^{x - 1}$ y $2^{2x} - 6 \cdot 2^x + 8 = 0$.
+- Resuelve $\log_3(2x - 1) - \log_3(x - 2) = 2$ y comprueba la solución.
+- Un cultivo pasa de $500$ a $2000$ bacterias en $6$ horas con crecimiento $N(t) = 500 e^{kt}$. Halla $k$ y el tiempo que tarda en llegar a $10\,000$.

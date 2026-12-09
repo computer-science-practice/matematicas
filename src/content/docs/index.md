@@ -36,7 +36,7 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 6. [Funciones](temario/tema-6/) · [resumen](resumen/tema-6/)
 7. [Funciones polinómicas](temario/tema-7/) · [resumen](resumen/tema-7/)
 8. [Trigonometría](temario/tema-8/) · [resumen](resumen/tema-8/)
-9. Exponenciales y logaritmos
+9. [Exponenciales y logaritmos](temario/tema-9/) · [resumen](resumen/tema-9/)
 
 ### Cálculo
 

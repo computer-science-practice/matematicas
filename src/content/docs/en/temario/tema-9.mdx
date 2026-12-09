@@ -1,0 +1,247 @@
+---
+title: 'Topic 9. Exponentials and logarithms'
+description: The exponential function, the number e, logarithms and their laws, the logarithmic function and exponential and logarithmic equations.
+sidebar:
+  label: '9. Exponentials and logarithms'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../../components/Grafica.astro';
+
+Some quantities do not grow by adding the same amount each time, but by **multiplying** by the
+same factor: a population of bacteria that doubles every hour, savings that earn $3\,\%$ a year, a
+radioactive material that loses half its mass every so often. These quantities are described by
+**exponential functions**. **Logarithms** are the inverse operation: they answer questions such as
+“how long does it take to double?”.
+
+## The exponential function
+
+<Explica concepto="funcion-exponencial">
+
+An **exponential function** has the form
+
+$$
+f(x) = a^x, \qquad a > 0, \ a \ne 1.
+$$
+
+The difference from polynomial functions is that the variable is **in the exponent**. The number
+$a$ is the **base**: negative bases are excluded (you could not compute, for example, $(-2)^{1/2}$),
+and so is the base $1$, which would give the constant function $1$.
+
+The laws of powers from topic 1 give any value: $2^3 = 8$, $2^0 = 1$, $2^{-1} = \frac{1}{2}$,
+$2^{1/2} = \sqrt{2}$.
+
+<Grafica
+	descripcion="The exponentials y = 2 to the x, increasing, and y = (1/2) to the x, decreasing, symmetric about the y-axis; both pass through (0, 1) and approach the x-axis without touching it."
+	x={[-4, 4]} y={[-1, 8]}
+	curvas={[
+		{ f: (x) => 2 ** x, etiqueta: '$y = 2^x$' },
+		{ f: (x) => 0.5 ** x, etiqueta: '$y = \\left(\\frac{1}{2}\\right)^x$', color: 1 },
+	]}
+	puntos={[{ x: 0, y: 1, color: 2 }]}
+/>
+
+Its features:
+
+- **Domain** $\mathbb{R}$ and **range** $(0, +\infty)$: an exponential is never negative or zero.
+- It always passes through $(0, 1)$, because $a^0 = 1$, and through $(1, a)$.
+- If $a > 1$ it is **increasing**, and it grows very fast: faster than any polynomial. If
+  $0 < a < 1$ it is **decreasing**.
+- The $x$-axis is a **horizontal asymptote**: on one side, the graph gets as close to it as you
+  like without ever touching it.
+- The graphs of $a^x$ and $\left(\frac{1}{a}\right)^x$ are symmetric about the $y$-axis, because
+  $\left(\frac{1}{a}\right)^x = a^{-x}$.
+
+**Exponential growth and decay.** An initial quantity $C_0$ multiplied by $a$ in each unit of time
+is worth $C(t) = C_0 \cdot a^t$. Savings of $1000$ € at $3\,\%$ a year are worth
+$C(t) = 1000 \cdot 1{,}03^t$ after $t$ years. An $80$ g substance that loses half its mass every
+$5$ years has $m(t) = 80 \cdot \left(\frac{1}{2}\right)^{t/5}$ grams.
+
+</Explica>
+
+<Explica concepto="numero-e">
+
+**The number $e$.** Among all bases, one appears naturally in science and engineering: the number
+
+$$
+e \approx 2{,}71828\ldots,
+$$
+
+an irrational number, like $\pi$. It arises, for example, when interest is compounded continuously:
+$\left(1 + \frac{1}{n}\right)^n$ gets closer and closer to $e$ as $n$ grows (it is a limit, from
+topic 10).
+
+The function $e^x$ is called the **natural exponential** (on calculators, $\exp$ or $e^x$). Its most
+important property will be seen in topic 11: it is the only function whose derivative is itself.
+That is why it describes processes where the rate of change is proportional to the amount:
+population growth, radioactive decay, the charging and discharging of a capacitor. So
+$N(t) = N_0 e^{kt}$ grows if $k > 0$ and decays if $k < 0$.
+
+</Explica>
+
+## Logarithms
+
+<Explica concepto="logaritmo">
+
+The base-$a$ **logarithm** of a number $x$ is the **exponent** you must raise $a$ to in order to get
+$x$:
+
+$$
+\log_a x = y \iff a^y = x.
+$$
+
+In other words, the logarithm undoes the power. Some examples:
+
+$$
+\log_2 8 = 3 \ (2^3 = 8), \qquad \log_3 \tfrac{1}{9} = -2 \ \left(3^{-2} = \tfrac{1}{9}\right), \qquad
+\log_5 \sqrt{5} = \tfrac{1}{2}.
+$$
+
+- Since $a^y$ is always positive, **only positive numbers have a logarithm**: $\log_2(-4)$ and
+  $\log_2 0$ do not exist.
+- In any base, $\log_a 1 = 0$ and $\log_a a = 1$.
+- The most used logarithms have their own name: the **common** logarithm, base $10$, written $\log$
+  ($\log 1000 = 3$), and the **natural** logarithm, base $e$, written $\ln$ ($\ln e = 1$). They are
+  the ones on a calculator. (In some English texts and programming languages, $\log$ means $\ln$.)
+
+Logarithm and power cancel each other: $\log_a (a^x) = x$ and $a^{\log_a x} = x$.
+
+</Explica>
+
+<Explica concepto="propiedades-de-los-logaritmos">
+
+**Laws.** Since logarithms are exponents, the laws of powers translate into laws of logarithms (for
+$x, y > 0$):
+
+| Law | Comes from… |
+|---|---|
+| $\log_a (x \cdot y) = \log_a x + \log_a y$ | $a^m \cdot a^n = a^{m+n}$ |
+| $\log_a \dfrac{x}{y} = \log_a x - \log_a y$ | $a^m : a^n = a^{m-n}$ |
+| $\log_a x^n = n \log_a x$ | $(a^m)^n = a^{mn}$ |
+
+They simplify expressions in both directions:
+
+$$
+\log \frac{x}{10000} = \log x - \log 10^4 = \log x - 4, \qquad
+4 \log x = \log x^4, \qquad
+\log x + 4 = \log(10000 x).
+$$
+
+There is no law for the logarithm of a sum: $\log(x + y)$ **cannot** be split.
+
+**Change of base.** A calculator only has $\log$ and $\ln$. For any other base:
+
+$$
+\log_a x = \frac{\ln x}{\ln a} = \frac{\log x}{\log a}.
+$$
+
+For example, $\log_3 20 = \frac{\ln 20}{\ln 3} \approx \frac{2{,}996}{1{,}099} \approx 2{,}73$. It
+makes sense: $3^2 = 9$ and $3^3 = 27$, so the exponent is between $2$ and $3$.
+
+</Explica>
+
+## The logarithmic function
+
+<Explica concepto="funcion-logaritmica">
+
+The **logarithmic** function $f(x) = \log_a x$ is the **inverse** of the exponential $a^x$. So its
+graph is the mirror image of the exponential in the line $y = x$, and domain and range swap:
+
+<Grafica
+	descripcion="The exponential y = 2 to the x and its inverse, y = log base 2 of x, symmetric about the line y = x; the logarithm passes through (1, 0) and drops towards minus infinity as it approaches the y-axis."
+	x={[-3, 6]} y={[-3, 6]}
+	curvas={[
+		{ f: (x) => Math.log2(x), etiqueta: '$y = \\log_2 x$' },
+		{ f: (x) => 2 ** x, etiqueta: '$y = 2^x$', color: 1 },
+		{ f: (x) => x, etiqueta: '$y = x$', discontinua: true, color: 3 },
+	]}
+	puntos={[{ x: 1, y: 0 }, { x: 0, y: 1, color: 1 }]}
+/>
+
+- **Domain** $(0, +\infty)$ and **range** $\mathbb{R}$.
+- It passes through $(1, 0)$, because $\log_a 1 = 0$, and through $(a, 1)$.
+- If $a > 1$ it is **increasing**, but it grows very slowly: $\log x$ only reaches $6$ at
+  $x = 1\,000\,000$. If $0 < a < 1$ it is decreasing.
+- The $y$-axis is a **vertical asymptote**: as $x$ approaches $0$, the logarithm goes to $-\infty$
+  (if $a > 1$).
+
+With the transformations of topic 7, $\ln(x - 5)$ is the graph of $\ln x$ moved $5$ to the right,
+and its domain is $(5, +\infty)$; $\ln x + 5$ is the same graph moved up $5$, with the same domain
+$(0, +\infty)$. To find the domain of a function with logarithms, require its argument to be
+**positive**: $\ln(x^2 - 4)$ needs $x^2 - 4 > 0$, that is, $x \in (-\infty, -2) \cup (2, +\infty)$.
+
+</Explica>
+
+## Exponential equations
+
+<Explica concepto="ecuacion-exponencial">
+
+In an **exponential equation** the unknown is in an exponent. There are three strategies, depending
+on what the equation looks like.
+
+**1. Matching bases.** If both sides can be written as powers of the same base, set the exponents
+equal:
+
+$$
+2^{x+1} = 32 = 2^5 \;\Rightarrow\; x + 1 = 5 \;\Rightarrow\; x = 4.
+$$
+
+**2. Substitution.** If several powers of the same base appear, write them all in terms of $a^x$
+and call $t = a^x$:
+
+$$
+3^{2x} - 4 \cdot 3^x + 3 = 0 \;\xrightarrow{\;t = 3^x\;}\; t^2 - 4t + 3 = 0 \;\Rightarrow\; t = 1 \text{ or } t = 3.
+$$
+
+Undo the substitution: $3^x = 1$ gives $x = 0$ and $3^x = 3$ gives $x = 1$. If any solution in $t$
+were negative or zero, it would be discarded, because $3^x$ is always positive. Expressions such as
+$3^{x+1}$ or $9^x$ are written in terms of $t$ with the laws of powers: $3^{x+1} = 3 \cdot 3^x = 3t$
+and $9^x = (3^x)^2 = t^2$.
+
+**3. Taking logarithms.** If the bases cannot be matched, take the logarithm of both sides and bring
+the exponent down:
+
+$$
+5^x = 12 \;\Rightarrow\; x \ln 5 = \ln 12 \;\Rightarrow\; x = \frac{\ln 12}{\ln 5} \approx 1{,}544.
+$$
+
+**Problems.** How long does it take for savings at $3\,\%$ a year to double? Solve $1{,}03^t = 2$:
+$t = \frac{\ln 2}{\ln 1{,}03} \approx 23{,}4$ years. And when will the $80$ g substance that loses
+half its mass every $5$ years have $10$ g left? $\left(\frac{1}{2}\right)^{t/5} = \frac{1}{8} = \left(\frac{1}{2}\right)^3$,
+so $\frac{t}{5} = 3$ and $t = 15$ years.
+
+</Explica>
+
+## Logarithmic equations
+
+<Explica concepto="ecuacion-logaritmica">
+
+In a **logarithmic equation** the unknown is inside logarithms. Use the laws to combine the
+logarithms until you reach one of these two forms:
+
+- $\log_a A = c$, which by definition means $A = a^c$.
+- $\log_a A = \log_a B$, which means $A = B$.
+
+**Example 1.** $\log_2(x + 3) = 4 \Rightarrow x + 3 = 2^4 = 16 \Rightarrow x = 13$.
+
+**Example 2.** $\log x + \log(x - 3) = 1$. Combine the logarithms: $\log[x(x - 3)] = 1$, so
+$x(x - 3) = 10^1$, that is, $x^2 - 3x - 10 = 0$, with solutions $x = 5$ and $x = -2$.
+
+**Always check.** As with the radical equations of topic 2, false solutions may appear along the
+way. With $x = -2$, $\log(-2)$ does not exist, so it is discarded. The only solution is $x = 5$:
+$\log 5 + \log 2 = \log 10 = 1$.
+
+**Example 3.** $2 \log x = \log(x + 6)$. Move the $2$ up as an exponent: $\log x^2 = \log(x + 6)$,
+so $x^2 = x + 6$, with solutions $3$ and $-2$. Only $x = 3$ is valid.
+
+</Explica>
+
+## Practice
+
+- Without a calculator, compute $\log_2 64$, $\log_3 \frac{1}{27}$, $\log 0{,}001$ and $\ln \sqrt{e}$.
+- Write $2\log x - \log y + 3$ as a single logarithm, and expand $\ln \dfrac{x^3 \sqrt{y}}{z}$.
+- Find the domain of $f(x) = \ln(3 - x)$ and of $g(x) = \log(x^2 - 9)$, and draw $f$ from $\ln x$.
+- Solve $4^{x} = 8^{x - 1}$ and $2^{2x} - 6 \cdot 2^x + 8 = 0$.
+- Solve $\log_3(2x - 1) - \log_3(x - 2) = 2$ and check the solution.
+- A culture grows from $500$ to $2000$ bacteria in $6$ hours following $N(t) = 500 e^{kt}$. Find $k$ and the time it takes to reach $10\,000$.

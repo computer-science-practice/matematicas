@@ -1,0 +1,14 @@
+nombre: { es: "Límite de una función", en: "Limit of a function" }
+tipo: definicion
+definicion:
+  es: 'El valor $L$ al que se acerca $f(x)$ cuando $x$ se acerca a $a$, sin llegar a valer $a$. Se escribe $\lim_{x \to a} f(x) = L$. No depende de lo que pase justo en $a$: la función puede no existir ahí o valer otra cosa.'
+  en: 'The value $L$ that $f(x)$ approaches as $x$ approaches $a$, without $x$ ever equalling $a$. It is written $\lim_{x \to a} f(x) = L$. It does not depend on what happens exactly at $a$: the function may not exist there or may take another value.'
+formula: '$\lim_{x \to a} f(x) = L$'
+ejemplo:
+  es: '$\dfrac{x^2 - 4}{x - 2}$ no existe en $x = 2$, pero para $x$ cerca de $2$ vale $x + 2$, así que $\lim_{x \to 2} \dfrac{x^2 - 4}{x - 2} = 4$.'
+  en: '$\dfrac{x^2 - 4}{x - 2}$ does not exist at $x = 2$, but for $x$ near $2$ it equals $x + 2$, so $\lim_{x \to 2} \dfrac{x^2 - 4}{x - 2} = 4$.'
+alias: { es: ["límite", "límites", "tender a", "tiende a", "límite en un punto"], en: ["limit", "limits", "tends to", "approaches", "limit at a point"] }
+relacionados: [limites-laterales, calculo-de-limites, continuidad]
+errores:
+  - es: 'Pensar que el límite es siempre $f(a)$: solo lo es si la función es continua en $a$.'
+    en: 'Thinking the limit is always $f(a)$: it is only so if the function is continuous at $a$.'

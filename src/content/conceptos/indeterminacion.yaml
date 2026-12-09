@@ -1,0 +1,13 @@
+nombre: { es: "Indeterminación", en: "Indeterminate form" }
+tipo: metodo
+definicion:
+  es: 'Una expresión como $\frac{0}{0}$, $\frac{\infty}{\infty}$, $\infty - \infty$ o $0 \cdot \infty$, a la que se llega al sustituir y que no dice cuánto vale el límite. Hay que transformar la función: factorizar y simplificar ($\frac{0}{0}$), dividir por la mayor potencia o comparar grados ($\frac{\infty}{\infty}$) o multiplicar por el conjugado ($\infty - \infty$ con raíces).'
+  en: 'An expression such as $\frac{0}{0}$, $\frac{\infty}{\infty}$, $\infty - \infty$ or $0 \cdot \infty$, obtained by substituting, which does not tell you the value of the limit. You must transform the function: factorise and simplify ($\frac{0}{0}$), divide by the highest power or compare degrees ($\frac{\infty}{\infty}$) or multiply by the conjugate ($\infty - \infty$ with roots).'
+ejemplo:
+  es: '$\lim_{x \to +\infty} \dfrac{3x^2 + 1}{x^2 - 5x} = 3$: mismo grado arriba y abajo, cociente de los coeficientes principales.'
+  en: '$\lim_{x \to +\infty} \dfrac{3x^2 + 1}{x^2 - 5x} = 3$: same degree on top and bottom, ratio of the leading coefficients.'
+alias: { es: ["indeterminaciones", "cero entre cero", "infinito entre infinito", "infinito menos infinito", "conjugado", "comparar grados"], en: ["indeterminate forms", "zero over zero", "infinity over infinity", "infinity minus infinity", "conjugate", "comparing degrees"] }
+relacionados: [calculo-de-limites, factorizacion-de-polinomios, racionalizar]
+errores:
+  - es: 'Dar como resultado la propia indeterminación: $\frac{0}{0}$ no es un valor, es la señal de que hay que seguir.'
+    en: 'Giving the indeterminate form itself as the answer: $\frac{0}{0}$ is not a value, it is a sign that you must keep going.'

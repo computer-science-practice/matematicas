@@ -1,0 +1,13 @@
+nombre: { es: "Asíntota", en: "Asymptote" }
+tipo: definicion
+definicion:
+  es: 'Una recta a la que la gráfica se acerca cada vez más. Vertical, $x = a$, si un límite lateral en $a$ es infinito. Horizontal, $y = L$, si $\lim_{x \to \pm\infty} f(x) = L$. Oblicua, $y = mx + n$, con $m = \lim \frac{f(x)}{x}$ y $n = \lim (f(x) - mx)$ en el infinito.'
+  en: 'A line the graph gets closer and closer to. Vertical, $x = a$, if a one-sided limit at $a$ is infinite. Horizontal, $y = L$, if $\lim_{x \to \pm\infty} f(x) = L$. Oblique, $y = mx + n$, with $m = \lim \frac{f(x)}{x}$ and $n = \lim (f(x) - mx)$ at infinity.'
+ejemplo:
+  es: '$f(x) = \dfrac{2x + 1}{x - 1}$ tiene la asíntota vertical $x = 1$ y la horizontal $y = 2$.'
+  en: '$f(x) = \dfrac{2x + 1}{x - 1}$ has the vertical asymptote $x = 1$ and the horizontal one $y = 2$.'
+alias: { es: ["asíntotas", "asíntota vertical", "asíntota horizontal", "asíntota oblicua", "ramas infinitas"], en: ["asymptotes", "vertical asymptote", "horizontal asymptote", "oblique asymptote", "slant asymptote"] }
+relacionados: [limites-en-el-infinito, discontinuidad]
+errores:
+  - es: 'Buscar asíntota oblicua cuando ya hay horizontal por ese lado: no puede haber las dos a la vez.'
+    en: 'Looking for an oblique asymptote when there is already a horizontal one on that side: there cannot be both.'

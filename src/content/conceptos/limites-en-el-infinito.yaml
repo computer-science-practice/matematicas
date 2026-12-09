@@ -1,0 +1,13 @@
+nombre: { es: "Límites en el infinito y límites infinitos", en: "Limits at infinity and infinite limits" }
+tipo: definicion
+definicion:
+  es: '$\lim_{x \to +\infty} f(x) = L$ significa que $f(x)$ se acerca a $L$ cuando $x$ crece sin parar (y lo mismo hacia $-\infty$). $\lim_{x \to a} f(x) = +\infty$ significa que $f(x)$ crece sin parar al acercarse $x$ a $a$. El infinito no es un número: indica un crecimiento sin límite.'
+  en: '$\lim_{x \to +\infty} f(x) = L$ means that $f(x)$ approaches $L$ as $x$ grows without bound (and likewise towards $-\infty$). $\lim_{x \to a} f(x) = +\infty$ means that $f(x)$ grows without bound as $x$ approaches $a$. Infinity is not a number: it means growth without bound.'
+ejemplo:
+  es: '$\lim_{x \to +\infty} \dfrac{1}{x} = 0$, $\lim_{x \to +\infty} e^x = +\infty$, $\lim_{x \to -\infty} e^x = 0$ y $\lim_{x \to 0^+} \ln x = -\infty$.'
+  en: '$\lim_{x \to +\infty} \dfrac{1}{x} = 0$, $\lim_{x \to +\infty} e^x = +\infty$, $\lim_{x \to -\infty} e^x = 0$ and $\lim_{x \to 0^+} \ln x = -\infty$.'
+alias: { es: ["límite en el infinito", "límite infinito", "límites al infinito", "comportamiento en el infinito", "infinito"], en: ["limit at infinity", "infinite limit", "behaviour at infinity", "infinity"] }
+relacionados: [limite, asintota, indeterminacion]
+errores:
+  - es: 'Operar con $\infty$ como si fuera un número: $\infty - \infty$ no es $0$ ni $\frac{\infty}{\infty}$ es $1$.'
+    en: 'Treating $\infty$ as a number: $\infty - \infty$ is not $0$ and $\frac{\infty}{\infty}$ is not $1$.'

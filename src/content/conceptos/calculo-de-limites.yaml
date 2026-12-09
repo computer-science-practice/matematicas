@@ -1,0 +1,13 @@
+nombre: { es: "Cálculo de límites", en: "Computing limits" }
+tipo: regla
+definicion:
+  es: 'El límite de una suma, producto o cociente es la suma, producto o cociente de los límites (si el denominador no tiende a $0$). En las funciones continuas basta sustituir. Con infinitos: $k + \infty = \infty$, $k \cdot \infty = \pm\infty$ ($k \ne 0$), $\frac{k}{\infty} = 0$ y $\frac{k}{0} = \pm\infty$ ($k \ne 0$).'
+  en: 'The limit of a sum, product or quotient is the sum, product or quotient of the limits (if the denominator does not tend to $0$). For continuous functions, just substitute. With infinities: $k + \infty = \infty$, $k \cdot \infty = \pm\infty$ ($k \ne 0$), $\frac{k}{\infty} = 0$ and $\frac{k}{0} = \pm\infty$ ($k \ne 0$).'
+ejemplo:
+  es: '$\lim_{x \to 1} \dfrac{3x + 1}{x + 2} = \dfrac{4}{3}$, sustituyendo directamente.'
+  en: '$\lim_{x \to 1} \dfrac{3x + 1}{x + 2} = \dfrac{4}{3}$, by direct substitution.'
+alias: { es: ["propiedades de los límites", "operaciones con límites", "aritmética del infinito", "sustituir en un límite"], en: ["limit laws", "operations with limits", "arithmetic of infinity", "direct substitution"] }
+relacionados: [limite, indeterminacion, limites-en-el-infinito]
+errores:
+  - es: 'Al encontrar $\frac{k}{0}$ con $k \ne 0$, decir que el límite es $0$: es infinito, y el signo lo dan los laterales.'
+    en: 'When you get $\frac{k}{0}$ with $k \ne 0$, saying the limit is $0$: it is infinite, and the one-sided limits give the sign.'

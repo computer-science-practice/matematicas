@@ -1,0 +1,11 @@
+nombre: { es: "Continuidad", en: "Continuity" }
+tipo: definicion
+definicion:
+  es: '$f$ es continua en $a$ si existe $f(a)$, existe el límite en $a$ y los dos coinciden. Intuitivamente, la gráfica se dibuja sin levantar el lápiz. Los polinomios, las exponenciales, el seno y el coseno son continuos en todo $\mathbb{R}$; las demás funciones elementales, en su dominio.'
+  en: '$f$ is continuous at $a$ if $f(a)$ exists, the limit at $a$ exists and both are equal. Intuitively, the graph can be drawn without lifting the pencil. Polynomials, exponentials, sine and cosine are continuous on all of $\mathbb{R}$; the other elementary functions, on their domain.'
+formula: '$\lim_{x \to a} f(x) = f(a)$'
+alias: { es: ["función continua", "continua en un punto", "continua en un intervalo", "teorema de Bolzano"], en: ["continuous function", "continuous at a point", "continuous on an interval", "intermediate value theorem", "Bolzano's theorem"] }
+relacionados: [limite, discontinuidad, limites-laterales]
+errores:
+  - es: 'Dar por continua una función a trozos sin comprobar los puntos donde cambia de fórmula.'
+    en: 'Taking a piecewise function as continuous without checking the points where the formula changes.'

@@ -1,0 +1,13 @@
+nombre: { es: "Límites laterales", en: "One-sided limits" }
+tipo: definicion
+definicion:
+  es: 'El límite por la izquierda, $\lim_{x \to a^-} f(x)$, usa solo valores $x < a$; el límite por la derecha, $\lim_{x \to a^+} f(x)$, solo valores $x > a$. El límite existe si y solo si los dos laterales existen y coinciden.'
+  en: 'The left-hand limit, $\lim_{x \to a^-} f(x)$, uses only values $x < a$; the right-hand limit, $\lim_{x \to a^+} f(x)$, only values $x > a$. The limit exists if and only if both one-sided limits exist and are equal.'
+ejemplo:
+  es: 'En $\dfrac{1}{x - 2}$, por la izquierda de $2$ el límite es $-\infty$ y por la derecha $+\infty$: no existe el límite en $2$.'
+  en: 'In $\dfrac{1}{x - 2}$, the limit to the left of $2$ is $-\infty$ and to the right $+\infty$: the limit at $2$ does not exist.'
+alias: { es: ["límite lateral", "límite por la izquierda", "límite por la derecha"], en: ["one-sided limit", "left-hand limit", "right-hand limit"] }
+relacionados: [limite, funcion-definida-a-trozos, discontinuidad]
+errores:
+  - es: 'Calcular un solo lateral en una función a trozos y darlo como límite: en el punto de cambio hay que calcular los dos.'
+    en: 'Computing only one side for a piecewise function and giving it as the limit: at the switching point you need both.'

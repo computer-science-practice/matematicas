@@ -1,0 +1,13 @@
+nombre: { es: "Tipos de discontinuidad", en: "Types of discontinuity" }
+tipo: definicion
+definicion:
+  es: 'Evitable: el límite existe (es finito), pero $f(a)$ no existe o es distinto. De salto: los límites laterales son finitos y distintos. Asintótica (o infinita): algún límite lateral es infinito, y hay una asíntota vertical.'
+  en: 'Removable: the limit exists (and is finite), but $f(a)$ does not exist or is different. Jump: the one-sided limits are finite and different. Infinite (asymptotic): some one-sided limit is infinite, and there is a vertical asymptote.'
+ejemplo:
+  es: '$\dfrac{x^2 - 1}{x^2 - x - 2} = \dfrac{(x - 1)(x + 1)}{(x - 2)(x + 1)}$ tiene una discontinuidad evitable en $x = -1$ y una asintótica en $x = 2$.'
+  en: '$\dfrac{x^2 - 1}{x^2 - x - 2} = \dfrac{(x - 1)(x + 1)}{(x - 2)(x + 1)}$ has a removable discontinuity at $x = -1$ and an infinite one at $x = 2$.'
+alias: { es: ["discontinuidad", "discontinuidad evitable", "discontinuidad de salto", "discontinuidad asintótica", "discontinuidad infinita", "salto"], en: ["discontinuity", "removable discontinuity", "jump discontinuity", "infinite discontinuity", "jump"] }
+relacionados: [continuidad, asintota, limites-laterales]
+errores:
+  - es: 'Llamar asintótica a toda discontinuidad de un cociente: si el factor se simplifica, es evitable.'
+    en: 'Calling every discontinuity of a quotient infinite: if the factor cancels, it is removable.'

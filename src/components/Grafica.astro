@@ -15,6 +15,8 @@
 //   `discontinua` y `etiqueta` (con fórmulas entre dólares) para la leyenda.
 // - `puntos`: `{ x, y, abierto?, etiqueta? }`; `abierto` dibuja un círculo vacío.
 // - `verticales`, `horizontales`: rectas discontinuas (asíntotas, valores destacados).
+// - `segmentos`: `{ desde: [x, y], hasta: [x, y], color?, etiqueta? }`, segmentos rectos.
+// - `radianes`: el eje X se numera en múltiplos de π/2 (con `paso` en radianes, p. ej. Math.PI / 2).
 // - `areas`: `{ f, g?, desde, hasta }` sombrea entre `f` y `g` (o el eje X) en ese intervalo.
 // - `pies`: texto bajo la gráfica, con fórmulas entre dólares.
 import { renderMathText } from '@computer-science-practice/toolkit/math';
@@ -22,6 +24,7 @@ import { renderMathText } from '@computer-science-practice/toolkit/math';
 type Funcion = (x: number) => number;
 interface Curva { f: Funcion; desde?: number; hasta?: number; discontinua?: boolean; etiqueta?: string; color?: number }
 interface Punto { x: number; y: number; abierto?: boolean; etiqueta?: string; color?: number }
+interface Segmento { desde: [number, number]; hasta: [number, number]; color?: number; etiqueta?: string }
 interface Area { f: Funcion; g?: Funcion; desde: number; hasta: number; color?: number }
 interface Props {
 	descripcion: string;
@@ -34,13 +37,16 @@ interface Props {
 	verticales?: number[];
 	horizontales?: number[];
 	areas?: Area[];
+	segmentos?: Segmento[];
+	radianes?: boolean;
 	pie?: string;
 	ancho?: number;
 }
 
 const {
 	descripcion, x: [x0, x1], y: [y0, y1], paso = [1, 1], marcas = [1, 1],
-	curvas = [], puntos = [], verticales = [], horizontales = [], areas = [], pie,
+	curvas = [], puntos = [], verticales = [], horizontales = [], areas = [], segmentos = [],
+	radianes = false, pie,
 	ancho = 480,
 } = Astro.props;
 
@@ -62,6 +68,15 @@ const numero = (n: number) => {
 	const texto = String(r(n)).replace('-', '−');
 	return lang === 'es' ? texto.replace('.', ',') : texto;
 };
+// En radianes, las marcas son múltiplos de π/2: π/2, π, 3π/2, 2π…
+const numeroPi = (v: number) => {
+	const k = Math.round(v / (Math.PI / 2));
+	const signo = k < 0 ? '−' : '';
+	const n = Math.abs(k);
+	if (n % 2 === 0) return `${signo}${n === 2 ? '' : n / 2}π`;
+	return `${signo}${n === 1 ? '' : n}π/2`;
+};
+const etiquetaX = (v: number) => (radianes ? numeroPi(v) : numero(v));
 const valores = (a: number, b: number, p: number) => {
 	const lista: number[] = [];
 	for (let v = Math.ceil(a / p - 1e-9) * p; v <= b + 1e-9; v += p) lista.push(r(v));
@@ -71,7 +86,7 @@ const cuadriculaX = valores(x0, x1, paso[0]);
 const cuadriculaY = valores(y0, y1, paso[1]);
 const ejeX = y0 <= 0 && 0 <= y1 ? 0 : y0;
 const ejeY = x0 <= 0 && 0 <= x1 ? 0 : x0;
-const conMarca = (v: number, p: number, m: number) => v !== 0 && Math.round(v / p) % m === 0;
+const conMarca = (v: number, p: number, m: number) => Math.abs(v) > 1e-9 && Math.round(v / p) % m === 0;
 
 // Trazo de una función: se corta donde no existe o donde salta (asíntotas).
 const muestras = 800;
@@ -137,7 +152,7 @@ const leyenda = curvas
 		</g>
 		<g class="numeros">
 			{cuadriculaX.filter((v) => conMarca(v, paso[0], marcas[0])).map((v) => (
-				<text x={r(px(v))} y={r(py(ejeX)) + 15} text-anchor="middle">{numero(v)}</text>
+				<text x={r(px(v))} y={r(py(ejeX)) + 15} text-anchor="middle">{etiquetaX(v)}</text>
 			))}
 			{cuadriculaY.filter((v) => conMarca(v, paso[1], marcas[1])).map((v) => (
 				<text x={r(px(ejeY)) - 5} y={r(py(v)) + 4} text-anchor="end">{numero(v)}</text>
@@ -148,6 +163,9 @@ const leyenda = curvas
 			{areas.map((a) => <path d={area(a)} class={`area c${a.color ?? 0}`} />)}
 			{verticales.map((v) => <line class="guia" x1={r(px(v))} x2={r(px(v))} y1={margen} y2={r(alto - margen)} />)}
 			{horizontales.map((v) => <line class="guia" y1={r(py(v))} y2={r(py(v))} x1={margen} x2={ancho - margen} />)}
+			{segmentos.map((s) => (
+				<line class={`segmento c${s.color ?? 0}`} x1={r(px(s.desde[0]))} y1={r(py(s.desde[1]))} x2={r(px(s.hasta[0]))} y2={r(py(s.hasta[1]))} />
+			))}
 			{curvas.map((curva, i) => (
 				<path
 					d={trazo(curva.f, Math.max(curva.desde ?? x0, x0), Math.min(curva.hasta ?? x1, x1))}
@@ -155,6 +173,9 @@ const leyenda = curvas
 				/>
 			))}
 		</g>
+		{segmentos.filter((s) => s.etiqueta).map((s) => (
+			<text class="etiqueta-segmento" x={r(px((s.desde[0] + s.hasta[0]) / 2)) + 6} y={r(py((s.desde[1] + s.hasta[1]) / 2)) + 4}>{s.etiqueta}</text>
+		))}
 		{puntos.map((p) => (
 			<g class={`punto c${p.color ?? 0}`}>
 				<circle cx={r(px(p.x))} cy={r(py(p.y))} r="4" class:list={{ abierto: p.abierto }} />
@@ -243,6 +264,15 @@ const leyenda = curvas
 	.c2 { --c: var(--c2); }
 	.c3 { --c: var(--c3); }
 	.curva { stroke: var(--c); }
+	.segmento {
+		stroke: var(--c);
+		stroke-width: 2.25;
+		stroke-linecap: round;
+	}
+	.etiqueta-segmento {
+		fill: var(--sl-color-white);
+		font-size: 12px;
+	}
 	.area { fill: var(--c); }
 	.punto circle {
 		fill: var(--c);

@@ -1,0 +1,250 @@
+---
+title: 'Tema 3. Sistemas de ecuaciones'
+description: Sistemas lineales de dos y tres ecuaciones, métodos de sustitución, igualación y reducción, método de Gauss, clasificación de sistemas y sistemas de inecuaciones.
+sidebar:
+  label: '3. Sistemas de ecuaciones'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Muchos problemas tienen más de una incógnita y más de una condición: el precio de varios
+productos a partir de varias compras, las intensidades de un circuito con varias mallas o las
+cantidades de una mezcla. Cada condición es una ecuación, y todas juntas forman un **sistema**.
+Este tema enseña a resolverlos y, sobre todo, a saber si tienen solución, y cuántas.
+
+## Sistemas de ecuaciones
+
+<Explica concepto="sistema-de-ecuaciones">
+
+Un **sistema de ecuaciones** es un conjunto de ecuaciones que se tienen que cumplir **a la vez**.
+Se escriben con una llave:
+
+$$
+\begin{cases} x + 2y = 7 \\ 3x - y = 7 \end{cases}
+$$
+
+Una **solución** del sistema es un valor para cada incógnita que hace ciertas **todas** las
+ecuaciones. Aquí, $x = 3$ e $y = 2$, que se escribe $(x, y) = (3, 2)$: $3 + 2 \cdot 2 = 7$ y
+$3 \cdot 3 - 2 = 7$. El par $(1, 3)$ cumple la primera ecuación, pero no la segunda, así que no
+es solución del sistema.
+
+El sistema es **lineal** si todas las ecuaciones son de primer grado: las incógnitas aparecen
+solo multiplicadas por números y sumadas, sin potencias ni productos entre ellas. Este tema trata
+sobre todo los lineales.
+
+Igual que con las ecuaciones, dos sistemas son **equivalentes** si tienen las mismas soluciones.
+Resolver es transformar el sistema en otros equivalentes, cada vez más sencillos.
+
+</Explica>
+
+## Dos ecuaciones con dos incógnitas
+
+Hay tres métodos clásicos. Todos llegan a lo mismo: eliminar una incógnita para quedarse con una
+ecuación de primer grado. Los vemos con el mismo sistema de antes.
+
+<Explica concepto="metodo-de-sustitucion">
+
+**Sustitución.** Se despeja una incógnita en una ecuación y se **sustituye** en la otra:
+
+1. De la primera, $x = 7 - 2y$.
+2. En la segunda: $3(7 - 2y) - y = 7$.
+3. Se resuelve: $21 - 6y - y = 7 \Rightarrow -7y = -14 \Rightarrow y = 2$.
+4. Se vuelve a la expresión despejada: $x = 7 - 2 \cdot 2 = 3$.
+5. Se comprueba en las dos ecuaciones.
+
+Es el más cómodo cuando alguna incógnita tiene coeficiente $1$ o $-1$, porque se despeja sin
+fracciones.
+
+</Explica>
+
+<Explica concepto="metodo-de-igualacion">
+
+**Igualación.** Se despeja **la misma** incógnita en las dos ecuaciones y se igualan:
+
+$$
+x = 7 - 2y, \qquad x = \frac{7 + y}{3} \quad\Longrightarrow\quad 7 - 2y = \frac{7 + y}{3}
+$$
+
+Multiplicando por $3$: $21 - 6y = 7 + y$, así que $y = 2$, y con cualquiera de las dos
+expresiones, $x = 3$.
+
+</Explica>
+
+<Explica concepto="metodo-de-reduccion">
+
+**Reducción.** Se multiplican las ecuaciones por los números necesarios para que una incógnita
+tenga coeficientes **opuestos** en las dos, y se suman para que desaparezca. Para eliminar la $y$,
+multiplicamos la segunda por $2$:
+
+$$
+\begin{array}{rcrcl}
+x &+& 2y &=& 7 \\
+6x &-& 2y &=& 14 \\ \hline
+7x & & &=& 21
+\end{array}
+$$
+
+Así $x = 3$ y, sustituyendo en cualquiera de las dos, $y = 2$.
+
+Es el método más mecánico y el que mejor funciona con más incógnitas: es la base del método de
+Gauss.
+
+</Explica>
+
+**Ejemplo con fracciones.** Antes de aplicar cualquier método conviene ordenar el sistema:
+quitar denominadores y dejar las incógnitas a la izquierda y los números a la derecha.
+
+$$
+\begin{cases} 2 + \dfrac{3}{4}y = \dfrac{x + 9}{4} \\[2mm] 5x = 2y + 8 \end{cases}
+$$
+
+La primera, por $4$: $8 + 3y = x + 9$, es decir, $x - 3y = -1$. La segunda: $5x - 2y = 8$.
+Despejando $x = 3y - 1$ en la primera y sustituyendo en la segunda: $5(3y - 1) - 2y = 8$, así que
+$13y = 13$, $y = 1$ y $x = 2$. Si las cuentas se complican mucho, conviene revisar el paso de
+ordenar, que es donde suelen aparecer los errores.
+
+## Cuántas soluciones tiene un sistema
+
+<Explica concepto="clasificacion-de-sistemas">
+
+Un sistema lineal puede tener una solución, infinitas o ninguna. Según eso, se clasifica así:
+
+| Tipo | Soluciones |
+|---|---|
+| **Compatible determinado** | una única |
+| **Compatible indeterminado** | infinitas |
+| **Incompatible** | ninguna |
+
+Con dos incógnitas se ve muy bien en el plano: cada ecuación lineal es una **recta**, y las
+soluciones son los puntos comunes.
+
+- Las rectas **se cortan** en un punto: compatible determinado.
+- Son **la misma recta**: compatible indeterminado. Por ejemplo, $x + y = 2$ y $2x + 2y = 4$
+  dicen lo mismo, y vale cualquier punto de la recta.
+- Son **paralelas**: incompatible. $x + y = 2$ y $x + y = 5$ no pueden cumplirse a la vez.
+
+Al resolver se nota así: si al eliminar incógnitas aparece $0 = 0$, una ecuación sobraba (se
+deducía de las otras); si aparece $0 = a$ con $a \ne 0$, hay una **contradicción** y el sistema es
+incompatible.
+
+En un compatible indeterminado, las soluciones se dan en función de un **parámetro**: en
+$x + y = 2$, tomando $y = \lambda$, las soluciones son $(2 - \lambda, \lambda)$ para cualquier
+número $\lambda$.
+
+Esto sirve para saber si un problema tiene respuesta única. Si se compran $3$ cafés de cada tipo
+(solo, cortado y con leche) por $13{,}50$ € y, en otra ocasión, $2$ solos y $4$ con leche por
+$9$ €, hay **tres** incógnitas y solo **dos** ecuaciones. Si no se contradicen, el sistema es
+compatible indeterminado: con esos datos no se puede saber el precio exacto de cada café.
+
+</Explica>
+
+## El método de Gauss
+
+<Explica concepto="metodo-de-gauss">
+
+Con tres o más incógnitas, el método más ordenado es el de **Gauss**. La idea es llevar el sistema
+a **forma escalonada**: cada ecuación tiene al menos una incógnita menos que la anterior, como una
+escalera. Un sistema escalonado se resuelve de abajo arriba sin esfuerzo.
+
+Para escalonarlo se usan tres **transformaciones elementales**, que no cambian las soluciones:
+
+1. Cambiar el orden de las ecuaciones.
+2. Multiplicar una ecuación por un número distinto de $0$.
+3. Sumar a una ecuación otra multiplicada por un número.
+
+**Ejemplo.** Resolvemos
+
+$$
+\begin{cases} x + y + z = 6 \\ 2x - y + z = 3 \\ x + 2y - z = 2 \end{cases}
+$$
+
+*Paso 1: eliminar la $x$ de la segunda y la tercera*, usando la primera. A la segunda le restamos
+dos veces la primera ($E_2 - 2E_1$) y a la tercera, la primera ($E_3 - E_1$):
+
+$$
+\begin{cases} x + y + z = 6 \\ -3y - z = -9 \\ y - 2z = -4 \end{cases}
+$$
+
+*Paso 2: eliminar la $y$ de la tercera*, usando la segunda. Multiplicamos la tercera por $3$ y le
+sumamos la segunda ($3E_3 + E_2$): $3y - 6z - 3y - z = -12 - 9$, es decir, $-7z = -21$.
+
+$$
+\begin{cases} x + y + z = 6 \\ -3y - z = -9 \\ -7z = -21 \end{cases}
+$$
+
+*Paso 3: resolver de abajo arriba.* $z = 3$; en la segunda, $-3y - 3 = -9$, así que $y = 2$; en
+la primera, $x + 2 + 3 = 6$, así que $x = 1$. La solución es $(x, y, z) = (1, 2, 3)$.
+
+Para ahorrar escritura, se suele trabajar solo con los coeficientes, colocados en una tabla (la
+**matriz ampliada**). Lo veremos en el tema 5.
+
+**Cómo se clasifica al escalonar.** Al terminar, se mira la última ecuación:
+
+- Si queda algo como $-7z = -21$, y hay tantas ecuaciones útiles como incógnitas, el sistema es
+  **compatible determinado**.
+- Si aparece $0 = a$ con $a \ne 0$, es **incompatible**. Por ejemplo, en
+
+$$
+\begin{cases} x + y + z = 1 \\ 2x + 3y + z = 4 \\ 3x + 4y + 2z = 7 \end{cases}
+$$
+
+  la tercera ecuación menos las otras dos da $0 = 2$: imposible.
+- Si aparece $0 = 0$, esa ecuación sobra. Si quedan **menos ecuaciones útiles que incógnitas**, el
+  sistema es **compatible indeterminado**: en
+
+$$
+\begin{cases} x + y + z = 2 \\ x - y + 2z = 1 \\ 2x + 3z = 3 \end{cases}
+$$
+
+  la tercera es la suma de las dos primeras. Restando las dos primeras, $2y - z = 1$. Tomando
+  $z = \lambda$ como parámetro: $y = \frac{1 + \lambda}{2}$ y $x = 2 - y - z = \frac{3 - 3\lambda}{2}$.
+
+**Sistemas con un parámetro.** A veces un coeficiente es una letra y se pide para qué valor el
+sistema es de un tipo u otro. En
+
+$$
+\begin{cases} x + y = 3 \\ 2x - y + z = 1 \\ 3x + z = m \end{cases}
+$$
+
+la suma de las dos primeras es $3x + z = 4$. Si $m = 4$, la tercera ecuación sobra y el sistema es
+**compatible indeterminado**; si $m \ne 4$, la tercera contradice a las otras dos ($0 = m - 4$) y
+el sistema es **incompatible**.
+
+</Explica>
+
+## Sistemas de inecuaciones
+
+<Explica concepto="sistema-de-inecuaciones">
+
+Un **sistema de inecuaciones** con una incógnita pide que se cumplan varias inecuaciones a la
+vez. Se resuelve cada una por separado, como en el tema 2, y la solución del sistema es la
+**intersección** de las soluciones: los números que están en todas.
+
+$$
+\begin{cases} 2x - 1 > 3 \\ x + 4 \le 10 \end{cases} \qquad\Longrightarrow\qquad \begin{cases} x > 2 \\ x \le 6 \end{cases}
+$$
+
+Dibujando las dos soluciones sobre la recta, la parte común va de $2$ (sin incluir) a $6$
+(incluido): la solución es $(2, 6]$.
+
+Si alguna inecuación es de segundo grado, el procedimiento es el mismo:
+
+$$
+\begin{cases} \dfrac{12x}{4} \ge 2 + x \\[2mm] -x^2 + 9 \ge 0 \end{cases}
+$$
+
+La primera da $3x \ge 2 + x$, es decir, $x \ge 1$. La segunda tiene raíces $\pm 3$ y, como el
+coeficiente de $x^2$ es negativo, es positiva entre ellas: $[-3, 3]$. La parte común es $[1, 3]$.
+
+Si las soluciones no tienen ningún número en común, el sistema no tiene solución.
+
+</Explica>
+
+## Para practicar
+
+- Resuelve por los tres métodos $\begin{cases} 2x + 3y = 12 \\ x - y = 1 \end{cases}$.
+- Clasifica $\begin{cases} 2x - 4y = 6 \\ -x + 2y = -3 \end{cases}$ y da sus soluciones.
+- Resuelve por Gauss $\begin{cases} x - y + z = 2 \\ 2x + y - z = 1 \\ x + 2y + 3z = 14 \end{cases}$.
+- ¿Para qué valor de $a$ es incompatible $\begin{cases} x + 2y = 1 \\ 3x + 6y = a \end{cases}$?
+- Resuelve el sistema $\begin{cases} 3x - 2 < x + 6 \\ x^2 - 4x \le 0 \end{cases}$.

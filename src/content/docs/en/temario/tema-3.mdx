@@ -1,0 +1,251 @@
+---
+title: 'Topic 3. Systems of equations'
+description: Linear systems of two and three equations, the substitution, equalisation and elimination methods, Gaussian elimination, classification of systems and systems of inequalities.
+sidebar:
+  label: '3. Systems of equations'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Many problems have more than one unknown and more than one condition: the prices of several
+products from several purchases, the currents in a circuit with several loops or the amounts in a
+mixture. Each condition is an equation, and all of them together form a **system**. This topic
+teaches how to solve them and, above all, how to tell whether they have a solution, and how many.
+
+## Systems of equations
+
+<Explica concepto="sistema-de-ecuaciones">
+
+A **system of equations** is a set of equations that must hold **at the same time**. They are
+written with a brace:
+
+$$
+\begin{cases} x + 2y = 7 \\ 3x - y = 7 \end{cases}
+$$
+
+A **solution** of the system is a value for each unknown that makes **all** the equations true.
+Here, $x = 3$ and $y = 2$, written $(x, y) = (3, 2)$: $3 + 2 \cdot 2 = 7$ and $3 \cdot 3 - 2 = 7$.
+The pair $(1, 3)$ satisfies the first equation, but not the second, so it is not a solution of the
+system.
+
+The system is **linear** if all the equations are of first degree: the unknowns are only
+multiplied by numbers and added, with no powers or products between them. This topic deals mainly
+with linear systems.
+
+As with equations, two systems are **equivalent** if they have the same solutions. Solving means
+turning the system into simpler and simpler equivalent ones.
+
+</Explica>
+
+## Two equations with two unknowns
+
+There are three classic methods. They all do the same thing: eliminate one unknown to be left with
+a linear equation. We use the same system as before.
+
+<Explica concepto="metodo-de-sustitucion">
+
+**Substitution.** Isolate one unknown in one equation and **substitute** it into the other:
+
+1. From the first, $x = 7 - 2y$.
+2. In the second: $3(7 - 2y) - y = 7$.
+3. Solve: $21 - 6y - y = 7 \Rightarrow -7y = -14 \Rightarrow y = 2$.
+4. Go back to the isolated expression: $x = 7 - 2 \cdot 2 = 3$.
+5. Check in both equations.
+
+It is the handiest when some unknown has coefficient $1$ or $-1$, because it can be isolated
+without fractions.
+
+</Explica>
+
+<Explica concepto="metodo-de-igualacion">
+
+**Equalisation.** Isolate **the same** unknown in both equations and set them equal:
+
+$$
+x = 7 - 2y, \qquad x = \frac{7 + y}{3} \quad\Longrightarrow\quad 7 - 2y = \frac{7 + y}{3}
+$$
+
+Multiplying by $3$: $21 - 6y = 7 + y$, so $y = 2$, and with either expression, $x = 3$.
+
+</Explica>
+
+<Explica concepto="metodo-de-reduccion">
+
+**Elimination.** Multiply the equations by the numbers needed for one unknown to have
+**opposite** coefficients in both, and add them so that it disappears. To eliminate $y$, multiply
+the second by $2$:
+
+$$
+\begin{array}{rcrcl}
+x &+& 2y &=& 7 \\
+6x &-& 2y &=& 14 \\ \hline
+7x & & &=& 21
+\end{array}
+$$
+
+So $x = 3$ and, substituting into either equation, $y = 2$.
+
+It is the most mechanical method and the one that works best with more unknowns: it is the basis
+of Gaussian elimination.
+
+</Explica>
+
+**Example with fractions.** Before applying any method it is worth tidying the system up: clear
+the denominators and leave the unknowns on the left and the numbers on the right.
+
+$$
+\begin{cases} 2 + \dfrac{3}{4}y = \dfrac{x + 9}{4} \\[2mm] 5x = 2y + 8 \end{cases}
+$$
+
+The first, times $4$: $8 + 3y = x + 9$, that is, $x - 3y = -1$. The second: $5x - 2y = 8$.
+Isolating $x = 3y - 1$ in the first and substituting into the second: $5(3y - 1) - 2y = 8$, so
+$13y = 13$, $y = 1$ and $x = 2$. If the calculations get very messy, it is worth reviewing the
+tidying step, which is where mistakes usually appear.
+
+## How many solutions a system has
+
+<Explica concepto="clasificacion-de-sistemas">
+
+A linear system may have one solution, infinitely many or none. Accordingly, it is classified as
+follows (we also give the Spanish names, which you will meet in Spanish universities):
+
+| Type | Solutions |
+|---|---|
+| **Consistent and determined** (*compatible determinado*) | exactly one |
+| **Consistent and undetermined** (*compatible indeterminado*) | infinitely many |
+| **Inconsistent** (*incompatible*) | none |
+
+With two unknowns this is easy to see in the plane: each linear equation is a **line**, and the
+solutions are the common points.
+
+- The lines **cross** at one point: consistent and determined.
+- They are **the same line**: consistent and undetermined. For example, $x + y = 2$ and
+  $2x + 2y = 4$ say the same thing, and any point on the line works.
+- They are **parallel**: inconsistent. $x + y = 2$ and $x + y = 5$ cannot both hold.
+
+When solving, you notice it like this: if eliminating unknowns produces $0 = 0$, one equation was
+redundant (it followed from the others); if it produces $0 = a$ with $a \ne 0$, there is a
+**contradiction** and the system is inconsistent.
+
+In an undetermined system, the solutions are given in terms of a **parameter**: in $x + y = 2$,
+taking $y = \lambda$, the solutions are $(2 - \lambda, \lambda)$ for any number $\lambda$.
+
+This tells you whether a problem has a unique answer. If $3$ coffees of each kind (black, cortado
+and white) cost $13{,}50$ € and, another time, $2$ black and $4$ white coffees cost $9$ €, there
+are **three** unknowns and only **two** equations. If they do not contradict each other, the
+system is consistent and undetermined: with those data the exact price of each coffee cannot be
+known.
+
+</Explica>
+
+## Gaussian elimination
+
+<Explica concepto="metodo-de-gauss">
+
+With three or more unknowns, the tidiest method is **Gaussian elimination**. The idea is to bring
+the system to **echelon form**: each equation has at least one unknown fewer than the previous
+one, like a staircase. A system in echelon form is solved from the bottom up effortlessly.
+
+To get there, three **elementary operations** are used, which do not change the solutions:
+
+1. Changing the order of the equations.
+2. Multiplying an equation by a non-zero number.
+3. Adding to an equation another one multiplied by a number.
+
+**Example.** We solve
+
+$$
+\begin{cases} x + y + z = 6 \\ 2x - y + z = 3 \\ x + 2y - z = 2 \end{cases}
+$$
+
+*Step 1: eliminate $x$ from the second and third equations*, using the first. From the second we
+subtract twice the first ($E_2 - 2E_1$) and from the third, the first ($E_3 - E_1$):
+
+$$
+\begin{cases} x + y + z = 6 \\ -3y - z = -9 \\ y - 2z = -4 \end{cases}
+$$
+
+*Step 2: eliminate $y$ from the third*, using the second. Multiply the third by $3$ and add the
+second ($3E_3 + E_2$): $3y - 6z - 3y - z = -12 - 9$, that is, $-7z = -21$.
+
+$$
+\begin{cases} x + y + z = 6 \\ -3y - z = -9 \\ -7z = -21 \end{cases}
+$$
+
+*Step 3: solve from the bottom up.* $z = 3$; in the second, $-3y - 3 = -9$, so $y = 2$; in the
+first, $x + 2 + 3 = 6$, so $x = 1$. The solution is $(x, y, z) = (1, 2, 3)$.
+
+To save writing, one usually works only with the coefficients, arranged in a table (the
+**augmented matrix**). We will see it in topic 5.
+
+**How to classify after elimination.** At the end, look at the last equation:
+
+- If something like $-7z = -21$ remains, and there are as many useful equations as unknowns, the
+  system is **consistent and determined**.
+- If $0 = a$ with $a \ne 0$ appears, it is **inconsistent**. For example, in
+
+$$
+\begin{cases} x + y + z = 1 \\ 2x + 3y + z = 4 \\ 3x + 4y + 2z = 7 \end{cases}
+$$
+
+  the third equation minus the other two gives $0 = 2$: impossible.
+- If $0 = 0$ appears, that equation is redundant. If there are **fewer useful equations than
+  unknowns**, the system is **consistent and undetermined**: in
+
+$$
+\begin{cases} x + y + z = 2 \\ x - y + 2z = 1 \\ 2x + 3z = 3 \end{cases}
+$$
+
+  the third is the sum of the first two. Subtracting the first two, $2y - z = 1$. Taking
+  $z = \lambda$ as the parameter: $y = \frac{1 + \lambda}{2}$ and $x = 2 - y - z = \frac{3 - 3\lambda}{2}$.
+
+**Systems with a parameter.** Sometimes a coefficient is a letter and you are asked for which value
+the system is of one type or another. In
+
+$$
+\begin{cases} x + y = 3 \\ 2x - y + z = 1 \\ 3x + z = m \end{cases}
+$$
+
+the sum of the first two is $3x + z = 4$. If $m = 4$, the third equation is redundant and the
+system is **consistent and undetermined**; if $m \ne 4$, the third contradicts the other two
+($0 = m - 4$) and the system is **inconsistent**.
+
+</Explica>
+
+## Systems of inequalities
+
+<Explica concepto="sistema-de-inecuaciones">
+
+A **system of inequalities** in one unknown requires several inequalities to hold at the same
+time. Solve each one separately, as in topic 2; the solution of the system is the
+**intersection** of the solutions: the numbers that are in all of them.
+
+$$
+\begin{cases} 2x - 1 > 3 \\ x + 4 \le 10 \end{cases} \qquad\Longrightarrow\qquad \begin{cases} x > 2 \\ x \le 6 \end{cases}
+$$
+
+Drawing both solutions on the line, the common part goes from $2$ (not included) to $6$
+(included): the solution is $(2, 6]$.
+
+If one of the inequalities is quadratic, the procedure is the same:
+
+$$
+\begin{cases} \dfrac{12x}{4} \ge 2 + x \\[2mm] -x^2 + 9 \ge 0 \end{cases}
+$$
+
+The first gives $3x \ge 2 + x$, that is, $x \ge 1$. The second has roots $\pm 3$ and, since the
+coefficient of $x^2$ is negative, it is positive between them: $[-3, 3]$. The common part is
+$[1, 3]$.
+
+If the solutions have no number in common, the system has no solution.
+
+</Explica>
+
+## Practice
+
+- Solve with all three methods $\begin{cases} 2x + 3y = 12 \\ x - y = 1 \end{cases}$.
+- Classify $\begin{cases} 2x - 4y = 6 \\ -x + 2y = -3 \end{cases}$ and give its solutions.
+- Solve by Gaussian elimination $\begin{cases} x - y + z = 2 \\ 2x + y - z = 1 \\ x + 2y + 3z = 14 \end{cases}$.
+- For which value of $a$ is $\begin{cases} x + 2y = 1 \\ 3x + 6y = a \end{cases}$ inconsistent?
+- Solve the system $\begin{cases} 3x - 2 < x + 6 \\ x^2 - 4x \le 0 \end{cases}$.

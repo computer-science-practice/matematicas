@@ -27,7 +27,7 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 
 1. [Números](temario/tema-1/) · [resumen](resumen/tema-1/)
 2. [Ecuaciones e inecuaciones](temario/tema-2/) · [resumen](resumen/tema-2/)
-3. Sistemas de ecuaciones
+3. [Sistemas de ecuaciones](temario/tema-3/) · [resumen](resumen/tema-3/)
 4. Polinomios
 5. Matrices
 

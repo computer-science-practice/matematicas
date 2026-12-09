@@ -12,7 +12,7 @@ Explicación completa de cada tema de la asignatura. Los temas se irán publican
 
 1. [Números](tema-1/)
 2. [Ecuaciones e inecuaciones](tema-2/)
-3. Sistemas de ecuaciones
+3. [Sistemas de ecuaciones](tema-3/)
 4. Polinomios
 5. Matrices
 

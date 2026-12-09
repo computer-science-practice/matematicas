@@ -29,7 +29,7 @@ Each topic builds on the previous ones: if this is your first time, start with t
 2. [Equations and inequalities](temario/tema-2/) · [summary](resumen/tema-2/)
 3. [Systems of equations](temario/tema-3/) · [summary](resumen/tema-3/)
 4. [Polynomials](temario/tema-4/) · [summary](resumen/tema-4/)
-5. Matrices
+5. [Matrices](temario/tema-5/) · [summary](resumen/tema-5/)
 
 ### Functions
 

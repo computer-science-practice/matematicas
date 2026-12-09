@@ -1,0 +1,394 @@
+---
+title: 'Topic 5. Matrices'
+description: Matrices and their types, addition, scalar multiplication and matrix multiplication, determinants, cofactors, the inverse matrix, matrix equations, rank and solving systems with Rouché–Capelli, Gaussian elimination and Cramer's rule.
+sidebar:
+  label: '5. Matrices'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A matrix is a table of numbers, and it is the natural way to store data with two entries: the
+coefficients of a system of equations, the connections of a network, the pixels of an image or the
+transformations in computer graphics. This topic teaches how to operate with matrices and how to
+use them to study and solve the systems of topic 3 in an orderly way.
+
+## Matrices
+
+<Explica concepto="matriz">
+
+A **matrix** of size $m \times n$ is a table of numbers with $m$ rows and $n$ columns. It is named
+with a capital letter, and the entry in row $i$ and column $j$ is written in lower case with two
+subscripts, $a_{ij}$:
+
+$$
+A = \begin{pmatrix} 1 & 0 & 2 \\ -1 & 3 & 1 \end{pmatrix}
+$$
+
+is a $2 \times 3$ matrix, and $a_{23} = 1$. Two matrices are **equal** if they have the same size
+and the same entries in the same positions.
+
+Some types with their own name:
+
+| Type | What it looks like |
+|---|---|
+| **Row** / **column** | a single row ($1 \times n$) / a single column ($m \times 1$) |
+| **Square** of order $n$ | as many rows as columns ($n \times n$) |
+| **Zero**, $O$ | all entries are $0$ |
+| **Diagonal** | square, with zeros off the **main diagonal** ($a_{11}, a_{22}, \dots$) |
+| **Identity**, $I$ | diagonal, with ones on the diagonal |
+| **Triangular** | square, with zeros below (or above) the diagonal |
+| **Symmetric** | square, with $a_{ij} = a_{ji}$ |
+
+The **transpose** of $A$, written $A^T$, is obtained by turning rows into columns: the first row
+becomes the first column, and so on. If $A$ is $m \times n$, $A^T$ is $n \times m$:
+
+$$
+A^T = \begin{pmatrix} 1 & -1 \\ 0 & 3 \\ 2 & 1 \end{pmatrix}.
+$$
+
+A matrix is symmetric exactly when $A^T = A$.
+
+</Explica>
+
+## Addition and scalar multiplication
+
+<Explica concepto="operaciones-con-matrices">
+
+Two matrices **of the same size** are added by adding the entries in the same position. To multiply
+a matrix by a number, multiply each entry by that number. With
+$A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ and $B = \begin{pmatrix} 2 & 0 \\ -1 & 3 \end{pmatrix}$:
+
+$$
+A + B = \begin{pmatrix} 3 & 2 \\ 2 & 7 \end{pmatrix}, \qquad
+A - 2B = \begin{pmatrix} -3 & 2 \\ 5 & -2 \end{pmatrix}.
+$$
+
+These operations have the same properties as with numbers: addition is commutative and
+associative, the zero matrix is the neutral element and every matrix has an **opposite**, $-A$.
+Also, $(A + B)^T = A^T + B^T$.
+
+</Explica>
+
+## Matrix multiplication
+
+<Explica concepto="producto-de-matrices">
+
+Matrix multiplication is **not** done entry by entry. If $A$ is $m \times n$ and $B$ is
+$n \times p$, the product $AB$ is an $m \times p$ matrix whose $(i, j)$ entry is obtained by
+multiplying **row $i$ of $A$** by **column $j$ of $B$**: multiply the entries one by one and add.
+
+$$
+\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix} \begin{pmatrix} 2 & 0 \\ -1 & 3 \end{pmatrix}
+= \begin{pmatrix} 1 \cdot 2 + 2 \cdot (-1) & 1 \cdot 0 + 2 \cdot 3 \\ 3 \cdot 2 + 4 \cdot (-1) & 3 \cdot 0 + 4 \cdot 3 \end{pmatrix}
+= \begin{pmatrix} 0 & 6 \\ 2 & 12 \end{pmatrix}.
+$$
+
+**When you can multiply.** The number of **columns** of the first must match the number of
+**rows** of the second. A trick: write the sizes side by side,
+$(m \times \underline{n}) \cdot (\underline{n} \times p)$; the inner numbers must be equal and the
+outer ones give the size of the result. For example, a $2 \times 3$ times a $3 \times 2$ gives a
+$2 \times 2$:
+
+$$
+\begin{pmatrix} 1 & 0 & 2 \\ -1 & 3 & 1 \end{pmatrix} \begin{pmatrix} 3 & 1 \\ 2 & 1 \\ 1 & 0 \end{pmatrix}
+= \begin{pmatrix} 5 & 1 \\ 4 & 2 \end{pmatrix}.
+$$
+
+If $A$ and $B$ are both $3 \times 1$, $AB$ does not exist, but $A^T B$ does: it is
+$(1 \times 3) \cdot (3 \times 1)$, a single number.
+
+**Properties.** Multiplication is associative, $(AB)C = A(BC)$, and distributive over addition.
+The identity plays the role of $1$: $AI = IA = A$. But there are two important differences from
+numbers:
+
+- **It is not commutative**: in general, $AB \ne BA$. With the matrices above,
+  $BA = \begin{pmatrix} 2 & 4 \\ 8 & 10 \end{pmatrix}$, different from $AB$.
+- The transpose of a product reverses the order: $(AB)^T = B^T A^T$.
+
+**Powers** of a square matrix are defined as with numbers: $A^2 = A \cdot A$,
+$A^3 = A \cdot A \cdot A$.
+
+</Explica>
+
+## Determinants
+
+<Explica concepto="determinante">
+
+The **determinant** is a number attached to each **square** matrix. It is written with vertical
+bars, $|A|$, or as $\det A$, and it tells you, among other things, whether the matrix has an
+inverse and whether a system has a unique solution.
+
+**Order 2.** Product of the main diagonal minus product of the other diagonal:
+
+$$
+\begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc, \qquad
+\begin{vmatrix} 1 & 2 \\ 3 & 4 \end{vmatrix} = 4 - 6 = -2.
+$$
+
+**Order 3: rule of Sarrus.** Add the three products along the direction of the main diagonal and
+subtract the three in the opposite direction:
+
+$$
+\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = aei + bfg + cdh - ceg - afh - bdi.
+$$
+
+For example,
+
+$$
+\begin{vmatrix} 2 & 1 & 0 \\ 1 & 3 & -1 \\ 0 & 2 & 1 \end{vmatrix}
+= (6 + 0 + 0) - (0 - 4 + 1) = 6 + 3 = 9.
+$$
+
+**Properties.** They save a lot of work:
+
+- $|A^T| = |A|$: everything that holds for rows holds for columns.
+- If a row is all zeros, or two rows are equal or proportional, the determinant is $0$.
+- Swapping two rows changes the sign of the determinant.
+- Multiplying a row by $k$ multiplies the determinant by $k$. Hence, for a matrix of order $n$,
+  $|kA| = k^n |A|$.
+- Adding a multiple of one row to another **does not change** the determinant. This is how you
+  create zeros before computing it.
+- $|AB| = |A| \cdot |B|$.
+- The determinant of a triangular matrix is the product of its diagonal.
+
+</Explica>
+
+<Explica concepto="desarrollo-por-adjuntos">
+
+For orders above $3$, or to take advantage of zeros, use **cofactor expansion**.
+
+- The **minor** $M_{ij}$ of the entry $a_{ij}$ is the determinant left after crossing out row $i$
+  and column $j$.
+- The **cofactor** is the minor with a sign: $A_{ij} = (-1)^{i+j} M_{ij}$. The signs follow a
+  chessboard:
+
+$$
+\begin{pmatrix} + & - & + \\ - & + & - \\ + & - & + \end{pmatrix}
+$$
+
+The determinant is the sum of the entries of **any row or column** times their cofactors. Choose
+the one with the most zeros. In
+
+$$
+\begin{vmatrix} 2 & 0 & 1 \\ 3 & 0 & -1 \\ 1 & 4 & 2 \end{vmatrix}
+$$
+
+the second column has only one nonzero entry, the $4$, in position $(3, 2)$, with sign $-$. So:
+
+$$
+|A| = 4 \cdot (-1) \begin{vmatrix} 2 & 1 \\ 3 & -1 \end{vmatrix} = -4 \cdot (-2 - 3) = 20.
+$$
+
+The matrix formed by putting each cofactor in its position is the **cofactor matrix**,
+$\operatorname{Adj} A$, and it is used to compute the inverse.
+
+</Explica>
+
+## Inverse matrix
+
+<Explica concepto="matriz-inversa">
+
+The **inverse** of a square matrix $A$ is another matrix, $A^{-1}$, that multiplied by it gives the
+identity:
+
+$$
+A \, A^{-1} = A^{-1} A = I.
+$$
+
+Not every matrix has one: $A$ has an inverse **if and only if $|A| \ne 0$**. It is then computed
+as follows:
+
+$$
+A^{-1} = \frac{1}{|A|} \, (\operatorname{Adj} A)^T.
+$$
+
+That is: determinant, cofactor matrix, transpose and divide by the determinant.
+
+**Order 2.** This gives a very handy formula: swap the entries of the main diagonal, change the
+sign of the other two and divide by the determinant.
+
+$$
+\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}^{-1}
+= \frac{1}{-2} \begin{pmatrix} 4 & -2 \\ -3 & 1 \end{pmatrix}
+= \begin{pmatrix} -2 & 1 \\ \frac{3}{2} & -\frac{1}{2} \end{pmatrix}.
+$$
+
+**Order 3.** For $A = \begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & 0 \\ 2 & 0 & 3 \end{pmatrix}$:
+
+1. Determinant, expanding along the second row: $|A| = 1 \cdot \begin{vmatrix} 1 & 1 \\ 2 & 3 \end{vmatrix} = 1$.
+2. Cofactor matrix, minding the signs:
+   $\operatorname{Adj} A = \begin{pmatrix} 3 & 0 & -2 \\ -6 & 1 & 4 \\ -1 & 0 & 1 \end{pmatrix}$.
+3. Transpose and divide by $|A| = 1$:
+
+$$
+A^{-1} = \begin{pmatrix} 3 & -6 & -1 \\ 0 & 1 & 0 \\ -2 & 4 & 1 \end{pmatrix}.
+$$
+
+You can always check by multiplying: $A \, A^{-1}$ must give $I$.
+
+Properties: $(A^{-1})^{-1} = A$, $(AB)^{-1} = B^{-1} A^{-1}$ (the order is reversed again) and
+$|A^{-1}| = \frac{1}{|A|}$.
+
+</Explica>
+
+## Matrix equations
+
+<Explica concepto="ecuacion-matricial">
+
+In a **matrix equation** the unknown is a matrix $X$. It is solved like a linear equation, with two
+precautions: you **cannot divide** by a matrix (you multiply by its inverse) and, since
+multiplication is not commutative, you must multiply **on the same side** of both members.
+
+$$
+AX = B \;\Rightarrow\; A^{-1} A X = A^{-1} B \;\Rightarrow\; X = A^{-1} B,
+\qquad
+XA = B \;\Rightarrow\; X = B A^{-1}.
+$$
+
+**Example.** Solve $AX + B = C$. First move $B$ across, $AX = C - B$, and then multiply by $A^{-1}$
+**on the left**: $X = A^{-1}(C - B)$.
+
+With numbers: if $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ and
+$AX = \begin{pmatrix} 3 & 1 \\ 2 & 0 \end{pmatrix}$, since $|A| = 1$ and
+$A^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$,
+
+$$
+X = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 3 & 1 \\ 2 & 0 \end{pmatrix}
+= \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}.
+$$
+
+Be careful when taking out a common factor: $AX + X = (A + I)X$, not $(A + 1)X$, because you cannot
+add a number to a matrix.
+
+</Explica>
+
+## Rank of a matrix
+
+<Explica concepto="rango-de-una-matriz">
+
+A row is a **linear combination** of others if it is obtained by adding them multiplied by
+numbers. The **rank** of a matrix, $\operatorname{rank} A$, is the number of **linearly
+independent** rows, that is, rows that are not a combination of the others. It equals the number
+of independent columns, so it is never larger than the number of rows or of columns.
+
+There are two ways to compute it:
+
+**By Gaussian elimination.** Reduce the matrix to echelon form with the operations of topic 3
+(which do not change the rank), and the rank is the number of rows that are not entirely zero:
+
+$$
+\begin{pmatrix} 1 & 2 & -1 \\ 2 & 1 & 1 \\ 3 & 3 & 0 \end{pmatrix}
+\xrightarrow[R_3 - 3R_1]{R_2 - 2R_1}
+\begin{pmatrix} 1 & 2 & -1 \\ 0 & -3 & 3 \\ 0 & -3 & 3 \end{pmatrix}
+\xrightarrow{R_3 - R_2}
+\begin{pmatrix} 1 & 2 & -1 \\ 0 & -3 & 3 \\ 0 & 0 & 0 \end{pmatrix}
+$$
+
+Two nonzero rows are left: the rank is $2$.
+
+**By minors.** A **minor of order $k$** is the determinant of the submatrix formed by choosing $k$
+rows and $k$ columns. The rank is the order of the **largest nonzero minor**. In the matrix above,
+the only minor of order $3$ is its determinant, which is $0$, but
+$\begin{vmatrix} 1 & 2 \\ 2 & 1 \end{vmatrix} = -3 \ne 0$; the rank is $2$.
+
+So a square matrix of order $n$ has rank $n$ if and only if its determinant is not $0$. If
+$|A| = 0$, the rank is **less than $n$**, not necessarily $0$: it is only $0$ for the zero matrix.
+
+</Explica>
+
+## Solving systems with matrices
+
+A linear system can be written in **matrix form**, $AX = B$, where $A$ is the **coefficient
+matrix**, $X$ the column of unknowns and $B$ the column of constants. Adding the column $B$ to $A$
+gives the **augmented matrix**, $A^*$:
+
+$$
+\begin{cases} x + y + z = 6 \\ 2x - y + z = 3 \\ x + 2y - z = 2 \end{cases}
+\qquad
+A = \begin{pmatrix} 1 & 1 & 1 \\ 2 & -1 & 1 \\ 1 & 2 & -1 \end{pmatrix},
+\quad
+A^* = \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & -1 & 1 & 3 \\ 1 & 2 & -1 & 2 \end{array}\right).
+$$
+
+**Gaussian elimination on the augmented matrix.** The method of topic 3 works the same way, but
+writing only the numbers:
+
+$$
+A^* \xrightarrow[R_3 - R_1]{R_2 - 2R_1}
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & -3 & -1 & -9 \\ 0 & 1 & -2 & -4 \end{array}\right)
+\xrightarrow{3R_3 + R_2}
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & -3 & -1 & -9 \\ 0 & 0 & -7 & -21 \end{array}\right),
+$$
+
+and from the bottom up, $z = 3$, $y = 2$, $x = 1$.
+
+**With the inverse matrix.** If $A$ is square and $|A| \ne 0$, $AX = B$ gives $X = A^{-1} B$. For
+$\begin{cases} 2x + y = 3 \\ x + y = 2 \end{cases}$, with the inverse computed earlier:
+
+$$
+\begin{pmatrix} x \\ y \end{pmatrix}
+= \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 3 \\ 2 \end{pmatrix}
+= \begin{pmatrix} 1 \\ 1 \end{pmatrix}.
+$$
+
+<Explica concepto="teorema-de-rouche-frobenius">
+
+**Rouché–Capelli theorem** (Rouché–Frobenius in Spain). It **classifies** a system without solving
+it, by comparing the rank of $A$, the rank of $A^*$ and the number of unknowns, $n$:
+
+| Ranks | Type of system |
+|---|---|
+| $\operatorname{rank} A \ne \operatorname{rank} A^*$ | **inconsistent** |
+| $\operatorname{rank} A = \operatorname{rank} A^* = n$ | **consistent, unique solution** |
+| $\operatorname{rank} A = \operatorname{rank} A^* < n$ | **consistent, infinitely many solutions**, with $n - \operatorname{rank} A$ parameters |
+
+The idea is the same as in topic 3: if a row $0 = a$ with $a \ne 0$ appears when reducing, the rank
+of $A^*$ is larger than that of $A$ and the system is inconsistent.
+
+For example, in
+
+$$
+\begin{cases} x + y + z = 2 \\ x - y + 2z = 1 \\ 2x + 3z = 3 \end{cases}
+$$
+
+the third row of $A^*$ is the sum of the first two, and the first two are not proportional, so
+$\operatorname{rank} A = \operatorname{rank} A^* = 2 < 3$: consistent with infinitely many
+solutions, one parameter. If the last constant were $5$ instead of $3$, the third equation would no
+longer be the sum of the others: $\operatorname{rank} A = 2$ and $\operatorname{rank} A^* = 3$,
+inconsistent.
+
+</Explica>
+
+<Explica concepto="regla-de-cramer">
+
+**Cramer's rule.** If the system has as many equations as unknowns and $|A| \ne 0$ (a **Cramer
+system**), it has a unique solution and each unknown is a quotient of determinants. The numerator
+is $|A|$ with the column of that unknown **replaced by the column of constants**:
+
+$$
+x = \frac{|A_x|}{|A|}, \qquad y = \frac{|A_y|}{|A|}, \qquad z = \frac{|A_z|}{|A|}.
+$$
+
+In the system above, $|A| = 7$ and
+
+$$
+x = \frac{\begin{vmatrix} 6 & 1 & 1 \\ 3 & -1 & 1 \\ 2 & 2 & -1 \end{vmatrix}}{7} = \frac{7}{7} = 1, \quad
+y = \frac{\begin{vmatrix} 1 & 6 & 1 \\ 2 & 3 & 1 \\ 1 & 2 & -1 \end{vmatrix}}{7} = \frac{14}{7} = 2, \quad
+z = \frac{\begin{vmatrix} 1 & 1 & 6 \\ 2 & -1 & 3 \\ 1 & 2 & 2 \end{vmatrix}}{7} = \frac{21}{7} = 3.
+$$
+
+It is very handy for $2 \times 2$ and $3 \times 3$ systems; for larger ones, Gaussian elimination
+takes less work.
+
+</Explica>
+
+## Practice
+
+- With $A = \begin{pmatrix} 1 & -1 \\ 2 & 0 \end{pmatrix}$ and $B = \begin{pmatrix} 3 & 1 \\ -1 & 2 \end{pmatrix}$,
+  compute $2A - B$, $AB$, $BA$ and $A^2$.
+- If $A$ is $2 \times 3$ and $B$ is $2 \times 3$, which of these products exist: $AB$, $AB^T$, $A^T B$?
+- Compute $\begin{vmatrix} 1 & 2 & 0 \\ -1 & 3 & 2 \\ 0 & 1 & 4 \end{vmatrix}$ by Sarrus and by cofactor expansion.
+- Find the inverse of $\begin{pmatrix} 1 & 0 & 1 \\ 0 & 2 & 0 \\ 1 & 0 & 2 \end{pmatrix}$ and check the result.
+- Solve $XA - B = 2X$ for $X$.
+- Use Rouché–Capelli to study $\begin{cases} x + 2y - z = 1 \\ 2x + y + z = 2 \\ 3x + 3y = a \end{cases}$ depending on $a$.

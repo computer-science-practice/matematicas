@@ -14,7 +14,7 @@ Explicación completa de cada tema de la asignatura. Los temas se irán publican
 2. [Ecuaciones e inecuaciones](tema-2/)
 3. [Sistemas de ecuaciones](tema-3/)
 4. [Polinomios](tema-4/)
-5. Matrices
+5. [Matrices](tema-5/)
 
 ## Funciones
 

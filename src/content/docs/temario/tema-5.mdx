@@ -1,0 +1,398 @@
+---
+title: 'Tema 5. Matrices'
+description: Matrices y sus tipos, suma, producto por un número y producto de matrices, determinantes, adjuntos, matriz inversa, ecuaciones matriciales, rango y resolución de sistemas con Rouché-Frobenius, Gauss y Cramer.
+sidebar:
+  label: '5. Matrices'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Una matriz es una tabla de números, y es la forma natural de guardar datos que tienen dos
+entradas: los coeficientes de un sistema de ecuaciones, las conexiones de una red, los píxeles de
+una imagen o las transformaciones de un gráfico por ordenador. Este tema enseña a operar con
+matrices y a usarlas para estudiar y resolver los sistemas del tema 3 de forma ordenada.
+
+## Matrices
+
+<Explica concepto="matriz">
+
+Una **matriz** de dimensión $m \times n$ es una tabla de números con $m$ filas y $n$ columnas. Se
+nombra con una letra mayúscula, y el elemento de la fila $i$ y la columna $j$ se escribe con
+minúscula y dos subíndices, $a_{ij}$:
+
+$$
+A = \begin{pmatrix} 1 & 0 & 2 \\ -1 & 3 & 1 \end{pmatrix}
+$$
+
+es una matriz $2 \times 3$, y $a_{23} = 1$. Dos matrices son **iguales** si tienen la misma
+dimensión y los mismos elementos en las mismas posiciones.
+
+Algunos tipos con nombre propio:
+
+| Tipo | Cómo es |
+|---|---|
+| **Fila** / **columna** | una sola fila ($1 \times n$) / una sola columna ($m \times 1$) |
+| **Cuadrada** de orden $n$ | tantas filas como columnas ($n \times n$) |
+| **Nula**, $O$ | todos los elementos son $0$ |
+| **Diagonal** | cuadrada, con ceros fuera de la **diagonal principal** ($a_{11}, a_{22}, \dots$) |
+| **Identidad**, $I$ | diagonal, con unos en la diagonal |
+| **Triangular** | cuadrada, con ceros por debajo (o por encima) de la diagonal |
+| **Simétrica** | cuadrada, con $a_{ij} = a_{ji}$ |
+
+La **traspuesta** de $A$, que se escribe $A^T$, se obtiene cambiando filas por columnas: la
+primera fila pasa a ser la primera columna, y así sucesivamente. Si $A$ es $m \times n$, $A^T$ es
+$n \times m$:
+
+$$
+A^T = \begin{pmatrix} 1 & -1 \\ 0 & 3 \\ 2 & 1 \end{pmatrix}.
+$$
+
+Una matriz es simétrica justo cuando $A^T = A$.
+
+</Explica>
+
+## Suma y producto por un número
+
+<Explica concepto="operaciones-con-matrices">
+
+Dos matrices **de la misma dimensión** se suman sumando los elementos que ocupan la misma
+posición. Para multiplicar una matriz por un número, se multiplica cada elemento por ese número.
+Con $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ y $B = \begin{pmatrix} 2 & 0 \\ -1 & 3 \end{pmatrix}$:
+
+$$
+A + B = \begin{pmatrix} 3 & 2 \\ 2 & 7 \end{pmatrix}, \qquad
+A - 2B = \begin{pmatrix} -3 & 2 \\ 5 & -2 \end{pmatrix}.
+$$
+
+Estas operaciones cumplen las mismas propiedades que con números: la suma es conmutativa y
+asociativa, la matriz nula es el elemento neutro y cada matriz tiene una **opuesta**, $-A$. Además,
+$(A + B)^T = A^T + B^T$.
+
+</Explica>
+
+## Producto de matrices
+
+<Explica concepto="producto-de-matrices">
+
+El producto de matrices **no** se hace elemento a elemento. Si $A$ es $m \times n$ y $B$ es
+$n \times p$, el producto $AB$ es una matriz $m \times p$ en la que el elemento $(i, j)$ se obtiene
+multiplicando la **fila $i$ de $A$** por la **columna $j$ de $B$**: se multiplican los elementos
+uno a uno y se suman.
+
+$$
+\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix} \begin{pmatrix} 2 & 0 \\ -1 & 3 \end{pmatrix}
+= \begin{pmatrix} 1 \cdot 2 + 2 \cdot (-1) & 1 \cdot 0 + 2 \cdot 3 \\ 3 \cdot 2 + 4 \cdot (-1) & 3 \cdot 0 + 4 \cdot 3 \end{pmatrix}
+= \begin{pmatrix} 0 & 6 \\ 2 & 12 \end{pmatrix}.
+$$
+
+**Cuándo se puede multiplicar.** Hace falta que el número de **columnas** de la primera coincida
+con el de **filas** de la segunda. Un truco: se escriben las dimensiones una al lado de la otra,
+$(m \times \underline{n}) \cdot (\underline{n} \times p)$; los números de dentro deben ser iguales y
+los de fuera dan la dimensión del resultado. Por ejemplo, una $2 \times 3$ por una $3 \times 2$ da
+una $2 \times 2$:
+
+$$
+\begin{pmatrix} 1 & 0 & 2 \\ -1 & 3 & 1 \end{pmatrix} \begin{pmatrix} 3 & 1 \\ 2 & 1 \\ 1 & 0 \end{pmatrix}
+= \begin{pmatrix} 5 & 1 \\ 4 & 2 \end{pmatrix}.
+$$
+
+Si $A$ y $B$ son las dos $3 \times 1$, $AB$ no existe, pero $A^T B$ sí: es $(1 \times 3) \cdot (3 \times 1)$,
+un solo número.
+
+**Propiedades.** El producto es asociativo, $(AB)C = A(BC)$, y distributivo respecto de la suma. La
+identidad hace de $1$: $AI = IA = A$. Pero hay dos diferencias importantes con los números:
+
+- **No es conmutativo**: en general, $AB \ne BA$. Con las matrices de antes,
+  $BA = \begin{pmatrix} 2 & 4 \\ 8 & 10 \end{pmatrix}$, distinta de $AB$.
+- La traspuesta de un producto invierte el orden: $(AB)^T = B^T A^T$.
+
+Las **potencias** de una matriz cuadrada se definen como con los números: $A^2 = A \cdot A$,
+$A^3 = A \cdot A \cdot A$.
+
+</Explica>
+
+## Determinantes
+
+<Explica concepto="determinante">
+
+El **determinante** es un número asociado a cada matriz **cuadrada**. Se escribe con barras
+verticales, $|A|$, o como $\det A$, y dice, entre otras cosas, si la matriz tiene inversa y si un
+sistema tiene solución única.
+
+**Orden 2.** Producto de la diagonal principal menos producto de la otra diagonal:
+
+$$
+\begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc, \qquad
+\begin{vmatrix} 1 & 2 \\ 3 & 4 \end{vmatrix} = 4 - 6 = -2.
+$$
+
+**Orden 3: regla de Sarrus.** Se suman los tres productos en la dirección de la diagonal principal
+y se restan los tres en la dirección contraria:
+
+$$
+\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = aei + bfg + cdh - ceg - afh - bdi.
+$$
+
+Por ejemplo,
+
+$$
+\begin{vmatrix} 2 & 1 & 0 \\ 1 & 3 & -1 \\ 0 & 2 & 1 \end{vmatrix}
+= (6 + 0 + 0) - (0 - 4 + 1) = 6 + 3 = 9.
+$$
+
+**Propiedades.** Ahorran muchas cuentas:
+
+- $|A^T| = |A|$: todo lo que vale para filas vale para columnas.
+- Si una fila es de ceros, o dos filas son iguales o proporcionales, el determinante es $0$.
+- Si se intercambian dos filas, el determinante cambia de signo.
+- Si se multiplica una fila por $k$, el determinante queda multiplicado por $k$. Por eso, en una
+  matriz de orden $n$, $|kA| = k^n |A|$.
+- Si a una fila se le suma otra multiplicada por un número, el determinante **no cambia**. Así se
+  pueden hacer ceros antes de calcularlo.
+- $|AB| = |A| \cdot |B|$.
+- El determinante de una matriz triangular es el producto de su diagonal.
+
+</Explica>
+
+<Explica concepto="desarrollo-por-adjuntos">
+
+Para órdenes mayores que $3$, o para aprovechar los ceros, se usa el **desarrollo por adjuntos**.
+
+- El **menor complementario** $M_{ij}$ del elemento $a_{ij}$ es el determinante que queda al tachar
+  la fila $i$ y la columna $j$.
+- El **adjunto** es el menor con un signo: $A_{ij} = (-1)^{i+j} M_{ij}$. Los signos siguen un
+  tablero de ajedrez:
+
+$$
+\begin{pmatrix} + & - & + \\ - & + & - \\ + & - & + \end{pmatrix}
+$$
+
+El determinante es la suma de los elementos de **una fila o columna cualquiera** multiplicados por
+sus adjuntos. Conviene elegir la que tenga más ceros. En
+
+$$
+\begin{vmatrix} 2 & 0 & 1 \\ 3 & 0 & -1 \\ 1 & 4 & 2 \end{vmatrix}
+$$
+
+la segunda columna solo tiene un elemento distinto de $0$, el $4$, en la posición $(3, 2)$, con
+signo $-$. Así:
+
+$$
+|A| = 4 \cdot (-1) \begin{vmatrix} 2 & 1 \\ 3 & -1 \end{vmatrix} = -4 \cdot (-2 - 3) = 20.
+$$
+
+La matriz que se forma poniendo en cada posición su adjunto es la **matriz de adjuntos**,
+$\operatorname{Adj} A$, y sirve para calcular la inversa.
+
+</Explica>
+
+## Matriz inversa
+
+<Explica concepto="matriz-inversa">
+
+La **inversa** de una matriz cuadrada $A$ es otra matriz, $A^{-1}$, que multiplicada por ella da la
+identidad:
+
+$$
+A \, A^{-1} = A^{-1} A = I.
+$$
+
+No todas las matrices la tienen: $A$ tiene inversa **si y solo si $|A| \ne 0$**. Entonces se
+calcula así:
+
+$$
+A^{-1} = \frac{1}{|A|} \, (\operatorname{Adj} A)^T.
+$$
+
+Es decir: determinante, matriz de adjuntos, traspuesta y dividir entre el determinante.
+
+**Orden 2.** Queda una fórmula muy cómoda: se intercambian los elementos de la diagonal principal,
+se cambia de signo los de la otra y se divide entre el determinante.
+
+$$
+\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}^{-1}
+= \frac{1}{-2} \begin{pmatrix} 4 & -2 \\ -3 & 1 \end{pmatrix}
+= \begin{pmatrix} -2 & 1 \\ \frac{3}{2} & -\frac{1}{2} \end{pmatrix}.
+$$
+
+**Orden 3.** Para $A = \begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & 0 \\ 2 & 0 & 3 \end{pmatrix}$:
+
+1. Determinante, desarrollando por la segunda fila: $|A| = 1 \cdot \begin{vmatrix} 1 & 1 \\ 2 & 3 \end{vmatrix} = 1$.
+2. Matriz de adjuntos, con cuidado con los signos:
+   $\operatorname{Adj} A = \begin{pmatrix} 3 & 0 & -2 \\ -6 & 1 & 4 \\ -1 & 0 & 1 \end{pmatrix}$.
+3. Traspuesta y división entre $|A| = 1$:
+
+$$
+A^{-1} = \begin{pmatrix} 3 & -6 & -1 \\ 0 & 1 & 0 \\ -2 & 4 & 1 \end{pmatrix}.
+$$
+
+Siempre se puede comprobar multiplicando: $A \, A^{-1}$ tiene que dar $I$.
+
+Propiedades: $(A^{-1})^{-1} = A$, $(AB)^{-1} = B^{-1} A^{-1}$ (otra vez se invierte el orden) y
+$|A^{-1}| = \frac{1}{|A|}$.
+
+</Explica>
+
+## Ecuaciones matriciales
+
+<Explica concepto="ecuacion-matricial">
+
+En una **ecuación matricial** la incógnita es una matriz $X$. Se despeja como una ecuación de
+primer grado, con dos precauciones: **no se puede dividir** entre una matriz (se multiplica por su
+inversa) y, como el producto no es conmutativo, hay que multiplicar **por el mismo lado** en los
+dos miembros.
+
+$$
+AX = B \;\Rightarrow\; A^{-1} A X = A^{-1} B \;\Rightarrow\; X = A^{-1} B,
+\qquad
+XA = B \;\Rightarrow\; X = B A^{-1}.
+$$
+
+**Ejemplo.** Resolver $AX + B = C$. Primero se pasa $B$ restando, $AX = C - B$, y después se
+multiplica por $A^{-1}$ **por la izquierda**: $X = A^{-1}(C - B)$.
+
+Con números: si $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ y
+$AX = \begin{pmatrix} 3 & 1 \\ 2 & 0 \end{pmatrix}$, como $|A| = 1$ y
+$A^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$,
+
+$$
+X = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 3 & 1 \\ 2 & 0 \end{pmatrix}
+= \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}.
+$$
+
+Hay que tener cuidado al sacar factor común: $AX + X = (A + I)X$, no $(A + 1)X$, porque no se puede
+sumar un número a una matriz.
+
+</Explica>
+
+## Rango de una matriz
+
+<Explica concepto="rango-de-una-matriz">
+
+Una fila es **combinación lineal** de otras si se obtiene sumándolas multiplicadas por números. El
+**rango** de una matriz, $\operatorname{rg} A$, es el número de filas **linealmente
+independientes**, es decir, que no son combinación de las demás. Coincide con el de columnas, así
+que nunca es mayor que el número de filas ni que el de columnas.
+
+Hay dos formas de calcularlo:
+
+**Por Gauss.** Se escalona la matriz con las transformaciones del tema 3 (que no cambian el
+rango), y el rango es el número de filas que no quedan completamente a cero:
+
+$$
+\begin{pmatrix} 1 & 2 & -1 \\ 2 & 1 & 1 \\ 3 & 3 & 0 \end{pmatrix}
+\xrightarrow[F_3 - 3F_1]{F_2 - 2F_1}
+\begin{pmatrix} 1 & 2 & -1 \\ 0 & -3 & 3 \\ 0 & -3 & 3 \end{pmatrix}
+\xrightarrow{F_3 - F_2}
+\begin{pmatrix} 1 & 2 & -1 \\ 0 & -3 & 3 \\ 0 & 0 & 0 \end{pmatrix}
+$$
+
+Quedan dos filas no nulas: el rango es $2$.
+
+**Por menores.** Un **menor de orden $k$** es el determinante de la submatriz que se forma al
+elegir $k$ filas y $k$ columnas. El rango es el orden del **mayor menor distinto de $0$**. En la
+matriz anterior, el único menor de orden $3$ es su determinante, que vale $0$, pero
+$\begin{vmatrix} 1 & 2 \\ 2 & 1 \end{vmatrix} = -3 \ne 0$; el rango es $2$.
+
+Así, una matriz cuadrada de orden $n$ tiene rango $n$ si y solo si su determinante no es $0$. Si
+$|A| = 0$, el rango es **menor que $n$**, no necesariamente $0$: solo es $0$ en la matriz nula.
+
+</Explica>
+
+## Resolución de sistemas con matrices
+
+Un sistema lineal se puede escribir en **forma matricial**, $AX = B$, donde $A$ es la **matriz de
+coeficientes**, $X$ la columna de incógnitas y $B$ la de términos independientes. Si a $A$ se le
+añade la columna $B$, se obtiene la **matriz ampliada**, $A^*$:
+
+$$
+\begin{cases} x + y + z = 6 \\ 2x - y + z = 3 \\ x + 2y - z = 2 \end{cases}
+\qquad
+A = \begin{pmatrix} 1 & 1 & 1 \\ 2 & -1 & 1 \\ 1 & 2 & -1 \end{pmatrix},
+\quad
+A^* = \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & -1 & 1 & 3 \\ 1 & 2 & -1 & 2 \end{array}\right).
+$$
+
+**Gauss con la matriz ampliada.** El método de Gauss del tema 3 se hace igual, pero escribiendo
+solo los números:
+
+$$
+A^* \xrightarrow[F_3 - F_1]{F_2 - 2F_1}
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & -3 & -1 & -9 \\ 0 & 1 & -2 & -4 \end{array}\right)
+\xrightarrow{3F_3 + F_2}
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & -3 & -1 & -9 \\ 0 & 0 & -7 & -21 \end{array}\right),
+$$
+
+y de abajo arriba, $z = 3$, $y = 2$, $x = 1$.
+
+**Con la matriz inversa.** Si $A$ es cuadrada y $|A| \ne 0$, de $AX = B$ se obtiene
+$X = A^{-1} B$. Para $\begin{cases} 2x + y = 3 \\ x + y = 2 \end{cases}$, con la inversa calculada
+antes:
+
+$$
+\begin{pmatrix} x \\ y \end{pmatrix}
+= \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 3 \\ 2 \end{pmatrix}
+= \begin{pmatrix} 1 \\ 1 \end{pmatrix}.
+$$
+
+<Explica concepto="teorema-de-rouche-frobenius">
+
+**Teorema de Rouché-Frobenius.** Permite **clasificar** un sistema sin resolverlo, comparando el
+rango de $A$, el de $A^*$ y el número de incógnitas, $n$:
+
+| Rangos | Tipo de sistema |
+|---|---|
+| $\operatorname{rg} A \ne \operatorname{rg} A^*$ | **incompatible** |
+| $\operatorname{rg} A = \operatorname{rg} A^* = n$ | **compatible determinado** |
+| $\operatorname{rg} A = \operatorname{rg} A^* < n$ | **compatible indeterminado**, con $n - \operatorname{rg} A$ parámetros |
+
+La idea es la misma que en el tema 3: si al escalonar aparece una fila $0 = a$ con $a \ne 0$, el
+rango de $A^*$ es mayor que el de $A$ y el sistema es incompatible.
+
+Por ejemplo, en
+
+$$
+\begin{cases} x + y + z = 2 \\ x - y + 2z = 1 \\ 2x + 3z = 3 \end{cases}
+$$
+
+la tercera fila de $A^*$ es la suma de las dos primeras, y las dos primeras no son proporcionales,
+así que $\operatorname{rg} A = \operatorname{rg} A^* = 2 < 3$: compatible indeterminado, con un
+parámetro. Si el último término independiente fuera $5$ en lugar de $3$, la tercera ecuación ya no
+sería la suma de las otras: $\operatorname{rg} A = 2$ y $\operatorname{rg} A^* = 3$, incompatible.
+
+</Explica>
+
+<Explica concepto="regla-de-cramer">
+
+**Regla de Cramer.** Si el sistema tiene tantas ecuaciones como incógnitas y $|A| \ne 0$ (un
+**sistema de Cramer**), es compatible determinado y cada incógnita se obtiene como un cociente de
+determinantes. En el numerador va $|A|$ con la columna de esa incógnita **sustituida por la
+columna de términos independientes**:
+
+$$
+x = \frac{|A_x|}{|A|}, \qquad y = \frac{|A_y|}{|A|}, \qquad z = \frac{|A_z|}{|A|}.
+$$
+
+En el sistema de antes, $|A| = 7$ y
+
+$$
+x = \frac{\begin{vmatrix} 6 & 1 & 1 \\ 3 & -1 & 1 \\ 2 & 2 & -1 \end{vmatrix}}{7} = \frac{7}{7} = 1, \quad
+y = \frac{\begin{vmatrix} 1 & 6 & 1 \\ 2 & 3 & 1 \\ 1 & 2 & -1 \end{vmatrix}}{7} = \frac{14}{7} = 2, \quad
+z = \frac{\begin{vmatrix} 1 & 1 & 6 \\ 2 & -1 & 3 \\ 1 & 2 & 2 \end{vmatrix}}{7} = \frac{21}{7} = 3.
+$$
+
+Es muy cómoda para sistemas $2 \times 2$ y $3 \times 3$; para sistemas mayores, Gauss requiere menos
+cuentas.
+
+</Explica>
+
+## Para practicar
+
+- Con $A = \begin{pmatrix} 1 & -1 \\ 2 & 0 \end{pmatrix}$ y $B = \begin{pmatrix} 3 & 1 \\ -1 & 2 \end{pmatrix}$,
+  calcula $2A - B$, $AB$, $BA$ y $A^2$.
+- Si $A$ es $2 \times 3$ y $B$ es $2 \times 3$, ¿cuáles de estos productos existen: $AB$, $AB^T$, $A^T B$?
+- Calcula $\begin{vmatrix} 1 & 2 & 0 \\ -1 & 3 & 2 \\ 0 & 1 & 4 \end{vmatrix}$ por Sarrus y por adjuntos.
+- Halla la inversa de $\begin{pmatrix} 1 & 0 & 1 \\ 0 & 2 & 0 \\ 1 & 0 & 2 \end{pmatrix}$ y comprueba el resultado.
+- Despeja $X$ en $XA - B = 2X$.
+- Estudia con Rouché-Frobenius $\begin{cases} x + 2y - z = 1 \\ 2x + y + z = 2 \\ 3x + 3y = a \end{cases}$ según el valor de $a$.

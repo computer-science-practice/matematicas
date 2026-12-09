@@ -29,7 +29,7 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 2. [Ecuaciones e inecuaciones](temario/tema-2/) · [resumen](resumen/tema-2/)
 3. [Sistemas de ecuaciones](temario/tema-3/) · [resumen](resumen/tema-3/)
 4. [Polinomios](temario/tema-4/) · [resumen](resumen/tema-4/)
-5. Matrices
+5. [Matrices](temario/tema-5/) · [resumen](resumen/tema-5/)
 
 ### Funciones
 

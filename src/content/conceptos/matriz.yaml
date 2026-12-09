@@ -1,0 +1,11 @@
+nombre: { es: "Matriz", en: "Matrix" }
+tipo: definicion
+definicion:
+  es: 'Una tabla rectangular de números con $m$ filas y $n$ columnas (dimensión $m \times n$). El elemento $a_{ij}$ está en la fila $i$ y la columna $j$. La traspuesta $A^T$ se obtiene cambiando filas por columnas.'
+  en: 'A rectangular table of numbers with $m$ rows and $n$ columns (size $m \times n$). The entry $a_{ij}$ is in row $i$ and column $j$. The transpose $A^T$ is obtained by turning rows into columns.'
+formula: '$A = \begin{pmatrix} 1 & 0 & 2 \\ -1 & 3 & 1 \end{pmatrix} \quad A^T = \begin{pmatrix} 1 & -1 \\ 0 & 3 \\ 2 & 1 \end{pmatrix}$'
+alias: { es: ["matrices", "dimensión de una matriz", "orden de una matriz", "matriz cuadrada", "matriz fila", "matriz columna", "matriz identidad", "matriz nula", "matriz diagonal", "matriz triangular", "matriz simétrica", "diagonal principal", "matriz traspuesta", "traspuesta"], en: ["matrices", "size of a matrix", "order of a matrix", "square matrix", "row matrix", "column matrix", "identity matrix", "zero matrix", "diagonal matrix", "triangular matrix", "symmetric matrix", "main diagonal", "transpose"] }
+relacionados: [operaciones-con-matrices, producto-de-matrices, determinante]
+errores:
+  - es: 'Dar la dimensión al revés: primero van las filas y después las columnas.'
+    en: 'Giving the size the wrong way round: rows come first, then columns.'

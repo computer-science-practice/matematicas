@@ -1,0 +1,13 @@
+nombre: { es: "Suma de matrices y producto por un número", en: "Matrix addition and scalar multiplication" }
+tipo: metodo
+definicion:
+  es: 'Dos matrices de la misma dimensión se suman elemento a elemento. Multiplicar una matriz por un número es multiplicar cada uno de sus elementos por ese número.'
+  en: 'Two matrices of the same size are added entry by entry. Multiplying a matrix by a number means multiplying each of its entries by that number.'
+ejemplo:
+  es: '$\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix} + 2 \begin{pmatrix} 2 & 0 \\ -1 & 3 \end{pmatrix} = \begin{pmatrix} 5 & 2 \\ 1 & 10 \end{pmatrix}$'
+  en: '$\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix} + 2 \begin{pmatrix} 2 & 0 \\ -1 & 3 \end{pmatrix} = \begin{pmatrix} 5 & 2 \\ 1 & 10 \end{pmatrix}$'
+alias: { es: ["suma de matrices", "resta de matrices", "producto de un número por una matriz", "producto escalar de matrices", "matriz opuesta"], en: ["matrix addition", "matrix subtraction", "scalar multiple", "opposite matrix"] }
+relacionados: [matriz, producto-de-matrices]
+errores:
+  - es: 'Sumar matrices de distinta dimensión: la suma solo existe si tienen las mismas filas y columnas.'
+    en: 'Adding matrices of different sizes: the sum only exists if they have the same rows and columns.'

@@ -1,0 +1,13 @@
+nombre: { es: "Rango de una matriz", en: "Rank of a matrix" }
+tipo: definicion
+definicion:
+  es: 'El número de filas (o de columnas) linealmente independientes de una matriz. Coincide con el orden del mayor menor con determinante distinto de $0$ y con el número de filas no nulas que quedan al escalonarla por Gauss.'
+  en: 'The number of linearly independent rows (or columns) of a matrix. It equals the order of the largest minor with a nonzero determinant and the number of nonzero rows left after reducing it to echelon form.'
+ejemplo:
+  es: 'En $\begin{pmatrix} 1 & 2 & -1 \\ 2 & 1 & 1 \\ 3 & 3 & 0 \end{pmatrix}$ la tercera fila es la suma de las otras dos, el determinante es $0$ y hay un menor de orden $2$ no nulo: el rango es $2$.'
+  en: 'In $\begin{pmatrix} 1 & 2 & -1 \\ 2 & 1 & 1 \\ 3 & 3 & 0 \end{pmatrix}$ the third row is the sum of the other two, the determinant is $0$ and there is a nonzero minor of order $2$: the rank is $2$.'
+alias: { es: ["rango", "menor de orden k", "filas linealmente independientes", "combinación lineal"], en: ["rank", "minor of order k", "linearly independent rows", "linear combination"] }
+relacionados: [determinante, teorema-de-rouche-frobenius, metodo-de-gauss]
+errores:
+  - es: 'Deducir que el rango es $0$ porque el determinante es $0$: solo indica que es menor que el orden.'
+    en: 'Concluding the rank is $0$ because the determinant is $0$: it only means the rank is less than the order.'

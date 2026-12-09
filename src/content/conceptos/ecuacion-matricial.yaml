@@ -1,0 +1,11 @@
+nombre: { es: "Ecuación matricial", en: "Matrix equation" }
+tipo: metodo
+definicion:
+  es: 'Una ecuación cuya incógnita es una matriz $X$. Se despeja como una ecuación normal, pero en lugar de dividir se multiplica por la inversa, y siempre por el mismo lado en los dos miembros.'
+  en: 'An equation whose unknown is a matrix $X$. It is solved like an ordinary equation, but instead of dividing you multiply by the inverse, always on the same side of both members.'
+formula: '$AX = B \Rightarrow X = A^{-1} B \qquad XA = B \Rightarrow X = B A^{-1}$'
+alias: { es: ["ecuaciones matriciales", "despejar una matriz"], en: ["matrix equations", "solving for a matrix"] }
+relacionados: [matriz-inversa, producto-de-matrices]
+errores:
+  - es: 'Dividir entre una matriz o cambiar el lado de la inversa: de $AX = B$ no se deduce $X = B A^{-1}$.'
+    en: 'Dividing by a matrix or switching the side of the inverse: $AX = B$ does not give $X = B A^{-1}$.'

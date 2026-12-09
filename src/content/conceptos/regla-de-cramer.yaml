@@ -1,0 +1,11 @@
+nombre: { es: "Regla de Cramer", en: "Cramer's rule" }
+tipo: regla
+definicion:
+  es: 'En un sistema con tantas ecuaciones como incógnitas y $|A| \ne 0$, cada incógnita es un cociente de determinantes: arriba, $|A|$ con la columna de esa incógnita cambiada por la de los términos independientes.'
+  en: 'In a system with as many equations as unknowns and $|A| \ne 0$, each unknown is a quotient of determinants: on top, $|A|$ with the column of that unknown replaced by the constants.'
+formula: '$x = \dfrac{|A_x|}{|A|}, \quad y = \dfrac{|A_y|}{|A|}, \quad z = \dfrac{|A_z|}{|A|}$'
+alias: { es: ["Cramer", "sistema de Cramer"], en: ["Cramer", "Cramer system"] }
+relacionados: [determinante, teorema-de-rouche-frobenius, sistema-de-ecuaciones]
+errores:
+  - es: 'Aplicarla con $|A| = 0$: en ese caso el sistema no es compatible determinado y la regla no sirve.'
+    en: 'Applying it with $|A| = 0$: then the system is not consistent with a unique solution and the rule does not work.'

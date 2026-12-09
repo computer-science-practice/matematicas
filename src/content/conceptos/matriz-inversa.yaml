@@ -1,0 +1,11 @@
+nombre: { es: "Matriz inversa", en: "Inverse matrix" }
+tipo: definicion
+definicion:
+  es: 'La inversa de una matriz cuadrada $A$ es la matriz $A^{-1}$ que cumple $A A^{-1} = A^{-1} A = I$. Existe solo si $|A| \ne 0$, y se calcula dividiendo la traspuesta de la matriz de adjuntos entre el determinante.'
+  en: 'The inverse of a square matrix $A$ is the matrix $A^{-1}$ such that $A A^{-1} = A^{-1} A = I$. It only exists if $|A| \ne 0$, and it is computed by dividing the transpose of the cofactor matrix by the determinant.'
+formula: '$A^{-1} = \dfrac{1}{|A|} \, (\operatorname{Adj} A)^T \qquad \begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \dfrac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$'
+alias: { es: ["inversa", "matriz invertible", "inversa de una matriz"], en: ["inverse", "invertible matrix", "inverse of a matrix"] }
+relacionados: [determinante, desarrollo-por-adjuntos, ecuacion-matricial]
+errores:
+  - es: 'Olvidar trasponer la matriz de adjuntos, o intentar invertir una matriz con determinante $0$.'
+    en: 'Forgetting to transpose the cofactor matrix, or trying to invert a matrix whose determinant is $0$.'

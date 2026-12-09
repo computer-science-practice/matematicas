@@ -1,0 +1,11 @@
+nombre: { es: "Determinante", en: "Determinant" }
+tipo: definicion
+definicion:
+  es: 'Un número asociado a cada matriz cuadrada, que se escribe $|A|$ o $\det A$. Es distinto de $0$ justo cuando la matriz tiene inversa. Los de orden $2$ y $3$ tienen fórmulas directas; el de orden $3$ se calcula con la regla de Sarrus.'
+  en: 'A number attached to each square matrix, written $|A|$ or $\det A$. It is nonzero exactly when the matrix has an inverse. Those of order $2$ and $3$ have direct formulas; the order-$3$ one is computed with the rule of Sarrus.'
+formula: '$\begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc \qquad \begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = aei + bfg + cdh - ceg - afh - bdi$'
+alias: { es: ["determinantes", "regla de Sarrus", "Sarrus", "propiedades de los determinantes", "matriz singular", "matriz regular"], en: ["determinants", "rule of Sarrus", "Sarrus", "properties of determinants", "singular matrix", "invertible matrix"] }
+relacionados: [desarrollo-por-adjuntos, matriz-inversa, rango-de-una-matriz, regla-de-cramer]
+errores:
+  - es: 'Creer que $|kA| = k|A|$: en una matriz de orden $n$, $|kA| = k^n |A|$.'
+    en: 'Believing that $|kA| = k|A|$: for a matrix of order $n$, $|kA| = k^n |A|$.'

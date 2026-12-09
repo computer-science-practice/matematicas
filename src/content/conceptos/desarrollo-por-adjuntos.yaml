@@ -1,0 +1,14 @@
+nombre: { es: "Desarrollo por adjuntos", en: "Cofactor expansion" }
+tipo: metodo
+definicion:
+  es: 'El menor complementario $M_{ij}$ es el determinante que queda al quitar la fila $i$ y la columna $j$; el adjunto es $A_{ij} = (-1)^{i+j} M_{ij}$. Un determinante es la suma de los elementos de una fila (o columna) multiplicados por sus adjuntos.'
+  en: 'The minor $M_{ij}$ is the determinant left after removing row $i$ and column $j$; the cofactor is $A_{ij} = (-1)^{i+j} M_{ij}$. A determinant is the sum of the entries of a row (or column) times their cofactors.'
+formula: '$|A| = a_{i1} A_{i1} + a_{i2} A_{i2} + \dots + a_{in} A_{in}$'
+ejemplo:
+  es: 'Los signos $(-1)^{i+j}$ forman un tablero de ajedrez que empieza con $+$ arriba a la izquierda. Conviene desarrollar por la fila o columna con más ceros.'
+  en: 'The signs $(-1)^{i+j}$ form a chessboard starting with $+$ at the top left. It is best to expand along the row or column with the most zeros.'
+alias: { es: ["adjunto", "menor complementario", "matriz de adjuntos", "matriz adjunta", "desarrollo de Laplace", "cofactor"], en: ["cofactor", "minor", "cofactor matrix", "adjugate matrix", "Laplace expansion"] }
+relacionados: [determinante, matriz-inversa]
+errores:
+  - es: 'Olvidar el signo del adjunto: $A_{12}$ es el menor cambiado de signo.'
+    en: 'Forgetting the sign of the cofactor: $A_{12}$ is the minor with its sign changed.'

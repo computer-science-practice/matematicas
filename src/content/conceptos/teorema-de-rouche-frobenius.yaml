@@ -1,0 +1,10 @@
+nombre: { es: "Teorema de Rouché-Frobenius", en: "Rouché–Capelli theorem" }
+tipo: teorema
+definicion:
+  es: 'Clasifica un sistema lineal comparando el rango de la matriz de coeficientes $A$ con el de la matriz ampliada $A^*$ y con el número de incógnitas $n$: si los rangos son distintos, es incompatible; si son iguales a $n$, compatible determinado; si son iguales y menores que $n$, compatible indeterminado.'
+  en: 'It classifies a linear system by comparing the rank of the coefficient matrix $A$ with that of the augmented matrix $A^*$ and with the number of unknowns $n$: if the ranks differ, it is inconsistent; if both equal $n$, it has a unique solution; if they are equal but less than $n$, it has infinitely many.'
+alias: { es: ["Rouché-Frobenius", "Rouché", "matriz ampliada", "matriz de coeficientes", "forma matricial de un sistema", "discusión de sistemas"], en: ["Rouché-Frobenius", "Rouché", "augmented matrix", "coefficient matrix", "matrix form of a system"] }
+relacionados: [rango-de-una-matriz, clasificacion-de-sistemas, regla-de-cramer]
+errores:
+  - es: 'Comparar el rango con el número de ecuaciones: se compara con el número de incógnitas.'
+    en: 'Comparing the rank with the number of equations: it is compared with the number of unknowns.'

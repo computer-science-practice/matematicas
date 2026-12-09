@@ -40,6 +40,6 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 
 ### Cálculo
 
-10. Límites y continuidad
+10. [Límites y continuidad](temario/tema-10/) · [resumen](resumen/tema-10/)
 11. Derivadas
 12. Integrales

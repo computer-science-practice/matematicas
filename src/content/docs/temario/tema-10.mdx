@@ -1,0 +1,338 @@
+---
+title: 'Tema 10. Límites y continuidad'
+description: Límite de una función, límites laterales, límites en el infinito, cálculo de límites e indeterminaciones, continuidad, tipos de discontinuidad y asíntotas.
+sidebar:
+  label: '10. Límites y continuidad'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../components/Grafica.astro';
+
+Con este tema empieza el cálculo. La idea de **límite** permite preguntarse qué le pasa a una
+función **cerca** de un punto, aunque en el punto mismo no se pueda calcular, o qué le pasa cuando
+la variable se hace enorme. Con los límites se define la **continuidad** (que la gráfica no tenga
+saltos), se encuentran las **asíntotas** y, en el tema 11, se define la derivada.
+
+## El límite de una función
+
+<Explica concepto="limite">
+
+La función $f(x) = \dfrac{x^2 - 4}{x - 2}$ no se puede calcular en $x = 2$, porque el denominador se
+anula. Pero se puede ver qué pasa con valores **cerca** de $2$:
+
+| $x$ | $1{,}9$ | $1{,}99$ | $1{,}999$ | $2$ | $2{,}001$ | $2{,}01$ | $2{,}1$ |
+|---|---|---|---|---|---|---|---|
+| $f(x)$ | $3{,}9$ | $3{,}99$ | $3{,}999$ | no existe | $4{,}001$ | $4{,}01$ | $4{,}1$ |
+
+Cuando $x$ se acerca a $2$, $f(x)$ se acerca a $4$. Se dice que el **límite** de $f$ cuando $x$
+**tiende a** $2$ es $4$, y se escribe
+
+$$
+\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = 4.
+$$
+
+Se entiende al simplificar: $\frac{x^2 - 4}{x - 2} = \frac{(x + 2)(x - 2)}{x - 2} = x + 2$ para
+todo $x \ne 2$. La gráfica es la recta $y = x + 2$ con un agujero en $(2, 4)$:
+
+<Grafica
+	descripcion="La recta y = x + 2 con un punto vacío en (2, 4): la función no existe en x = 2, pero su límite ahí es 4."
+	x={[-1, 5]} y={[-1, 7]}
+	curvas={[{ f: (x) => x + 2, etiqueta: '$f(x) = \\frac{x^2 - 4}{x - 2}$' }]}
+	puntos={[{ x: 2, y: 4, abierto: true }]}
+	verticales={[2]} horizontales={[4]}
+/>
+
+En general, $\lim_{x \to a} f(x) = L$ significa que $f(x)$ está **tan cerca de $L$ como se quiera**
+siempre que $x$ esté suficientemente cerca de $a$ (pero sea distinto de $a$). Lo importante es que
+el límite **no depende del valor en $a$**: la función puede no existir ahí, o valer otra cosa.
+
+</Explica>
+
+## Límites laterales
+
+<Explica concepto="limites-laterales">
+
+A veces importa por qué lado se acerca $x$ a $a$:
+
+- **Límite por la izquierda**, $\lim_{x \to a^-} f(x)$: solo con valores $x < a$.
+- **Límite por la derecha**, $\lim_{x \to a^+} f(x)$: solo con valores $x > a$.
+
+El límite existe **si y solo si** existen los dos laterales y son iguales.
+
+Los laterales son imprescindibles en las funciones a trozos, en el punto donde cambia la fórmula.
+Con la función del tema 6,
+
+$$
+f(x) = \begin{cases} x + 2 & \text{si } x < 0 \\ x^2 & \text{si } x \ge 0 \end{cases}
+\qquad
+\lim_{x \to 0^-} f(x) = 0 + 2 = 2, \qquad \lim_{x \to 0^+} f(x) = 0^2 = 0.
+$$
+
+Los laterales son distintos, así que **no existe** $\lim_{x \to 0} f(x)$: la gráfica da un salto.
+
+<Grafica
+	descripcion="Función a trozos con un salto en x = 0: por la izquierda se acerca a 2 (punto vacío) y por la derecha a 0 (punto lleno)."
+	x={[-4, 3]} y={[-2, 5]}
+	curvas={[
+		{ f: (x) => x + 2, hasta: 0 },
+		{ f: (x) => x * x, desde: 0, color: 0 },
+	]}
+	puntos={[{ x: 0, y: 2, abierto: true }, { x: 0, y: 0 }]}
+/>
+
+</Explica>
+
+## Límites infinitos y en el infinito
+
+<Explica concepto="limites-en-el-infinito">
+
+El símbolo $\infty$ aparece de dos maneras.
+
+**Límites infinitos.** La función crece (o decrece) sin parar cerca de un punto. Con
+$f(x) = \frac{1}{x - 2}$, cerca de $2$ el denominador es muy pequeño y el cociente, enorme:
+
+$$
+\lim_{x \to 2^-} \frac{1}{x - 2} = -\infty, \qquad \lim_{x \to 2^+} \frac{1}{x - 2} = +\infty.
+$$
+
+El signo depende del lado: a la izquierda de $2$, $x - 2$ es negativo.
+
+<Grafica
+	descripcion="Gráfica de y = 1/(x − 2): baja hacia menos infinito a la izquierda de x = 2, sube hacia más infinito a la derecha y se acerca al eje X lejos del origen."
+	x={[-3, 7]} y={[-5, 5]}
+	curvas={[{ f: (x) => 1 / (x - 2), etiqueta: '$y = \\frac{1}{x - 2}$' }]}
+	verticales={[2]}
+/>
+
+**Límites en el infinito.** Se estudia qué pasa cuando $x$ se hace muy grande, positivo
+($x \to +\infty$) o negativo ($x \to -\infty$). En la misma función, $\frac{1}{x - 2}$ se acerca a
+$0$ por los dos lados:
+
+$$
+\lim_{x \to +\infty} \frac{1}{x - 2} = 0, \qquad \lim_{x \to -\infty} \frac{1}{x - 2} = 0.
+$$
+
+Algunos límites que conviene conocer, de las funciones de los temas anteriores:
+
+| | $x \to +\infty$ | $x \to -\infty$ |
+|---|---|---|
+| $x^n$ ($n$ natural) | $+\infty$ | $+\infty$ si $n$ es par, $-\infty$ si es impar |
+| $\frac{1}{x^n}$ | $0$ | $0$ |
+| $e^x$ | $+\infty$ | $0$ |
+| $\ln x$ | $+\infty$ | no tiene sentido ($\ln$ solo existe para $x > 0$) |
+
+Y cerca de $0$: $\lim_{x \to 0^+} \ln x = -\infty$. El seno y el coseno no tienen límite en el
+infinito, porque oscilan sin acercarse a nada.
+
+$\infty$ no es un número, sino una forma de decir «crece sin límite». Por eso no se puede operar con
+él como con los números.
+
+</Explica>
+
+## Cálculo de límites
+
+<Explica concepto="calculo-de-limites">
+
+**Sustituir.** Si la función es continua en $a$ (lo que ocurre con las funciones elementales en su
+dominio, como se verá enseguida), el límite es simplemente su valor:
+
+$$
+\lim_{x \to 1} \frac{3x + 1}{x + 2} = \frac{4}{3}, \qquad \lim_{x \to 0} e^{x} \cos x = 1.
+$$
+
+**Operaciones.** El límite de una suma, resta, producto o cociente es la suma, resta, producto o
+cociente de los límites, siempre que el resultado tenga sentido. Con infinitos se usan estas
+reglas, para cualquier número $k$:
+
+| Operación | Resultado |
+|---|---|
+| $k \pm \infty$, $\infty + \infty$ | $\pm\infty$ |
+| $k \cdot \infty$ ($k \ne 0$), $\infty \cdot \infty$ | $\pm\infty$, con la regla de los signos |
+| $\frac{k}{\pm\infty}$ | $0$ |
+| $\frac{k}{0}$ ($k \ne 0$) | $\pm\infty$: el signo se decide con los laterales |
+
+Por ejemplo, $\lim_{x \to +\infty} (x^3 - 5) = +\infty$ y
+$\lim_{x \to 1} \frac{3}{(x - 1)^2} = +\infty$, porque el denominador tiende a $0$ y siempre es
+positivo.
+
+</Explica>
+
+<Explica concepto="indeterminacion">
+
+**Indeterminaciones.** A veces, al sustituir, sale una expresión que **no** tiene un valor fijo:
+
+$$
+\frac{0}{0}, \qquad \frac{\infty}{\infty}, \qquad \infty - \infty, \qquad 0 \cdot \infty.
+$$
+
+Son **indeterminaciones**: el límite puede ser cualquier cosa, y hay que transformar la función
+para averiguarlo. Las más habituales:
+
+**$\frac{0}{0}$ con polinomios: factorizar y simplificar.** Si numerador y denominador se anulan
+en $a$, los dos tienen el factor $x - a$ (tema 4):
+
+$$
+\lim_{x \to 3} \frac{x^2 - 9}{x^2 - 3x} = \lim_{x \to 3} \frac{(x + 3)(x - 3)}{x(x - 3)} = \lim_{x \to 3} \frac{x + 3}{x} = 2.
+$$
+
+**$\frac{0}{0}$ con raíces: multiplicar por el conjugado**, como al racionalizar en el tema 1:
+
+$$
+\lim_{x \to 4} \frac{\sqrt{x} - 2}{x - 4} = \lim_{x \to 4} \frac{(\sqrt{x} - 2)(\sqrt{x} + 2)}{(x - 4)(\sqrt{x} + 2)}
+= \lim_{x \to 4} \frac{1}{\sqrt{x} + 2} = \frac{1}{4}.
+$$
+
+**$\frac{\infty}{\infty}$ con polinomios: comparar grados.** En el infinito, cada polinomio se
+comporta como su término de mayor grado. Para un cociente de polinomios $\frac{p(x)}{q(x)}$:
+
+| Grados | Límite en $\pm\infty$ |
+|---|---|
+| grado de $p$ > grado de $q$ | $\pm\infty$ (el signo, mirando los términos principales) |
+| grado de $p$ = grado de $q$ | cociente de los coeficientes principales |
+| grado de $p$ < grado de $q$ | $0$ |
+
+$$
+\lim_{x \to +\infty} \frac{3x^2 + 1}{x^2 - 5x} = \frac{3}{1} = 3, \qquad
+\lim_{x \to +\infty} \frac{x + 4}{x^3 - 2} = 0, \qquad
+\lim_{x \to -\infty} \frac{2x^3}{x^2 + 1} = -\infty.
+$$
+
+En el último, para $x$ muy negativo el cociente se comporta como $\frac{2x^3}{x^2} = 2x$, que tiende
+a $-\infty$. Formalmente, se divide numerador y denominador por la mayor potencia de $x$.
+
+**$\infty - \infty$ con raíces: multiplicar y dividir por el conjugado.**
+
+$$
+\lim_{x \to +\infty} \left(\sqrt{x^2 + x} - x\right)
+= \lim_{x \to +\infty} \frac{x^2 + x - x^2}{\sqrt{x^2 + x} + x}
+= \lim_{x \to +\infty} \frac{x}{\sqrt{x^2 + x} + x} = \frac{1}{2},
+$$
+
+porque arriba y abajo el término dominante es de grado $1$ (abajo, $\sqrt{x^2} + x = 2x$).
+
+</Explica>
+
+## Continuidad
+
+<Explica concepto="continuidad">
+
+Una función es **continua en un punto** $a$ si se cumplen tres condiciones:
+
+1. Existe $f(a)$.
+2. Existe $\lim_{x \to a} f(x)$ (los dos laterales coinciden).
+3. Son iguales: $\lim_{x \to a} f(x) = f(a)$.
+
+Intuitivamente, la gráfica pasa por $a$ **sin levantar el lápiz**. Una función es continua en un
+intervalo si lo es en todos sus puntos.
+
+**Qué funciones son continuas.** Los polinomios, las exponenciales, el seno y el coseno son
+continuos en todo $\mathbb{R}$. Los cocientes, las raíces, los logaritmos y la tangente son
+continuos en todo su dominio. Las sumas, productos, cocientes y composiciones de funciones
+continuas también lo son. Por ejemplo, $\operatorname{sen}(5x)$ es continua en todo $\mathbb{R}$,
+como composición de dos funciones continuas.
+
+Así que, en la práctica, los puntos que hay que estudiar son los que **no están en el dominio** y,
+en las funciones a trozos, los **puntos donde cambia la fórmula**.
+
+**Ejemplo con un parámetro.** ¿Para qué valor de $a$ es continua
+$f(x) = \begin{cases} x^2 + a & \text{si } x < 1 \\ 2x + 1 & \text{si } x \ge 1 \end{cases}$?
+Cada trozo es un polinomio, así que solo hay que mirar $x = 1$: el límite por la izquierda es
+$1 + a$, y por la derecha y $f(1)$ valen $3$. Hace falta $1 + a = 3$, es decir, $a = 2$.
+
+**Teorema de Bolzano.** Si $f$ es continua en $[a, b]$ y $f(a)$ y $f(b)$ tienen signos distintos,
+entonces $f$ se anula en algún punto entre $a$ y $b$. Sirve para saber que una ecuación tiene
+solución aunque no se sepa resolver: $x^3 + x - 1 = 0$ tiene una solución entre $0$ y $1$, porque
+$f(0) = -1 < 0$ y $f(1) = 1 > 0$.
+
+</Explica>
+
+<Explica concepto="discontinuidad">
+
+**Tipos de discontinuidad.** Si $f$ no es continua en $a$, la discontinuidad puede ser:
+
+| Tipo | Qué pasa | Gráfica |
+|---|---|---|
+| **Evitable** | el límite existe y es finito, pero $f(a)$ no existe o es distinto | un agujero |
+| **De salto** | los límites laterales son finitos, pero distintos | un salto |
+| **Asintótica** (o infinita) | algún límite lateral es infinito | una asíntota vertical |
+
+Se llama evitable porque se arreglaría redefiniendo la función en un solo punto: dándole el valor
+del límite. La función $\frac{x^2 - 4}{x - 2}$ del principio tiene una discontinuidad evitable en
+$x = 2$; la función a trozos de los límites laterales, una de salto en $x = 0$; y $\frac{1}{x - 2}$,
+una asintótica en $x = 2$.
+
+**Cocientes de polinomios.** Los puntos problemáticos son los ceros del denominador. Se factoriza
+todo: si el factor se simplifica, la discontinuidad es evitable; si no, es asintótica.
+
+$$
+f(x) = \frac{x^2 - 1}{x^2 - x - 2} = \frac{(x - 1)(x + 1)}{(x - 2)(x + 1)}.
+$$
+
+En $x = -1$ el factor se simplifica y $\lim_{x \to -1} \frac{x - 1}{x - 2} = \frac{-2}{-3} = \frac{2}{3}$:
+discontinuidad evitable. En $x = 2$ queda $\frac{1}{0}$: discontinuidad asintótica.
+
+</Explica>
+
+## Asíntotas
+
+<Explica concepto="asintota">
+
+Una **asíntota** es una recta a la que la gráfica se acerca cada vez más, lejos del origen o cerca
+de un punto. Hay tres tipos:
+
+- **Vertical**, $x = a$: si algún límite lateral en $a$ es $\pm\infty$. Se buscan en los puntos que
+  anulan un denominador (y no se simplifican), y en los extremos del dominio de un logaritmo.
+- **Horizontal**, $y = L$: si $\lim_{x \to +\infty} f(x) = L$ o $\lim_{x \to -\infty} f(x) = L$,
+  con $L$ un número.
+- **Oblicua**, $y = mx + n$ con $m \ne 0$: si la función se parece a una recta inclinada en el
+  infinito. Se calcula con
+
+$$
+m = \lim_{x \to \infty} \frac{f(x)}{x}, \qquad n = \lim_{x \to \infty} \bigl(f(x) - mx\bigr).
+$$
+
+Por un mismo lado, una función no puede tener a la vez asíntota horizontal y oblicua.
+
+**Ejemplo 1.** $f(x) = \dfrac{2x + 1}{x - 1}$. Vertical: $x = 1$, porque queda $\frac{3}{0}$.
+Horizontal: grados iguales, $\lim_{x \to \pm\infty} f(x) = \frac{2}{1} = 2$, así que $y = 2$.
+
+<Grafica
+	descripcion="Gráfica de y = (2x + 1)/(x − 1), una hipérbola con asíntota vertical x = 1 y asíntota horizontal y = 2, ambas a trazos."
+	x={[-5, 7]} y={[-4, 8]}
+	curvas={[{ f: (x) => (2 * x + 1) / (x - 1), etiqueta: '$f(x) = \\frac{2x + 1}{x - 1}$' }]}
+	verticales={[1]} horizontales={[2]}
+/>
+
+**Ejemplo 2.** $g(x) = \dfrac{x^2 + 1}{x}$. Vertical: $x = 0$. No tiene horizontal, porque el
+numerador tiene mayor grado. Oblicua:
+$m = \lim \frac{x^2 + 1}{x^2} = 1$ y $n = \lim \left(\frac{x^2 + 1}{x} - x\right) = \lim \frac{1}{x} = 0$,
+así que $y = x$. Se ve también dividiendo: $\frac{x^2 + 1}{x} = x + \frac{1}{x}$, y $\frac{1}{x}$
+tiende a $0$.
+
+<Grafica
+	descripcion="Gráfica de y = (x² + 1)/x, con asíntota vertical en el eje Y y asíntota oblicua y = x, a trazos."
+	x={[-5, 5]} y={[-6, 6]}
+	curvas={[
+		{ f: (x) => (x * x + 1) / x, etiqueta: '$g(x) = \\frac{x^2 + 1}{x}$' },
+		{ f: (x) => x, etiqueta: '$y = x$', discontinua: true, color: 1 },
+	]}
+/>
+
+En general, un cociente de polinomios tiene asíntota oblicua cuando el grado del numerador es
+exactamente uno más que el del denominador, y entonces es el cociente de la división del tema 4.
+
+Las exponenciales y los logaritmos también tienen asíntotas: $y = 0$ es asíntota horizontal de
+$e^x$ cuando $x \to -\infty$, y $x = 0$ es asíntota vertical de $\ln x$. Una traslación las mueve:
+$e^{x + 5}$ sigue teniendo la asíntota $y = 0$, mientras que $e^x + 5$ la tiene en $y = 5$.
+
+</Explica>
+
+## Para practicar
+
+- Calcula $\lim_{x \to 2} \dfrac{x^2 - 3x + 2}{x^2 - 4}$ y $\lim_{x \to 0} \dfrac{\sqrt{x + 9} - 3}{x}$.
+- Calcula $\lim_{x \to +\infty} \dfrac{4x^3 - x}{2x^3 + 7}$, $\lim_{x \to -\infty} \dfrac{x^2}{1 - x}$ y $\lim_{x \to +\infty} \left(\sqrt{x^2 + 4x} - x\right)$.
+- Estudia los límites laterales de $\dfrac{x}{x + 3}$ en $x = -3$.
+- Halla $k$ para que $f(x) = \begin{cases} kx - 1 & \text{si } x \le 2 \\ x^2 - k & \text{si } x > 2 \end{cases}$ sea continua.
+- Clasifica las discontinuidades de $f(x) = \dfrac{x^2 + 2x}{x^2 - 4}$.
+- Halla las asíntotas de $f(x) = \dfrac{x^2 - 3}{x + 1}$ y de $g(x) = \dfrac{3x}{x^2 + 1}$.

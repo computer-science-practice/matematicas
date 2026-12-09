@@ -40,6 +40,6 @@ Each topic builds on the previous ones: if this is your first time, start with t
 
 ### Calculus
 
-10. Limits and continuity
+10. [Limits and continuity](temario/tema-10/) · [summary](resumen/tema-10/)
 11. Derivatives
 12. Integrals

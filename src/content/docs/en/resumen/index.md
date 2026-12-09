@@ -26,6 +26,6 @@ topic.
 
 ## Calculus
 
-10. Limits and continuity
+10. [Limits and continuity](tema-10/)
 11. Derivatives
 12. Integrals

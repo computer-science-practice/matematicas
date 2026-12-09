@@ -26,6 +26,6 @@ tema.
 
 ## Cálculo
 
-10. Límites y continuidad
+10. [Límites y continuidad](tema-10/)
 11. Derivadas
 12. Integrales

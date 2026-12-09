@@ -1,0 +1,339 @@
+---
+title: 'Topic 10. Limits and continuity'
+description: Limit of a function, one-sided limits, limits at infinity, computing limits and indeterminate forms, continuity, types of discontinuity and asymptotes.
+sidebar:
+  label: '10. Limits and continuity'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../../components/Grafica.astro';
+
+Calculus starts with this topic. The idea of a **limit** lets us ask what happens to a function
+**near** a point, even if it cannot be computed at the point itself, or what happens when the
+variable becomes huge. Limits are used to define **continuity** (a graph with no jumps), to find
+**asymptotes** and, in topic 11, to define the derivative.
+
+## The limit of a function
+
+<Explica concepto="limite">
+
+The function $f(x) = \dfrac{x^2 - 4}{x - 2}$ cannot be computed at $x = 2$, because the denominator
+is zero. But we can see what happens for values **near** $2$:
+
+| $x$ | $1{,}9$ | $1{,}99$ | $1{,}999$ | $2$ | $2{,}001$ | $2{,}01$ | $2{,}1$ |
+|---|---|---|---|---|---|---|---|
+| $f(x)$ | $3{,}9$ | $3{,}99$ | $3{,}999$ | undefined | $4{,}001$ | $4{,}01$ | $4{,}1$ |
+
+As $x$ approaches $2$, $f(x)$ approaches $4$. We say that the **limit** of $f$ as $x$ **tends to**
+$2$ is $4$, and write
+
+$$
+\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = 4.
+$$
+
+Simplifying shows why: $\frac{x^2 - 4}{x - 2} = \frac{(x + 2)(x - 2)}{x - 2} = x + 2$ for every
+$x \ne 2$. The graph is the line $y = x + 2$ with a hole at $(2, 4)$:
+
+<Grafica
+	descripcion="The line y = x + 2 with an empty dot at (2, 4): the function does not exist at x = 2, but its limit there is 4."
+	x={[-1, 5]} y={[-1, 7]}
+	curvas={[{ f: (x) => x + 2, etiqueta: '$f(x) = \\frac{x^2 - 4}{x - 2}$' }]}
+	puntos={[{ x: 2, y: 4, abierto: true }]}
+	verticales={[2]} horizontales={[4]}
+/>
+
+In general, $\lim_{x \to a} f(x) = L$ means that $f(x)$ is **as close to $L$ as you like** whenever
+$x$ is close enough to $a$ (but different from $a$). The key point is that the limit **does not
+depend on the value at $a$**: the function may not exist there, or may take another value.
+
+</Explica>
+
+## One-sided limits
+
+<Explica concepto="limites-laterales">
+
+Sometimes it matters from which side $x$ approaches $a$:
+
+- **Left-hand limit**, $\lim_{x \to a^-} f(x)$: only with values $x < a$.
+- **Right-hand limit**, $\lim_{x \to a^+} f(x)$: only with values $x > a$.
+
+The limit exists **if and only if** both one-sided limits exist and are equal.
+
+One-sided limits are essential for piecewise functions, at the point where the formula changes.
+With the function from topic 6,
+
+$$
+f(x) = \begin{cases} x + 2 & \text{if } x < 0 \\ x^2 & \text{if } x \ge 0 \end{cases}
+\qquad
+\lim_{x \to 0^-} f(x) = 0 + 2 = 2, \qquad \lim_{x \to 0^+} f(x) = 0^2 = 0.
+$$
+
+The one-sided limits differ, so $\lim_{x \to 0} f(x)$ **does not exist**: the graph jumps.
+
+<Grafica
+	descripcion="Piecewise function with a jump at x = 0: from the left it approaches 2 (empty dot) and from the right 0 (filled dot)."
+	x={[-4, 3]} y={[-2, 5]}
+	curvas={[
+		{ f: (x) => x + 2, hasta: 0 },
+		{ f: (x) => x * x, desde: 0, color: 0 },
+	]}
+	puntos={[{ x: 0, y: 2, abierto: true }, { x: 0, y: 0 }]}
+/>
+
+</Explica>
+
+## Infinite limits and limits at infinity
+
+<Explica concepto="limites-en-el-infinito">
+
+The symbol $\infty$ appears in two ways.
+
+**Infinite limits.** The function grows (or falls) without bound near a point. With
+$f(x) = \frac{1}{x - 2}$, near $2$ the denominator is very small and the quotient, huge:
+
+$$
+\lim_{x \to 2^-} \frac{1}{x - 2} = -\infty, \qquad \lim_{x \to 2^+} \frac{1}{x - 2} = +\infty.
+$$
+
+The sign depends on the side: to the left of $2$, $x - 2$ is negative.
+
+<Grafica
+	descripcion="Graph of y = 1/(x − 2): it drops towards minus infinity to the left of x = 2, rises towards plus infinity to the right and approaches the x-axis far from the origin."
+	x={[-3, 7]} y={[-5, 5]}
+	curvas={[{ f: (x) => 1 / (x - 2), etiqueta: '$y = \\frac{1}{x - 2}$' }]}
+	verticales={[2]}
+/>
+
+**Limits at infinity.** We study what happens when $x$ becomes very large, positive
+($x \to +\infty$) or negative ($x \to -\infty$). In the same function, $\frac{1}{x - 2}$ approaches
+$0$ on both sides:
+
+$$
+\lim_{x \to +\infty} \frac{1}{x - 2} = 0, \qquad \lim_{x \to -\infty} \frac{1}{x - 2} = 0.
+$$
+
+Some limits worth knowing, from the functions of previous topics:
+
+| | $x \to +\infty$ | $x \to -\infty$ |
+|---|---|---|
+| $x^n$ ($n$ natural) | $+\infty$ | $+\infty$ if $n$ is even, $-\infty$ if odd |
+| $\frac{1}{x^n}$ | $0$ | $0$ |
+| $e^x$ | $+\infty$ | $0$ |
+| $\ln x$ | $+\infty$ | meaningless ($\ln$ only exists for $x > 0$) |
+
+And near $0$: $\lim_{x \to 0^+} \ln x = -\infty$. Sine and cosine have no limit at infinity,
+because they oscillate without approaching anything.
+
+$\infty$ is not a number, but a way of saying “grows without bound”. That is why you cannot
+operate with it as with numbers.
+
+</Explica>
+
+## Computing limits
+
+<Explica concepto="calculo-de-limites">
+
+**Substitute.** If the function is continuous at $a$ (as elementary functions are on their domain,
+as we will see shortly), the limit is simply its value:
+
+$$
+\lim_{x \to 1} \frac{3x + 1}{x + 2} = \frac{4}{3}, \qquad \lim_{x \to 0} e^{x} \cos x = 1.
+$$
+
+**Operations.** The limit of a sum, difference, product or quotient is the sum, difference, product
+or quotient of the limits, as long as the result makes sense. With infinities, use these rules, for
+any number $k$:
+
+| Operation | Result |
+|---|---|
+| $k \pm \infty$, $\infty + \infty$ | $\pm\infty$ |
+| $k \cdot \infty$ ($k \ne 0$), $\infty \cdot \infty$ | $\pm\infty$, by the rule of signs |
+| $\frac{k}{\pm\infty}$ | $0$ |
+| $\frac{k}{0}$ ($k \ne 0$) | $\pm\infty$: the sign comes from the one-sided limits |
+
+For example, $\lim_{x \to +\infty} (x^3 - 5) = +\infty$ and
+$\lim_{x \to 1} \frac{3}{(x - 1)^2} = +\infty$, because the denominator tends to $0$ and is always
+positive.
+
+</Explica>
+
+<Explica concepto="indeterminacion">
+
+**Indeterminate forms.** Sometimes substituting gives an expression that has **no** fixed value:
+
+$$
+\frac{0}{0}, \qquad \frac{\infty}{\infty}, \qquad \infty - \infty, \qquad 0 \cdot \infty.
+$$
+
+These are **indeterminate forms**: the limit could be anything, and you must transform the function
+to find it. The most common ones:
+
+**$\frac{0}{0}$ with polynomials: factorise and simplify.** If numerator and denominator are both
+zero at $a$, both have the factor $x - a$ (topic 4):
+
+$$
+\lim_{x \to 3} \frac{x^2 - 9}{x^2 - 3x} = \lim_{x \to 3} \frac{(x + 3)(x - 3)}{x(x - 3)} = \lim_{x \to 3} \frac{x + 3}{x} = 2.
+$$
+
+**$\frac{0}{0}$ with roots: multiply by the conjugate**, as when rationalising in topic 1:
+
+$$
+\lim_{x \to 4} \frac{\sqrt{x} - 2}{x - 4} = \lim_{x \to 4} \frac{(\sqrt{x} - 2)(\sqrt{x} + 2)}{(x - 4)(\sqrt{x} + 2)}
+= \lim_{x \to 4} \frac{1}{\sqrt{x} + 2} = \frac{1}{4}.
+$$
+
+**$\frac{\infty}{\infty}$ with polynomials: compare degrees.** At infinity, each polynomial behaves
+like its highest-degree term. For a quotient of polynomials $\frac{p(x)}{q(x)}$:
+
+| Degrees | Limit at $\pm\infty$ |
+|---|---|
+| degree of $p$ > degree of $q$ | $\pm\infty$ (sign from the leading terms) |
+| degree of $p$ = degree of $q$ | ratio of the leading coefficients |
+| degree of $p$ < degree of $q$ | $0$ |
+
+$$
+\lim_{x \to +\infty} \frac{3x^2 + 1}{x^2 - 5x} = \frac{3}{1} = 3, \qquad
+\lim_{x \to +\infty} \frac{x + 4}{x^3 - 2} = 0, \qquad
+\lim_{x \to -\infty} \frac{2x^3}{x^2 + 1} = -\infty.
+$$
+
+In the last one, for very negative $x$ the quotient behaves like $\frac{2x^3}{x^2} = 2x$, which tends
+to $-\infty$. Formally, divide numerator and denominator by the highest power of $x$.
+
+**$\infty - \infty$ with roots: multiply and divide by the conjugate.**
+
+$$
+\lim_{x \to +\infty} \left(\sqrt{x^2 + x} - x\right)
+= \lim_{x \to +\infty} \frac{x^2 + x - x^2}{\sqrt{x^2 + x} + x}
+= \lim_{x \to +\infty} \frac{x}{\sqrt{x^2 + x} + x} = \frac{1}{2},
+$$
+
+because on top and bottom the dominant term has degree $1$ (on the bottom, $\sqrt{x^2} + x = 2x$).
+
+</Explica>
+
+## Continuity
+
+<Explica concepto="continuidad">
+
+A function is **continuous at a point** $a$ if three conditions hold:
+
+1. $f(a)$ exists.
+2. $\lim_{x \to a} f(x)$ exists (both one-sided limits agree).
+3. They are equal: $\lim_{x \to a} f(x) = f(a)$.
+
+Intuitively, the graph passes through $a$ **without lifting the pencil**. A function is continuous
+on an interval if it is continuous at all its points.
+
+**Which functions are continuous.** Polynomials, exponentials, sine and cosine are continuous on all
+of $\mathbb{R}$. Quotients, roots, logarithms and the tangent are continuous on their whole domain.
+Sums, products, quotients and compositions of continuous functions are also continuous. For
+example, $\operatorname{sen}(5x)$ is continuous on all of $\mathbb{R}$, as a composition of two
+continuous functions.
+
+So, in practice, the points to study are those **not in the domain** and, for piecewise functions,
+the **points where the formula changes**.
+
+**Example with a parameter.** For which value of $a$ is
+$f(x) = \begin{cases} x^2 + a & \text{if } x < 1 \\ 2x + 1 & \text{if } x \ge 1 \end{cases}$
+continuous? Each piece is a polynomial, so only $x = 1$ needs checking: the left-hand limit is
+$1 + a$, and both the right-hand limit and $f(1)$ are $3$. You need $1 + a = 3$, that is, $a = 2$.
+
+**Bolzano's theorem** (a case of the intermediate value theorem). If $f$ is continuous on $[a, b]$
+and $f(a)$ and $f(b)$ have opposite signs, then $f$ is zero at some point between $a$ and $b$. It
+tells you an equation has a solution even if you cannot solve it: $x^3 + x - 1 = 0$ has a solution
+between $0$ and $1$, because $f(0) = -1 < 0$ and $f(1) = 1 > 0$.
+
+</Explica>
+
+<Explica concepto="discontinuidad">
+
+**Types of discontinuity.** If $f$ is not continuous at $a$, the discontinuity can be:
+
+| Type | What happens | Graph |
+|---|---|---|
+| **Removable** | the limit exists and is finite, but $f(a)$ does not exist or is different | a hole |
+| **Jump** | the one-sided limits are finite but different | a jump |
+| **Infinite** (asymptotic) | some one-sided limit is infinite | a vertical asymptote |
+
+It is called removable because it could be fixed by redefining the function at a single point:
+giving it the value of the limit. The function $\frac{x^2 - 4}{x - 2}$ from the beginning has a
+removable discontinuity at $x = 2$; the piecewise function of the one-sided limits, a jump at
+$x = 0$; and $\frac{1}{x - 2}$, an infinite one at $x = 2$.
+
+**Quotients of polynomials.** The problem points are the zeros of the denominator. Factorise
+everything: if the factor cancels, the discontinuity is removable; if not, it is infinite.
+
+$$
+f(x) = \frac{x^2 - 1}{x^2 - x - 2} = \frac{(x - 1)(x + 1)}{(x - 2)(x + 1)}.
+$$
+
+At $x = -1$ the factor cancels and $\lim_{x \to -1} \frac{x - 1}{x - 2} = \frac{-2}{-3} = \frac{2}{3}$:
+removable discontinuity. At $x = 2$ we get $\frac{1}{0}$: infinite discontinuity.
+
+</Explica>
+
+## Asymptotes
+
+<Explica concepto="asintota">
+
+An **asymptote** is a line the graph gets closer and closer to, far from the origin or near a
+point. There are three types:
+
+- **Vertical**, $x = a$: if some one-sided limit at $a$ is $\pm\infty$. Look for them at the points
+  that make a denominator zero (and do not cancel), and at the ends of the domain of a logarithm.
+- **Horizontal**, $y = L$: if $\lim_{x \to +\infty} f(x) = L$ or $\lim_{x \to -\infty} f(x) = L$,
+  with $L$ a number.
+- **Oblique** (slant), $y = mx + n$ with $m \ne 0$: if the function looks like a sloping line at
+  infinity. It is found with
+
+$$
+m = \lim_{x \to \infty} \frac{f(x)}{x}, \qquad n = \lim_{x \to \infty} \bigl(f(x) - mx\bigr).
+$$
+
+On the same side, a function cannot have both a horizontal and an oblique asymptote.
+
+**Example 1.** $f(x) = \dfrac{2x + 1}{x - 1}$. Vertical: $x = 1$, because we get $\frac{3}{0}$.
+Horizontal: equal degrees, $\lim_{x \to \pm\infty} f(x) = \frac{2}{1} = 2$, so $y = 2$.
+
+<Grafica
+	descripcion="Graph of y = (2x + 1)/(x − 1), a hyperbola with vertical asymptote x = 1 and horizontal asymptote y = 2, both dashed."
+	x={[-5, 7]} y={[-4, 8]}
+	curvas={[{ f: (x) => (2 * x + 1) / (x - 1), etiqueta: '$f(x) = \\frac{2x + 1}{x - 1}$' }]}
+	verticales={[1]} horizontales={[2]}
+/>
+
+**Example 2.** $g(x) = \dfrac{x^2 + 1}{x}$. Vertical: $x = 0$. There is no horizontal asymptote,
+because the numerator has the higher degree. Oblique:
+$m = \lim \frac{x^2 + 1}{x^2} = 1$ and $n = \lim \left(\frac{x^2 + 1}{x} - x\right) = \lim \frac{1}{x} = 0$,
+so $y = x$. Dividing shows it too: $\frac{x^2 + 1}{x} = x + \frac{1}{x}$, and $\frac{1}{x}$ tends to
+$0$.
+
+<Grafica
+	descripcion="Graph of y = (x² + 1)/x, with a vertical asymptote on the y-axis and the oblique asymptote y = x, dashed."
+	x={[-5, 5]} y={[-6, 6]}
+	curvas={[
+		{ f: (x) => (x * x + 1) / x, etiqueta: '$g(x) = \\frac{x^2 + 1}{x}$' },
+		{ f: (x) => x, etiqueta: '$y = x$', discontinua: true, color: 1 },
+	]}
+/>
+
+In general, a quotient of polynomials has an oblique asymptote when the degree of the numerator is
+exactly one more than that of the denominator, and it is then the quotient of the division of
+topic 4.
+
+Exponentials and logarithms have asymptotes too: $y = 0$ is a horizontal asymptote of $e^x$ as
+$x \to -\infty$, and $x = 0$ is a vertical asymptote of $\ln x$. A shift moves them: $e^{x + 5}$
+still has the asymptote $y = 0$, whereas $e^x + 5$ has it at $y = 5$.
+
+</Explica>
+
+## Practice
+
+- Compute $\lim_{x \to 2} \dfrac{x^2 - 3x + 2}{x^2 - 4}$ and $\lim_{x \to 0} \dfrac{\sqrt{x + 9} - 3}{x}$.
+- Compute $\lim_{x \to +\infty} \dfrac{4x^3 - x}{2x^3 + 7}$, $\lim_{x \to -\infty} \dfrac{x^2}{1 - x}$ and $\lim_{x \to +\infty} \left(\sqrt{x^2 + 4x} - x\right)$.
+- Study the one-sided limits of $\dfrac{x}{x + 3}$ at $x = -3$.
+- Find $k$ so that $f(x) = \begin{cases} kx - 1 & \text{if } x \le 2 \\ x^2 - k & \text{if } x > 2 \end{cases}$ is continuous.
+- Classify the discontinuities of $f(x) = \dfrac{x^2 + 2x}{x^2 - 4}$.
+- Find the asymptotes of $f(x) = \dfrac{x^2 - 3}{x + 1}$ and of $g(x) = \dfrac{3x}{x^2 + 1}$.

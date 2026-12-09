@@ -34,7 +34,7 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 ### Funciones
 
 6. [Funciones](temario/tema-6/) · [resumen](resumen/tema-6/)
-7. Funciones polinómicas
+7. [Funciones polinómicas](temario/tema-7/) · [resumen](resumen/tema-7/)
 8. Trigonometría
 9. Exponenciales y logaritmos
 

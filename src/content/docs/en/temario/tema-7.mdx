@@ -1,0 +1,285 @@
+---
+title: 'Topic 7. Polynomial functions'
+description: Linear and affine functions, slope and the equation of a line, quadratic functions, the vertex of a parabola, graph transformations and polynomial functions of any degree.
+sidebar:
+  label: '7. Polynomial functions'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../../components/Grafica.astro';
+
+Polynomial functions are those whose formula is a polynomial, like the ones in topic 4. They are
+the easiest to compute and to draw, and they model a huge number of situations: a price that grows
+at a steady rate is a straight line, the path of a thrown object is a parabola. This topic studies
+them degree by degree, from the straight line to high-degree polynomials.
+
+## Linear functions
+
+<Explica concepto="funcion-lineal">
+
+A **linear function** has the form
+
+$$
+f(x) = mx,
+$$
+
+with $m$ a number. It describes **direct proportionality**: if $x$ is multiplied by a number, so
+is $f(x)$. A car at $90$ km/h covers $d(t) = 90t$ kilometres in $t$ hours; in twice the time, twice
+the distance.
+
+Its graph is a **straight line through the origin**, because $f(0) = 0$. The number $m$ sets its
+steepness: the larger $|m|$, the steeper; if $m > 0$ it rises, and if $m < 0$ it falls.
+
+<Grafica
+	descripcion="Three lines through the origin: y = 2x, which rises quickly; y = x/2, which rises slowly; and y = −x, which falls."
+	x={[-4, 4]} y={[-4, 4]}
+	curvas={[
+		{ f: (x) => 2 * x, etiqueta: '$y = 2x$' },
+		{ f: (x) => x / 2, etiqueta: '$y = \\frac{1}{2}x$' },
+		{ f: (x) => -x, etiqueta: '$y = -x$' },
+	]}
+/>
+
+In Spanish textbooks, “linear” is kept for lines through the origin and lines in general are called
+*affine*, as in the next section.
+
+</Explica>
+
+## Affine functions
+
+<Explica concepto="funcion-afin">
+
+An **affine function** has the form
+
+$$
+f(x) = mx + n.
+$$
+
+Its graph is also a **straight line**, but it no longer has to pass through the origin:
+
+- $n$ is the **$y$-intercept**: the line meets the $y$-axis at $(0, n)$.
+- $m$ is the **slope**: how much the line rises for each unit it moves to the right.
+
+Linear functions are the affine ones with $n = 0$. If $m = 0$, the function is **constant**,
+$f(x) = n$, and its graph is a horizontal line.
+
+**Two points** are enough to draw a line. With $f(x) = -2x + 4$: the $y$-intercept is $(0, 4)$ and
+the $x$-intercept comes from $-2x + 4 = 0$, that is, $(2, 0)$.
+
+<Grafica
+	descripcion="The line y = −2x + 4, which meets the y-axis at (0, 4) and the x-axis at (2, 0), and the parallel line y = −2x + 1."
+	x={[-2, 4]} y={[-3, 6]}
+	curvas={[
+		{ f: (x) => -2 * x + 4, etiqueta: '$y = -2x + 4$' },
+		{ f: (x) => -2 * x + 1, etiqueta: '$y = -2x + 1$', discontinua: true },
+	]}
+	puntos={[{ x: 0, y: 4 }, { x: 2, y: 0 }]}
+/>
+
+Changing $n$ moves the line up or down without turning it: all lines with the same slope are
+**parallel**.
+
+They come up all the time in problems: the taxi price of topic 6, $3 + 1{,}2x$, is an affine
+function with slope $1{,}2$ (the cost of each kilometre) and $y$-intercept $3$ (the pick-up fee).
+
+</Explica>
+
+<Explica concepto="pendiente-de-una-recta">
+
+**The slope from two points.** If the line passes through $(x_1, y_1)$ and $(x_2, y_2)$, its slope
+is the change in $y$ divided by the change in $x$:
+
+$$
+m = \frac{y_2 - y_1}{x_2 - x_1}.
+$$
+
+And given the slope and a point, the equation of the line is the **point-slope form**:
+
+$$
+y - y_1 = m(x - x_1).
+$$
+
+**Example.** The line through $(-1, 4)$ and $(2, -2)$ has slope
+$m = \frac{-2 - 4}{2 - (-1)} = \frac{-6}{3} = -2$. With the first point: $y - 4 = -2(x + 1)$, that
+is, $y = -2x + 2$. Check with the second point: $-2 \cdot 2 + 2 = -2$.
+
+The sign of the slope tells whether the function is increasing ($m > 0$), decreasing ($m < 0$) or
+constant ($m = 0$). Two lines are **parallel** if they have the same slope, and **perpendicular**
+if the product of their slopes is $-1$: $y = 2x$ and $y = -\frac{1}{2}x$ meet at a right angle.
+
+</Explica>
+
+## Quadratic functions
+
+<Explica concepto="funcion-cuadratica">
+
+A **quadratic function** has the form
+
+$$
+f(x) = ax^2 + bx + c, \qquad a \ne 0.
+$$
+
+Its graph is a **parabola**. The coefficient $a$ sets its shape:
+
+- If $a > 0$, the arms point **upwards** (U shape) and the parabola has a minimum.
+- If $a < 0$, they point **downwards** (∩ shape) and it has a maximum.
+- The larger $|a|$, the narrower the parabola.
+
+The **$x$-intercepts** are the solutions of the quadratic equation $ax^2 + bx + c = 0$ of topic 2,
+and the **discriminant** $\Delta = b^2 - 4ac$ tells how many there are:
+
+| Discriminant | $x$-intercepts |
+|---|---|
+| $\Delta > 0$ | two points |
+| $\Delta = 0$ | one: the parabola touches the axis at its vertex |
+| $\Delta < 0$ | none |
+
+The $y$-intercept is, as always, $(0, f(0)) = (0, c)$.
+
+For example, for which value of $k$ does the parabola $y = x^2 + 2x + k$ touch the $x$-axis at a
+single point? You need $\Delta = 4 - 4k = 0$, that is, $k = 1$; and then $x^2 + 2x + 1 = (x + 1)^2$
+touches the axis at $x = -1$.
+
+</Explica>
+
+<Explica concepto="vertice-de-la-parabola">
+
+The **vertex** is the turning point of the parabola: the minimum if $a > 0$ or the maximum if
+$a < 0$. Its $x$-coordinate is
+
+$$
+x_V = -\frac{b}{2a},
+$$
+
+and its $y$-coordinate comes from substituting: $y_V = f(x_V)$. The vertical line $x = x_V$ is the
+**axis of symmetry**: the parabola is the same on both sides, so the two $x$-intercepts, if any,
+are the same distance from the vertex.
+
+**How to draw a parabola.** With $f(x) = x^2 - 4x + 3$:
+
+1. $a = 1 > 0$: it opens upwards.
+2. Vertex: $x_V = -\frac{-4}{2} = 2$ and $f(2) = 4 - 8 + 3 = -1$, so $V = (2, -1)$.
+3. $x$-intercepts: $x^2 - 4x + 3 = 0$ gives $x = 1$ and $x = 3$, symmetric about $x = 2$.
+4. $y$-intercept: $(0, 3)$; by symmetry, it also passes through $(4, 3)$.
+
+<Grafica
+	descripcion="Parabola y = x² − 4x + 3, opening upwards, with vertex at (2, −1), axis of symmetry x = 2, x-intercepts at 1 and 3, passing through (0, 3) and (4, 3)."
+	x={[-1, 5]} y={[-2, 5]}
+	curvas={[{ f: (x) => x * x - 4 * x + 3, etiqueta: '$f(x) = x^2 - 4x + 3$' }]}
+	verticales={[2]}
+	puntos={[
+		{ x: 2, y: -1, etiqueta: 'V', color: 1 },
+		{ x: 1, y: 0 }, { x: 3, y: 0 }, { x: 0, y: 3 }, { x: 4, y: 3 },
+	]}
+/>
+
+The function is decreasing on $(-\infty, 2)$ and increasing on $(2, +\infty)$, and its range is
+$[-1, +\infty)$.
+
+**Vertex form.** Every parabola can be written as $f(x) = a(x - x_V)^2 + y_V$, from which the
+vertex can be read directly. Here, $x^2 - 4x + 3 = (x - 2)^2 - 1$. To get it, **complete the
+square**: $x^2 - 4x$ are the first two terms of $(x - 2)^2 = x^2 - 4x + 4$, so
+$x^2 - 4x + 3 = (x - 2)^2 - 4 + 3$.
+
+**Maxima and minima in problems.** The vertex solves simple optimisation problems. To fence a
+rectangle of maximum area with $20$ m of fencing, with sides $x$ and $10 - x$, the area is
+$A(x) = x(10 - x) = -x^2 + 10x$. It is a downward parabola with vertex at $x = -\frac{10}{-2} = 5$:
+the rectangle of maximum area is a $5$ m square, with $25$ m².
+
+</Explica>
+
+## Graph transformations
+
+<Explica concepto="transformaciones-de-funciones">
+
+The vertex form shows an idea that works for any function: many graphs are the graph of a known
+function **moved** or **stretched**. Starting from the graph of $f$:
+
+| Formula | Effect on the graph |
+|---|---|
+| $f(x) + k$ | moves up $k$ units (down if $k < 0$) |
+| $f(x - h)$ | moves $h$ units to the **right** (to the left if $h < 0$) |
+| $-f(x)$ | reflects in the $x$-axis |
+| $a \cdot f(x)$ | stretches vertically if $\lvert a \rvert > 1$ and squashes if $\lvert a \rvert < 1$ |
+
+The horizontal shift goes “the opposite way” to what it seems: in $f(x - 2)$, to get the value $f$
+had at $0$ you must reach $x = 2$, so the graph moves to the right.
+
+<Grafica
+	descripcion="The parabola y = x² and the parabola y = (x − 2)² − 1, which is the same one moved 2 units to the right and 1 down."
+	x={[-3, 5]} y={[-2, 6]}
+	curvas={[
+		{ f: (x) => x * x, etiqueta: '$y = x^2$', discontinua: true },
+		{ f: (x) => (x - 2) ** 2 - 1, etiqueta: '$y = (x - 2)^2 - 1$', color: 1 },
+	]}
+	puntos={[{ x: 0, y: 0 }, { x: 2, y: -1, color: 1 }]}
+/>
+
+These transformations will be used a lot in topic 8, with the trigonometric functions.
+
+</Explica>
+
+## Higher-degree polynomial functions
+
+<Explica concepto="funcion-polinomica">
+
+In general, a **polynomial function** of degree $n$ is
+
+$$
+f(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0, \qquad a_n \ne 0.
+$$
+
+Lines are those of degree $1$ (or $0$) and parabolas, those of degree $2$. They all share some
+features:
+
+- The domain is $\mathbb{R}$ and the graph is a **continuous, smooth** curve, with no jumps or
+  corners.
+- It meets the $x$-axis **at most $n$ times**: at the roots of the polynomial.
+- It has **at most $n - 1$ turning points** (local maxima and minima).
+- The **ends**, far from the origin, behave like the highest-degree term, $a_n x^n$:
+
+| | $a_n > 0$ | $a_n < 0$ |
+|---|---|---|
+| **Even** degree | both ends up | both ends down |
+| **Odd** degree | left down, right up | left up, right down |
+
+**How to sketch the graph.** The most useful thing is to have the polynomial factorised, with the
+techniques of topic 4. With $f(x) = x^3 - 2x^2 - x + 2$:
+
+1. Factorise: $f(x) = (x + 1)(x - 1)(x - 2)$. The $x$-intercepts are $-1$, $1$ and $2$.
+2. $y$-intercept: $f(0) = 2$.
+3. Ends: degree $3$ with $a_3 = 1 > 0$, so it comes from below on the left and goes up on the
+   right.
+4. Sign: between roots the sign does not change. It is negative on $(-\infty, -1)$, positive on
+   $(-1, 1)$, negative on $(1, 2)$ and positive on $(2, +\infty)$.
+
+<Grafica
+	descripcion="Cubic y = x³ − 2x² − x + 2, which meets the x-axis at −1, 1 and 2 and the y-axis at 2, coming from below on the left and rising on the right."
+	x={[-2, 3]} y={[-3, 4]}
+	curvas={[{ f: (x) => x ** 3 - 2 * x * x - x + 2, etiqueta: '$f(x) = (x + 1)(x - 1)(x - 2)$' }]}
+	puntos={[{ x: -1, y: 0 }, { x: 1, y: 0 }, { x: 2, y: 0 }, { x: 0, y: 2, color: 1 }]}
+/>
+
+**Repeated roots.** At a **simple** root the graph **crosses** the $x$-axis and the function changes
+sign. At a **double** root (or one of even multiplicity), it only **touches** it and turns back to
+the same side, without changing sign. In $g(x) = x^3 - 3x - 2 = (x + 1)^2 (x - 2)$, the graph
+touches the axis at $-1$ and crosses it at $2$:
+
+<Grafica
+	descripcion="Cubic y = (x + 1)²(x − 2), which touches the x-axis at −1 without crossing it and crosses it at 2."
+	x={[-3, 3]} y={[-5, 3]}
+	curvas={[{ f: (x) => (x + 1) ** 2 * (x - 2), etiqueta: '$g(x) = (x + 1)^2 (x - 2)$' }]}
+	puntos={[{ x: -1, y: 0 }, { x: 2, y: 0 }]}
+/>
+
+</Explica>
+
+## Practice
+
+- Find the equation of the line through $(1, -1)$ and $(4, 5)$, and of the parallel line through the origin.
+- A rental company charges $40$ € per day plus $0{,}15$ € per kilometre. Write the price of one day as a function of the kilometres and say what the slope and the $y$-intercept mean.
+- Find the vertex, the axis, the intercepts and the range of $f(x) = -x^2 + 2x + 3$, and draw it.
+- For which values of $c$ does the parabola $y = x^2 - 6x + c$ not meet the $x$-axis?
+- Explain how to get the graph of $y = (x + 3)^2 + 2$ from that of $y = x^2$.
+- Sketch the graph of $f(x) = -x^3 + 4x$: ends, intercepts and sign.

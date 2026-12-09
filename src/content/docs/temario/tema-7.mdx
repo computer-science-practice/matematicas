@@ -1,0 +1,285 @@
+---
+title: 'Tema 7. Funciones polinómicas'
+description: Funciones lineales y afines, pendiente y ecuación de la recta, funciones cuadráticas, vértice de la parábola, traslaciones de gráficas y funciones polinómicas de cualquier grado.
+sidebar:
+  label: '7. Funciones polinómicas'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../components/Grafica.astro';
+
+Las funciones polinómicas son las que tienen por fórmula un polinomio, como los del tema 4. Son las
+más sencillas de calcular y de dibujar, y sirven de modelo para muchísimas situaciones: un precio
+que crece de forma constante es una recta, la trayectoria de un objeto lanzado es una parábola. Este
+tema las estudia por grados, de la recta a los polinomios de grado alto.
+
+## Funciones lineales
+
+<Explica concepto="funcion-lineal">
+
+Una **función lineal** es de la forma
+
+$$
+f(x) = mx,
+$$
+
+con $m$ un número. Describe una **proporcionalidad directa**: si $x$ se multiplica por un número,
+$f(x)$ también. Un coche a $90$ km/h recorre en $t$ horas $d(t) = 90t$ kilómetros; en el doble de
+tiempo, el doble de distancia.
+
+Su gráfica es una **recta que pasa por el origen**, porque $f(0) = 0$. El número $m$ decide su
+inclinación: cuanto mayor es $|m|$, más empinada; si $m > 0$, sube, y si $m < 0$, baja.
+
+<Grafica
+	descripcion="Tres rectas que pasan por el origen: y = 2x, que sube deprisa; y = x/2, que sube despacio, e y = −x, que baja."
+	x={[-4, 4]} y={[-4, 4]}
+	curvas={[
+		{ f: (x) => 2 * x, etiqueta: '$y = 2x$' },
+		{ f: (x) => x / 2, etiqueta: '$y = \\frac{1}{2}x$' },
+		{ f: (x) => -x, etiqueta: '$y = -x$' },
+	]}
+/>
+
+</Explica>
+
+## Funciones afines
+
+<Explica concepto="funcion-afin">
+
+Una **función afín** es de la forma
+
+$$
+f(x) = mx + n.
+$$
+
+Su gráfica también es una **recta**, pero ya no tiene por qué pasar por el origen:
+
+- $n$ es la **ordenada en el origen**: la recta corta al eje $Y$ en $(0, n)$.
+- $m$ es la **pendiente**: lo que sube la recta por cada unidad que avanza hacia la derecha.
+
+Las funciones lineales son las afines con $n = 0$. Si $m = 0$, la función es **constante**,
+$f(x) = n$, y su gráfica es una recta horizontal.
+
+Para dibujar una recta bastan **dos puntos**. Con $f(x) = -2x + 4$: el corte con el eje $Y$ es
+$(0, 4)$ y el corte con el eje $X$ sale de $-2x + 4 = 0$, es decir, $(2, 0)$.
+
+<Grafica
+	descripcion="Recta y = −2x + 4, que corta al eje Y en (0, 4) y al eje X en (2, 0), y la recta paralela y = −2x + 1."
+	x={[-2, 4]} y={[-3, 6]}
+	curvas={[
+		{ f: (x) => -2 * x + 4, etiqueta: '$y = -2x + 4$' },
+		{ f: (x) => -2 * x + 1, etiqueta: '$y = -2x + 1$', discontinua: true },
+	]}
+	puntos={[{ x: 0, y: 4 }, { x: 2, y: 0 }]}
+/>
+
+Cambiar $n$ desplaza la recta arriba o abajo sin girarla: todas las rectas con la misma pendiente
+son **paralelas**.
+
+En los problemas aparecen continuamente: el precio del taxi del tema 6, $3 + 1{,}2x$, es una
+función afín con pendiente $1{,}2$ (lo que cuesta cada kilómetro) y ordenada en el origen $3$ (la
+bajada de bandera).
+
+</Explica>
+
+<Explica concepto="pendiente-de-una-recta">
+
+**La pendiente a partir de dos puntos.** Si la recta pasa por $(x_1, y_1)$ y $(x_2, y_2)$, su
+pendiente es lo que cambia $y$ dividido entre lo que cambia $x$:
+
+$$
+m = \frac{y_2 - y_1}{x_2 - x_1}.
+$$
+
+Y conocida la pendiente y un punto, la ecuación de la recta es la **ecuación punto-pendiente**:
+
+$$
+y - y_1 = m(x - x_1).
+$$
+
+**Ejemplo.** La recta que pasa por $(-1, 4)$ y $(2, -2)$ tiene pendiente
+$m = \frac{-2 - 4}{2 - (-1)} = \frac{-6}{3} = -2$. Con el primer punto:
+$y - 4 = -2(x + 1)$, es decir, $y = -2x + 2$. Se comprueba con el segundo punto:
+$-2 \cdot 2 + 2 = -2$.
+
+El signo de la pendiente dice si la función es creciente ($m > 0$), decreciente ($m < 0$) o
+constante ($m = 0$). Dos rectas son **paralelas** si tienen la misma pendiente, y
+**perpendiculares** si el producto de sus pendientes es $-1$: $y = 2x$ e $y = -\frac{1}{2}x$ se
+cortan en ángulo recto.
+
+</Explica>
+
+## Funciones cuadráticas
+
+<Explica concepto="funcion-cuadratica">
+
+Una **función cuadrática** es de la forma
+
+$$
+f(x) = ax^2 + bx + c, \qquad a \ne 0.
+$$
+
+Su gráfica es una **parábola**. El coeficiente $a$ decide su forma:
+
+- Si $a > 0$, las ramas van **hacia arriba** (forma de U) y la parábola tiene un mínimo.
+- Si $a < 0$, van **hacia abajo** (forma de ∩) y tiene un máximo.
+- Cuanto mayor es $|a|$, más cerrada es la parábola.
+
+Los **cortes con el eje $X$** son las soluciones de la ecuación de segundo grado
+$ax^2 + bx + c = 0$ del tema 2, y el **discriminante** $\Delta = b^2 - 4ac$ dice cuántos hay:
+
+| Discriminante | Cortes con el eje $X$ |
+|---|---|
+| $\Delta > 0$ | dos puntos |
+| $\Delta = 0$ | uno: la parábola toca el eje en su vértice |
+| $\Delta < 0$ | ninguno |
+
+El corte con el eje $Y$ es, como siempre, $(0, f(0)) = (0, c)$.
+
+Por ejemplo, ¿para qué valor de $k$ la parábola $y = x^2 + 2x + k$ toca el eje $X$ en un solo
+punto? Hace falta $\Delta = 4 - 4k = 0$, es decir, $k = 1$; y entonces $x^2 + 2x + 1 = (x + 1)^2$
+toca el eje en $x = -1$.
+
+</Explica>
+
+<Explica concepto="vertice-de-la-parabola">
+
+El **vértice** es el punto de giro de la parábola: el mínimo si $a > 0$ o el máximo si $a < 0$. Su
+abscisa es
+
+$$
+x_V = -\frac{b}{2a},
+$$
+
+y su ordenada se obtiene sustituyendo: $y_V = f(x_V)$. La recta vertical $x = x_V$ es el **eje de
+simetría**: la parábola es igual a un lado y a otro, así que los dos cortes con el eje $X$, si los
+hay, están a la misma distancia del vértice.
+
+**Cómo dibujar una parábola.** Con $f(x) = x^2 - 4x + 3$:
+
+1. $a = 1 > 0$: abierta hacia arriba.
+2. Vértice: $x_V = -\frac{-4}{2} = 2$ y $f(2) = 4 - 8 + 3 = -1$, así que $V = (2, -1)$.
+3. Cortes con el eje $X$: $x^2 - 4x + 3 = 0$ da $x = 1$ y $x = 3$, simétricos respecto de $x = 2$.
+4. Corte con el eje $Y$: $(0, 3)$; por simetría, también pasa por $(4, 3)$.
+
+<Grafica
+	descripcion="Parábola y = x² − 4x + 3, abierta hacia arriba, con vértice en (2, −1), eje de simetría x = 2, cortes con el eje X en 1 y 3, y que pasa por (0, 3) y (4, 3)."
+	x={[-1, 5]} y={[-2, 5]}
+	curvas={[{ f: (x) => x * x - 4 * x + 3, etiqueta: '$f(x) = x^2 - 4x + 3$' }]}
+	verticales={[2]}
+	puntos={[
+		{ x: 2, y: -1, etiqueta: 'V', color: 1 },
+		{ x: 1, y: 0 }, { x: 3, y: 0 }, { x: 0, y: 3 }, { x: 4, y: 3 },
+	]}
+/>
+
+La función es decreciente en $(-\infty, 2)$ y creciente en $(2, +\infty)$, y su recorrido es
+$[-1, +\infty)$.
+
+**Forma canónica.** Toda parábola se puede escribir como $f(x) = a(x - x_V)^2 + y_V$, en la que se
+lee directamente el vértice. Aquí, $x^2 - 4x + 3 = (x - 2)^2 - 1$. Para obtenerla se **completa el
+cuadrado**: $x^2 - 4x$ son los dos primeros términos de $(x - 2)^2 = x^2 - 4x + 4$, así que
+$x^2 - 4x + 3 = (x - 2)^2 - 4 + 3$.
+
+**Máximos y mínimos en problemas.** El vértice resuelve problemas de optimización sencillos. Si
+con $20$ m de valla se quiere cercar un rectángulo de área máxima, con lados $x$ y $10 - x$, el
+área es $A(x) = x(10 - x) = -x^2 + 10x$. Es una parábola hacia abajo con vértice en
+$x = -\frac{10}{-2} = 5$: el rectángulo de área máxima es un cuadrado de $5$ m de lado, con
+$25$ m².
+
+</Explica>
+
+## Traslaciones de gráficas
+
+<Explica concepto="transformaciones-de-funciones">
+
+La forma canónica muestra una idea que vale para cualquier función: muchas gráficas son la de una
+función conocida **movida** o **estirada**. Partiendo de la gráfica de $f$:
+
+| Fórmula | Efecto en la gráfica |
+|---|---|
+| $f(x) + k$ | sube $k$ unidades (baja si $k < 0$) |
+| $f(x - h)$ | se mueve $h$ unidades a la **derecha** (a la izquierda si $h < 0$) |
+| $-f(x)$ | se refleja en el eje $X$ |
+| $a \cdot f(x)$ | se estira en vertical si $\lvert a \rvert > 1$ y se aplasta si $\lvert a \rvert < 1$ |
+
+El desplazamiento horizontal va «al revés» de lo que parece: en $f(x - 2)$, para obtener el mismo
+valor que $f$ en $0$ hay que llegar a $x = 2$, así que la gráfica se mueve a la derecha.
+
+<Grafica
+	descripcion="La parábola y = x² y la parábola y = (x − 2)² − 1, que es la misma movida 2 unidades a la derecha y 1 hacia abajo."
+	x={[-3, 5]} y={[-2, 6]}
+	curvas={[
+		{ f: (x) => x * x, etiqueta: '$y = x^2$', discontinua: true },
+		{ f: (x) => (x - 2) ** 2 - 1, etiqueta: '$y = (x - 2)^2 - 1$', color: 1 },
+	]}
+	puntos={[{ x: 0, y: 0 }, { x: 2, y: -1, color: 1 }]}
+/>
+
+Estas transformaciones se usarán mucho en el tema 8, con las funciones trigonométricas.
+
+</Explica>
+
+## Funciones polinómicas de grado mayor
+
+<Explica concepto="funcion-polinomica">
+
+En general, una **función polinómica** de grado $n$ es
+
+$$
+f(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0, \qquad a_n \ne 0.
+$$
+
+Las rectas son las de grado $1$ (o $0$) y las parábolas, las de grado $2$. Todas tienen algunas
+características comunes:
+
+- El dominio es $\mathbb{R}$ y la gráfica es una curva **continua y suave**, sin saltos ni picos.
+- Corta al eje $X$ **como mucho $n$ veces**: en las raíces del polinomio.
+- Tiene **como mucho $n - 1$ pliegues** (máximos y mínimos relativos).
+- Las **ramas**, lejos del origen, se comportan como el término de mayor grado, $a_n x^n$:
+
+| | $a_n > 0$ | $a_n < 0$ |
+|---|---|---|
+| Grado **par** | las dos ramas hacia arriba | las dos hacia abajo |
+| Grado **impar** | izquierda abajo, derecha arriba | izquierda arriba, derecha abajo |
+
+**Cómo esbozar la gráfica.** Lo más útil es tener el polinomio factorizado, con las técnicas del
+tema 4. Con $f(x) = x^3 - 2x^2 - x + 2$:
+
+1. Factorizar: $f(x) = (x + 1)(x - 1)(x - 2)$. Los cortes con el eje $X$ son $-1$, $1$ y $2$.
+2. Corte con el eje $Y$: $f(0) = 2$.
+3. Ramas: grado $3$ con $a_3 = 1 > 0$, así que viene de abajo por la izquierda y se va hacia
+   arriba por la derecha.
+4. Signo: entre raíces el signo no cambia. Es negativa en $(-\infty, -1)$, positiva en $(-1, 1)$,
+   negativa en $(1, 2)$ y positiva en $(2, +\infty)$.
+
+<Grafica
+	descripcion="Cúbica y = x³ − 2x² − x + 2, que corta al eje X en −1, 1 y 2 y al eje Y en 2, viene de abajo por la izquierda y sube por la derecha."
+	x={[-2, 3]} y={[-3, 4]}
+	curvas={[{ f: (x) => x ** 3 - 2 * x * x - x + 2, etiqueta: '$f(x) = (x + 1)(x - 1)(x - 2)$' }]}
+	puntos={[{ x: -1, y: 0 }, { x: 1, y: 0 }, { x: 2, y: 0 }, { x: 0, y: 2, color: 1 }]}
+/>
+
+**Raíces múltiples.** En una raíz **simple** la gráfica **cruza** el eje $X$ y la función cambia de
+signo. En una raíz **doble** (o de multiplicidad par), solo lo **toca** y vuelve hacia el mismo
+lado, sin cambiar de signo. En $g(x) = x^3 - 3x - 2 = (x + 1)^2 (x - 2)$, la gráfica toca el eje en
+$-1$ y lo cruza en $2$:
+
+<Grafica
+	descripcion="Cúbica y = (x + 1)²(x − 2), que toca el eje X en −1 sin cruzarlo y lo cruza en 2."
+	x={[-3, 3]} y={[-5, 3]}
+	curvas={[{ f: (x) => (x + 1) ** 2 * (x - 2), etiqueta: '$g(x) = (x + 1)^2 (x - 2)$' }]}
+	puntos={[{ x: -1, y: 0 }, { x: 2, y: 0 }]}
+/>
+
+</Explica>
+
+## Para practicar
+
+- Halla la ecuación de la recta que pasa por $(1, -1)$ y $(4, 5)$, y la de la paralela que pasa por el origen.
+- Una empresa de alquiler cobra $40$ € por día más $0{,}15$ € por kilómetro. Escribe el precio de un día en función de los kilómetros y di qué significan la pendiente y la ordenada en el origen.
+- Halla el vértice, el eje, los cortes con los ejes y el recorrido de $f(x) = -x^2 + 2x + 3$, y dibújala.
+- ¿Para qué valores de $c$ la parábola $y = x^2 - 6x + c$ no corta al eje $X$?
+- Explica cómo se obtiene la gráfica de $y = (x + 3)^2 + 2$ a partir de la de $y = x^2$.
+- Esboza la gráfica de $f(x) = -x^3 + 4x$: ramas, cortes y signo.

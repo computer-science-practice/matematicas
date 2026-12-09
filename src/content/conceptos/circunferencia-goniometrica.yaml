@@ -1,0 +1,13 @@
+nombre: { es: "Circunferencia goniométrica", en: "Unit circle" }
+tipo: definicion
+definicion:
+  es: 'La circunferencia de radio $1$ centrada en el origen. Un ángulo $\alpha$ medido desde el eje $X$ positivo, en sentido contrario a las agujas del reloj, determina un punto de la circunferencia cuyas coordenadas son $(\cos \alpha, \operatorname{sen} \alpha)$. Así se definen las razones de cualquier ángulo, también negativo o mayor que una vuelta.'
+  en: 'The circle of radius $1$ centred at the origin. An angle $\alpha$ measured from the positive $x$-axis, anticlockwise, determines a point on the circle whose coordinates are $(\cos \alpha, \operatorname{sen} \alpha)$. This defines the ratios of any angle, including negative ones and ones larger than a full turn.'
+ejemplo:
+  es: 'En el segundo cuadrante ($90°$ a $180°$) el seno es positivo y el coseno negativo: $\cos 120° = -\frac{1}{2}$ y $\operatorname{sen} 120° = \frac{\sqrt{3}}{2}$.'
+  en: 'In the second quadrant ($90°$ to $180°$) the sine is positive and the cosine negative: $\cos 120° = -\frac{1}{2}$ and $\operatorname{sen} 120° = \frac{\sqrt{3}}{2}$.'
+alias: { es: ["circunferencia unidad", "círculo trigonométrico", "cuadrantes", "signo de las razones", "ángulo cualquiera", "reducción al primer cuadrante"], en: ["trigonometric circle", "quadrants", "signs of the ratios", "any angle", "reference angle"] }
+relacionados: [razones-trigonometricas, identidad-fundamental-de-la-trigonometria, funciones-seno-y-coseno]
+errores:
+  - es: 'Medir el ángulo en el sentido de las agujas del reloj: los ángulos positivos van en sentido contrario.'
+    en: 'Measuring the angle clockwise: positive angles go anticlockwise.'

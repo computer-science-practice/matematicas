@@ -1,0 +1,11 @@
+nombre: { es: "Funciones seno y coseno", en: "Sine and cosine functions" }
+tipo: definicion
+definicion:
+  es: '$f(x) = \operatorname{sen} x$ y $g(x) = \cos x$, con $x$ en radianes. Están definidas en todo $\mathbb{R}$, su recorrido es $[-1, 1]$ y son periódicas de periodo $2\pi$. El seno es impar y el coseno es par; la gráfica del coseno es la del seno desplazada $\frac{\pi}{2}$ a la izquierda.'
+  en: '$f(x) = \operatorname{sen} x$ and $g(x) = \cos x$, with $x$ in radians. They are defined on all of $\mathbb{R}$, their range is $[-1, 1]$ and they are periodic with period $2\pi$. Sine is odd and cosine is even; the cosine graph is the sine graph shifted $\frac{\pi}{2}$ to the left.'
+formula: '$\cos x = \operatorname{sen}\left(x + \dfrac{\pi}{2}\right)$'
+alias: { es: ["función seno", "función coseno", "sinusoide", "onda", "seno", "coseno"], en: ["sine function", "cosine function", "sine wave", "sinusoid", "sin x", "cos x"] }
+relacionados: [amplitud-y-periodo, circunferencia-goniometrica, funcion-tangente]
+errores:
+  - es: 'Dibujar la gráfica con el eje $X$ en grados y usar periodo $2\pi$: o todo en grados ($360°$) o todo en radianes.'
+    en: 'Drawing the graph with the $x$-axis in degrees but using period $2\pi$: either everything in degrees ($360°$) or everything in radians.'

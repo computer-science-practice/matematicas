@@ -1,0 +1,11 @@
+nombre: { es: "Secante, cosecante y cotangente", en: "Secant, cosecant and cotangent" }
+tipo: definicion
+definicion:
+  es: 'Las inversas multiplicativas (los recíprocos) de las razones principales: $\sec x = \frac{1}{\cos x}$, $\operatorname{cosec} x = \frac{1}{\operatorname{sen} x}$ y $\operatorname{cotg} x = \frac{1}{\operatorname{tg} x}$. No están definidas donde se anula el denominador.'
+  en: 'The reciprocals of the main ratios: $\sec x = \frac{1}{\cos x}$, $\operatorname{cosec} x = \frac{1}{\operatorname{sen} x}$ and $\operatorname{cotg} x = \frac{1}{\operatorname{tg} x}$. They are not defined where the denominator is zero.'
+formula: '$\sec x = \dfrac{1}{\cos x} \qquad \operatorname{cosec} x = \dfrac{1}{\operatorname{sen} x} \qquad \operatorname{cotg} x = \dfrac{\cos x}{\operatorname{sen} x}$'
+alias: { es: ["secante", "cosecante", "cotangente", "sec", "cosec", "csc", "cotg", "razones recíprocas"], en: ["secant", "cosecant", "cotangent", "sec", "csc", "cot", "reciprocal ratios"] }
+relacionados: [funcion-tangente, funciones-trigonometricas-inversas]
+errores:
+  - es: 'Confundir la secante con el arcocoseno: $\sec x = \frac{1}{\cos x}$, mientras que $\arccos$ deshace el coseno.'
+    en: 'Confusing the secant with the inverse cosine: $\sec x = \frac{1}{\cos x}$, whereas $\arccos$ undoes the cosine.'

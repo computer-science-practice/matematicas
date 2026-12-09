@@ -1,0 +1,10 @@
+nombre: { es: "Función tangente", en: "Tangent function" }
+tipo: definicion
+definicion:
+  es: '$f(x) = \operatorname{tg} x = \frac{\operatorname{sen} x}{\cos x}$. No está definida donde el coseno vale $0$ ($x = \frac{\pi}{2} + k\pi$), donde tiene asíntotas verticales. Su recorrido es $\mathbb{R}$, es impar y su periodo es $\pi$.'
+  en: '$f(x) = \operatorname{tg} x = \frac{\operatorname{sen} x}{\cos x}$. It is not defined where the cosine is $0$ ($x = \frac{\pi}{2} + k\pi$), where it has vertical asymptotes. Its range is $\mathbb{R}$, it is odd and its period is $\pi$.'
+alias: { es: ["tangente", "tg", "tan", "cotangente", "cotg", "función cotangente"], en: ["tangent", "tan", "tan x", "cotangent", "cot", "cotangent function"] }
+relacionados: [funciones-seno-y-coseno, secante-y-cosecante]
+errores:
+  - es: 'Dar a la tangente periodo $2\pi$: se repite cada $\pi$.'
+    en: 'Giving the tangent period $2\pi$: it repeats every $\pi$.'

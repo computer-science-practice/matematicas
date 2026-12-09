@@ -1,0 +1,13 @@
+nombre: { es: "Funciones trigonométricas inversas", en: "Inverse trigonometric functions" }
+tipo: definicion
+definicion:
+  es: '$\operatorname{arcsen} x$, $\arccos x$ y $\operatorname{arctg} x$ devuelven el ángulo cuyo seno, coseno o tangente es $x$. Como seno, coseno y tangente no son inyectivas, se restringen: $\operatorname{arcsen}$ da ángulos de $[-\frac{\pi}{2}, \frac{\pi}{2}]$, $\arccos$ de $[0, \pi]$ y $\operatorname{arctg}$ de $(-\frac{\pi}{2}, \frac{\pi}{2})$.'
+  en: '$\operatorname{arcsen} x$, $\arccos x$ and $\operatorname{arctg} x$ return the angle whose sine, cosine or tangent is $x$. Since sine, cosine and tangent are not one-to-one, they are restricted: $\operatorname{arcsen}$ gives angles in $[-\frac{\pi}{2}, \frac{\pi}{2}]$, $\arccos$ in $[0, \pi]$ and $\operatorname{arctg}$ in $(-\frac{\pi}{2}, \frac{\pi}{2})$.'
+ejemplo:
+  es: '$\operatorname{arcsen} \frac{1}{2} = \frac{\pi}{6}$, $\arccos(-1) = \pi$ y $\operatorname{arctg} 1 = \frac{\pi}{4}$.'
+  en: '$\operatorname{arcsen} \frac{1}{2} = \frac{\pi}{6}$, $\arccos(-1) = \pi$ and $\operatorname{arctg} 1 = \frac{\pi}{4}$.'
+alias: { es: ["arcoseno", "arcocoseno", "arcotangente", "arcsen", "arccos", "arctg", "arcsin", "arctan", "ecuaciones trigonométricas"], en: ["arcsine", "arccosine", "arctangent", "arcsin", "arccos", "arctan", "inverse sine", "trigonometric equations"] }
+relacionados: [funcion-inversa, funciones-seno-y-coseno, secante-y-cosecante]
+errores:
+  - es: 'Escribir $\operatorname{sen}^{-1} x$ pensando en $\frac{1}{\operatorname{sen} x}$: en la calculadora, $\operatorname{sen}^{-1}$ es el arcoseno.'
+    en: 'Reading $\operatorname{sen}^{-1} x$ as $\frac{1}{\operatorname{sen} x}$: on a calculator, $\sin^{-1}$ is the arcsine.'

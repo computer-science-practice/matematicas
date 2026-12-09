@@ -1,0 +1,14 @@
+nombre: { es: "Identidad fundamental de la trigonometría", en: "Pythagorean identity" }
+tipo: ley
+definicion:
+  es: 'Para cualquier ángulo, el seno al cuadrado más el coseno al cuadrado es $1$: es el teorema de Pitágoras en la circunferencia goniométrica. Junto con $\operatorname{tg} \alpha = \frac{\operatorname{sen} \alpha}{\cos \alpha}$, permite calcular todas las razones a partir de una.'
+  en: 'For any angle, the sine squared plus the cosine squared is $1$: it is Pythagoras’ theorem on the unit circle. Together with $\operatorname{tg} \alpha = \frac{\operatorname{sen} \alpha}{\cos \alpha}$, it lets you compute all the ratios from one.'
+formula: '$\operatorname{sen}^2 \alpha + \cos^2 \alpha = 1 \qquad \operatorname{tg} \alpha = \dfrac{\operatorname{sen} \alpha}{\cos \alpha}$'
+ejemplo:
+  es: 'Si $\operatorname{sen} \alpha = \frac{3}{5}$ y $\alpha$ está en el segundo cuadrante, $\cos \alpha = -\sqrt{1 - \frac{9}{25}} = -\frac{4}{5}$ y $\operatorname{tg} \alpha = -\frac{3}{4}$.'
+  en: 'If $\operatorname{sen} \alpha = \frac{3}{5}$ and $\alpha$ is in the second quadrant, $\cos \alpha = -\sqrt{1 - \frac{9}{25}} = -\frac{4}{5}$ and $\operatorname{tg} \alpha = -\frac{3}{4}$.'
+alias: { es: ["relación fundamental", "identidades trigonométricas", "seno al cuadrado más coseno al cuadrado", "ángulos opuestos", "ángulos complementarios", "ángulos suplementarios"], en: ["fundamental identity", "trigonometric identities", "sin squared plus cos squared", "opposite angles", "complementary angles", "supplementary angles"] }
+relacionados: [razones-trigonometricas, circunferencia-goniometrica]
+errores:
+  - es: 'Olvidar el signo al despejar: $\cos \alpha = \pm\sqrt{1 - \operatorname{sen}^2 \alpha}$, y el cuadrante decide cuál.'
+    en: 'Forgetting the sign when solving: $\cos \alpha = \pm\sqrt{1 - \operatorname{sen}^2 \alpha}$, and the quadrant decides which.'

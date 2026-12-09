@@ -1,0 +1,14 @@
+nombre: { es: "Radián", en: "Radian" }
+tipo: definicion
+definicion:
+  es: 'Una unidad para medir ángulos: un ángulo mide $1$ radián si el arco que abarca en una circunferencia es igual al radio. La vuelta completa mide $2\pi$ radianes, es decir, $360°$.'
+  en: 'A unit for measuring angles: an angle measures $1$ radian if the arc it spans on a circle equals the radius. A full turn measures $2\pi$ radians, that is, $360°$.'
+formula: '$180° = \pi \text{ rad}$'
+ejemplo:
+  es: '$60° = 60 \cdot \frac{\pi}{180} = \frac{\pi}{3}$ rad, y $\frac{3\pi}{4}$ rad $= \frac{3 \cdot 180°}{4} = 135°$.'
+  en: '$60° = 60 \cdot \frac{\pi}{180} = \frac{\pi}{3}$ rad, and $\frac{3\pi}{4}$ rad $= \frac{3 \cdot 180°}{4} = 135°$.'
+alias: { es: ["radianes", "grados sexagesimales", "grado", "medida de ángulos", "pasar de grados a radianes"], en: ["radians", "degrees", "degree", "angle measure", "converting degrees to radians"] }
+relacionados: [razones-trigonometricas, circunferencia-goniometrica]
+errores:
+  - es: 'Usar la calculadora en grados cuando el ángulo está en radianes, o al revés: $\operatorname{sen}(\pi)$ en grados no da $0$.'
+    en: 'Using the calculator in degrees when the angle is in radians, or the other way round: $\operatorname{sen}(\pi)$ in degrees does not give $0$.'

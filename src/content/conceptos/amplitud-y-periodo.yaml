@@ -1,0 +1,14 @@
+nombre: { es: "Amplitud, periodo y desfase", en: "Amplitude, period and phase shift" }
+tipo: regla
+definicion:
+  es: 'En $f(x) = A \operatorname{sen}(Bx + C) + D$: $|A|$ es la amplitud (la onda va de $D - |A|$ a $D + |A|$), el periodo es $\frac{2\pi}{|B|}$, la gráfica se desplaza $-\frac{C}{B}$ en horizontal y $D$ en vertical. Igual con el coseno.'
+  en: 'In $f(x) = A \operatorname{sen}(Bx + C) + D$: $|A|$ is the amplitude (the wave goes from $D - |A|$ to $D + |A|$), the period is $\frac{2\pi}{|B|}$, and the graph shifts $-\frac{C}{B}$ horizontally and $D$ vertically. The same for cosine.'
+formula: '$f(x) = A \operatorname{sen}(Bx + C) + D, \qquad T = \dfrac{2\pi}{|B|}$'
+ejemplo:
+  es: '$f(x) = 3 \operatorname{sen}(2x) + 1$ tiene amplitud $3$, periodo $\pi$ y recorrido $[-2, 4]$.'
+  en: '$f(x) = 3 \operatorname{sen}(2x) + 1$ has amplitude $3$, period $\pi$ and range $[-2, 4]$.'
+alias: { es: ["amplitud", "periodo de una función trigonométrica", "desfase", "fase", "frecuencia", "transformaciones del seno"], en: ["amplitude", "period of a trigonometric function", "phase shift", "phase", "frequency", "transforming the sine"] }
+relacionados: [funciones-seno-y-coseno, transformaciones-de-funciones]
+errores:
+  - es: 'Pensar que $\operatorname{sen}(6x)$ tiene recorrido $[-6, 6]$: multiplicar dentro cambia el periodo, no la altura.'
+    en: 'Thinking $\operatorname{sen}(6x)$ has range $[-6, 6]$: multiplying inside changes the period, not the height.'

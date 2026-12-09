@@ -1,0 +1,13 @@
+nombre: { es: "Razones trigonométricas", en: "Trigonometric ratios" }
+tipo: definicion
+definicion:
+  es: 'En un triángulo rectángulo, para un ángulo agudo $\alpha$: el seno es el cateto opuesto entre la hipotenusa, el coseno es el cateto contiguo entre la hipotenusa y la tangente es el opuesto entre el contiguo. Solo dependen del ángulo, no del tamaño del triángulo.'
+  en: 'In a right triangle, for an acute angle $\alpha$: the sine is the opposite side over the hypotenuse, the cosine is the adjacent side over the hypotenuse and the tangent is the opposite over the adjacent. They depend only on the angle, not on the size of the triangle.'
+ejemplo:
+  es: 'En un triángulo de catetos $3$ y $4$ e hipotenusa $5$, el ángulo opuesto al cateto $3$ tiene $\operatorname{sen} \alpha = \frac{3}{5}$, $\cos \alpha = \frac{4}{5}$ y $\operatorname{tg} \alpha = \frac{3}{4}$.'
+  en: 'In a triangle with legs $3$ and $4$ and hypotenuse $5$, the angle opposite the leg $3$ has $\operatorname{sen} \alpha = \frac{3}{5}$, $\cos \alpha = \frac{4}{5}$ and $\operatorname{tg} \alpha = \frac{3}{4}$.'
+alias: { es: ["seno", "coseno", "tangente", "sen", "cos", "tg", "triángulo rectángulo", "cateto", "hipotenusa", "ángulos notables", "razones de 30°, 45° y 60°"], en: ["sine", "cosine", "tangent", "sin", "cos", "tan", "right triangle", "leg", "hypotenuse", "special angles", "SOH CAH TOA"] }
+relacionados: [circunferencia-goniometrica, identidad-fundamental-de-la-trigonometria, radian]
+errores:
+  - es: 'Confundir el cateto opuesto con el contiguo: el contiguo es el que forma el ángulo junto con la hipotenusa.'
+    en: 'Confusing the opposite and adjacent sides: the adjacent one forms the angle together with the hypotenuse.'

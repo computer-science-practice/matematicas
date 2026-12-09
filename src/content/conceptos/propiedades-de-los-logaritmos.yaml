@@ -1,0 +1,14 @@
+nombre: { es: "Propiedades de los logaritmos", en: "Laws of logarithms" }
+tipo: ley
+definicion:
+  es: 'El logaritmo convierte productos en sumas, cocientes en restas y potencias en productos, porque es la operación inversa de la potencia. El cambio de base permite calcular cualquier logaritmo con $\ln$ o $\log$.'
+  en: 'The logarithm turns products into sums, quotients into differences and powers into products, because it is the inverse of the power. The change of base lets you compute any logarithm with $\ln$ or $\log$.'
+formula: '$\log_a (xy) = \log_a x + \log_a y \quad \log_a \dfrac{x}{y} = \log_a x - \log_a y \quad \log_a x^n = n \log_a x \quad \log_a x = \dfrac{\ln x}{\ln a}$'
+ejemplo:
+  es: '$\log \dfrac{x}{10000} = \log x - 4$ y $\log_3 20 = \dfrac{\ln 20}{\ln 3} \approx 2{,}73$.'
+  en: '$\log \dfrac{x}{10000} = \log x - 4$ and $\log_3 20 = \dfrac{\ln 20}{\ln 3} \approx 2{,}73$.'
+alias: { es: ["logaritmo de un producto", "logaritmo de un cociente", "logaritmo de una potencia", "cambio de base", "fórmula del cambio de base"], en: ["log of a product", "log of a quotient", "log of a power", "change of base", "change of base formula"] }
+relacionados: [logaritmo, propiedades-de-las-potencias, ecuacion-logaritmica]
+errores:
+  - es: 'Inventar una regla para la suma: $\log(x + y) \ne \log x + \log y$.'
+    en: 'Making up a rule for sums: $\log(x + y) \ne \log x + \log y$.'

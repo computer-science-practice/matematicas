@@ -1,0 +1,10 @@
+nombre: { es: "Función logarítmica", en: "Logarithmic function" }
+tipo: definicion
+definicion:
+  es: 'La función $f(x) = \log_a x$, inversa de la exponencial $a^x$. Su dominio es $(0, +\infty)$, su recorrido $\mathbb{R}$, pasa por $(1, 0)$ y tiene el eje $Y$ como asíntota vertical. Es creciente si $a > 1$ y decreciente si $0 < a < 1$.'
+  en: 'The function $f(x) = \log_a x$, inverse of the exponential $a^x$. Its domain is $(0, +\infty)$, its range $\mathbb{R}$, it passes through $(1, 0)$ and has the $y$-axis as a vertical asymptote. It is increasing if $a > 1$ and decreasing if $0 < a < 1$.'
+alias: { es: ["función logaritmo", "gráfica del logaritmo", "asíntota vertical del logaritmo"], en: ["log function", "graph of the logarithm"] }
+relacionados: [logaritmo, funcion-exponencial, funcion-inversa]
+errores:
+  - es: 'Olvidar el dominio al trasladar: $\ln(x - 5)$ solo existe para $x > 5$.'
+    en: 'Forgetting the domain after a shift: $\ln(x - 5)$ only exists for $x > 5$.'

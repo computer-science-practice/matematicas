@@ -1,0 +1,13 @@
+nombre: { es: "Ecuación logarítmica", en: "Logarithmic equation" }
+tipo: metodo
+definicion:
+  es: 'Una ecuación con la incógnita dentro de logaritmos. Se juntan los logaritmos con sus propiedades hasta tener $\log_a A = \log_a B$ (y entonces $A = B$) o $\log_a A = c$ (y entonces $A = a^c$). Al final hay que comprobar que las soluciones no dejan ningún logaritmo de un número $\le 0$.'
+  en: 'An equation with the unknown inside logarithms. Combine the logarithms with their laws until you have $\log_a A = \log_a B$ (then $A = B$) or $\log_a A = c$ (then $A = a^c$). Finally, check that the solutions do not leave any logarithm of a number $\le 0$.'
+ejemplo:
+  es: '$\log x + \log(x - 3) = 1 \Rightarrow x(x - 3) = 10$, con soluciones $5$ y $-2$; solo vale $x = 5$.'
+  en: '$\log x + \log(x - 3) = 1 \Rightarrow x(x - 3) = 10$, with solutions $5$ and $-2$; only $x = 5$ is valid.'
+alias: { es: ["ecuaciones logarítmicas"], en: ["logarithmic equations"] }
+relacionados: [propiedades-de-los-logaritmos, ecuacion-exponencial, logaritmo]
+errores:
+  - es: 'No comprobar las soluciones: las que hacen negativo algún argumento se descartan.'
+    en: 'Not checking the solutions: any that make an argument negative must be discarded.'

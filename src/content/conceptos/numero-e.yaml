@@ -1,0 +1,11 @@
+nombre: { es: "Número e", en: "The number e" }
+tipo: definicion
+definicion:
+  es: 'Un número irracional, $e \approx 2{,}71828$, que es la base natural de las exponenciales y los logaritmos. Aparece cuando algo crece de forma continua en proporción a su tamaño, y $e^x$ es la única exponencial cuya pendiente en cada punto es igual a su valor.'
+  en: 'An irrational number, $e \approx 2{,}71828$, which is the natural base for exponentials and logarithms. It appears when something grows continuously in proportion to its size, and $e^x$ is the only exponential whose slope at each point equals its value.'
+formula: '$e = \lim_{n \to \infty} \left(1 + \dfrac{1}{n}\right)^n \approx 2{,}71828$'
+alias: { es: ["e", "número de Euler", "base natural", "exponencial natural"], en: ["e", "Euler's number", "natural base", "natural exponential"] }
+relacionados: [funcion-exponencial, logaritmo, numero-irracional]
+errores:
+  - es: 'Tratar $e$ como una variable: es un número fijo, como $\pi$.'
+    en: 'Treating $e$ as a variable: it is a fixed number, like $\pi$.'

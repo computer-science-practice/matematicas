@@ -1,0 +1,14 @@
+nombre: { es: "Logaritmo", en: "Logarithm" }
+tipo: definicion
+definicion:
+  es: 'El logaritmo en base $a$ de $x$ es el exponente al que hay que elevar $a$ para obtener $x$. Solo existe para $x > 0$. El decimal ($\log$) tiene base $10$ y el neperiano ($\ln$), base $e$.'
+  en: 'The base-$a$ logarithm of $x$ is the exponent you must raise $a$ to in order to get $x$. It only exists for $x > 0$. The common logarithm ($\log$) has base $10$ and the natural one ($\ln$), base $e$.'
+formula: '$\log_a x = y \iff a^y = x$'
+ejemplo:
+  es: '$\log_2 8 = 3$ porque $2^3 = 8$; $\log 0{,}01 = -2$; $\ln e = 1$; $\log_a 1 = 0$ en cualquier base.'
+  en: '$\log_2 8 = 3$ because $2^3 = 8$; $\log 0{,}01 = -2$; $\ln e = 1$; $\log_a 1 = 0$ in any base.'
+alias: { es: ["logaritmos", "logaritmo decimal", "logaritmo neperiano", "logaritmo natural", "ln", "log", "base de un logaritmo"], en: ["logarithms", "common logarithm", "natural logarithm", "ln", "log", "base of a logarithm"] }
+relacionados: [propiedades-de-los-logaritmos, funcion-logaritmica, numero-e]
+errores:
+  - es: 'Calcular el logaritmo de un número negativo o de $0$: no existe.'
+    en: 'Taking the logarithm of a negative number or of $0$: it does not exist.'

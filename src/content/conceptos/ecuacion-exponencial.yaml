@@ -1,0 +1,13 @@
+nombre: { es: "Ecuación exponencial", en: "Exponential equation" }
+tipo: metodo
+definicion:
+  es: 'Una ecuación con la incógnita en un exponente. Se resuelve igualando bases ($a^{f(x)} = a^{g(x)} \Rightarrow f(x) = g(x)$), con un cambio de variable $t = a^x$ si aparecen varias potencias de la misma base, o tomando logaritmos.'
+  en: 'An equation with the unknown in an exponent. It is solved by matching bases ($a^{f(x)} = a^{g(x)} \Rightarrow f(x) = g(x)$), by substituting $t = a^x$ if several powers of the same base appear, or by taking logarithms.'
+ejemplo:
+  es: '$3^{2x} - 4 \cdot 3^x + 3 = 0$ con $t = 3^x$ queda $t^2 - 4t + 3 = 0$: $t = 1$ o $t = 3$, así que $x = 0$ o $x = 1$.'
+  en: '$3^{2x} - 4 \cdot 3^x + 3 = 0$ with $t = 3^x$ becomes $t^2 - 4t + 3 = 0$: $t = 1$ or $t = 3$, so $x = 0$ or $x = 1$.'
+alias: { es: ["ecuaciones exponenciales", "igualar bases", "tomar logaritmos"], en: ["exponential equations", "matching bases", "taking logarithms"] }
+relacionados: [funcion-exponencial, ecuacion-logaritmica, propiedades-de-las-potencias]
+errores:
+  - es: 'Aceptar soluciones del cambio de variable con $t \le 0$: $3^x$ nunca es negativo ni cero.'
+    en: 'Accepting substitution solutions with $t \le 0$: $3^x$ is never negative or zero.'

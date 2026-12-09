@@ -1,0 +1,14 @@
+nombre: { es: "Función exponencial", en: "Exponential function" }
+tipo: definicion
+definicion:
+  es: 'Una función de la forma $f(x) = a^x$, con base $a > 0$ y $a \ne 1$: la variable está en el exponente. Su dominio es $\mathbb{R}$, su recorrido $(0, +\infty)$ y pasa por $(0, 1)$. Es creciente si $a > 1$ y decreciente si $0 < a < 1$.'
+  en: 'A function of the form $f(x) = a^x$, with base $a > 0$ and $a \ne 1$: the variable is in the exponent. Its domain is $\mathbb{R}$, its range $(0, +\infty)$ and it passes through $(0, 1)$. It is increasing if $a > 1$ and decreasing if $0 < a < 1$.'
+formula: '$f(x) = a^x, \quad a > 0, \ a \ne 1$'
+ejemplo:
+  es: 'Una población de $1000$ bacterias que se duplica cada hora tiene $P(t) = 1000 \cdot 2^t$ bacterias al cabo de $t$ horas.'
+  en: 'A population of $1000$ bacteria that doubles every hour has $P(t) = 1000 \cdot 2^t$ bacteria after $t$ hours.'
+alias: { es: ["exponencial", "crecimiento exponencial", "decrecimiento exponencial", "base de una exponencial", "asíntota horizontal"], en: ["exponential", "exponential growth", "exponential decay", "base of an exponential", "horizontal asymptote"] }
+relacionados: [numero-e, funcion-logaritmica, potencia]
+errores:
+  - es: 'Confundir $2^x$ con $x^2$: en la exponencial la variable está en el exponente, y crece mucho más deprisa.'
+    en: 'Confusing $2^x$ with $x^2$: in the exponential the variable is in the exponent, and it grows much faster.'

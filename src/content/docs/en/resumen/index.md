@@ -14,7 +14,7 @@ topic.
 1. [Numbers](tema-1/)
 2. [Equations and inequalities](tema-2/)
 3. [Systems of equations](tema-3/)
-4. Polynomials
+4. [Polynomials](tema-4/)
 5. Matrices
 
 ## Functions

@@ -1,0 +1,299 @@
+---
+title: 'Tema 4. Polinomios'
+description: Polinomios y su grado, valor numérico, suma, resta y producto, división y regla de Ruffini, teorema del resto, raíces, factorización y fracciones algebraicas.
+sidebar:
+  label: '4. Polinomios'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Los polinomios son las expresiones algebraicas más sencillas y las más usadas: aparecen en las
+ecuaciones de los temas anteriores, en la trayectoria de un proyectil, en el coste de producir una
+cantidad de piezas y, más adelante, en las funciones polinómicas. Este tema enseña a operar con
+ellos y, sobre todo, a **descomponerlos en factores**, que es lo que permite resolver ecuaciones de
+grado alto y simplificar fracciones.
+
+## Qué es un polinomio
+
+<Explica concepto="polinomio">
+
+Un **polinomio** en la variable $x$ es una suma de términos de la forma $a x^n$, donde $a$ es un
+número y $n$ un número natural:
+
+$$
+p(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0
+$$
+
+- Cada número $a_k$ es un **coeficiente**. El que no lleva $x$, $a_0$, es el **término
+  independiente**.
+- El **grado** es el mayor exponente cuyo coeficiente no es $0$, y ese coeficiente es el
+  **coeficiente principal**.
+- Según el número de términos, un polinomio es un **monomio** (uno), un **binomio** (dos) o un
+  **trinomio** (tres).
+
+En $p(x) = 2x^3 - x + 5$, el grado es $3$, el coeficiente principal es $2$ y el término
+independiente es $5$. Falta el término de grado $2$: su coeficiente es $0$. Un número solo, como
+$7$, es un polinomio de grado $0$.
+
+Conviene escribir los polinomios **ordenados**, de mayor a menor grado, y juntar los términos
+semejantes: $3x - x^2 + 4 + 2x$ se escribe $-x^2 + 5x + 4$.
+
+El **valor numérico** de $p(x)$ en un número $a$ es lo que resulta al sustituir $x$ por $a$; se
+escribe $p(a)$. Para el polinomio anterior,
+
+$$
+p(2) = 2 \cdot 2^3 - 2 + 5 = 19, \qquad p(-1) = 2 \cdot (-1)^3 - (-1) + 5 = 4.
+$$
+
+</Explica>
+
+## Suma, resta y producto
+
+<Explica concepto="operaciones-con-polinomios">
+
+**Suma y resta.** Se suman (o restan) los coeficientes de los términos del mismo grado. Con
+$A(x) = 3x^3 - 2x + 1$ y $B(x) = x^2 + 4x - 5$:
+
+$$
+A(x) + B(x) = 3x^3 + x^2 + 2x - 4, \qquad A(x) - B(x) = 3x^3 - x^2 - 6x + 6.
+$$
+
+Al restar, el signo menos afecta a **todos** los términos de $B$. Si hay que calcular una
+combinación como $2A(x) - 3B(x)$, primero se multiplica cada polinomio por su número y después se
+suma:
+
+$$
+2A(x) - 3B(x) = (6x^3 - 4x + 2) + (-3x^2 - 12x + 15) = 6x^3 - 3x^2 - 16x + 17.
+$$
+
+**Producto.** Se multiplica cada término del primero por cada término del segundo (propiedad
+distributiva) y se juntan los términos semejantes:
+
+$$
+(x + 2)(x^2 - 3x + 1) = x^3 - 3x^2 + x + 2x^2 - 6x + 2 = x^3 - x^2 - 5x + 2.
+$$
+
+El grado del producto es la **suma** de los grados. El de la suma, en cambio, es como mucho el
+mayor de los dos, y puede ser menor si los términos principales se anulan.
+
+Las **identidades notables** del tema 1 son productos que salen tan a menudo que conviene
+reconocerlos en los dos sentidos:
+
+$$
+(x - 4)^2 = x^2 - 8x + 16, \qquad x^2 - 25 = (x + 5)(x - 5).
+$$
+
+**Sacar factor común** es el producto al revés: si todos los términos tienen un factor, se escribe
+fuera. $6x^3 - 4x^2 + 2x = 2x(3x^2 - 2x + 1)$.
+
+</Explica>
+
+## División de polinomios
+
+<Explica concepto="division-de-polinomios">
+
+Igual que con los números enteros, dividir un polinomio $D(x)$ (**dividendo**) entre otro $d(x)$
+(**divisor**) es encontrar un **cociente** $C(x)$ y un **resto** $R(x)$ tales que
+
+$$
+D(x) = d(x) \cdot C(x) + R(x),
+$$
+
+con el grado del resto **menor** que el del divisor. Si el resto es $0$, la división es **exacta**
+y $d(x)$ es un factor de $D(x)$.
+
+Se hace con el mismo esquema que la división larga de números. Para $(x^3 + 2x^2 - x + 3) : (x^2 + 1)$:
+
+1. Se divide el término principal del dividendo entre el del divisor: $x^3 : x^2 = x$. Es el primer
+   término del cociente.
+2. Se multiplica por el divisor, $x(x^2 + 1) = x^3 + x$, y se **resta** del dividendo:
+   $(x^3 + 2x^2 - x + 3) - (x^3 + x) = 2x^2 - 2x + 3$.
+3. Se repite con lo que queda: $2x^2 : x^2 = 2$; $2(x^2 + 1) = 2x^2 + 2$; al restar queda $-2x + 1$.
+4. Como $-2x + 1$ tiene grado $1$, menor que el divisor, se para.
+
+El cociente es $x + 2$ y el resto, $-2x + 1$. Se comprueba multiplicando:
+$(x^2 + 1)(x + 2) + (-2x + 1) = x^3 + 2x^2 - x + 3$.
+
+Si al dividendo le falta algún grado, se deja su hueco con coeficiente $0$, para no descolocar las
+columnas.
+
+</Explica>
+
+## La regla de Ruffini
+
+<Explica concepto="regla-de-ruffini">
+
+Cuando el divisor es de la forma $x - a$, la división se hace mucho más rápido con la **regla de
+Ruffini**, que trabaja solo con los coeficientes. Dividimos $2x^3 - 3x^2 + 4$ entre $x - 2$:
+
+1. Se escriben los coeficientes del dividendo, **sin olvidar los ceros**: $2, -3, 0, 4$. A la
+   izquierda se pone $a = 2$.
+2. Se baja el primer coeficiente.
+3. Se multiplica por $a$, se coloca debajo del siguiente coeficiente y se suma. Se repite hasta el
+   final.
+
+$$
+\begin{array}{r|rrrr}
+ & 2 & -3 & 0 & 4 \\
+2 & & 4 & 2 & 4 \\ \hline
+ & 2 & 1 & 2 & 8
+\end{array}
+$$
+
+El último número, $8$, es el **resto**. Los anteriores son los coeficientes del **cociente**, que
+tiene un grado menos que el dividendo: $C(x) = 2x^2 + x + 2$.
+
+Para dividir entre $x + 3$ hay que fijarse en el signo: $x + 3 = x - (-3)$, así que $a = -3$.
+
+</Explica>
+
+## El teorema del resto
+
+<Explica concepto="teorema-del-resto">
+
+Al dividir $p(x)$ entre $x - a$, el resto es un número $r$ y se cumple $p(x) = (x - a) \cdot C(x) + r$.
+Sustituyendo $x = a$, el primer sumando se anula, y queda el **teorema del resto**:
+
+$$
+\text{el resto de dividir } p(x) \text{ entre } x - a \text{ es } p(a).
+$$
+
+En el ejemplo anterior, $p(2) = 16 - 12 + 4 = 8$, que coincide con el resto de Ruffini.
+
+Esto da dos herramientas:
+
+- **Calcular un resto sin dividir.** El resto de $(x^3 - 2x + 5) : (x + 1)$ es
+  $p(-1) = -1 + 2 + 5 = 6$.
+- **Hallar un coeficiente desconocido.** Si al dividir $x^3 + kx^2 - 4$ entre $x - 2$ el resto es
+  $8$, entonces $p(2) = 8 + 4k - 4 = 8$, y $k = 1$.
+
+Y, sobre todo, la consecuencia más importante, a veces llamada **teorema del factor**: $x - a$
+divide a $p(x)$ si y solo si $p(a) = 0$.
+
+</Explica>
+
+## Raíces de un polinomio
+
+<Explica concepto="raiz-de-un-polinomio">
+
+Un número $a$ es una **raíz** (o un cero) de $p(x)$ si $p(a) = 0$. Por el teorema del resto, eso
+equivale a que $x - a$ sea un factor de $p(x)$. Buscar las raíces de $p(x)$ es lo mismo que
+resolver la ecuación $p(x) = 0$.
+
+Algunas propiedades útiles:
+
+- Un polinomio de grado $n$ tiene **como mucho $n$ raíces** reales. Puede tener menos: $x^2 + 1$
+  no tiene ninguna.
+- Si el polinomio tiene coeficientes enteros, sus **raíces enteras** están entre los **divisores
+  del término independiente**. En $x^3 - 3x - 2$, las únicas candidatas son $\pm 1$ y $\pm 2$.
+  Para raíces fraccionarias $\frac{p}{q}$, $p$ divide al término independiente y $q$ al
+  coeficiente principal.
+- Si $a$ es raíz de $p(x)$, también lo es de $k \cdot p(x)$ y de $p(x) \cdot q(x)$, para cualquier
+  número $k \ne 0$ y cualquier polinomio $q(x)$. En cambio, no tiene por qué serlo de
+  $p(x) + q(x)$.
+- Una raíz es **doble** (o de multiplicidad $2$) si el factor $x - a$ aparece dos veces, y así
+  sucesivamente.
+
+En el polinomio de segundo grado $ax^2 + bx + c$, con raíces $r_1$ y $r_2$, la **suma** y el
+**producto** de las raíces se leen directamente en los coeficientes:
+
+$$
+r_1 + r_2 = -\frac{b}{a}, \qquad r_1 \cdot r_2 = \frac{c}{a}.
+$$
+
+Por ejemplo, $2x^2 - 10x + 12$ tiene raíces $2$ y $3$: suman $5 = \frac{10}{2}$ y su producto es
+$6 = \frac{12}{2}$.
+
+</Explica>
+
+## Factorizar un polinomio
+
+<Explica concepto="factorizacion-de-polinomios">
+
+**Factorizar** un polinomio es escribirlo como producto de factores del menor grado posible, como
+se descompone un número en factores primos. Si $p(x)$ tiene grado $n$ y $n$ raíces reales
+$r_1, \dots, r_n$ (repetidas si son múltiples), queda
+
+$$
+p(x) = a_n (x - r_1)(x - r_2) \cdots (x - r_n),
+$$
+
+donde $a_n$ es el coeficiente principal. Un orden de trabajo razonable:
+
+1. **Sacar factor común**, también las potencias de $x$.
+2. Reconocer **identidades notables**.
+3. Si queda un polinomio de grado $2$, resolver la ecuación de segundo grado.
+4. Si el grado es mayor, buscar raíces enteras con **Ruffini** entre los divisores del término
+   independiente, e ir dividiendo.
+
+**Ejemplo.** $p(x) = x^3 + 2x^2 - 5x - 6$. Las candidatas son $\pm 1, \pm 2, \pm 3, \pm 6$.
+Probamos $-1$:
+
+$$
+\begin{array}{r|rrrr}
+ & 1 & 2 & -5 & -6 \\
+-1 & & -1 & -1 & 6 \\ \hline
+ & 1 & 1 & -6 & 0
+\end{array}
+$$
+
+El resto es $0$: $-1$ es raíz y $p(x) = (x + 1)(x^2 + x - 6)$. El cociente es de segundo grado y
+sus raíces son $2$ y $-3$, así que
+
+$$
+p(x) = (x + 1)(x - 2)(x + 3).
+$$
+
+**Raíces dobles.** $x^3 - 3x - 2$ tiene la raíz $-1$; al dividir queda $x^2 - x - 2$, que vuelve a
+tener la raíz $-1$ y la raíz $2$. Así, $x^3 - 3x - 2 = (x + 1)^2 (x - 2)$.
+
+**Construir un polinomio con raíces dadas.** La factorización también se usa al revés. Para
+encontrar el polinomio de menor grado con raíces $1$ y $-3$ y con $p(0) = 6$, se parte de
+$p(x) = k(x - 1)(x + 3)$; como $p(0) = -3k = 6$, $k = -2$ y $p(x) = -2(x - 1)(x + 3)$.
+
+Un polinomio que no se puede descomponer en factores de grado menor se llama **irreducible**: los
+de grado $1$ y los de grado $2$ sin raíces reales, como $x^2 + 1$.
+
+</Explica>
+
+## Fracciones algebraicas
+
+<Explica concepto="fraccion-algebraica">
+
+Una **fracción algebraica** es un cociente de dos polinomios, $\frac{p(x)}{q(x)}$, con el
+denominador distinto de $0$. Se trabaja con ellas igual que con las fracciones numéricas del
+tema 1, y la clave es tener numerador y denominador **factorizados**.
+
+**Simplificar.** Se dividen numerador y denominador por los factores comunes:
+
+$$
+\frac{x^2 - 4}{x^2 + 2x} = \frac{(x + 2)(x - 2)}{x(x + 2)} = \frac{x - 2}{x}.
+$$
+
+Solo se tachan **factores**, nunca sumandos: en $\frac{x + 2}{x}$ no se puede quitar la $x$.
+
+**Sumar y restar.** Se busca un denominador común, el mínimo común múltiplo de los denominadores
+(el producto de todos los factores, cada uno con su mayor exponente):
+
+$$
+\frac{1}{x - 1} + \frac{2}{x + 1} = \frac{(x + 1) + 2(x - 1)}{(x - 1)(x + 1)} = \frac{3x - 1}{x^2 - 1}.
+$$
+
+**Multiplicar y dividir.** Numerador por numerador y denominador por denominador; para dividir,
+se multiplica por la fracción invertida. Conviene simplificar antes de multiplicar:
+
+$$
+\frac{x^2 - 1}{x} \cdot \frac{x^2}{x + 1} = \frac{(x + 1)(x - 1) \, x^2}{x (x + 1)} = x(x - 1).
+$$
+
+</Explica>
+
+## Para practicar
+
+- Con $A(x) = x^3 - 2x^2 + 3$ y $B(x) = 2x^2 + x - 1$, calcula $3A(x) - 2B(x)$ y $A(x) \cdot B(x)$.
+- Divide $2x^4 - x^3 + 3x - 5$ entre $x^2 - x + 1$ y comprueba el resultado.
+- Halla por Ruffini el cociente y el resto de $(x^4 - 3x^2 + x - 2) : (x + 2)$.
+- ¿Qué valor debe tener $m$ para que $x^3 - mx + 6$ sea divisible entre $x - 3$?
+- Factoriza $x^3 - 7x + 6$ y $2x^4 - 18x^2$.
+- Simplifica $\dfrac{x^2 - 5x + 6}{x^2 - 9}$.

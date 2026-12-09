@@ -1,0 +1,30 @@
+---
+title: Lessons
+description: Mathematics for Engineering lessons, topic by topic.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A full explanation of each topic of the course. The topics will be published one by one.
+
+## Numbers and algebra
+
+1. Numbers
+2. Equations and inequalities
+3. Systems of equations
+4. Polynomials
+5. Matrices
+
+## Functions
+
+6. Functions
+7. Polynomial functions
+8. Trigonometry
+9. Exponentials and logarithms
+
+## Calculus
+
+10. Limits and continuity
+11. Derivatives
+12. Integrals

@@ -1,0 +1,45 @@
+---
+title: Matemáticas para la Ingeniería
+description: Material de refuerzo para repasar las matemáticas básicas del Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+Las matemáticas aparecen en casi todas las asignaturas de la carrera: en la programación, en las
+redes, en los gráficos o en el análisis de algoritmos. Esta asignatura repasa las que se dan por
+sabidas al empezar (números, ecuaciones, matrices, funciones, derivadas e integrales) para que
+refresques la memoria a tu ritmo.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con ejemplos resueltos paso a paso.
+- **Conceptos**: una ficha por definición, propiedad o método. Los términos enlazados del texto
+  abren una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+- **Ejercicios** y **Recursos**: en preparación.
+
+La asignatura está en preparación: los temas se irán publicando uno a uno.
+
+## Los temas
+
+Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
+
+### Números y álgebra
+
+1. Números
+2. Ecuaciones e inecuaciones
+3. Sistemas de ecuaciones
+4. Polinomios
+5. Matrices
+
+### Funciones
+
+6. Funciones
+7. Funciones polinómicas
+8. Trigonometría
+9. Exponenciales y logaritmos
+
+### Cálculo
+
+10. Límites y continuidad
+11. Derivadas
+12. Integrales

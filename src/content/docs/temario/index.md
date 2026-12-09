@@ -1,0 +1,30 @@
+---
+title: Temario
+description: Temario de Matemáticas para la Ingeniería, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura. Los temas se irán publicando uno a uno.
+
+## Números y álgebra
+
+1. Números
+2. Ecuaciones e inecuaciones
+3. Sistemas de ecuaciones
+4. Polinomios
+5. Matrices
+
+## Funciones
+
+6. Funciones
+7. Funciones polinómicas
+8. Trigonometría
+9. Exponenciales y logaritmos
+
+## Cálculo
+
+10. Límites y continuidad
+11. Derivadas
+12. Integrales

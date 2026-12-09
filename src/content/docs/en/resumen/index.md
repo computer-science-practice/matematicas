@@ -19,7 +19,7 @@ topic.
 
 ## Functions
 
-6. Functions
+6. [Functions](tema-6/)
 7. Polynomial functions
 8. Trigonometry
 9. Exponentials and logarithms

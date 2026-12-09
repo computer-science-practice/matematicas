@@ -19,7 +19,7 @@ tema.
 
 ## Funciones
 
-6. Funciones
+6. [Funciones](tema-6/)
 7. Funciones polinómicas
 8. Trigonometría
 9. Exponenciales y logaritmos

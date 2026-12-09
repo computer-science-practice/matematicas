@@ -1,0 +1,377 @@
+---
+title: 'Topic 6. Functions'
+description: The concept of a function, image and preimage, graph, domain and range, intercepts, increasing and decreasing intervals and extrema, symmetry, operations, composition, the inverse function and piecewise functions.
+sidebar:
+  label: '6. Functions'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../../components/Grafica.astro';
+
+Almost everything we measure depends on something else: the distance travelled depends on time,
+the price of a taxi ride depends on the kilometres, the temperature of a resistor depends on the
+current. **Functions** are the mathematical tool for describing these dependencies. This topic
+introduces the concept and the vocabulary used in the rest of the subject: domain, range, graph,
+increasing and decreasing, symmetry and the operations you can perform with functions.
+
+## What a function is
+
+<Explica concepto="funcion">
+
+A **function** $f$ is a rule that assigns to each number $x$ in a set **exactly one** number $y$.
+It is written $y = f(x)$.
+
+- $x$ is the **independent variable**: the value you choose.
+- $y$ is the **dependent variable**: the resulting value, which depends on $x$.
+- $f(x)$ is the **image** of $x$, and $x$ is a **preimage** of $f(x)$.
+
+The key word is *one*: each $x$ has at most one image. The same value of $y$, on the other hand,
+may have several preimages.
+
+**Example.** A taxi charges a $3$ € pick-up fee and $1{,}20$ € per kilometre. The price of a ride
+of $x$ kilometres is
+
+$$
+f(x) = 3 + 1{,}2x.
+$$
+
+The image of $10$ is $f(10) = 15$: ten kilometres cost $15$ €. To find how many kilometres $9$ €
+will buy, look for the preimage of $9$: $3 + 1{,}2x = 9$, so $x = 5$.
+
+A function can be given in several ways:
+
+- With an **algebraic expression** (a formula), like the one above. It is the most precise.
+- With a **table of values**, which lists some pairs $(x, f(x))$. It is what you get from
+  measurements.
+- With a **graph**, which shows at a glance how it behaves.
+- With a **verbal description**, like the taxi one.
+
+| $x$ (km) | $0$ | $5$ | $10$ | $20$ |
+|---|---|---|---|---|
+| $f(x)$ (€) | $3$ | $9$ | $15$ | $27$ |
+
+</Explica>
+
+## The graph of a function
+
+<Explica concepto="grafica-de-una-funcion">
+
+The **graph** of $f$ is the set of points $(x, f(x))$ in the plane: for each $x$ on the horizontal
+axis (the **$x$-axis**), go up or down to the height $f(x)$, measured on the vertical axis (the
+**$y$-axis**).
+
+Since each $x$ has only one image, **a vertical line never meets the graph of a function in more
+than one point**. This is the **vertical line test**, and it decides whether a curve is the graph
+of a function. The circle in the first graph is not: the line $x = 1$ meets it twice, because
+$x = 1$ would have two images. The parabola in the second graph is.
+
+<Grafica
+	descripcion="Circle of radius 2 centred at the origin, met twice by the vertical line x = 1: it is not the graph of a function."
+	x={[-3, 3]} y={[-3, 3]}
+	curvas={[
+		{ f: (x) => Math.sqrt(4 - x * x), desde: -2, hasta: 2 },
+		{ f: (x) => -Math.sqrt(4 - x * x), desde: -2, hasta: 2, color: 0 },
+	]}
+	verticales={[1]}
+	puntos={[{ x: 1, y: Math.sqrt(3), color: 1 }, { x: 1, y: -Math.sqrt(3), color: 1 }]}
+	pie="The circle $x^2 + y^2 = 4$ is not a function: $x = 1$ has two images."
+/>
+
+<Grafica
+	descripcion="Parabola y = x² − 2: every vertical line meets it only once."
+	x={[-3, 3]} y={[-3, 4]}
+	curvas={[{ f: (x) => x * x - 2, etiqueta: '$y = x^2 - 2$' }]}
+	verticales={[1]}
+	puntos={[{ x: 1, y: -1, color: 1 }]}
+/>
+
+To draw a graph by hand, make a table with a few values, plot the points and join them with a
+smooth curve. But isolated points can be misleading: between them the function may go up, go down
+or not exist. That is why it pays to study its features before drawing it, which is what the rest
+of this topic does.
+
+</Explica>
+
+## Domain and range
+
+<Explica concepto="dominio">
+
+The **domain** of $f$, $\operatorname{Dom} f$, is the set of values of $x$ for which $f(x)$ can be
+computed. Unless stated otherwise, it is taken as large as possible, and you find it by removing
+the problem values from $\mathbb{R}$:
+
+| If the formula has… | remove… | Example | Domain |
+|---|---|---|---|
+| a polynomial | nothing | $x^3 - 2x$ | $\mathbb{R}$ |
+| a denominator | the $x$ that make it zero | $\dfrac{1}{x - 2}$ | $\mathbb{R} \setminus \{2\}$ |
+| an even root | the $x$ with a negative radicand | $\sqrt{x + 3}$ | $[-3, +\infty)$ |
+| a logarithm (topic 9) | the $x$ with argument $\le 0$ | $\ln(x - 1)$ | $(1, +\infty)$ |
+
+If there are several restrictions, all of them must hold. In $f(x) = \dfrac{\sqrt{x}}{x - 4}$ you
+need $x \ge 0$ and $x \ne 4$: $\operatorname{Dom} f = [0, 4) \cup (4, +\infty)$.
+
+To find the values that make a denominator zero or a radicand negative, use the equations and
+inequalities of topic 2. For example, $\sqrt{9 - x^2}$ needs $9 - x^2 \ge 0$, that is,
+$x \in [-3, 3]$.
+
+In a real problem, the domain also depends on the context: in the taxi example, $x$ is a number of
+kilometres and cannot be negative, even though $3 + 1{,}2x$ can be computed for any number.
+
+</Explica>
+
+<Explica concepto="recorrido">
+
+The **range** (or **image**) of $f$ is the set of values the function takes: all the images
+$f(x)$. The domain is read on the $x$-axis and the range on the $y$-axis.
+
+<Grafica
+	descripcion="Graph of y = square root of (x + 3), which starts at the point (−3, 0) and rises slowly to the right."
+	x={[-4, 6]} y={[-1, 4]}
+	curvas={[{ f: (x) => Math.sqrt(x + 3), etiqueta: '$f(x) = \\sqrt{x + 3}$' }]}
+	puntos={[{ x: -3, y: 0 }]}
+	pie="Domain $[-3, +\infty)$, on the $x$-axis; range $[0, +\infty)$, on the $y$-axis."
+/>
+
+From the formula, the range is harder to find than the domain: you have to see which values
+$f(x)$ can reach. A square root is never negative and can be as large as you like, so the range of
+$\sqrt{x + 3}$ is $[0, +\infty)$. Likewise, $x^2 + 1$ never goes below $1$: its range is
+$[1, +\infty)$.
+
+A function is **bounded** if its range does not go off to infinity either upwards or downwards:
+there are numbers $m$ and $M$ with $m \le f(x) \le M$ for all $x$.
+
+</Explica>
+
+## Intercepts
+
+<Explica concepto="cortes-con-los-ejes">
+
+The points where the graph meets the axes are the first ones to look for when studying a function:
+
+- **$y$-axis**: the point with $x = 0$, that is, $(0, f(0))$. There is at most one, and only if
+  $0$ is in the domain. Its height, $f(0)$, is called the **$y$-intercept**.
+- **$x$-axis**: the points with $y = 0$, that is, the $(x, 0)$ with $f(x) = 0$. There may be none,
+  one or many: they are the solutions of the equation $f(x) = 0$, called the **zeros** of the
+  function.
+
+<Grafica
+	descripcion="Parabola y = x² − 4x + 3, which meets the x-axis at 1 and 3 and the y-axis at 3."
+	x={[-1, 5]} y={[-2, 5]}
+	curvas={[{ f: (x) => x * x - 4 * x + 3, etiqueta: '$f(x) = x^2 - 4x + 3$' }]}
+	puntos={[{ x: 0, y: 3, color: 1 }, { x: 1, y: 0, color: 1 }, { x: 3, y: 0, color: 1 }]}
+/>
+
+For $f(x) = x^2 - 4x + 3$: $f(0) = 3$, so it meets the $y$-axis at $(0, 3)$; and
+$x^2 - 4x + 3 = 0$ has the solutions $1$ and $3$, so it meets the $x$-axis at $(1, 0)$ and
+$(3, 0)$.
+
+Between two consecutive zeros (if the function has no jumps) the **sign** of $f$ does not change.
+Here, $f$ is positive on $(-\infty, 1)$ and on $(3, +\infty)$, and negative on $(1, 3)$: the same
+idea as the quadratic inequalities of topic 2.
+
+</Explica>
+
+## Increasing, decreasing and extrema
+
+<Explica concepto="crecimiento-y-decrecimiento">
+
+Reading the graph from left to right:
+
+- $f$ is **increasing** on an interval if $f(x)$ goes up as $x$ goes up: the graph rises.
+- $f$ is **decreasing** if $f(x)$ goes down as $x$ goes up: the graph falls.
+- It has a **local maximum** at a point where it changes from increasing to decreasing (the top of
+  a hill), and a **local minimum** where it changes from decreasing to increasing (the bottom of a
+  valley).
+
+If the value is the largest (or smallest) of the **whole** function, the maximum (or minimum) is
+**global**.
+
+<Grafica
+	descripcion="Graph of y = x³ − 3x: it rises to the local maximum (−1, 2), falls to the local minimum (1, −2) and rises again."
+	x={[-3, 3]} y={[-4, 4]}
+	curvas={[{ f: (x) => x ** 3 - 3 * x, etiqueta: '$f(x) = x^3 - 3x$' }]}
+	puntos={[{ x: -1, y: 2, etiqueta: 'max.', color: 1 }, { x: 1, y: -2, etiqueta: 'min.', color: 1 }]}
+/>
+
+This function is increasing on $(-\infty, -1)$ and on $(1, +\infty)$, and decreasing on $(-1, 1)$.
+It has a local maximum at $(-1, 2)$ and a local minimum at $(1, -2)$, but neither is global,
+because the function rises and falls without limit.
+
+Intervals of increase are always given with values of $x$. On the graph they are seen at a glance;
+from the formula they are computed with the derivative, in topic 11.
+
+</Explica>
+
+## Symmetry and periodicity
+
+<Explica concepto="simetria-de-una-funcion">
+
+Some functions repeat themselves, and knowing it saves half the work when drawing them.
+
+- $f$ is **even** if $f(-x) = f(x)$: $x$ and $-x$ have the same image. Its graph is **symmetric
+  about the $y$-axis**. Examples: $x^2$, $x^4 - 3x^2$, $|x|$.
+- $f$ is **odd** if $f(-x) = -f(x)$: the images of $x$ and $-x$ are opposite. Its graph is
+  **symmetric about the origin** (it looks the same after a half turn). Examples: $x^3$,
+  $x^3 - 3x$, $\frac{1}{x}$.
+
+To check, compute $f(-x)$ and compare. With $f(x) = x^4 - 3x^2$,
+$f(-x) = (-x)^4 - 3(-x)^2 = x^4 - 3x^2 = f(x)$: it is even. With $g(x) = x^2 + x$,
+$g(-x) = x^2 - x$, which is neither $g(x)$ nor $-g(x)$: it is neither even nor odd, which is the
+most common case.
+
+<Grafica
+	descripcion="An even function, y = x² − 1, symmetric about the y-axis, and an odd one, y = x³ / 2, symmetric about the origin."
+	x={[-3, 3]} y={[-3, 3]}
+	curvas={[
+		{ f: (x) => x * x - 1, etiqueta: 'even: $y = x^2 - 1$' },
+		{ f: (x) => x ** 3 / 2, etiqueta: 'odd: $y = \\frac{x^3}{2}$', discontinua: true },
+	]}
+/>
+
+A function is **periodic** with period $T$ if its graph repeats every $T$ units:
+$f(x + T) = f(x)$ for all $x$. They describe phenomena that repeat, such as a wave or a turning
+wheel, and the most important ones are the trigonometric functions of topic 8.
+
+</Explica>
+
+## Operations with functions
+
+<Explica concepto="operaciones-con-funciones">
+
+You can operate with two functions $f$ and $g$ as with numbers, point by point:
+
+$$
+(f + g)(x) = f(x) + g(x), \qquad (f \cdot g)(x) = f(x) \cdot g(x), \qquad
+\left(\frac{f}{g}\right)(x) = \frac{f(x)}{g(x)}.
+$$
+
+The result only exists where both functions exist: the domain is the **intersection** of the two
+domains. For the quotient, the points where $g(x) = 0$ are also removed.
+
+With $f(x) = \sqrt{x}$ and $g(x) = x - 1$: $(f + g)(x) = \sqrt{x} + x - 1$, with domain
+$[0, +\infty)$, and $\left(\frac{f}{g}\right)(x) = \frac{\sqrt{x}}{x - 1}$, with domain
+$[0, 1) \cup (1, +\infty)$.
+
+If the cost of making $x$ parts is $C(x)$ and the revenue from selling them is $I(x)$, the profit
+is the difference $B(x) = I(x) - C(x)$.
+
+</Explica>
+
+## Function composition
+
+<Explica concepto="composicion-de-funciones">
+
+**Composing** two functions means applying them one after the other: first $f$ and then $g$ to the
+result. The resulting function is written $g \circ f$ and read “$g$ composed with $f$”:
+
+$$
+(g \circ f)(x) = g(f(x)).
+$$
+
+Mind the order: in $g \circ f$, **the one on the right acts first**. With $f(x) = x + 1$ and
+$g(x) = x^2$:
+
+$$
+(g \circ f)(x) = g(x + 1) = (x + 1)^2, \qquad (f \circ g)(x) = f(x^2) = x^2 + 1.
+$$
+
+They are different: composition **is not commutative**. To compute $g(f(x))$, write the formula of
+$g$ and, wherever it says $x$, put the whole of $f(x)$ in brackets.
+
+It also works the other way round: recognising a complicated function as a composition of simpler
+ones. $h(x) = \sqrt{3x - 2}$ is $g \circ f$ with $f(x) = 3x - 2$ and $g(x) = \sqrt{x}$. This will be
+very useful for differentiating, in topic 11.
+
+</Explica>
+
+## Inverse function
+
+<Explica concepto="funcion-inversa">
+
+The **inverse function** of $f$, $f^{-1}$, is the one that **undoes** what $f$ does: if $f$ takes
+$a$ to $b$, $f^{-1}$ takes $b$ back to $a$. Composed, they give the identity:
+
+$$
+(f^{-1} \circ f)(x) = x, \qquad (f \circ f^{-1})(x) = x.
+$$
+
+Not every function has an inverse. It must be **one-to-one**: different values of $x$ must have
+different images; otherwise the inverse would not know which one to go back to. $x^2$ is not
+one-to-one, because $2$ and $-2$ have the same image; restricted to $[0, +\infty)$ it is, and its
+inverse is $\sqrt{x}$.
+
+**How to find it.** Write $y = f(x)$, solve for $x$ and swap the names of the variables:
+
+$$
+y = 2x + 3 \;\Rightarrow\; x = \frac{y - 3}{2} \;\Rightarrow\; f^{-1}(x) = \frac{x - 3}{2}.
+$$
+
+Check: $f^{-1}(f(1)) = f^{-1}(5) = 1$.
+
+The graph of $f^{-1}$ is the **mirror image** of that of $f$ in the line $y = x$, because swapping
+$x$ and $y$ reflects in that line.
+
+<Grafica
+	descripcion="The line y = 2x + 3 and its inverse y = (x − 3)/2, symmetric about the dashed line y = x."
+	x={[-5, 5]} y={[-5, 5]}
+	curvas={[
+		{ f: (x) => 2 * x + 3, etiqueta: '$f(x) = 2x + 3$' },
+		{ f: (x) => (x - 3) / 2, etiqueta: '$f^{-1}(x) = \\frac{x - 3}{2}$', color: 1 },
+		{ f: (x) => x, etiqueta: '$y = x$', discontinua: true, color: 2 },
+	]}
+/>
+
+Do not confuse $f^{-1}(x)$ with $\frac{1}{f(x)}$: here the $-1$ means the inverse, not an exponent.
+
+</Explica>
+
+## Piecewise functions
+
+<Explica concepto="funcion-definida-a-trozos">
+
+A **piecewise function** uses a different formula on each part of its domain. It is written with a
+brace, and each formula comes with the interval where it applies:
+
+$$
+f(x) = \begin{cases} x + 2 & \text{if } x < 0 \\ x^2 & \text{if } x \ge 0 \end{cases}
+$$
+
+To compute an image, first check which piece $x$ is in: $f(-1) = -1 + 2 = 1$, because $-1 < 0$;
+$f(0) = 0^2 = 0$ and $f(3) = 9$, because $0$ and $3$ satisfy $x \ge 0$.
+
+To draw it, draw each formula **only on its piece**. At the ends, a filled dot means that the value
+belongs to the piece and an empty dot that it does not:
+
+<Grafica
+	descripcion="Piecewise function: the line y = x + 2 for x less than 0, ending at an empty dot at (0, 2), and the parabola y = x² for x greater than or equal to 0, starting at a filled dot at (0, 0)."
+	x={[-4, 3]} y={[-2, 5]}
+	curvas={[
+		{ f: (x) => x + 2, hasta: 0 },
+		{ f: (x) => x * x, desde: 0, color: 0 },
+	]}
+	puntos={[{ x: 0, y: 2, abierto: true }, { x: 0, y: 0 }]}
+/>
+
+Here the graph **jumps** at $x = 0$: approaching from the left, the values get close to $2$, but
+$f(0) = 0$. These jumps are studied in topic 10, with continuity.
+
+The **absolute value** function of topic 1 is the best-known piecewise function:
+
+$$
+|x| = \begin{cases} -x & \text{if } x < 0 \\ x & \text{if } x \ge 0 \end{cases}
+$$
+
+Its graph is a V with its vertex at the origin. Many tariffs (electricity, water, taxes) work this
+way: one price per unit up to a certain amount and another beyond it.
+
+</Explica>
+
+## Practice
+
+- Find the domain of $f(x) = \dfrac{x + 1}{x^2 - 9}$, $g(x) = \sqrt{2x - 6}$ and $h(x) = \dfrac{1}{\sqrt{4 - x}}$.
+- Find the intercepts and the sign of $f(x) = x^2 - x - 6$.
+- Are $f(x) = x^5 - x$, $g(x) = x^2 + 1$ and $h(x) = x^2 + x^3$ even, odd or neither?
+- With $f(x) = 2x - 1$ and $g(x) = x^2 + 3$, compute $(g \circ f)(x)$, $(f \circ g)(x)$ and $(f \circ f)(2)$.
+- Find the inverse of $f(x) = \dfrac{x + 4}{3}$ and check that $(f^{-1} \circ f)(x) = x$.
+- Draw $f(x) = \begin{cases} 1 & \text{if } x < -1 \\ x^2 & \text{if } -1 \le x \le 2 \\ 6 - x & \text{if } x > 2 \end{cases}$ and give its range.

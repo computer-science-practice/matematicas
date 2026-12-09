@@ -33,7 +33,7 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 
 ### Funciones
 
-6. Funciones
+6. [Funciones](temario/tema-6/) · [resumen](resumen/tema-6/)
 7. Funciones polinómicas
 8. Trigonometría
 9. Exponenciales y logaritmos

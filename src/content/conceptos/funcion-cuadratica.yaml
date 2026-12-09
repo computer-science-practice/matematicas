@@ -1,0 +1,11 @@
+nombre: { es: "Función cuadrática", en: "Quadratic function" }
+tipo: definicion
+definicion:
+  es: 'Una función de la forma $f(x) = ax^2 + bx + c$ con $a \ne 0$. Su gráfica es una parábola, abierta hacia arriba si $a > 0$ y hacia abajo si $a < 0$. Corta al eje $X$ en las soluciones de $ax^2 + bx + c = 0$: dos, una o ninguna según el discriminante.'
+  en: 'A function of the form $f(x) = ax^2 + bx + c$ with $a \ne 0$. Its graph is a parabola, opening upwards if $a > 0$ and downwards if $a < 0$. It meets the $x$-axis at the solutions of $ax^2 + bx + c = 0$: two, one or none depending on the discriminant.'
+formula: '$f(x) = ax^2 + bx + c, \quad a \ne 0$'
+alias: { es: ["parábola", "función de segundo grado", "ramas de la parábola"], en: ["parabola", "second-degree function", "arms of a parabola"] }
+relacionados: [vertice-de-la-parabola, ecuacion-de-segundo-grado, discriminante]
+errores:
+  - es: 'Pensar que una parábola siempre corta al eje $X$: si el discriminante es negativo, no lo corta.'
+    en: 'Thinking a parabola always meets the $x$-axis: if the discriminant is negative, it does not.'

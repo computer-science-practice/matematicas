@@ -1,0 +1,13 @@
+nombre: { es: "Traslaciones y dilataciones de gráficas", en: "Graph transformations" }
+tipo: regla
+definicion:
+  es: 'A partir de la gráfica de $f$: $f(x) + k$ la sube $k$ unidades; $f(x - h)$ la mueve $h$ unidades a la derecha; $-f(x)$ la refleja en el eje $X$; $a f(x)$ la estira verticalmente (o la comprime si $|a| < 1$).'
+  en: 'Starting from the graph of $f$: $f(x) + k$ moves it up $k$ units; $f(x - h)$ moves it $h$ units to the right; $-f(x)$ reflects it in the $x$-axis; $a f(x)$ stretches it vertically (or compresses it if $|a| < 1$).'
+ejemplo:
+  es: '$y = (x - 2)^2 - 1$ es la parábola $y = x^2$ movida $2$ a la derecha y $1$ hacia abajo.'
+  en: '$y = (x - 2)^2 - 1$ is the parabola $y = x^2$ moved $2$ to the right and $1$ down.'
+alias: { es: ["traslación", "traslaciones", "desplazamiento de una gráfica", "dilatación", "reflexión", "simetría respecto del eje X"], en: ["translation", "shift", "shifting a graph", "stretch", "reflection", "reflection in the x-axis"] }
+relacionados: [vertice-de-la-parabola, grafica-de-una-funcion]
+errores:
+  - es: 'Mover al revés en horizontal: $f(x - 2)$ se desplaza a la derecha, no a la izquierda.'
+    en: 'Shifting the wrong way horizontally: $f(x - 2)$ moves to the right, not to the left.'

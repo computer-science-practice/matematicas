@@ -1,0 +1,14 @@
+nombre: { es: "Función lineal", en: "Linear function" }
+tipo: definicion
+definicion:
+  es: 'Una función de la forma $f(x) = mx$. Su gráfica es una recta que pasa por el origen, y describe una proporcionalidad directa: si $x$ se duplica, $f(x)$ también.'
+  en: 'A function of the form $f(x) = mx$. Its graph is a straight line through the origin, and it describes direct proportionality: if $x$ doubles, so does $f(x)$.'
+formula: '$f(x) = mx$'
+ejemplo:
+  es: 'A $90$ km/h, la distancia recorrida en $t$ horas es $d(t) = 90t$.'
+  en: 'At $90$ km/h, the distance travelled in $t$ hours is $d(t) = 90t$.'
+alias: { es: ["proporcionalidad directa", "función de proporcionalidad", "recta por el origen"], en: ["direct proportionality", "proportional function", "line through the origin"] }
+relacionados: [funcion-afin, pendiente-de-una-recta]
+errores:
+  - es: 'Llamar lineal a cualquier recta: en este curso, $f(x) = 2x + 1$ es afín, no lineal, porque no pasa por el origen.'
+    en: 'Calling any straight line linear: in this course, $f(x) = 2x + 1$ is affine, not linear, because it does not pass through the origin.'

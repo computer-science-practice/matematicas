@@ -1,0 +1,14 @@
+nombre: { es: "Vértice de la parábola", en: "Vertex of a parabola" }
+tipo: metodo
+definicion:
+  es: 'El punto más bajo (si $a > 0$) o más alto (si $a < 0$) de la parábola $y = ax^2 + bx + c$. Su abscisa es $-\frac{b}{2a}$, y la recta vertical que pasa por él es el eje de simetría.'
+  en: 'The lowest point (if $a > 0$) or highest point (if $a < 0$) of the parabola $y = ax^2 + bx + c$. Its $x$-coordinate is $-\frac{b}{2a}$, and the vertical line through it is the axis of symmetry.'
+formula: '$x_V = -\dfrac{b}{2a}, \quad y_V = f(x_V)$'
+ejemplo:
+  es: 'En $f(x) = x^2 - 4x + 3$: $x_V = 2$, $f(2) = -1$, vértice $(2, -1)$ y eje $x = 2$. En forma canónica, $f(x) = (x - 2)^2 - 1$.'
+  en: 'In $f(x) = x^2 - 4x + 3$: $x_V = 2$, $f(2) = -1$, vertex $(2, -1)$ and axis $x = 2$. In vertex form, $f(x) = (x - 2)^2 - 1$.'
+alias: { es: ["vértice", "eje de simetría", "eje de la parábola", "forma canónica", "completar el cuadrado"], en: ["vertex", "axis of symmetry", "vertex form", "completing the square"] }
+relacionados: [funcion-cuadratica, transformaciones-de-funciones]
+errores:
+  - es: 'Olvidar el signo menos: la abscisa del vértice es $-\frac{b}{2a}$, no $\frac{b}{2a}$.'
+    en: 'Forgetting the minus sign: the $x$-coordinate of the vertex is $-\frac{b}{2a}$, not $\frac{b}{2a}$.'

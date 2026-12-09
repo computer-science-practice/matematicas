@@ -1,0 +1,13 @@
+nombre: { es: "Función polinómica", en: "Polynomial function" }
+tipo: definicion
+definicion:
+  es: 'Una función cuya fórmula es un polinomio. Su gráfica es una curva continua y suave con, como mucho, tantos cortes con el eje $X$ como su grado y tantos «pliegues» (máximos y mínimos) como el grado menos uno. El grado y el signo del coeficiente principal deciden hacia dónde van las ramas.'
+  en: 'A function whose formula is a polynomial. Its graph is a continuous, smooth curve with at most as many $x$-intercepts as its degree and as many turning points (maxima and minima) as the degree minus one. The degree and the sign of the leading coefficient decide where the ends go.'
+ejemplo:
+  es: '$f(x) = x^3 - 2x^2 - x + 2 = (x + 1)(x - 1)(x - 2)$ corta al eje $X$ en $-1$, $1$ y $2$, viene de abajo por la izquierda y se va arriba por la derecha.'
+  en: '$f(x) = x^3 - 2x^2 - x + 2 = (x + 1)(x - 1)(x - 2)$ meets the $x$-axis at $-1$, $1$ and $2$, comes from below on the left and goes up on the right.'
+alias: { es: ["funciones polinómicas", "función cúbica", "ramas de una función polinómica", "comportamiento en el infinito", "pliegues", "raíz doble en la gráfica"], en: ["polynomial functions", "cubic function", "end behaviour", "turning points", "double root on the graph"] }
+relacionados: [polinomio, factorizacion-de-polinomios, funcion-cuadratica]
+errores:
+  - es: 'Creer que la gráfica siempre cruza el eje en una raíz: en una raíz doble solo lo toca y vuelve.'
+    en: 'Believing the graph always crosses the axis at a root: at a double root it only touches it and turns back.'

@@ -1,0 +1,14 @@
+nombre: { es: "Pendiente de una recta", en: "Slope of a line" }
+tipo: definicion
+definicion:
+  es: 'Lo que sube (o baja) la recta por cada unidad que avanza hacia la derecha: el cociente entre la variación de $y$ y la de $x$ entre dos de sus puntos. Positiva, la recta crece; negativa, decrece; cero, es horizontal. Las rectas paralelas tienen la misma pendiente.'
+  en: 'How much the line rises (or falls) for each unit it moves to the right: the ratio between the change in $y$ and the change in $x$ between two of its points. Positive, the line increases; negative, it decreases; zero, it is horizontal. Parallel lines have the same slope.'
+formula: '$m = \dfrac{y_2 - y_1}{x_2 - x_1} \qquad y - y_1 = m(x - x_1)$'
+ejemplo:
+  es: 'La recta por $(-1, 4)$ y $(2, -2)$ tiene $m = \dfrac{-6}{3} = -2$ y ecuación $y - 4 = -2(x + 1)$, es decir, $y = -2x + 2$.'
+  en: 'The line through $(-1, 4)$ and $(2, -2)$ has $m = \dfrac{-6}{3} = -2$ and equation $y - 4 = -2(x + 1)$, that is, $y = -2x + 2$.'
+alias: { es: ["pendiente", "ecuación punto-pendiente", "recta que pasa por dos puntos", "rectas paralelas", "rectas perpendiculares", "tasa de variación"], en: ["slope", "gradient", "point-slope form", "line through two points", "parallel lines", "perpendicular lines", "rate of change"] }
+relacionados: [funcion-afin, funcion-lineal]
+errores:
+  - es: 'Restar en un orden arriba y en el otro abajo: si arriba va $y_2 - y_1$, abajo va $x_2 - x_1$.'
+    en: 'Subtracting in one order on top and the other below: if the top is $y_2 - y_1$, the bottom is $x_2 - x_1$.'

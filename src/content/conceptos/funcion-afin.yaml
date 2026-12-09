@@ -1,0 +1,14 @@
+nombre: { es: "Función afín", en: "Affine function" }
+tipo: definicion
+definicion:
+  es: 'Una función de la forma $f(x) = mx + n$, cuya gráfica es una recta. $m$ es la pendiente (cuánto sube por cada unidad hacia la derecha) y $n$ la ordenada en el origen (dónde corta al eje $Y$).'
+  en: 'A function of the form $f(x) = mx + n$, whose graph is a straight line. $m$ is the slope (how much it rises per unit to the right) and $n$ the $y$-intercept (where it meets the $y$-axis).'
+formula: '$f(x) = mx + n$'
+ejemplo:
+  es: '$f(x) = -2x + 4$ corta al eje $Y$ en $(0, 4)$, baja $2$ por cada unidad hacia la derecha y corta al eje $X$ en $(2, 0)$.'
+  en: '$f(x) = -2x + 4$ meets the $y$-axis at $(0, 4)$, falls $2$ per unit to the right and meets the $x$-axis at $(2, 0)$.'
+alias: { es: ["recta", "ordenada en el origen", "término independiente de una recta", "función constante", "función de primer grado"], en: ["straight line", "y-intercept", "constant function", "first-degree function", "linear function (general)"] }
+relacionados: [funcion-lineal, pendiente-de-una-recta, ecuacion-de-primer-grado]
+errores:
+  - es: 'Confundir los papeles de $m$ y $n$: el número que multiplica a $x$ es la pendiente, el que va solo es la ordenada en el origen.'
+    en: 'Mixing up $m$ and $n$: the number multiplying $x$ is the slope, the one on its own is the $y$-intercept.'

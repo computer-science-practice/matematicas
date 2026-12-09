@@ -1,0 +1,372 @@
+---
+title: 'Tema 8. Trigonometría'
+description: Grados y radianes, razones trigonométricas, circunferencia goniométrica, identidad fundamental, funciones seno, coseno y tangente, amplitud y periodo, secante y cosecante y funciones trigonométricas inversas.
+sidebar:
+  label: '8. Trigonometría'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../components/Grafica.astro';
+
+La trigonometría nació para medir triángulos: alturas de edificios, distancias a un barco,
+pendientes de una rampa. Pero sus funciones, el seno y el coseno, resultaron ser también las que
+describen todo lo que **oscila** o **gira**: la corriente alterna, el sonido, un muelle, una rueda.
+Este tema va de los triángulos a las funciones trigonométricas y sus gráficas.
+
+En este sitio se escribe $\operatorname{sen}$ para el seno y $\operatorname{tg}$ para la tangente,
+como es habitual en España. Las calculadoras, los programas y muchos libros escriben `sin` y `tan`.
+
+## Medir ángulos: grados y radianes
+
+<Explica concepto="radian">
+
+Los ángulos se miden en **grados** (una vuelta son $360°$) o en **radianes**. Un ángulo mide
+$1$ **radián** si, en una circunferencia con centro en su vértice, el arco que abarca mide lo mismo
+que el radio. Como la circunferencia completa mide $2\pi r$, una vuelta son $2\pi$ radianes:
+
+$$
+360° = 2\pi \text{ rad}, \qquad 180° = \pi \text{ rad}.
+$$
+
+Para pasar de una unidad a otra basta una regla de tres con $180° = \pi$:
+
+$$
+60° = 60 \cdot \frac{\pi}{180} = \frac{\pi}{3} \text{ rad}, \qquad
+\frac{3\pi}{4} \text{ rad} = \frac{3 \cdot 180°}{4} = 135°.
+$$
+
+| Grados | $0°$ | $30°$ | $45°$ | $60°$ | $90°$ | $180°$ | $270°$ | $360°$ |
+|---|---|---|---|---|---|---|---|---|
+| Radianes | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ | $\pi$ | $\frac{3\pi}{2}$ | $2\pi$ |
+
+En matemáticas y en ingeniería se usan casi siempre **radianes**: cuando un ángulo se escribe sin
+unidad, está en radianes. Al usar la calculadora, hay que comprobar en qué modo está.
+
+</Explica>
+
+## Razones trigonométricas
+
+<Explica concepto="razones-trigonometricas">
+
+En un **triángulo rectángulo**, los lados que forman el ángulo recto son los **catetos** y el lado
+opuesto, el más largo, la **hipotenusa**. Para uno de los ángulos agudos, $\alpha$, uno de los
+catetos es el **opuesto** (el que no toca a $\alpha$) y el otro, el **contiguo**. Se definen:
+
+$$
+\operatorname{sen} \alpha = \frac{\text{cateto opuesto}}{\text{hipotenusa}}, \qquad
+\cos \alpha = \frac{\text{cateto contiguo}}{\text{hipotenusa}}, \qquad
+\operatorname{tg} \alpha = \frac{\text{cateto opuesto}}{\text{cateto contiguo}}.
+$$
+
+Estos cocientes no dependen del tamaño del triángulo, solo del ángulo: dos triángulos rectángulos
+con el mismo ángulo $\alpha$ son semejantes.
+
+<Grafica
+	descripcion="Triángulo rectángulo con catetos 4 (horizontal) y 3 (vertical) e hipotenusa 5; el ángulo α está en el vértice de la izquierda."
+	x={[-1, 5]} y={[-1, 4]}
+	segmentos={[
+		{ desde: [0.5, 0.5], hasta: [4.5, 0.5], etiqueta: '4' },
+		{ desde: [4.5, 0.5], hasta: [4.5, 3.5], etiqueta: '3' },
+		{ desde: [0.5, 0.5], hasta: [4.5, 3.5], etiqueta: '5', color: 1 },
+	]}
+	puntos={[{ x: 0.5, y: 0.5, etiqueta: 'α' }]}
+	pie="Para el ángulo $\alpha$: $\operatorname{sen} \alpha = \frac{3}{5}$, $\cos \alpha = \frac{4}{5}$, $\operatorname{tg} \alpha = \frac{3}{4}$."
+/>
+
+**Ángulos notables.** Los de $30°$, $45°$ y $60°$ salen de medio triángulo equilátero y de medio
+cuadrado, y conviene saberlos:
+
+| $\alpha$ | $0$ | $\frac{\pi}{6}$ ($30°$) | $\frac{\pi}{4}$ ($45°$) | $\frac{\pi}{3}$ ($60°$) | $\frac{\pi}{2}$ ($90°$) |
+|---|---|---|---|---|---|
+| $\operatorname{sen} \alpha$ | $0$ | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | $1$ |
+| $\cos \alpha$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | $0$ |
+| $\operatorname{tg} \alpha$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ | no existe |
+
+**Ejemplo.** Una escalera de $5$ m apoyada en una pared forma un ángulo de $60°$ con el suelo. La
+altura a la que llega es el cateto opuesto: $h = 5 \operatorname{sen} 60° = \frac{5\sqrt{3}}{2} \approx 4{,}33$ m,
+y la distancia del pie a la pared, el contiguo: $5 \cos 60° = 2{,}5$ m.
+
+</Explica>
+
+## La circunferencia goniométrica
+
+<Explica concepto="circunferencia-goniometrica">
+
+En un triángulo los ángulos agudos no pasan de $90°$. Para definir el seno y el coseno de
+**cualquier** ángulo se usa la **circunferencia goniométrica**: la de radio $1$ con centro en el
+origen.
+
+Un ángulo $\alpha$ se dibuja desde el semieje $X$ positivo, girando **en sentido contrario a las
+agujas del reloj** (los ángulos negativos giran en el otro sentido). Su lado corta a la
+circunferencia en un punto $P$, y se define
+
+$$
+P = (\cos \alpha, \operatorname{sen} \alpha).
+$$
+
+Es decir, el **coseno es la abscisa** de $P$ y el **seno, su ordenada**. Para ángulos agudos
+coincide con la definición del triángulo, porque la hipotenusa mide $1$.
+
+<Grafica
+	descripcion="Circunferencia goniométrica con el ángulo de 120°: el punto P = (−1/2, raíz de 3 / 2), el radio hasta P, el coseno como segmento horizontal negativo y el seno como segmento vertical positivo."
+	x={[-1.5, 1.5]} y={[-1.5, 1.5]} paso={[0.5, 0.5]} marcas={[2, 2]}
+	curvas={[
+		{ f: (x) => Math.sqrt(1 - x * x), desde: -1, hasta: 1, color: 3 },
+		{ f: (x) => -Math.sqrt(1 - x * x), desde: -1, hasta: 1, color: 3 },
+	]}
+	segmentos={[
+		{ desde: [0, 0], hasta: [-0.5, Math.sqrt(3) / 2] },
+		{ desde: [0, 0], hasta: [-0.5, 0], color: 1 },
+		{ desde: [-0.5, 0], hasta: [-0.5, Math.sqrt(3) / 2], color: 2 },
+	]}
+	puntos={[{ x: -0.5, y: Math.sqrt(3) / 2, etiqueta: 'P' }]}
+	pie="Ángulo de $120°$: el coseno (horizontal) es $-\frac{1}{2}$ y el seno (vertical) es $\frac{\sqrt{3}}{2}$."
+/>
+
+De aquí salen varias consecuencias:
+
+- El seno y el coseno siempre están entre $-1$ y $1$.
+- Los ángulos que se diferencian en una vuelta tienen las mismas razones:
+  $\operatorname{sen}(\alpha + 2\pi) = \operatorname{sen} \alpha$.
+- El **signo** depende del cuadrante en el que cae $P$:
+
+| Cuadrante | Ángulos | $\operatorname{sen}$ | $\cos$ | $\operatorname{tg}$ |
+|---|---|---|---|---|
+| I | $0$ a $\frac{\pi}{2}$ | $+$ | $+$ | $+$ |
+| II | $\frac{\pi}{2}$ a $\pi$ | $+$ | $-$ | $-$ |
+| III | $\pi$ a $\frac{3\pi}{2}$ | $-$ | $-$ | $+$ |
+| IV | $\frac{3\pi}{2}$ a $2\pi$ | $-$ | $+$ | $-$ |
+
+Así, si el coseno de un ángulo es positivo, el ángulo está en el primer o el cuarto cuadrante, y
+su seno puede ser positivo, negativo o $0$.
+
+**Reducir al primer cuadrante.** Por simetría en la circunferencia, las razones de cualquier ángulo
+son, salvo el signo, las de un ángulo agudo. Por ejemplo, $120° = 180° - 60°$ es simétrico de
+$60°$ respecto del eje $Y$: mismo seno y coseno opuesto, así que
+$\cos 120° = -\frac{1}{2}$ y $\operatorname{sen} 120° = \frac{\sqrt{3}}{2}$.
+
+</Explica>
+
+<Explica concepto="identidad-fundamental-de-la-trigonometria">
+
+**La identidad fundamental.** El punto $P = (\cos \alpha, \operatorname{sen} \alpha)$ está a distancia
+$1$ del origen. Por el teorema de Pitágoras:
+
+$$
+\operatorname{sen}^2 \alpha + \cos^2 \alpha = 1,
+$$
+
+donde $\operatorname{sen}^2 \alpha$ significa $(\operatorname{sen} \alpha)^2$. Además, la tangente
+es el cociente de las otras dos:
+
+$$
+\operatorname{tg} \alpha = \frac{\operatorname{sen} \alpha}{\cos \alpha}.
+$$
+
+Con estas dos fórmulas, conocida una razón y el cuadrante, se calculan las demás. Si
+$\operatorname{sen} \alpha = \frac{3}{5}$ y $\alpha$ está en el segundo cuadrante:
+
+$$
+\cos \alpha = -\sqrt{1 - \frac{9}{25}} = -\frac{4}{5}, \qquad
+\operatorname{tg} \alpha = \frac{3/5}{-4/5} = -\frac{3}{4}.
+$$
+
+El signo negativo de la raíz lo decide el cuadrante: en el segundo, el coseno es negativo.
+
+**Relaciones entre ángulos.** Mirando la circunferencia se deducen otras identidades útiles:
+
+- Ángulos **opuestos** ($\alpha$ y $-\alpha$): $\operatorname{sen}(-\alpha) = -\operatorname{sen} \alpha$
+  y $\cos(-\alpha) = \cos \alpha$.
+- Ángulos **suplementarios** ($\alpha$ y $\pi - \alpha$): $\operatorname{sen}(\pi - \alpha) = \operatorname{sen} \alpha$
+  y $\cos(\pi - \alpha) = -\cos \alpha$.
+- Ángulos **complementarios** ($\alpha$ y $\frac{\pi}{2} - \alpha$):
+  $\operatorname{sen}\left(\frac{\pi}{2} - \alpha\right) = \cos \alpha$ y
+  $\cos\left(\frac{\pi}{2} - \alpha\right) = \operatorname{sen} \alpha$.
+- Un cuarto de vuelta más: $\operatorname{sen}\left(\alpha + \frac{\pi}{2}\right) = \cos \alpha$.
+
+</Explica>
+
+## Las funciones seno y coseno
+
+<Explica concepto="funciones-seno-y-coseno">
+
+Si se toma $x$ como un ángulo en radianes, $f(x) = \operatorname{sen} x$ y $g(x) = \cos x$ son
+funciones definidas en todo $\mathbb{R}$. Al dar vueltas a la circunferencia, la ordenada y la
+abscisa de $P$ suben y bajan entre $-1$ y $1$, y sus gráficas son **ondas**:
+
+<Grafica
+	descripcion="Gráficas de y = sen x, que pasa por el origen, y de y = cos x, que vale 1 en el origen, entre −2π y 2π: dos ondas iguales desplazadas un cuarto de periodo."
+	x={[-2 * Math.PI, 2 * Math.PI]} y={[-1.5, 1.5]}
+	paso={[Math.PI / 2, 0.5]} marcas={[2, 2]} radianes
+	curvas={[
+		{ f: Math.sin, etiqueta: '$y = \\operatorname{sen} x$' },
+		{ f: Math.cos, etiqueta: '$y = \\cos x$', color: 1, discontinua: true },
+	]}
+/>
+
+Sus características principales:
+
+| | $\operatorname{sen} x$ | $\cos x$ |
+|---|---|---|
+| Dominio | $\mathbb{R}$ | $\mathbb{R}$ |
+| Recorrido | $[-1, 1]$ | $[-1, 1]$ |
+| Periodo | $2\pi$ | $2\pi$ |
+| Simetría | impar | par |
+| Ceros | $x = k\pi$ | $x = \frac{\pi}{2} + k\pi$ |
+| Máximo ($1$) | $x = \frac{\pi}{2} + 2k\pi$ | $x = 2k\pi$ |
+
+(con $k$ cualquier número entero).
+
+Las dos gráficas son la misma curva desplazada: como $\cos x = \operatorname{sen}\left(x + \frac{\pi}{2}\right)$,
+la del coseno es la del seno movida $\frac{\pi}{2}$ hacia la izquierda.
+
+</Explica>
+
+<Explica concepto="amplitud-y-periodo">
+
+**Amplitud, periodo y desfase.** Aplicando las transformaciones del tema 7 a la onda básica se
+obtienen todas las ondas sinusoidales:
+
+$$
+f(x) = A \operatorname{sen}(Bx + C) + D.
+$$
+
+| Parámetro | Efecto |
+|---|---|
+| $A$ | **amplitud** $\lvert A \rvert$: la onda sube y baja $\lvert A \rvert$ desde su línea central |
+| $B$ | cambia el **periodo**, que pasa a ser $T = \frac{2\pi}{\lvert B \rvert}$ |
+| $C$ | desplaza la onda en horizontal (el **desfase** es $-\frac{C}{B}$) |
+| $D$ | desplaza la onda en vertical: la línea central pasa a ser $y = D$ |
+
+El recorrido es $[D - |A|, D + |A|]$. Multiplicar **dentro** del seno no cambia la altura, sino lo
+deprisa que oscila: $\operatorname{sen}(6x)$ tiene recorrido $[-1, 1]$ y periodo $\frac{2\pi}{6} = \frac{\pi}{3}$.
+
+**Ejemplo.** $f(x) = 3 \operatorname{sen}(2x) + 1$ tiene amplitud $3$, periodo $\frac{2\pi}{2} = \pi$
+y oscila alrededor de $y = 1$, entre $-2$ y $4$.
+
+<Grafica
+	descripcion="La onda y = sen x, a trazos, y la onda y = 3 sen(2x) + 1, más alta, el doble de rápida y centrada en y = 1, entre −2 y 4."
+	x={[-Math.PI, 2 * Math.PI]} y={[-3, 5]}
+	paso={[Math.PI / 2, 1]} radianes
+	curvas={[
+		{ f: Math.sin, etiqueta: '$y = \\operatorname{sen} x$', discontinua: true },
+		{ f: (x) => 3 * Math.sin(2 * x) + 1, etiqueta: '$y = 3 \\operatorname{sen}(2x) + 1$', color: 1 },
+	]}
+	horizontales={[1]}
+/>
+
+Para reconocer una onda en una gráfica: la línea central da $D$, la mitad de la distancia entre
+máximo y mínimo da $|A|$, la distancia entre dos máximos seguidos da el periodo y, con él, $B$; por
+último, se mira cuánto está desplazada para hallar $C$. En física, $A \operatorname{sen}(\omega t + \varphi)$
+es la forma de una señal alterna: $\omega$ es la frecuencia angular y $\varphi$ la fase.
+
+</Explica>
+
+## La función tangente
+
+<Explica concepto="funcion-tangente">
+
+La función **tangente** es
+
+$$
+f(x) = \operatorname{tg} x = \frac{\operatorname{sen} x}{\cos x}.
+$$
+
+No existe donde el coseno vale $0$, es decir, en $x = \frac{\pi}{2} + k\pi$. Cerca de esos puntos
+el denominador es casi $0$ y la función se dispara hacia $+\infty$ o $-\infty$: la gráfica tiene
+**asíntotas verticales** (rectas a las que se acerca sin tocarlas).
+
+<Grafica
+	descripcion="Gráfica de y = tg x entre −3π/2 y 3π/2: ramas crecientes que se repiten cada π, separadas por asíntotas verticales en −π/2 y π/2."
+	x={[-1.5 * Math.PI, 1.5 * Math.PI]} y={[-4, 4]}
+	paso={[Math.PI / 2, 1]} radianes
+	curvas={[{ f: Math.tan, etiqueta: '$y = \\operatorname{tg} x$' }]}
+	verticales={[-Math.PI / 2, Math.PI / 2]}
+/>
+
+- Dominio: $\mathbb{R}$ sin los puntos $\frac{\pi}{2} + k\pi$.
+- Recorrido: $\mathbb{R}$, toma todos los valores.
+- Periodo: $\pi$, la mitad que el seno y el coseno.
+- Es impar y creciente en cada uno de sus trozos.
+
+</Explica>
+
+<Explica concepto="secante-y-cosecante">
+
+**Secante, cosecante y cotangente.** Son los recíprocos (uno dividido entre) de las tres razones
+principales:
+
+$$
+\sec x = \frac{1}{\cos x}, \qquad \operatorname{cosec} x = \frac{1}{\operatorname{sen} x}, \qquad
+\operatorname{cotg} x = \frac{1}{\operatorname{tg} x} = \frac{\cos x}{\operatorname{sen} x}.
+$$
+
+No existen donde se anula su denominador, y ahí tienen asíntotas verticales. Como el seno y el
+coseno están entre $-1$ y $1$, la secante y la cosecante nunca están entre $-1$ y $1$: su recorrido
+es $(-\infty, -1] \cup [1, +\infty)$.
+
+<Grafica
+	descripcion="Gráfica de y = cosec x, con ramas en forma de U por encima de 1 y de U invertida por debajo de −1, y asíntotas en los ceros del seno, que se dibuja a trazos."
+	x={[-2 * Math.PI, 2 * Math.PI]} y={[-4, 4]}
+	paso={[Math.PI / 2, 1]} marcas={[2, 1]} radianes
+	curvas={[
+		{ f: (x) => 1 / Math.sin(x), etiqueta: '$y = \\operatorname{cosec} x$' },
+		{ f: Math.sin, etiqueta: '$y = \\operatorname{sen} x$', discontinua: true },
+	]}
+	verticales={[-Math.PI, 0, Math.PI]}
+/>
+
+</Explica>
+
+## Funciones trigonométricas inversas
+
+<Explica concepto="funciones-trigonometricas-inversas">
+
+Muchas veces se conoce la razón y se busca el ángulo: ¿qué ángulo tiene seno $\frac{1}{2}$? Para
+eso están las funciones inversas del tema 6. Pero el seno no es inyectiva (infinitos ángulos
+tienen seno $\frac{1}{2}$), así que se restringe a un trozo donde sí lo es, y se elige siempre el
+ángulo de ese trozo:
+
+| Función | Devuelve el ángulo de… | Dominio |
+|---|---|---|
+| $\operatorname{arcsen} x$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ cuyo seno es $x$ | $[-1, 1]$ |
+| $\arccos x$ | $[0, \pi]$ cuyo coseno es $x$ | $[-1, 1]$ |
+| $\operatorname{arctg} x$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ cuya tangente es $x$ | $\mathbb{R}$ |
+
+Por ejemplo, $\operatorname{arcsen} \frac{1}{2} = \frac{\pi}{6}$, $\arccos(-1) = \pi$ y
+$\operatorname{arctg} 1 = \frac{\pi}{4}$. En las calculadoras aparecen como $\sin^{-1}$,
+$\cos^{-1}$ y $\tan^{-1}$: el $-1$ indica la inversa, no un exponente, así que no tienen nada que
+ver con la cosecante o la secante.
+
+Como toda inversa, su gráfica es la simétrica de la original (restringida) respecto de $y = x$:
+
+<Grafica
+	descripcion="El seno restringido a [−π/2, π/2], a trazos, y su inversa y = arcsen x, definida entre −1 y 1, simétricas respecto de la recta y = x."
+	x={[-2, 2]} y={[-2, 2]} paso={[0.5, 0.5]} marcas={[2, 2]}
+	curvas={[
+		{ f: Math.asin, desde: -1, hasta: 1, etiqueta: '$y = \\operatorname{arcsen} x$' },
+		{ f: Math.sin, desde: -Math.PI / 2, hasta: Math.PI / 2, etiqueta: '$y = \\operatorname{sen} x$', discontinua: true, color: 1 },
+		{ f: (x) => x, etiqueta: '$y = x$', discontinua: true, color: 3 },
+	]}
+/>
+
+**Ecuaciones trigonométricas.** La inversa da **una** solución, pero hay más. Para resolver
+$\operatorname{sen} x = \frac{1}{2}$: el arcoseno da $x = \frac{\pi}{6}$; en la circunferencia, el
+ángulo suplementario $\pi - \frac{\pi}{6} = \frac{5\pi}{6}$ tiene el mismo seno; y sumando vueltas
+enteras se obtienen todas:
+
+$$
+x = \frac{\pi}{6} + 2k\pi \quad \text{o} \quad x = \frac{5\pi}{6} + 2k\pi, \qquad k \in \mathbb{Z}.
+$$
+
+</Explica>
+
+## Para practicar
+
+- Pasa $150°$ y $225°$ a radianes, y $\frac{7\pi}{6}$ y $\frac{5\pi}{3}$ rad a grados.
+- Desde $20$ m de la base de un edificio, su azotea se ve con un ángulo de $35°$ sobre la horizontal. ¿Qué altura tiene?
+- Si $\cos \alpha = -\frac{5}{13}$ y $\alpha$ está en el tercer cuadrante, calcula $\operatorname{sen} \alpha$ y $\operatorname{tg} \alpha$.
+- Calcula sin calculadora $\operatorname{sen} 150°$, $\cos 240°$ y $\operatorname{tg} \frac{7\pi}{4}$.
+- Da la amplitud, el periodo y el recorrido de $f(x) = 2\cos(4x) - 3$, y explica cómo se obtiene su gráfica a partir de la de $\cos x$.
+- Resuelve $\cos x = -\frac{\sqrt{2}}{2}$ en $[0, 2\pi)$ y después en todo $\mathbb{R}$.

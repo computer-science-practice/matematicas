@@ -35,7 +35,7 @@ Each topic builds on the previous ones: if this is your first time, start with t
 
 6. [Functions](temario/tema-6/) · [summary](resumen/tema-6/)
 7. [Polynomial functions](temario/tema-7/) · [summary](resumen/tema-7/)
-8. Trigonometry
+8. [Trigonometry](temario/tema-8/) · [summary](resumen/tema-8/)
 9. Exponentials and logarithms
 
 ### Calculus

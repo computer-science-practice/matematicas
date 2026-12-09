@@ -1,0 +1,370 @@
+---
+title: 'Topic 8. Trigonometry'
+description: Degrees and radians, trigonometric ratios, the unit circle, the Pythagorean identity, the sine, cosine and tangent functions, amplitude and period, secant and cosecant and inverse trigonometric functions.
+sidebar:
+  label: '8. Trigonometry'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../../components/Grafica.astro';
+
+Trigonometry was born to measure triangles: heights of buildings, distances to a ship, slopes of a
+ramp. But its functions, sine and cosine, also turned out to describe everything that
+**oscillates** or **rotates**: alternating current, sound, a spring, a wheel. This topic goes from
+triangles to the trigonometric functions and their graphs.
+
+This site follows the Spanish notation: $\operatorname{sen}$ for the sine and $\operatorname{tg}$
+for the tangent. Calculators, software and most English texts write `sin` and `tan`.
+
+## Measuring angles: degrees and radians
+
+<Explica concepto="radian">
+
+Angles are measured in **degrees** (a full turn is $360°$) or in **radians**. An angle measures
+$1$ **radian** if, on a circle centred at its vertex, the arc it spans is as long as the radius.
+Since the whole circle measures $2\pi r$, a full turn is $2\pi$ radians:
+
+$$
+360° = 2\pi \text{ rad}, \qquad 180° = \pi \text{ rad}.
+$$
+
+To convert from one unit to the other, a simple proportion with $180° = \pi$ is enough:
+
+$$
+60° = 60 \cdot \frac{\pi}{180} = \frac{\pi}{3} \text{ rad}, \qquad
+\frac{3\pi}{4} \text{ rad} = \frac{3 \cdot 180°}{4} = 135°.
+$$
+
+| Degrees | $0°$ | $30°$ | $45°$ | $60°$ | $90°$ | $180°$ | $270°$ | $360°$ |
+|---|---|---|---|---|---|---|---|---|
+| Radians | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ | $\pi$ | $\frac{3\pi}{2}$ | $2\pi$ |
+
+Mathematics and engineering almost always use **radians**: when an angle is written without a
+unit, it is in radians. When using a calculator, check which mode it is in.
+
+</Explica>
+
+## Trigonometric ratios
+
+<Explica concepto="razones-trigonometricas">
+
+In a **right triangle**, the sides forming the right angle are the **legs** and the opposite side,
+the longest, is the **hypotenuse**. For one of the acute angles, $\alpha$, one leg is the
+**opposite** side (the one not touching $\alpha$) and the other, the **adjacent** side. We define:
+
+$$
+\operatorname{sen} \alpha = \frac{\text{opposite}}{\text{hypotenuse}}, \qquad
+\cos \alpha = \frac{\text{adjacent}}{\text{hypotenuse}}, \qquad
+\operatorname{tg} \alpha = \frac{\text{opposite}}{\text{adjacent}}.
+$$
+
+These ratios do not depend on the size of the triangle, only on the angle: two right triangles
+with the same angle $\alpha$ are similar.
+
+<Grafica
+	descripcion="Right triangle with legs 4 (horizontal) and 3 (vertical) and hypotenuse 5; the angle α is at the left vertex."
+	x={[-1, 5]} y={[-1, 4]}
+	segmentos={[
+		{ desde: [0.5, 0.5], hasta: [4.5, 0.5], etiqueta: '4' },
+		{ desde: [4.5, 0.5], hasta: [4.5, 3.5], etiqueta: '3' },
+		{ desde: [0.5, 0.5], hasta: [4.5, 3.5], etiqueta: '5', color: 1 },
+	]}
+	puntos={[{ x: 0.5, y: 0.5, etiqueta: 'α' }]}
+	pie="For the angle $\alpha$: $\operatorname{sen} \alpha = \frac{3}{5}$, $\cos \alpha = \frac{4}{5}$, $\operatorname{tg} \alpha = \frac{3}{4}$."
+/>
+
+**Special angles.** Those of $30°$, $45°$ and $60°$ come from half an equilateral triangle and half
+a square, and are worth knowing:
+
+| $\alpha$ | $0$ | $\frac{\pi}{6}$ ($30°$) | $\frac{\pi}{4}$ ($45°$) | $\frac{\pi}{3}$ ($60°$) | $\frac{\pi}{2}$ ($90°$) |
+|---|---|---|---|---|---|
+| $\operatorname{sen} \alpha$ | $0$ | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | $1$ |
+| $\cos \alpha$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | $0$ |
+| $\operatorname{tg} \alpha$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ | undefined |
+
+**Example.** A $5$ m ladder leaning against a wall makes an angle of $60°$ with the floor. The
+height it reaches is the opposite side: $h = 5 \operatorname{sen} 60° = \frac{5\sqrt{3}}{2} \approx 4{,}33$ m,
+and the distance from its foot to the wall is the adjacent side: $5 \cos 60° = 2{,}5$ m.
+
+</Explica>
+
+## The unit circle
+
+<Explica concepto="circunferencia-goniometrica">
+
+In a triangle the acute angles do not exceed $90°$. To define the sine and cosine of **any** angle
+we use the **unit circle**: the circle of radius $1$ centred at the origin.
+
+An angle $\alpha$ is drawn from the positive $x$-axis, turning **anticlockwise** (negative angles
+turn the other way). Its side meets the circle at a point $P$, and we define
+
+$$
+P = (\cos \alpha, \operatorname{sen} \alpha).
+$$
+
+That is, the **cosine is the $x$-coordinate** of $P$ and the **sine, its $y$-coordinate**. For acute
+angles this matches the triangle definition, because the hypotenuse is $1$.
+
+<Grafica
+	descripcion="Unit circle with the angle of 120°: the point P = (−1/2, square root of 3 / 2), the radius to P, the cosine as a negative horizontal segment and the sine as a positive vertical segment."
+	x={[-1.5, 1.5]} y={[-1.5, 1.5]} paso={[0.5, 0.5]} marcas={[2, 2]}
+	curvas={[
+		{ f: (x) => Math.sqrt(1 - x * x), desde: -1, hasta: 1, color: 3 },
+		{ f: (x) => -Math.sqrt(1 - x * x), desde: -1, hasta: 1, color: 3 },
+	]}
+	segmentos={[
+		{ desde: [0, 0], hasta: [-0.5, Math.sqrt(3) / 2] },
+		{ desde: [0, 0], hasta: [-0.5, 0], color: 1 },
+		{ desde: [-0.5, 0], hasta: [-0.5, Math.sqrt(3) / 2], color: 2 },
+	]}
+	puntos={[{ x: -0.5, y: Math.sqrt(3) / 2, etiqueta: 'P' }]}
+	pie="Angle of $120°$: the cosine (horizontal) is $-\frac{1}{2}$ and the sine (vertical) is $\frac{\sqrt{3}}{2}$."
+/>
+
+Several consequences follow:
+
+- Sine and cosine always lie between $-1$ and $1$.
+- Angles differing by a full turn have the same ratios:
+  $\operatorname{sen}(\alpha + 2\pi) = \operatorname{sen} \alpha$.
+- The **sign** depends on the quadrant where $P$ lies:
+
+| Quadrant | Angles | $\operatorname{sen}$ | $\cos$ | $\operatorname{tg}$ |
+|---|---|---|---|---|
+| I | $0$ to $\frac{\pi}{2}$ | $+$ | $+$ | $+$ |
+| II | $\frac{\pi}{2}$ to $\pi$ | $+$ | $-$ | $-$ |
+| III | $\pi$ to $\frac{3\pi}{2}$ | $-$ | $-$ | $+$ |
+| IV | $\frac{3\pi}{2}$ to $2\pi$ | $-$ | $+$ | $-$ |
+
+So if the cosine of an angle is positive, the angle is in the first or fourth quadrant, and its
+sine may be positive, negative or $0$.
+
+**Reducing to the first quadrant.** By symmetry on the circle, the ratios of any angle are, up to
+sign, those of an acute angle. For example, $120° = 180° - 60°$ is the mirror image of $60°$ in the
+$y$-axis: same sine and opposite cosine, so $\cos 120° = -\frac{1}{2}$ and
+$\operatorname{sen} 120° = \frac{\sqrt{3}}{2}$.
+
+</Explica>
+
+<Explica concepto="identidad-fundamental-de-la-trigonometria">
+
+**The Pythagorean identity.** The point $P = (\cos \alpha, \operatorname{sen} \alpha)$ is at distance
+$1$ from the origin. By Pythagoras’ theorem:
+
+$$
+\operatorname{sen}^2 \alpha + \cos^2 \alpha = 1,
+$$
+
+where $\operatorname{sen}^2 \alpha$ means $(\operatorname{sen} \alpha)^2$. Also, the tangent is the
+quotient of the other two:
+
+$$
+\operatorname{tg} \alpha = \frac{\operatorname{sen} \alpha}{\cos \alpha}.
+$$
+
+With these two formulas, given one ratio and the quadrant, you can compute the others. If
+$\operatorname{sen} \alpha = \frac{3}{5}$ and $\alpha$ is in the second quadrant:
+
+$$
+\cos \alpha = -\sqrt{1 - \frac{9}{25}} = -\frac{4}{5}, \qquad
+\operatorname{tg} \alpha = \frac{3/5}{-4/5} = -\frac{3}{4}.
+$$
+
+The negative sign of the root is decided by the quadrant: in the second, the cosine is negative.
+
+**Relations between angles.** Looking at the circle gives other useful identities:
+
+- **Opposite** angles ($\alpha$ and $-\alpha$): $\operatorname{sen}(-\alpha) = -\operatorname{sen} \alpha$
+  and $\cos(-\alpha) = \cos \alpha$.
+- **Supplementary** angles ($\alpha$ and $\pi - \alpha$): $\operatorname{sen}(\pi - \alpha) = \operatorname{sen} \alpha$
+  and $\cos(\pi - \alpha) = -\cos \alpha$.
+- **Complementary** angles ($\alpha$ and $\frac{\pi}{2} - \alpha$):
+  $\operatorname{sen}\left(\frac{\pi}{2} - \alpha\right) = \cos \alpha$ and
+  $\cos\left(\frac{\pi}{2} - \alpha\right) = \operatorname{sen} \alpha$.
+- A quarter turn more: $\operatorname{sen}\left(\alpha + \frac{\pi}{2}\right) = \cos \alpha$.
+
+</Explica>
+
+## The sine and cosine functions
+
+<Explica concepto="funciones-seno-y-coseno">
+
+Taking $x$ as an angle in radians, $f(x) = \operatorname{sen} x$ and $g(x) = \cos x$ are functions
+defined on all of $\mathbb{R}$. As $P$ goes round the circle, its $y$- and $x$-coordinates rise and
+fall between $-1$ and $1$, and their graphs are **waves**:
+
+<Grafica
+	descripcion="Graphs of y = sen x, through the origin, and y = cos x, equal to 1 at the origin, between −2π and 2π: two identical waves shifted by a quarter period."
+	x={[-2 * Math.PI, 2 * Math.PI]} y={[-1.5, 1.5]}
+	paso={[Math.PI / 2, 0.5]} marcas={[2, 2]} radianes
+	curvas={[
+		{ f: Math.sin, etiqueta: '$y = \\operatorname{sen} x$' },
+		{ f: Math.cos, etiqueta: '$y = \\cos x$', color: 1, discontinua: true },
+	]}
+/>
+
+Their main features:
+
+| | $\operatorname{sen} x$ | $\cos x$ |
+|---|---|---|
+| Domain | $\mathbb{R}$ | $\mathbb{R}$ |
+| Range | $[-1, 1]$ | $[-1, 1]$ |
+| Period | $2\pi$ | $2\pi$ |
+| Symmetry | odd | even |
+| Zeros | $x = k\pi$ | $x = \frac{\pi}{2} + k\pi$ |
+| Maximum ($1$) | $x = \frac{\pi}{2} + 2k\pi$ | $x = 2k\pi$ |
+
+(with $k$ any integer).
+
+Both graphs are the same curve shifted: since $\cos x = \operatorname{sen}\left(x + \frac{\pi}{2}\right)$,
+the cosine graph is the sine graph moved $\frac{\pi}{2}$ to the left.
+
+</Explica>
+
+<Explica concepto="amplitud-y-periodo">
+
+**Amplitude, period and phase shift.** Applying the transformations of topic 7 to the basic wave
+gives every sinusoidal wave:
+
+$$
+f(x) = A \operatorname{sen}(Bx + C) + D.
+$$
+
+| Parameter | Effect |
+|---|---|
+| $A$ | **amplitude** $\lvert A \rvert$: the wave rises and falls $\lvert A \rvert$ from its centre line |
+| $B$ | changes the **period**, which becomes $T = \frac{2\pi}{\lvert B \rvert}$ |
+| $C$ | shifts the wave horizontally (the **phase shift** is $-\frac{C}{B}$) |
+| $D$ | shifts the wave vertically: the centre line becomes $y = D$ |
+
+The range is $[D - |A|, D + |A|]$. Multiplying **inside** the sine does not change the height, but
+how fast it oscillates: $\operatorname{sen}(6x)$ has range $[-1, 1]$ and period $\frac{2\pi}{6} = \frac{\pi}{3}$.
+
+**Example.** $f(x) = 3 \operatorname{sen}(2x) + 1$ has amplitude $3$, period $\frac{2\pi}{2} = \pi$
+and oscillates around $y = 1$, between $-2$ and $4$.
+
+<Grafica
+	descripcion="The wave y = sen x, dashed, and the wave y = 3 sen(2x) + 1, taller, twice as fast and centred on y = 1, between −2 and 4."
+	x={[-Math.PI, 2 * Math.PI]} y={[-3, 5]}
+	paso={[Math.PI / 2, 1]} radianes
+	curvas={[
+		{ f: Math.sin, etiqueta: '$y = \\operatorname{sen} x$', discontinua: true },
+		{ f: (x) => 3 * Math.sin(2 * x) + 1, etiqueta: '$y = 3 \\operatorname{sen}(2x) + 1$', color: 1 },
+	]}
+	horizontales={[1]}
+/>
+
+To recognise a wave on a graph: the centre line gives $D$, half the distance between maximum and
+minimum gives $|A|$, the distance between two consecutive maxima gives the period and, from it,
+$B$; finally, see how far it is shifted to find $C$. In physics, $A \operatorname{sen}(\omega t + \varphi)$
+is the form of an alternating signal: $\omega$ is the angular frequency and $\varphi$ the phase.
+
+</Explica>
+
+## The tangent function
+
+<Explica concepto="funcion-tangente">
+
+The **tangent** function is
+
+$$
+f(x) = \operatorname{tg} x = \frac{\operatorname{sen} x}{\cos x}.
+$$
+
+It does not exist where the cosine is $0$, that is, at $x = \frac{\pi}{2} + k\pi$. Near those points
+the denominator is almost $0$ and the function shoots off to $+\infty$ or $-\infty$: the graph has
+**vertical asymptotes** (lines it approaches without touching).
+
+<Grafica
+	descripcion="Graph of y = tg x between −3π/2 and 3π/2: increasing branches repeating every π, separated by vertical asymptotes at −π/2 and π/2."
+	x={[-1.5 * Math.PI, 1.5 * Math.PI]} y={[-4, 4]}
+	paso={[Math.PI / 2, 1]} radianes
+	curvas={[{ f: Math.tan, etiqueta: '$y = \\operatorname{tg} x$' }]}
+	verticales={[-Math.PI / 2, Math.PI / 2]}
+/>
+
+- Domain: $\mathbb{R}$ without the points $\frac{\pi}{2} + k\pi$.
+- Range: $\mathbb{R}$, it takes every value.
+- Period: $\pi$, half that of sine and cosine.
+- It is odd and increasing on each of its pieces.
+
+</Explica>
+
+<Explica concepto="secante-y-cosecante">
+
+**Secant, cosecant and cotangent.** They are the reciprocals (one divided by) of the three main
+ratios:
+
+$$
+\sec x = \frac{1}{\cos x}, \qquad \operatorname{cosec} x = \frac{1}{\operatorname{sen} x}, \qquad
+\operatorname{cotg} x = \frac{1}{\operatorname{tg} x} = \frac{\cos x}{\operatorname{sen} x}.
+$$
+
+They do not exist where their denominator is zero, and they have vertical asymptotes there. Since
+sine and cosine lie between $-1$ and $1$, the secant and cosecant never lie between $-1$ and $1$:
+their range is $(-\infty, -1] \cup [1, +\infty)$. English texts usually write $\csc$ and $\cot$.
+
+<Grafica
+	descripcion="Graph of y = cosec x, with U-shaped branches above 1 and upside-down U branches below −1, and asymptotes at the zeros of the sine, which is drawn dashed."
+	x={[-2 * Math.PI, 2 * Math.PI]} y={[-4, 4]}
+	paso={[Math.PI / 2, 1]} marcas={[2, 1]} radianes
+	curvas={[
+		{ f: (x) => 1 / Math.sin(x), etiqueta: '$y = \\operatorname{cosec} x$' },
+		{ f: Math.sin, etiqueta: '$y = \\operatorname{sen} x$', discontinua: true },
+	]}
+	verticales={[-Math.PI, 0, Math.PI]}
+/>
+
+</Explica>
+
+## Inverse trigonometric functions
+
+<Explica concepto="funciones-trigonometricas-inversas">
+
+Often you know the ratio and want the angle: which angle has sine $\frac{1}{2}$? That is what the
+inverse functions of topic 6 are for. But sine is not one-to-one (infinitely many angles have sine
+$\frac{1}{2}$), so it is restricted to a piece where it is, and the angle from that piece is always
+chosen:
+
+| Function | Returns the angle in… | Domain |
+|---|---|---|
+| $\operatorname{arcsen} x$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ whose sine is $x$ | $[-1, 1]$ |
+| $\arccos x$ | $[0, \pi]$ whose cosine is $x$ | $[-1, 1]$ |
+| $\operatorname{arctg} x$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ whose tangent is $x$ | $\mathbb{R}$ |
+
+For example, $\operatorname{arcsen} \frac{1}{2} = \frac{\pi}{6}$, $\arccos(-1) = \pi$ and
+$\operatorname{arctg} 1 = \frac{\pi}{4}$. In English they are usually written $\arcsin$ and
+$\arctan$, and calculators show them as $\sin^{-1}$, $\cos^{-1}$ and $\tan^{-1}$: the $-1$ means
+the inverse, not an exponent, so they have nothing to do with the cosecant or the secant.
+
+Like any inverse, its graph is the mirror image of the (restricted) original in $y = x$:
+
+<Grafica
+	descripcion="The sine restricted to [−π/2, π/2], dashed, and its inverse y = arcsen x, defined between −1 and 1, symmetric about the line y = x."
+	x={[-2, 2]} y={[-2, 2]} paso={[0.5, 0.5]} marcas={[2, 2]}
+	curvas={[
+		{ f: Math.asin, desde: -1, hasta: 1, etiqueta: '$y = \\operatorname{arcsen} x$' },
+		{ f: Math.sin, desde: -Math.PI / 2, hasta: Math.PI / 2, etiqueta: '$y = \\operatorname{sen} x$', discontinua: true, color: 1 },
+		{ f: (x) => x, etiqueta: '$y = x$', discontinua: true, color: 3 },
+	]}
+/>
+
+**Trigonometric equations.** The inverse gives **one** solution, but there are more. To solve
+$\operatorname{sen} x = \frac{1}{2}$: the arcsine gives $x = \frac{\pi}{6}$; on the circle, the
+supplementary angle $\pi - \frac{\pi}{6} = \frac{5\pi}{6}$ has the same sine; and adding whole
+turns gives all of them:
+
+$$
+x = \frac{\pi}{6} + 2k\pi \quad \text{or} \quad x = \frac{5\pi}{6} + 2k\pi, \qquad k \in \mathbb{Z}.
+$$
+
+</Explica>
+
+## Practice
+
+- Convert $150°$ and $225°$ to radians, and $\frac{7\pi}{6}$ and $\frac{5\pi}{3}$ rad to degrees.
+- From $20$ m away from the base of a building, its roof is seen at an angle of $35°$ above the horizontal. How tall is it?
+- If $\cos \alpha = -\frac{5}{13}$ and $\alpha$ is in the third quadrant, compute $\operatorname{sen} \alpha$ and $\operatorname{tg} \alpha$.
+- Without a calculator, compute $\operatorname{sen} 150°$, $\cos 240°$ and $\operatorname{tg} \frac{7\pi}{4}$.
+- Give the amplitude, period and range of $f(x) = 2\cos(4x) - 3$, and explain how to get its graph from that of $\cos x$.
+- Solve $\cos x = -\frac{\sqrt{2}}{2}$ on $[0, 2\pi)$ and then on all of $\mathbb{R}$.

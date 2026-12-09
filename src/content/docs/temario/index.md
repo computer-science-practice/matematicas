@@ -20,7 +20,7 @@ Explicación completa de cada tema de la asignatura. Los temas se irán publican
 
 6. [Funciones](tema-6/)
 7. [Funciones polinómicas](tema-7/)
-8. Trigonometría
+8. [Trigonometría](tema-8/)
 9. Exponenciales y logaritmos
 
 ## Cálculo

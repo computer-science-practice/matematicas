@@ -1,0 +1,10 @@
+nombre: { es: "Notación científica", en: "Scientific notation" }
+tipo: definicion
+definicion:
+  es: 'Escribir un número como un decimal con una sola cifra entera distinta de $0$ multiplicado por una potencia de $10$. Sirve para números muy grandes o muy pequeños.'
+  en: 'Writing a number as a decimal with a single non-zero digit before the decimal comma, multiplied by a power of $10$. It is used for very large or very small numbers.'
+formula: '$a \cdot 10^n, \quad 1 \le \lvert a \rvert < 10$'
+ejemplo:
+  es: '$384\,000 = 3{,}84 \cdot 10^5$ y $0{,}00072 = 7{,}2 \cdot 10^{-4}$.'
+  en: '$384\,000 = 3{,}84 \cdot 10^5$ and $0{,}00072 = 7{,}2 \cdot 10^{-4}$.'
+relacionados: [potencia, propiedades-de-las-potencias]

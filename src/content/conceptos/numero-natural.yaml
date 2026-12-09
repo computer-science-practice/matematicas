@@ -1,0 +1,13 @@
+nombre: { es: "Número natural", en: "Natural number" }
+tipo: definicion
+definicion:
+  es: 'Los números que sirven para contar: $1, 2, 3, \dots$ Su conjunto se escribe $\mathbb{N}$.'
+  en: 'The numbers used for counting: $1, 2, 3, \dots$ Their set is written $\mathbb{N}$.'
+formula: '$\mathbb{N} = \{1, 2, 3, \dots\}$'
+ejemplo:
+  es: 'Sumar o multiplicar dos naturales da otro natural; restarlos o dividirlos, no siempre: $3 - 5$ no es natural.'
+  en: 'Adding or multiplying two naturals gives another natural; subtracting or dividing them does not always: $3 - 5$ is not natural.'
+relacionados: [numero-entero, divisor, numero-primo]
+errores:
+  - es: 'Algunos libros incluyen el $0$ en $\mathbb{N}$ y otros no. Aquí no se incluye; si hace falta, se escribe $\mathbb{N} \cup \{0\}$.'
+    en: 'Some books include $0$ in $\mathbb{N}$ and others do not. Here it is not included; when needed, write $\mathbb{N} \cup \{0\}$.'

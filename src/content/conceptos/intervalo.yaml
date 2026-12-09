@@ -1,0 +1,16 @@
+nombre: { es: "Intervalo", en: "Interval" }
+tipo: definicion
+definicion:
+  es: 'El conjunto de todos los números reales entre dos extremos. Un corchete indica que el extremo está incluido (cerrado) y un paréntesis, que no (abierto). Con $\pm\infty$ el lado no tiene fin.'
+  en: 'The set of all real numbers between two endpoints. A square bracket means the endpoint is included (closed) and a round bracket that it is not (open). With $\pm\infty$ that side has no end.'
+formula: '$[a, b] = \{x : a \le x \le b\} \qquad (a, b) = \{x : a < x < b\} \qquad [a, +\infty) = \{x : x \ge a\}$'
+ejemplo:
+  es: '$[-7, -5]$ contiene infinitos números, entre ellos $-7$, $-6{,}858$ y $-5$. $(-3, +\infty)$ son los mayores que $-3$.'
+  en: '$[-7, -5]$ contains infinitely many numbers, including $-7$, $-6{,}858$ and $-5$. $(-3, +\infty)$ are those greater than $-3$.'
+alias: { es: ["intervalo abierto", "intervalo cerrado", "semirrecta"], en: ["open interval", "closed interval", "half-line"] }
+relacionados: [recta-real]
+errores:
+  - es: 'Cerrar un extremo infinito: siempre va con paréntesis, $(-\infty, 5]$, porque $\infty$ no es un número.'
+    en: 'Closing an infinite endpoint: it always takes a round bracket, $(-\infty, 5]$, because $\infty$ is not a number.'
+  - es: 'Pensar que un intervalo solo contiene enteros: $[-7, -5]$ no son solo $-7$, $-6$ y $-5$.'
+    en: 'Thinking an interval contains only integers: $[-7, -5]$ is not just $-7$, $-6$ and $-5$.'

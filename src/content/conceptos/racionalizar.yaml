@@ -1,0 +1,14 @@
+nombre: { es: "Racionalizar", en: "Rationalising" }
+tipo: metodo
+definicion:
+  es: 'Quitar las raíces del denominador de una fracción multiplicando numerador y denominador por la misma expresión: la raíz que falta o, si hay una suma o resta, su conjugado.'
+  en: 'Removing the roots from the denominator of a fraction by multiplying the numerator and denominator by the same expression: the missing root or, if there is a sum or difference, its conjugate.'
+formula: '$\frac{a}{\sqrt{b}} = \frac{a\sqrt{b}}{b} \qquad \frac{a}{\sqrt{b} + \sqrt{c}} = \frac{a(\sqrt{b} - \sqrt{c})}{b - c}$'
+ejemplo:
+  es: '$\frac{6}{\sqrt{6} + \sqrt{5}} = \frac{6(\sqrt{6} - \sqrt{5})}{6 - 5} = 6\sqrt{6} - 6\sqrt{5}$.'
+  en: '$\frac{6}{\sqrt{6} + \sqrt{5}} = \frac{6(\sqrt{6} - \sqrt{5})}{6 - 5} = 6\sqrt{6} - 6\sqrt{5}$.'
+alias: { es: ["racionalización", "conjugado"], en: ["rationalisation", "rationalizing", "conjugate"] }
+relacionados: [raiz, identidades-notables]
+errores:
+  - es: 'Multiplicar solo el denominador: hay que multiplicar arriba y abajo para no cambiar el valor.'
+    en: 'Multiplying only the denominator: both top and bottom must be multiplied so the value does not change.'

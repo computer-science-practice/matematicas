@@ -1,0 +1,14 @@
+nombre: { es: "Fracción irreducible", en: "Irreducible fraction" }
+tipo: definicion
+definicion:
+  es: 'Una fracción cuyo numerador y denominador no tienen divisores comunes (su mcd es $1$). Se obtiene dividiendo los dos por su mcd. Las fracciones que representan el mismo número se llaman equivalentes.'
+  en: 'A fraction whose numerator and denominator have no common divisors (their gcd is $1$). It is obtained by dividing both by their gcd. Fractions that represent the same number are called equivalent.'
+formula: '$\frac{a}{b} = \frac{c}{d} \iff a \cdot d = b \cdot c$'
+ejemplo:
+  es: '$\frac{18}{12} = \frac{18 : 6}{12 : 6} = \frac{3}{2}$, porque $\operatorname{mcd}(18, 12) = 6$.'
+  en: '$\frac{18}{12} = \frac{18 : 6}{12 : 6} = \frac{3}{2}$, because $\operatorname{mcd}(18, 12) = 6$ (their gcd).'
+alias: { es: ["simplificar fracciones", "fracciones equivalentes"], en: ["simplifying fractions", "equivalent fractions", "lowest terms"] }
+relacionados: [numero-racional, maximo-comun-divisor, operaciones-con-fracciones]
+errores:
+  - es: 'Simplificar sumandos en lugar de factores: $\frac{2 + 3}{2}$ no es $3$, sino $\frac{5}{2}$.'
+    en: 'Cancelling terms instead of factors: $\frac{2 + 3}{2}$ is not $3$, but $\frac{5}{2}$.'

@@ -1,0 +1,14 @@
+nombre: { es: "Potencia", en: "Power" }
+tipo: definicion
+definicion:
+  es: 'Multiplicar la base por sí misma tantas veces como indica el exponente. Con exponente $0$ vale $1$, y con exponente negativo es la inversa.'
+  en: 'Multiplying the base by itself as many times as the exponent says. With exponent $0$ it equals $1$, and with a negative exponent it is the reciprocal.'
+formula: '$a^n = \underbrace{a \cdot a \cdots a}_{n} \qquad a^0 = 1 \qquad a^{-n} = \frac{1}{a^n}$'
+ejemplo:
+  es: '$2^5 = 32$, $(-5)^4 = 625$, $(-2)^5 = -32$ y $2^{-4} = \frac{1}{16}$.'
+  en: '$2^5 = 32$, $(-5)^4 = 625$, $(-2)^5 = -32$ and $2^{-4} = \frac{1}{16}$.'
+alias: { es: ["base", "exponente", "exponente negativo"], en: ["base", "exponent", "negative exponent"] }
+relacionados: [propiedades-de-las-potencias, raiz, notacion-cientifica]
+errores:
+  - es: 'Pensar que el exponente negativo hace negativo el resultado: $2^{-3} = \frac{1}{8}$, que es positivo.'
+    en: 'Thinking a negative exponent makes the result negative: $2^{-3} = \frac{1}{8}$, which is positive.'

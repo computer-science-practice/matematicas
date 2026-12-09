@@ -1,0 +1,12 @@
+nombre: { es: "Número irracional", en: "Irrational number" }
+tipo: definicion
+definicion:
+  es: 'Un número real que no se puede escribir como fracción: sus decimales no se acaban nunca ni se repiten.'
+  en: 'A real number that cannot be written as a fraction: its decimals never end and never repeat.'
+ejemplo:
+  es: '$\sqrt{2} = 1{,}41421\dots$, $\pi = 3{,}14159\dots$ y $e = 2{,}71828\dots$ son irracionales; $\sqrt[3]{3}$ también.'
+  en: '$\sqrt{2} = 1{,}41421\dots$, $\pi = 3{,}14159\dots$ and $e = 2{,}71828\dots$ are irrational; so is $\sqrt[3]{3}$.'
+relacionados: [numero-racional, numero-real, raiz]
+errores:
+  - es: 'Pensar que toda raíz es irracional: $\sqrt{9} = 3$ y $\sqrt[3]{2^{6}} = 4$ son enteros.'
+    en: 'Thinking every root is irrational: $\sqrt{9} = 3$ and $\sqrt[3]{2^{6}} = 4$ are integers.'

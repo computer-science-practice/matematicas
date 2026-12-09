@@ -1,0 +1,7 @@
+nombre: { es: "Recta real", en: "Real number line" }
+tipo: definicion
+definicion:
+  es: 'Una recta en la que cada punto corresponde a un número real, ordenados de menor (a la izquierda) a mayor (a la derecha).'
+  en: 'A line on which each point corresponds to a real number, ordered from smaller (on the left) to larger (on the right).'
+alias: { es: ["recta numérica"], en: ["number line"] }
+relacionados: [numero-real, intervalo, valor-absoluto]

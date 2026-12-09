@@ -1,0 +1,13 @@
+nombre: { es: "Número primo", en: "Prime number" }
+tipo: definicion
+definicion:
+  es: 'Un natural mayor que $1$ cuyos únicos divisores son el $1$ y él mismo. Los demás (mayores que $1$) son compuestos y se descomponen en producto de primos de una sola forma.'
+  en: 'A natural number greater than $1$ whose only divisors are $1$ and itself. The others (greater than $1$) are composite and break down into a product of primes in exactly one way.'
+ejemplo:
+  es: '$2, 3, 5, 7, 11, 13$ son primos. $24$ es compuesto: $24 = 2^3 \cdot 3$.'
+  en: '$2, 3, 5, 7, 11, 13$ are prime. $24$ is composite: $24 = 2^3 \cdot 3$.'
+alias: { es: ["número compuesto", "descomposición en factores primos", "factorización"], en: ["composite number", "prime factorisation"] }
+relacionados: [divisor, maximo-comun-divisor, minimo-comun-multiplo]
+errores:
+  - es: 'El $1$ no es primo: solo tiene un divisor.'
+    en: '$1$ is not prime: it has only one divisor.'

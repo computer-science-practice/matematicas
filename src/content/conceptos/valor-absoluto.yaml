@@ -1,0 +1,10 @@
+nombre: { es: "Valor absoluto", en: "Absolute value" }
+tipo: definicion
+definicion:
+  es: 'El número sin su signo: la distancia que lo separa del $0$ en la recta. Nunca es negativo.'
+  en: 'The number without its sign: its distance from $0$ on the number line. It is never negative.'
+formula: '$\lvert a \rvert = \begin{cases} a & \text{si } a \ge 0 \\ -a & \text{si } a < 0 \end{cases}$'
+ejemplo:
+  es: '$\lvert -4 \rvert = \lvert 4 \rvert = 4$. La distancia entre $a$ y $b$ es $\lvert a - b \rvert$.'
+  en: '$\lvert -4 \rvert = \lvert 4 \rvert = 4$. The distance between $a$ and $b$ is $\lvert a - b \rvert$.'
+relacionados: [numero-entero, recta-real]

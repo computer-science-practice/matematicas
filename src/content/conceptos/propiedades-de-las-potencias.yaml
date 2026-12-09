@@ -1,0 +1,14 @@
+nombre: { es: "Propiedades de las potencias", en: "Laws of exponents" }
+tipo: ley
+definicion:
+  es: 'Reglas para operar potencias: con la misma base, al multiplicar se suman los exponentes y al dividir se restan; la potencia de una potencia multiplica los exponentes; y la potencia se reparte en productos y cocientes.'
+  en: 'Rules for operating with powers: with the same base, multiplying adds the exponents and dividing subtracts them; a power of a power multiplies the exponents; and a power distributes over products and quotients.'
+formula: '$a^m a^n = a^{m+n} \quad \frac{a^m}{a^n} = a^{m-n} \quad (a^m)^n = a^{mn} \quad (ab)^n = a^n b^n \quad \left(\frac{a}{b}\right)^{n} = \frac{a^n}{b^n}$'
+ejemplo:
+  es: '$2^7 \cdot 2^5 = 2^{12}$, $(2^6)^2 = 2^{12}$ y $\left(\frac{1}{2^2}\right)^{-6} = (2^{-2})^{-6} = 2^{12}$.'
+  en: '$2^7 \cdot 2^5 = 2^{12}$, $(2^6)^2 = 2^{12}$ and $\left(\frac{1}{2^2}\right)^{-6} = (2^{-2})^{-6} = 2^{12}$.'
+alias: { es: ["leyes de los exponentes"], en: ["power rules", "exponent rules"] }
+relacionados: [potencia, raiz]
+errores:
+  - es: 'No hay regla para la suma: $(a + b)^2 \ne a^2 + b^2$ y $2^3 + 2^4 \ne 2^7$.'
+    en: 'There is no rule for sums: $(a + b)^2 \ne a^2 + b^2$ and $2^3 + 2^4 \ne 2^7$.'

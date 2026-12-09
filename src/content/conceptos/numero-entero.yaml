@@ -1,0 +1,13 @@
+nombre: { es: "Número entero", en: "Integer" }
+tipo: definicion
+definicion:
+  es: 'Los naturales, el $0$ y los negativos de los naturales. Su conjunto, $\mathbb{Z}$, permite restar siempre.'
+  en: 'The natural numbers, $0$ and the negatives of the natural numbers. Their set, $\mathbb{Z}$, always allows subtraction.'
+formula: '$\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$'
+ejemplo:
+  es: '$3 - 5 = -2$ no es natural, pero sí entero. Ordenados: $-7 < -2 < 0 < 3$.'
+  en: '$3 - 5 = -2$ is not natural, but it is an integer. In order: $-7 < -2 < 0 < 3$.'
+relacionados: [numero-natural, valor-absoluto, regla-de-los-signos, numero-racional]
+errores:
+  - es: 'Entre dos negativos, el mayor es el que está más cerca del $0$: $-2 > -7$, aunque $2 < 7$.'
+    en: 'Between two negatives, the greater is the one closer to $0$: $-2 > -7$, even though $2 < 7$.'

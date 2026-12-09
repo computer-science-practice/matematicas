@@ -1,0 +1,11 @@
+nombre: { es: "Máximo común divisor", en: "Greatest common divisor" }
+tipo: metodo
+definicion:
+  es: 'El mayor número que divide a la vez a varios naturales. Se calcula con los factores primos comunes, cada uno con el menor exponente.'
+  en: 'The largest number that divides several natural numbers at once. It is found with the common prime factors, each with the smallest exponent.'
+formula: '$24 = 2^3 \cdot 3,\ 90 = 2 \cdot 3^2 \cdot 5 \;\Rightarrow\; \operatorname{mcd}(24, 90) = 2 \cdot 3 = 6$'
+alias: { es: ["MCD", "mcd", "coprimos", "primos entre sí"], en: ["GCD", "gcd", "highest common factor", "coprime"] }
+relacionados: [minimo-comun-multiplo, numero-primo, fraccion-irreducible]
+errores:
+  - es: 'Confundirlo con el mínimo común múltiplo: el mcd es siempre menor o igual que los números; el mcm, mayor o igual.'
+    en: 'Confusing it with the least common multiple: the gcd is always less than or equal to the numbers; the lcm, greater than or equal.'

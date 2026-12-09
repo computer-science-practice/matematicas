@@ -1,0 +1,10 @@
+nombre: { es: "Múltiplo y divisor", en: "Multiple and divisor" }
+tipo: definicion
+definicion:
+  es: '$b$ es divisor de $a$ (y $a$ es múltiplo de $b$) cuando la división $a : b$ es exacta, es decir, cuando $a = b \cdot c$ para algún natural $c$.'
+  en: '$b$ is a divisor of $a$ (and $a$ is a multiple of $b$) when the division $a : b$ is exact, that is, when $a = b \cdot c$ for some natural $c$.'
+ejemplo:
+  es: '$3$ es divisor de $15$ porque $15 = 3 \cdot 5$. $17 : 3$ no es exacta: $17 = 3 \cdot 5 + 2$, con resto $2$.'
+  en: '$3$ is a divisor of $15$ because $15 = 3 \cdot 5$. $17 : 3$ is not exact: $17 = 3 \cdot 5 + 2$, with remainder $2$.'
+alias: { es: ["múltiplo", "divisible", "división entera"], en: ["multiple", "divisible", "integer division"] }
+relacionados: [numero-primo, maximo-comun-divisor, minimo-comun-multiplo]

@@ -1,0 +1,14 @@
+nombre: { es: "Identidades notables", en: "Special products" }
+tipo: ley
+definicion:
+  es: 'Tres productos que conviene saber de memoria: el cuadrado de una suma, el cuadrado de una resta y suma por diferencia.'
+  en: 'Three products worth knowing by heart: the square of a sum, the square of a difference and a sum times a difference.'
+formula: '$(a + b)^2 = a^2 + 2ab + b^2 \quad (a - b)^2 = a^2 - 2ab + b^2 \quad (a + b)(a - b) = a^2 - b^2$'
+ejemplo:
+  es: '$(x + 3)^2 = x^2 + 6x + 9$ y $x^2 - 9 = (x + 3)(x - 3)$.'
+  en: '$(x + 3)^2 = x^2 + 6x + 9$ and $x^2 - 9 = (x + 3)(x - 3)$.'
+alias: { es: ["igualdades notables", "productos notables", "suma por diferencia", "diferencia de cuadrados"], en: ["notable identities", "difference of squares", "perfect square"] }
+relacionados: [propiedades-de-las-potencias, racionalizar]
+errores:
+  - es: 'Olvidar el doble producto: $(a + b)^2 \ne a^2 + b^2$.'
+    en: 'Forgetting the middle term: $(a + b)^2 \ne a^2 + b^2$.'

@@ -1,0 +1,16 @@
+nombre: { es: "Raíz", en: "Root" }
+tipo: definicion
+definicion:
+  es: 'La operación inversa de la potencia: la raíz $n$-ésima de $a$ es el número que, elevado a $n$, da $a$. Equivale a una potencia de exponente fraccionario.'
+  en: 'The inverse operation of a power: the $n$-th root of $a$ is the number that, raised to $n$, gives $a$. It is equivalent to a power with a fractional exponent.'
+formula: '$\sqrt[n]{a} = b \iff b^n = a \qquad \sqrt[n]{a^m} = a^{m/n}$'
+ejemplo:
+  es: '$\sqrt[3]{8} = 2$, $\sqrt[4]{2^{20}} = 2^5 = 32$ y $\sqrt{12} = \sqrt{4 \cdot 3} = 2\sqrt{3}$.'
+  en: '$\sqrt[3]{8} = 2$, $\sqrt[4]{2^{20}} = 2^5 = 32$ and $\sqrt{12} = \sqrt{4 \cdot 3} = 2\sqrt{3}$.'
+alias: { es: ["radical", "raíz cuadrada", "raíz cúbica", "índice", "radicando", "exponente fraccionario"], en: ["radical", "square root", "cube root", "index", "radicand", "fractional exponent"] }
+relacionados: [potencia, propiedades-de-las-potencias, numero-irracional, racionalizar]
+errores:
+  - es: 'Repartir la raíz en una suma: $\sqrt{9 + 16} = 5$, no $3 + 4 = 7$.'
+    en: 'Splitting a root over a sum: $\sqrt{9 + 16} = 5$, not $3 + 4 = 7$.'
+  - es: 'Buscar la raíz de índice par de un negativo: $\sqrt{-4}$ no es un número real.'
+    en: 'Taking an even root of a negative number: $\sqrt{-4}$ is not a real number.'

@@ -1,0 +1,13 @@
+nombre: { es: "Regla de los signos", en: "Rule of signs" }
+tipo: regla
+definicion:
+  es: 'Al multiplicar o dividir, signos iguales dan resultado positivo y signos distintos, negativo.'
+  en: 'When multiplying or dividing, equal signs give a positive result and different signs a negative one.'
+formula: '$(+)(+) = +,\quad (-)(-) = +,\quad (+)(-) = -,\quad (-)(+) = -$'
+ejemplo:
+  es: '$(-4) \cdot (-1) = 4$, $(-2) \cdot 3 = -6$, $(-12) : 4 = -3$.'
+  en: '$(-4) \cdot (-1) = 4$, $(-2) \cdot 3 = -6$, $(-12) : 4 = -3$.'
+relacionados: [numero-entero, potencia]
+errores:
+  - es: 'Aplicarla a la suma: $(-3) + (-5) = -8$, no $8$. En la suma, signos iguales se suman y conservan el signo.'
+    en: 'Applying it to addition: $(-3) + (-5) = -8$, not $8$. In addition, equal signs add up and keep the sign.'

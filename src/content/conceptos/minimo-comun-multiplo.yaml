@@ -1,0 +1,8 @@
+nombre: { es: "Mínimo común múltiplo", en: "Least common multiple" }
+tipo: metodo
+definicion:
+  es: 'El menor número que es múltiplo a la vez de varios naturales. Se calcula con todos los factores primos, comunes y no comunes, cada uno con el mayor exponente.'
+  en: 'The smallest number that is a multiple of several natural numbers at once. It is found with all the prime factors, common and not common, each with the largest exponent.'
+formula: '$24 = 2^3 \cdot 3,\ 90 = 2 \cdot 3^2 \cdot 5 \;\Rightarrow\; \operatorname{mcm}(24, 90) = 2^3 \cdot 3^2 \cdot 5 = 360$'
+alias: { es: ["MCM", "mcm", "denominador común"], en: ["LCM", "lcm", "common denominator"] }
+relacionados: [maximo-comun-divisor, numero-primo, operaciones-con-fracciones]

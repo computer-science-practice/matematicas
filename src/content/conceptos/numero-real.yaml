@@ -1,0 +1,7 @@
+nombre: { es: "Número real", en: "Real number" }
+tipo: definicion
+definicion:
+  es: 'Los racionales junto con los irracionales: todos los números de la recta. Su conjunto se escribe $\mathbb{R}$.'
+  en: 'The rational numbers together with the irrational ones: all the numbers on the line. Their set is written $\mathbb{R}$.'
+formula: '$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$'
+relacionados: [numero-racional, numero-irracional, recta-real]

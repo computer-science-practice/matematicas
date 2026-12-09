@@ -1,0 +1,344 @@
+---
+title: 'Tema 11. Derivadas'
+description: Tasa de variación media, derivada en un punto, recta tangente, función derivada, tabla de derivadas, reglas de derivación y regla de la cadena, crecimiento y extremos, curvatura, optimización y representación de funciones.
+sidebar:
+  label: '11. Derivadas'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../components/Grafica.astro';
+
+La derivada mide **lo deprisa que cambia** una función. Si una función da la posición de un coche,
+su derivada es la velocidad; si da la carga de un condensador, su derivada es la intensidad. Además
+de medir el cambio, la derivada permite encontrar dónde crece o decrece una función, dónde alcanza
+sus máximos y mínimos y cómo es su gráfica. Es la herramienta central de la asignatura.
+
+## Tasa de variación media
+
+<Explica concepto="tasa-de-variacion-media">
+
+La **tasa de variación media** de $f$ en un intervalo $[a, b]$ es lo que cambia la función por cada
+unidad de $x$:
+
+$$
+\text{TVM}[a, b] = \frac{f(b) - f(a)}{b - a}.
+$$
+
+Si $f(t)$ es la posición de un móvil en el instante $t$, la tasa de variación media es su
+**velocidad media**: distancia recorrida entre tiempo empleado.
+
+Geométricamente, es la **pendiente** de la recta que une los puntos $(a, f(a))$ y $(b, f(b))$ de la
+gráfica, llamada recta **secante**. Para $f(x) = x^2$ en $[1, 3]$:
+
+$$
+\text{TVM}[1, 3] = \frac{9 - 1}{3 - 1} = 4.
+$$
+
+</Explica>
+
+## La derivada en un punto
+
+<Explica concepto="derivada-en-un-punto">
+
+La velocidad media no dice cuál es la velocidad **en un instante** concreto. Para obtenerla, se toma
+un intervalo cada vez más pequeño, $[a, a + h]$, y se calcula el límite cuando $h$ tiende a $0$.
+Ese límite es la **derivada** de $f$ en $a$:
+
+$$
+f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}.
+$$
+
+Si el límite existe (y es finito), se dice que $f$ es **derivable** en $a$.
+
+**Ejemplo.** Para $f(x) = x^2$ en $a = 3$:
+
+$$
+f'(3) = \lim_{h \to 0} \frac{(3 + h)^2 - 9}{h} = \lim_{h \to 0} \frac{6h + h^2}{h} = \lim_{h \to 0} (6 + h) = 6.
+$$
+
+Al sustituir $h = 0$ directamente sale $\frac{0}{0}$: siempre es así, y por eso hay que simplificar,
+como en el tema 10.
+
+**Interpretación geométrica.** Al encoger el intervalo, la recta secante gira hasta convertirse en
+la recta **tangente** a la gráfica en el punto $(a, f(a))$. Por tanto, **la derivada es la pendiente
+de la tangente**: dice lo inclinada que está la gráfica en ese punto.
+
+<Grafica
+	descripcion="Parábola y = x², la recta secante que pasa por (1, 1) y (3, 9), con pendiente 4, y la recta tangente en (1, 1), con pendiente 2."
+	x={[-1, 4]} y={[-2, 10]} paso={[1, 2]}
+	curvas={[
+		{ f: (x) => x * x, etiqueta: '$f(x) = x^2$' },
+		{ f: (x) => 4 * x - 3, etiqueta: 'secante, pendiente $4$', color: 1, discontinua: true },
+		{ f: (x) => 2 * x - 1, etiqueta: 'tangente en $x = 1$, pendiente $2$', color: 2 },
+	]}
+	puntos={[{ x: 1, y: 1 }, { x: 3, y: 9 }]}
+/>
+
+**Derivable y continua.** Si una función es derivable en un punto, también es continua en él. Al
+revés no: $|x|$ es continua en $0$, pero su gráfica tiene un **pico** (punto anguloso). Por la
+izquierda la pendiente es $-1$ y por la derecha $1$, así que no hay una tangente única y no es
+derivable en $0$.
+
+</Explica>
+
+<Explica concepto="recta-tangente">
+
+**La recta tangente.** Como pasa por $(a, f(a))$ y tiene pendiente $f'(a)$, su ecuación es la
+ecuación punto-pendiente del tema 7:
+
+$$
+y - f(a) = f'(a)(x - a).
+$$
+
+Para $f(x) = x^2$ en $a = 1$: $f(1) = 1$ y $f'(1) = 2$ (con la definición, como antes), así que la
+tangente es $y - 1 = 2(x - 1)$, es decir, $y = 2x - 1$. Es la recta verde de la gráfica.
+
+Cerca del punto, la tangente se parece mucho a la curva: sirve para **aproximar** la función por una
+recta, una idea muy usada en ingeniería.
+
+</Explica>
+
+## La función derivada
+
+<Explica concepto="funcion-derivada">
+
+Calculando la derivada en cada punto se obtiene una nueva función, la **función derivada** $f'$:
+
+$$
+f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}.
+$$
+
+Para $f(x) = x^2$, el mismo cálculo de antes con $x$ en lugar de $3$ da $f'(x) = 2x$: la pendiente
+en cada punto es el doble de su abscisa. Por eso $f'(3) = 6$ y $f'(1) = 2$.
+
+Otra notación muy usada, sobre todo en física e ingeniería, es la de Leibniz: $\frac{df}{dx}$ o
+$\frac{dy}{dx}$, que recuerda que la derivada es un cociente de variaciones muy pequeñas.
+
+La derivada de la derivada es la **derivada segunda**, $f''$, y así sucesivamente. Si $f$ es la
+posición, $f'$ es la velocidad y $f''$ la aceleración.
+
+</Explica>
+
+## Cálculo de derivadas
+
+<Explica concepto="tabla-de-derivadas">
+
+En la práctica no se usa la definición, sino una **tabla** con las derivadas de las funciones
+elementales y unas pocas reglas para combinarlas.
+
+| Función | Derivada |
+|---|---|
+| $k$ (constante) | $0$ |
+| $x^n$ | $n x^{n-1}$ |
+| $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ |
+| $e^x$ | $e^x$ |
+| $a^x$ | $a^x \ln a$ |
+| $\ln x$ | $\dfrac{1}{x}$ |
+| $\log_a x$ | $\dfrac{1}{x \ln a}$ |
+| $\operatorname{sen} x$ | $\cos x$ |
+| $\cos x$ | $-\operatorname{sen} x$ |
+| $\operatorname{tg} x$ | $\dfrac{1}{\cos^2 x} = 1 + \operatorname{tg}^2 x$ |
+| $\operatorname{arcsen} x$ | $\dfrac{1}{\sqrt{1 - x^2}}$ |
+| $\operatorname{arctg} x$ | $\dfrac{1}{1 + x^2}$ |
+
+La regla de la potencia vale para cualquier exponente, también negativo o fraccionario: escribiendo
+$\frac{1}{x^2} = x^{-2}$, su derivada es $-2x^{-3} = -\frac{2}{x^3}$; y $\sqrt{x} = x^{1/2}$ da
+$\frac{1}{2} x^{-1/2} = \frac{1}{2\sqrt{x}}$, como en la tabla.
+
+La exponencial $e^x$ es su propia derivada: por eso es tan importante, como se adelantó en el
+tema 9.
+
+</Explica>
+
+<Explica concepto="reglas-de-derivacion">
+
+**Reglas de derivación.** Para funciones construidas con operaciones:
+
+| Regla | Fórmula |
+|---|---|
+| Suma y resta | $(f \pm g)' = f' \pm g'$ |
+| Número por función | $(k f)' = k f'$ |
+| Producto | $(f \cdot g)' = f' g + f g'$ |
+| Cociente | $\left(\dfrac{f}{g}\right)' = \dfrac{f' g - f g'}{g^2}$ |
+
+Ejemplos:
+
+$$
+(3x^4 - 5x + 2)' = 12x^3 - 5, \qquad
+(x^2 \operatorname{sen} x)' = 2x \operatorname{sen} x + x^2 \cos x,
+$$
+
+$$
+\left(\frac{x}{x + 1}\right)' = \frac{1 \cdot (x + 1) - x \cdot 1}{(x + 1)^2} = \frac{1}{(x + 1)^2}.
+$$
+
+La derivada de un producto **no** es el producto de las derivadas, ni la de un cociente el cociente
+de las derivadas.
+
+</Explica>
+
+<Explica concepto="regla-de-la-cadena">
+
+**Regla de la cadena.** Para derivar una **composición** (tema 6), se deriva la función de fuera
+dejando dentro lo que hay, y se multiplica por la derivada de la de dentro:
+
+$$
+\bigl(g(f(x))\bigr)' = g'\bigl(f(x)\bigr) \cdot f'(x).
+$$
+
+Lo más útil es reconocer qué está «dentro». Algunos ejemplos:
+
+| Función | Fuera / dentro | Derivada |
+|---|---|---|
+| $\operatorname{sen}(x^2)$ | $\operatorname{sen}$ / $x^2$ | $\cos(x^2) \cdot 2x$ |
+| $e^{3x}$ | $e^{(\,)}$ / $3x$ | $e^{3x} \cdot 3$ |
+| $(2x + 1)^5$ | potencia / $2x + 1$ | $5(2x + 1)^4 \cdot 2 = 10(2x + 1)^4$ |
+| $\sqrt{x^2 + 1}$ | raíz / $x^2 + 1$ | $\dfrac{1}{2\sqrt{x^2 + 1}} \cdot 2x = \dfrac{x}{\sqrt{x^2 + 1}}$ |
+| $\ln(x^2 + 1)$ | $\ln$ / $x^2 + 1$ | $\dfrac{1}{x^2 + 1} \cdot 2x = \dfrac{2x}{x^2 + 1}$ |
+
+Si hay varias capas, se aplica la regla una vez por capa, de fuera hacia dentro:
+$\bigl(\operatorname{sen}^2(3x)\bigr)' = 2\operatorname{sen}(3x) \cdot \cos(3x) \cdot 3$.
+
+</Explica>
+
+## Crecimiento y extremos
+
+<Explica concepto="monotonia-y-extremos">
+
+Como la derivada es la pendiente de la tangente, su **signo** dice si la función sube o baja:
+
+- Si $f'(x) > 0$ en un intervalo, $f$ es **creciente** en él.
+- Si $f'(x) < 0$, es **decreciente**.
+
+En un máximo o un mínimo relativo (de una función derivable) la tangente es horizontal, así que
+$f'(x) = 0$. Los puntos donde $f'(x) = 0$ se llaman **puntos críticos** (o singulares), y entre
+ellos están los extremos. Pero no todos lo son: $x^3$ tiene $f'(0) = 0$ y sigue creciendo a los
+dos lados.
+
+**Cómo se estudia.** Con $f(x) = x^3 - 3x$:
+
+1. Derivar y factorizar: $f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$.
+2. Puntos críticos: $f'(x) = 0$ en $x = -1$ y $x = 1$.
+3. Signo de $f'$ en cada intervalo, probando un valor:
+
+| Intervalo | $(-\infty, -1)$ | $(-1, 1)$ | $(1, +\infty)$ |
+|---|---|---|---|
+| Signo de $f'$ | $+$ | $-$ | $+$ |
+| $f$ | crece | decrece | crece |
+
+4. Extremos: en $x = -1$ pasa de crecer a decrecer, **máximo** relativo en $(-1, f(-1)) = (-1, 2)$;
+   en $x = 1$ pasa de decrecer a crecer, **mínimo** relativo en $(1, -2)$.
+
+Es exactamente lo que se veía en la gráfica del tema 6, pero ahora calculado a partir de la fórmula.
+
+**Criterio de la derivada segunda.** Otra forma de clasificar un punto crítico $a$: si
+$f''(a) < 0$, es un máximo; si $f''(a) > 0$, un mínimo (si $f''(a) = 0$, no decide). Aquí
+$f''(x) = 6x$: $f''(-1) = -6 < 0$, máximo, y $f''(1) = 6 > 0$, mínimo.
+
+Hay que estudiar también los puntos donde $f'$ no existe o $f$ no es continua, porque ahí también
+puede cambiar el crecimiento.
+
+</Explica>
+
+## Curvatura y puntos de inflexión
+
+<Explica concepto="concavidad">
+
+La derivada segunda dice cómo **se curva** la gráfica:
+
+- Si $f''(x) > 0$, la pendiente va aumentando y la gráfica se curva **hacia arriba**, con forma de
+  $\cup$, como $x^2$.
+- Si $f''(x) < 0$, la pendiente va disminuyendo y la gráfica se curva **hacia abajo**, con forma de
+  $\cap$, como $-x^2$.
+
+Un **punto de inflexión** es un punto de la gráfica donde cambia la curvatura. Se buscan entre los
+puntos con $f''(x) = 0$, comprobando que $f''$ cambia de signo.
+
+Para $f(x) = x^3 - 3x$, $f''(x) = 6x$: forma $\cap$ en $(-\infty, 0)$, forma $\cup$ en
+$(0, +\infty)$ y punto de inflexión en $(0, 0)$.
+
+Los nombres **cóncava** y **convexa** se usan en sentidos opuestos según el libro (y según el país).
+Ante la duda, conviene decir «hacia arriba» o «hacia abajo», o dibujar $\cup$ y $\cap$.
+
+</Explica>
+
+## Optimización
+
+<Explica concepto="optimizacion">
+
+Muchos problemas de ingeniería consisten en encontrar el **mejor** valor posible: el máximo volumen,
+el mínimo coste, el menor material. Con derivadas se resuelven en cuatro pasos:
+
+1. Escribir la magnitud que se quiere optimizar como **función de una sola variable**, usando los
+   datos del problema para eliminar las demás.
+2. Fijar el intervalo de valores que tienen sentido.
+3. Derivar e igualar a $0$.
+4. Comprobar que es un máximo o un mínimo (y compararlo con los extremos del intervalo), y responder
+   a la pregunta.
+
+**Ejemplo.** De una chapa cuadrada de $12$ cm de lado se recortan cuatro cuadrados iguales en las
+esquinas y se doblan los lados para hacer una caja sin tapa. ¿Qué lado deben tener los cuadrados
+para que el volumen sea máximo?
+
+1. Si el lado de los cuadrados es $x$, la base mide $12 - 2x$ y la altura es $x$:
+   $V(x) = x(12 - 2x)^2$.
+2. Tiene sentido para $0 < x < 6$.
+3. $V'(x) = (12 - 2x)^2 + x \cdot 2(12 - 2x)(-2) = (12 - 2x)(12 - 6x)$, que se anula en $x = 6$
+   (fuera del intervalo) y en $x = 2$.
+4. $V'$ es positiva antes de $2$ y negativa después: es un máximo. Los cuadrados deben medir
+   $2$ cm, y la caja tiene $V(2) = 2 \cdot 8^2 = 128$ cm³.
+
+</Explica>
+
+## Representación de funciones
+
+<Explica concepto="estudio-de-una-funcion">
+
+Con todo lo visto se puede dibujar la gráfica de una función a partir de su fórmula. El orden
+habitual:
+
+1. **Dominio** y puntos de discontinuidad.
+2. **Cortes con los ejes** y, si es fácil, signo.
+3. **Simetrías** (par, impar).
+4. **Asíntotas**: verticales, horizontales y oblicuas (tema 10).
+5. **Crecimiento y extremos**, con $f'$.
+6. **Curvatura e inflexiones**, con $f''$.
+
+**Ejemplo.** $f(x) = \dfrac{x^2}{x - 1}$.
+
+1. Dominio: $\mathbb{R} \setminus \{1\}$.
+2. Cortes: solo $(0, 0)$.
+3. No es par ni impar.
+4. Asíntota vertical $x = 1$. Dividiendo, $\frac{x^2}{x - 1} = x + 1 + \frac{1}{x - 1}$, así que la
+   recta $y = x + 1$ es una asíntota oblicua.
+5. $f'(x) = \dfrac{2x(x - 1) - x^2}{(x - 1)^2} = \dfrac{x(x - 2)}{(x - 1)^2}$. El denominador es
+   positivo, así que el signo es el de $x(x - 2)$: crece en $(-\infty, 0)$ y $(2, +\infty)$, decrece
+   en $(0, 1)$ y $(1, 2)$. Máximo relativo en $(0, 0)$ y mínimo relativo en $(2, 4)$.
+6. $f''(x) = \dfrac{2}{(x - 1)^3}$: forma $\cap$ para $x < 1$ y forma $\cup$ para $x > 1$. No hay
+   punto de inflexión, porque en $x = 1$ la función no existe.
+
+<Grafica
+	descripcion="Gráfica de y = x²/(x − 1): a la izquierda de x = 1 tiene un máximo en (0, 0) y cae hacia menos infinito; a la derecha baja desde más infinito hasta el mínimo (2, 4) y vuelve a subir; asíntotas x = 1 e y = x + 1."
+	x={[-5, 6]} y={[-8, 10]} paso={[1, 2]}
+	curvas={[
+		{ f: (x) => (x * x) / (x - 1), etiqueta: '$f(x) = \\frac{x^2}{x - 1}$' },
+		{ f: (x) => x + 1, etiqueta: '$y = x + 1$', discontinua: true, color: 1 },
+	]}
+	verticales={[1]}
+	puntos={[{ x: 0, y: 0, etiqueta: 'máx.' }, { x: 2, y: 4, etiqueta: 'mín.' }]}
+/>
+
+Llama la atención que el «máximo» valga menos que el «mínimo»: los extremos relativos solo comparan
+con los puntos cercanos.
+
+</Explica>
+
+## Para practicar
+
+- Calcula con la definición la derivada de $f(x) = 3x^2 - x$ en $x = 2$, y halla la recta tangente en ese punto.
+- Deriva $f(x) = 4x^3 - \dfrac{2}{x} + \sqrt{x}$, $g(x) = x e^x$ y $h(x) = \dfrac{\ln x}{x}$.
+- Deriva $f(x) = \cos(5x - 1)$, $g(x) = e^{-x^2}$ y $h(x) = \ln(\operatorname{sen} x)$.
+- Halla los intervalos de crecimiento, los extremos y los puntos de inflexión de $f(x) = x^3 - 6x^2 + 9x$.
+- Entre todos los rectángulos de perímetro $40$ m, ¿cuál tiene área máxima? Resuélvelo con derivadas.
+- Representa $f(x) = \dfrac{x}{x^2 + 1}$: dominio, simetría, asíntotas, crecimiento y extremos.

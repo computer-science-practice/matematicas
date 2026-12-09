@@ -1,0 +1,346 @@
+---
+title: 'Topic 11. Derivatives'
+description: Average rate of change, derivative at a point, tangent line, the derivative function, table of derivatives, differentiation rules and the chain rule, increasing intervals and extrema, concavity, optimisation and curve sketching.
+sidebar:
+  label: '11. Derivatives'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../../components/Grafica.astro';
+
+The derivative measures **how fast** a function changes. If a function gives the position of a
+car, its derivative is the velocity; if it gives the charge of a capacitor, its derivative is the
+current. Besides measuring change, the derivative tells you where a function increases or
+decreases, where it reaches its maxima and minima and what its graph looks like. It is the central
+tool of the subject.
+
+## Average rate of change
+
+<Explica concepto="tasa-de-variacion-media">
+
+The **average rate of change** of $f$ on an interval $[a, b]$ is how much the function changes per
+unit of $x$:
+
+$$
+\frac{f(b) - f(a)}{b - a}.
+$$
+
+If $f(t)$ is the position of a moving object at time $t$, the average rate of change is its
+**average velocity**: distance travelled divided by time taken.
+
+Geometrically, it is the **slope** of the line joining the points $(a, f(a))$ and $(b, f(b))$ of
+the graph, called a **secant** line. For $f(x) = x^2$ on $[1, 3]$:
+
+$$
+\frac{f(3) - f(1)}{3 - 1} = \frac{9 - 1}{3 - 1} = 4.
+$$
+
+</Explica>
+
+## The derivative at a point
+
+<Explica concepto="derivada-en-un-punto">
+
+The average velocity does not tell you the velocity **at a given instant**. To get it, take a
+smaller and smaller interval, $[a, a + h]$, and compute the limit as $h$ tends to $0$. That limit is
+the **derivative** of $f$ at $a$:
+
+$$
+f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}.
+$$
+
+If the limit exists (and is finite), $f$ is said to be **differentiable** at $a$.
+
+**Example.** For $f(x) = x^2$ at $a = 3$:
+
+$$
+f'(3) = \lim_{h \to 0} \frac{(3 + h)^2 - 9}{h} = \lim_{h \to 0} \frac{6h + h^2}{h} = \lim_{h \to 0} (6 + h) = 6.
+$$
+
+Substituting $h = 0$ directly gives $\frac{0}{0}$: it always does, which is why you have to
+simplify, as in topic 10.
+
+**Geometric meaning.** As the interval shrinks, the secant line turns until it becomes the
+**tangent** line to the graph at the point $(a, f(a))$. So **the derivative is the slope of the
+tangent**: it tells how steep the graph is at that point.
+
+<Grafica
+	descripcion="Parabola y = x², the secant line through (1, 1) and (3, 9), with slope 4, and the tangent line at (1, 1), with slope 2."
+	x={[-1, 4]} y={[-2, 10]} paso={[1, 2]}
+	curvas={[
+		{ f: (x) => x * x, etiqueta: '$f(x) = x^2$' },
+		{ f: (x) => 4 * x - 3, etiqueta: 'secant, slope $4$', color: 1, discontinua: true },
+		{ f: (x) => 2 * x - 1, etiqueta: 'tangent at $x = 1$, slope $2$', color: 2 },
+	]}
+	puntos={[{ x: 1, y: 1 }, { x: 3, y: 9 }]}
+/>
+
+**Differentiable and continuous.** If a function is differentiable at a point, it is also
+continuous there. Not the other way round: $|x|$ is continuous at $0$, but its graph has a
+**corner**. From the left the slope is $-1$ and from the right $1$, so there is no single tangent and
+it is not differentiable at $0$.
+
+</Explica>
+
+<Explica concepto="recta-tangente">
+
+**The tangent line.** Since it passes through $(a, f(a))$ with slope $f'(a)$, its equation is the
+point-slope form of topic 7:
+
+$$
+y - f(a) = f'(a)(x - a).
+$$
+
+For $f(x) = x^2$ at $a = 1$: $f(1) = 1$ and $f'(1) = 2$ (from the definition, as before), so the
+tangent is $y - 1 = 2(x - 1)$, that is, $y = 2x - 1$. It is the green line in the graph.
+
+Near the point, the tangent is very close to the curve: it can be used to **approximate** the
+function by a line, an idea used a lot in engineering.
+
+</Explica>
+
+## The derivative function
+
+<Explica concepto="funcion-derivada">
+
+Computing the derivative at every point gives a new function, the **derivative function** $f'$:
+
+$$
+f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}.
+$$
+
+For $f(x) = x^2$, the same computation as before with $x$ instead of $3$ gives $f'(x) = 2x$: the
+slope at each point is twice its $x$-coordinate. That is why $f'(3) = 6$ and $f'(1) = 2$.
+
+Another very common notation, especially in physics and engineering, is Leibniz's: $\frac{df}{dx}$
+or $\frac{dy}{dx}$, a reminder that the derivative is a ratio of very small changes.
+
+The derivative of the derivative is the **second derivative**, $f''$, and so on. If $f$ is a
+position, $f'$ is the velocity and $f''$ the acceleration.
+
+</Explica>
+
+## Computing derivatives
+
+<Explica concepto="tabla-de-derivadas">
+
+In practice the definition is not used; instead there is a **table** with the derivatives of the
+elementary functions and a few rules to combine them.
+
+| Function | Derivative |
+|---|---|
+| $k$ (constant) | $0$ |
+| $x^n$ | $n x^{n-1}$ |
+| $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ |
+| $e^x$ | $e^x$ |
+| $a^x$ | $a^x \ln a$ |
+| $\ln x$ | $\dfrac{1}{x}$ |
+| $\log_a x$ | $\dfrac{1}{x \ln a}$ |
+| $\operatorname{sen} x$ | $\cos x$ |
+| $\cos x$ | $-\operatorname{sen} x$ |
+| $\operatorname{tg} x$ | $\dfrac{1}{\cos^2 x} = 1 + \operatorname{tg}^2 x$ |
+| $\operatorname{arcsen} x$ | $\dfrac{1}{\sqrt{1 - x^2}}$ |
+| $\operatorname{arctg} x$ | $\dfrac{1}{1 + x^2}$ |
+
+The power rule works for any exponent, including negative and fractional ones: writing
+$\frac{1}{x^2} = x^{-2}$, its derivative is $-2x^{-3} = -\frac{2}{x^3}$; and $\sqrt{x} = x^{1/2}$
+gives $\frac{1}{2} x^{-1/2} = \frac{1}{2\sqrt{x}}$, as in the table.
+
+The exponential $e^x$ is its own derivative: that is why it is so important, as anticipated in
+topic 9.
+
+</Explica>
+
+<Explica concepto="reglas-de-derivacion">
+
+**Differentiation rules.** For functions built with operations:
+
+| Rule | Formula |
+|---|---|
+| Sum and difference | $(f \pm g)' = f' \pm g'$ |
+| Constant multiple | $(k f)' = k f'$ |
+| Product | $(f \cdot g)' = f' g + f g'$ |
+| Quotient | $\left(\dfrac{f}{g}\right)' = \dfrac{f' g - f g'}{g^2}$ |
+
+Examples:
+
+$$
+(3x^4 - 5x + 2)' = 12x^3 - 5, \qquad
+(x^2 \operatorname{sen} x)' = 2x \operatorname{sen} x + x^2 \cos x,
+$$
+
+$$
+\left(\frac{x}{x + 1}\right)' = \frac{1 \cdot (x + 1) - x \cdot 1}{(x + 1)^2} = \frac{1}{(x + 1)^2}.
+$$
+
+The derivative of a product is **not** the product of the derivatives, and that of a quotient is not
+the quotient of the derivatives.
+
+</Explica>
+
+<Explica concepto="regla-de-la-cadena">
+
+**Chain rule.** To differentiate a **composition** (topic 6), differentiate the outer function
+leaving the inside as it is, and multiply by the derivative of the inner one:
+
+$$
+\bigl(g(f(x))\bigr)' = g'\bigl(f(x)\bigr) \cdot f'(x).
+$$
+
+The key skill is recognising what is “inside”. Some examples:
+
+| Function | Outer / inner | Derivative |
+|---|---|---|
+| $\operatorname{sen}(x^2)$ | $\operatorname{sen}$ / $x^2$ | $\cos(x^2) \cdot 2x$ |
+| $e^{3x}$ | $e^{(\,)}$ / $3x$ | $e^{3x} \cdot 3$ |
+| $(2x + 1)^5$ | power / $2x + 1$ | $5(2x + 1)^4 \cdot 2 = 10(2x + 1)^4$ |
+| $\sqrt{x^2 + 1}$ | root / $x^2 + 1$ | $\dfrac{1}{2\sqrt{x^2 + 1}} \cdot 2x = \dfrac{x}{\sqrt{x^2 + 1}}$ |
+| $\ln(x^2 + 1)$ | $\ln$ / $x^2 + 1$ | $\dfrac{1}{x^2 + 1} \cdot 2x = \dfrac{2x}{x^2 + 1}$ |
+
+With several layers, apply the rule once per layer, from the outside in:
+$\bigl(\operatorname{sen}^2(3x)\bigr)' = 2\operatorname{sen}(3x) \cdot \cos(3x) \cdot 3$.
+
+</Explica>
+
+## Increasing intervals and extrema
+
+<Explica concepto="monotonia-y-extremos">
+
+Since the derivative is the slope of the tangent, its **sign** tells whether the function goes up or
+down:
+
+- If $f'(x) > 0$ on an interval, $f$ is **increasing** there.
+- If $f'(x) < 0$, it is **decreasing**.
+
+At a local maximum or minimum (of a differentiable function) the tangent is horizontal, so
+$f'(x) = 0$. The points where $f'(x) = 0$ are called **critical points** (or stationary points), and
+the extrema are among them. But not all of them are extrema: $x^3$ has $f'(0) = 0$ and keeps
+increasing on both sides.
+
+**How to study it.** With $f(x) = x^3 - 3x$:
+
+1. Differentiate and factorise: $f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$.
+2. Critical points: $f'(x) = 0$ at $x = -1$ and $x = 1$.
+3. Sign of $f'$ on each interval, by testing a value:
+
+| Interval | $(-\infty, -1)$ | $(-1, 1)$ | $(1, +\infty)$ |
+|---|---|---|---|
+| Sign of $f'$ | $+$ | $-$ | $+$ |
+| $f$ | increases | decreases | increases |
+
+4. Extrema: at $x = -1$ it changes from increasing to decreasing, local **maximum** at
+   $(-1, f(-1)) = (-1, 2)$; at $x = 1$ it changes from decreasing to increasing, local **minimum** at
+   $(1, -2)$.
+
+It is exactly what the graph showed in topic 6, but now computed from the formula.
+
+**Second derivative test.** Another way to classify a critical point $a$: if $f''(a) < 0$, it is a
+maximum; if $f''(a) > 0$, a minimum (if $f''(a) = 0$, the test is inconclusive). Here $f''(x) = 6x$:
+$f''(-1) = -6 < 0$, maximum, and $f''(1) = 6 > 0$, minimum.
+
+You must also study the points where $f'$ does not exist or $f$ is not continuous, because the
+behaviour can change there too.
+
+</Explica>
+
+## Concavity and inflection points
+
+<Explica concepto="concavidad">
+
+The second derivative tells how the graph **bends**:
+
+- If $f''(x) > 0$, the slope keeps increasing and the graph bends **upwards**, in a $\cup$ shape,
+  like $x^2$ (concave up).
+- If $f''(x) < 0$, the slope keeps decreasing and the graph bends **downwards**, in a $\cap$ shape,
+  like $-x^2$ (concave down).
+
+An **inflection point** is a point of the graph where the bending changes. Look for them among the
+points with $f''(x) = 0$, checking that $f''$ changes sign.
+
+For $f(x) = x^3 - 3x$, $f''(x) = 6x$: $\cap$ shape on $(-\infty, 0)$, $\cup$ shape on
+$(0, +\infty)$ and an inflection point at $(0, 0)$.
+
+The words **concave** and **convex** are used in opposite senses depending on the book (and the
+country; Spanish texts often swap them). When in doubt, say “upwards” or “downwards”, or draw
+$\cup$ and $\cap$.
+
+</Explica>
+
+## Optimisation
+
+<Explica concepto="optimizacion">
+
+Many engineering problems are about finding the **best** possible value: maximum volume, minimum
+cost, least material. With derivatives they are solved in four steps:
+
+1. Write the quantity to optimise as a **function of a single variable**, using the data of the
+   problem to eliminate the others.
+2. Set the interval of values that make sense.
+3. Differentiate and set equal to $0$.
+4. Check it is a maximum or minimum (and compare with the ends of the interval), and answer the
+   question.
+
+**Example.** From a square sheet with side $12$ cm, four equal squares are cut from the corners and
+the sides are folded up to make an open box. What side should the squares have for the volume to be
+maximal?
+
+1. If the side of the squares is $x$, the base measures $12 - 2x$ and the height is $x$:
+   $V(x) = x(12 - 2x)^2$.
+2. It makes sense for $0 < x < 6$.
+3. $V'(x) = (12 - 2x)^2 + x \cdot 2(12 - 2x)(-2) = (12 - 2x)(12 - 6x)$, which is zero at $x = 6$
+   (outside the interval) and at $x = 2$.
+4. $V'$ is positive before $2$ and negative after: it is a maximum. The squares should measure
+   $2$ cm, and the box holds $V(2) = 2 \cdot 8^2 = 128$ cm³.
+
+</Explica>
+
+## Curve sketching
+
+<Explica concepto="estudio-de-una-funcion">
+
+With everything seen so far you can draw the graph of a function from its formula. The usual order:
+
+1. **Domain** and points of discontinuity.
+2. **Intercepts** and, if easy, sign.
+3. **Symmetry** (even, odd).
+4. **Asymptotes**: vertical, horizontal and oblique (topic 10).
+5. **Increasing intervals and extrema**, with $f'$.
+6. **Concavity and inflections**, with $f''$.
+
+**Example.** $f(x) = \dfrac{x^2}{x - 1}$.
+
+1. Domain: $\mathbb{R} \setminus \{1\}$.
+2. Intercepts: only $(0, 0)$.
+3. It is neither even nor odd.
+4. Vertical asymptote $x = 1$. Dividing, $\frac{x^2}{x - 1} = x + 1 + \frac{1}{x - 1}$, so the line
+   $y = x + 1$ is an oblique asymptote.
+5. $f'(x) = \dfrac{2x(x - 1) - x^2}{(x - 1)^2} = \dfrac{x(x - 2)}{(x - 1)^2}$. The denominator is
+   positive, so the sign is that of $x(x - 2)$: increasing on $(-\infty, 0)$ and $(2, +\infty)$,
+   decreasing on $(0, 1)$ and $(1, 2)$. Local maximum at $(0, 0)$ and local minimum at $(2, 4)$.
+6. $f''(x) = \dfrac{2}{(x - 1)^3}$: $\cap$ shape for $x < 1$ and $\cup$ shape for $x > 1$. There is
+   no inflection point, because the function does not exist at $x = 1$.
+
+<Grafica
+	descripcion="Graph of y = x²/(x − 1): to the left of x = 1 it has a maximum at (0, 0) and drops to minus infinity; to the right it comes down from plus infinity to the minimum (2, 4) and rises again; asymptotes x = 1 and y = x + 1."
+	x={[-5, 6]} y={[-8, 10]} paso={[1, 2]}
+	curvas={[
+		{ f: (x) => (x * x) / (x - 1), etiqueta: '$f(x) = \\frac{x^2}{x - 1}$' },
+		{ f: (x) => x + 1, etiqueta: '$y = x + 1$', discontinua: true, color: 1 },
+	]}
+	verticales={[1]}
+	puntos={[{ x: 0, y: 0, etiqueta: 'max.' }, { x: 2, y: 4, etiqueta: 'min.' }]}
+/>
+
+Note that the “maximum” is lower than the “minimum”: local extrema only compare with nearby points.
+
+</Explica>
+
+## Practice
+
+- Use the definition to compute the derivative of $f(x) = 3x^2 - x$ at $x = 2$, and find the tangent line at that point.
+- Differentiate $f(x) = 4x^3 - \dfrac{2}{x} + \sqrt{x}$, $g(x) = x e^x$ and $h(x) = \dfrac{\ln x}{x}$.
+- Differentiate $f(x) = \cos(5x - 1)$, $g(x) = e^{-x^2}$ and $h(x) = \ln(\operatorname{sen} x)$.
+- Find the increasing intervals, extrema and inflection points of $f(x) = x^3 - 6x^2 + 9x$.
+- Among all rectangles with perimeter $40$ m, which has the largest area? Solve it with derivatives.
+- Sketch $f(x) = \dfrac{x}{x^2 + 1}$: domain, symmetry, asymptotes, increasing intervals and extrema.

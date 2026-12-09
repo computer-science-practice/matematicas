@@ -11,7 +11,7 @@ tema.
 
 ## Números y álgebra
 
-1. Números
+1. [Números](tema-1/)
 2. Ecuaciones e inecuaciones
 3. Sistemas de ecuaciones
 4. Polinomios

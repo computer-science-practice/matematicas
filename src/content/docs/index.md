@@ -25,7 +25,7 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 
 ### Números y álgebra
 
-1. Números
+1. [Números](temario/tema-1/) · [resumen](resumen/tema-1/)
 2. Ecuaciones e inecuaciones
 3. Sistemas de ecuaciones
 4. Polinomios

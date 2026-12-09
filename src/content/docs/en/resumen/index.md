@@ -11,7 +11,7 @@ topic.
 
 ## Numbers and algebra
 
-1. Numbers
+1. [Numbers](tema-1/)
 2. Equations and inequalities
 3. Systems of equations
 4. Polynomials

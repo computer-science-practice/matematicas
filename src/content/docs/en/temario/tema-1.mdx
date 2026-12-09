@@ -1,0 +1,587 @@
+---
+title: 'Topic 1. Numbers'
+description: Natural numbers, integers, rational and real numbers; divisibility, fractions, powers, roots, intervals, scientific notation and special products.
+sidebar:
+  label: '1. Numbers'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Everything that comes later (equations, matrices, functions, derivatives) is written with numbers
+and the operations between them. This topic reviews the kinds of numbers, from the simplest to
+the most general, and the rules for operating with them without mistakes. You already know much
+of it: the aim is to have it fresh and well organised.
+
+Each kind of number appears to solve a problem the previous one could not: negative numbers let
+us always subtract, fractions let us always divide and irrational numbers fill the gaps left on
+the line.
+
+## Natural numbers
+
+<Explica concepto="numero-natural">
+
+The **natural numbers** are the ones we use for counting: $1, 2, 3, 4, \dots$ Their set is
+written $\mathbb{N}$:
+
+$$
+\mathbb{N} = \{1, 2, 3, \dots\}
+$$
+
+There are infinitely many, and each one has a next one. If you add or multiply two natural
+numbers, the result is another natural number. That does not always happen with subtraction
+and division: $3 - 5$ or $7 : 2$ do not give a natural number. That limitation is what forces us
+to extend the numbers in the following sections.
+
+Some books count $0$ as a natural number and others do not. Here we do not include it; when
+needed, we will write $\mathbb{N} \cup \{0\}$.
+
+</Explica>
+
+### Multiples and divisors
+
+<Explica concepto="divisor">
+
+When dividing a natural number $a$ by another one $b$ there are two cases:
+
+- The division is **exact**: $15 : 3 = 5$. We say that $3$ is a **divisor** of $15$ and that $15$
+  is a **multiple** of $3$. In other words, $15 = 3 \cdot 5$.
+- The division is **not exact**: $17 : 3$ does not give a natural number. What we can do is the
+  **integer division**, which gives a quotient and a remainder:
+
+$$
+\underbrace{17}_{\text{dividend}} = \underbrace{3}_{\text{divisor}} \cdot \underbrace{5}_{\text{quotient}} + \underbrace{2}_{\text{remainder}}
+$$
+
+The remainder is always smaller than the divisor. When the remainder is $0$, the division is
+exact.
+
+The multiples of a number are obtained by multiplying it by $1, 2, 3, \dots$: those of $4$ are
+$4, 8, 12, 16, \dots$ There are infinitely many. The divisors of a number, on the other hand, are
+few: those of $12$ are $1, 2, 3, 4, 6$ and $12$.
+
+</Explica>
+
+### Prime numbers
+
+<Explica concepto="numero-primo">
+
+A natural number greater than $1$ is **prime** if its only divisors are $1$ and itself. The first
+ones are $2, 3, 5, 7, 11, 13, 17, 19, 23, \dots$ The others are called **composite**: $12$ is
+composite because, besides $1$ and $12$, it is divided by $2, 3, 4$ and $6$. The number $1$ is
+neither prime nor composite.
+
+Primes are the building blocks of all the other numbers: any composite number can be written as a
+product of primes, and in only one way (apart from the order). This is its **prime
+factorisation**. To find it, divide by the smallest possible prime and repeat with the quotient:
+
+| Number | Prime that divides it |
+|---:|:---|
+| $90$ | $2$ |
+| $45$ | $3$ |
+| $15$ | $3$ |
+| $5$ | $5$ |
+| $1$ | |
+
+So $90 = 2 \cdot 3^2 \cdot 5$. In the same way, $24 = 2^3 \cdot 3$.
+
+</Explica>
+
+### Greatest common divisor and least common multiple
+
+We use the Spanish abbreviations, which are the ones you will find in Spanish universities:
+$\operatorname{mcd}$ for the greatest common divisor (gcd) and $\operatorname{mcm}$ for the least
+common multiple (lcm).
+
+<Explica concepto="maximo-comun-divisor">
+
+The **greatest common divisor** of several numbers, $\operatorname{mcd}$, is the largest number
+that divides all of them. With the prime factorisation it is quick to find: take **only the
+common factors**, each with the **smallest exponent**.
+
+$$
+24 = 2^3 \cdot 3, \quad 90 = 2 \cdot 3^2 \cdot 5 \quad\Longrightarrow\quad \operatorname{mcd}(24, 90) = 2 \cdot 3 = 6
+$$
+
+If the $\operatorname{mcd}$ of two numbers is $1$, they have no prime factor in common and are
+called **coprime**, even if neither of them is prime: $8$ and $9$ are coprime.
+
+</Explica>
+
+<Explica concepto="minimo-comun-multiplo">
+
+The **least common multiple**, $\operatorname{mcm}$, is the smallest number that is a multiple of
+all of them. Take **all the factors**, common and not common, each with the **largest
+exponent**:
+
+$$
+\operatorname{mcm}(24, 90) = 2^3 \cdot 3^2 \cdot 5 = 360
+$$
+
+A useful check: for two numbers, $\operatorname{mcd}(a, b) \cdot \operatorname{mcm}(a, b) = a \cdot b$.
+Here, $6 \cdot 360 = 2160 = 24 \cdot 90$.
+
+The $\operatorname{mcm}$ appears above all when adding fractions, to find a common denominator;
+the $\operatorname{mcd}$, when simplifying them.
+
+</Explica>
+
+## Integers
+
+<Explica concepto="numero-entero">
+
+To always be able to subtract, we add $0$ and the negative numbers. This gives the **integers**,
+$\mathbb{Z}$:
+
+$$
+\mathbb{Z} = \{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\}
+$$
+
+Positive numbers may carry the sign $+$ or none; negative ones always carry $-$. Every natural
+number is an integer, but not the other way round.
+
+To **order** them, picture a horizontal line with $0$ in the middle: numbers grow to the right.
+Therefore:
+
+- any positive number is greater than $0$, and $0$ is greater than any negative number;
+- between two negative numbers, the greater one is the one closer to $0$: $-2 > -7$, even though
+  $2 < 7$.
+
+Inequalities behave like this when operating:
+
+- Adding or subtracting the same number on both sides **keeps** the order: from $-3 < 2$ we get
+  $-3 + 5 < 2 + 5$, that is, $2 < 7$.
+- Multiplying or dividing both sides by a **positive** number keeps the order; by a **negative**
+  one, it **reverses** it: from $2 < 5$ we get $2 \cdot (-1) > 5 \cdot (-1)$, that is, $-2 > -5$.
+  This rule will be key when solving inequalities in topic 2.
+
+</Explica>
+
+<Explica concepto="valor-absoluto">
+
+The **absolute value** of a number is the number without its sign. It is written between bars:
+
+$$
+\lvert -4 \rvert = 4, \qquad \lvert 4 \rvert = 4, \qquad \lvert 0 \rvert = 0
+$$
+
+Geometrically it is the **distance to $0$**, which is why it is never negative. With letters,
+since we do not know the sign, it is defined by cases:
+
+$$
+\lvert a \rvert = \begin{cases} a & \text{if } a \ge 0 \\ -a & \text{if } a < 0 \end{cases}
+$$
+
+Careful with the second line: if $a$ is negative, $-a$ is positive. For example, if $a = -4$, then
+$-a = 4$. The distance between two numbers $a$ and $b$ is $\lvert a - b \rvert$.
+
+</Explica>
+
+<Explica concepto="regla-de-los-signos">
+
+To **add** integers: if they have the same sign, add the absolute values and keep the sign
+($-3 - 5 = -8$); if they have different signs, subtract them and take the sign of the one with
+the larger absolute value ($-8 + 3 = -5$). Subtracting is adding the opposite:
+$4 - (-2) = 4 + 2 = 6$.
+
+To **multiply** or **divide**, operate with the absolute values and get the sign from the **rule
+of signs**:
+
+| | $+$ | $-$ |
+|:-:|:-:|:-:|
+| $+$ | $+$ | $-$ |
+| $-$ | $-$ | $+$ |
+
+Equal signs give positive and different signs, negative: $(-4) \cdot (-1) = 4$ and
+$(-2) \cdot 3 = -6$.
+
+A consequence worth remembering for powers: a negative number raised to an **even** exponent
+gives a positive result, and to an **odd** one, a negative result. $(-5)^4 = 625$, but
+$(-2)^5 = -32$.
+
+</Explica>
+
+## Rational numbers
+
+<Explica concepto="numero-racional">
+
+To always be able to divide (except by $0$), **fractions** appear. A **rational number** is any
+number that can be written as $\frac{a}{b}$, with $a$ and $b$ integers and $b \ne 0$. The top one
+is the **numerator** and the bottom one, the **denominator**. Their set is $\mathbb{Q}$.
+
+Every integer is rational, because it is enough to give it denominator $1$: $-5 = \frac{-5}{1}$.
+So the sets sit one inside the other:
+
+$$
+\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q}
+$$
+
+The same rational number can be written with many fractions:
+$\frac{1}{2} = \frac{2}{4} = \frac{3}{6}$. And the sign can go on top, at the bottom or in front:
+$\frac{-22}{-11} = \frac{22}{11} = 2$ is an integer, while $\frac{-9}{4} = -\frac{9}{4}$ is not.
+
+**Decimal form.** Dividing the numerator by the denominator, a rational number always gives a
+decimal of one of these two kinds (in Spain the decimal separator is a comma):
+
+- **terminating**, with a finite number of decimals: $\frac{12}{5} = 2{,}4$;
+- **repeating**, with a group of digits that repeats forever, the **period**, marked with a bar:
+  $\frac{1}{3} = 0{,}333\dots = 0{,}\overline{3}$ and
+  $\frac{5627}{9900} = 0{,}56838383\dots = 0{,}56\overline{83}$.
+
+Conversely, every terminating or repeating decimal is rational. To turn it into a fraction:
+
+- **Terminating**: the number without the comma, over one followed by as many zeros as there are
+  decimals: $3{,}465 = \frac{3465}{1000}$.
+- **Repeating**: in the numerator, the number without the comma up to the end of the first
+  period minus the number without the comma up to just before the period; in the denominator, as
+  many $9$s as digits in the period followed by as many $0$s as decimal digits before the period:
+
+$$
+23{,}4\overline{52} = \frac{23452 - 234}{990} = \frac{23218}{990}
+$$
+
+Why does it work? Call $x = 0{,}\overline{3}$. Then $10x = 3{,}\overline{3}$ and, subtracting,
+$10x - x = 3$, so $x = \frac{3}{9} = \frac{1}{3}$. The rule above is this same trick done in one
+go.
+
+</Explica>
+
+### Simplifying fractions
+
+<Explica concepto="fraccion-irreducible">
+
+Two fractions are **equivalent** if they represent the same number. You can tell by
+cross-multiplying:
+
+$$
+\frac{a}{b} = \frac{c}{d} \iff a \cdot d = b \cdot c
+$$
+
+For example, $\frac{2}{3}$ and $\frac{8}{12}$ are equivalent because
+$2 \cdot 12 = 3 \cdot 8 = 24$.
+
+Multiplying or dividing the numerator and the denominator by the same number gives an equivalent
+fraction. **Simplifying** is dividing both by a common divisor; dividing by their
+$\operatorname{mcd}$ takes you in one step to the **irreducible fraction**, the one that cannot be
+simplified any further:
+
+$$
+\frac{18}{12} = \frac{18 : 6}{12 : 6} = \frac{3}{2}, \qquad \operatorname{mcd}(18, 12) = 6
+$$
+
+Only **factors** can be cancelled, never terms of a sum: in $\frac{2 + 3}{2}$ you cannot «cross
+out» the $2$; it equals $\frac{5}{2}$.
+
+</Explica>
+
+### Operating with fractions
+
+<Explica concepto="operaciones-con-fracciones">
+
+**Adding and subtracting.** With the same denominator, add the numerators and keep the
+denominator: $\frac{3}{4} + \frac{2}{4} = \frac{5}{4}$. With different denominators, first rewrite
+them as equivalent fractions with a common denominator. The handiest is the $\operatorname{mcm}$
+of the denominators:
+
+$$
+\frac{5}{6} + \frac{2}{9} = \frac{15}{18} + \frac{4}{18} = \frac{19}{18}, \qquad \operatorname{mcm}(6, 9) = 18
+$$
+
+Each numerator is multiplied by whatever its denominator was multiplied by: $18 : 6 = 3$, so
+$5 \cdot 3 = 15$; $18 : 9 = 2$, so $2 \cdot 2 = 4$. Multiplying the denominators ($6 \cdot 9 = 54$)
+also works, but gives larger numbers that then need simplifying.
+
+**Multiplying.** Numerator by numerator and denominator by denominator:
+
+$$
+\frac{2}{3} \cdot \left(-\frac{2}{7}\right) = -\frac{4}{21}
+$$
+
+To find a fraction of a number, multiply: two thirds of $120$ is $\frac{2}{3} \cdot 120 = 80$.
+
+**Dividing.** Multiply the first one by the **reciprocal** of the second (the one with numerator
+and denominator swapped):
+
+$$
+\frac{3}{4} : \frac{5}{6} = \frac{3}{4} \cdot \frac{6}{5} = \frac{18}{20} = \frac{9}{10}
+$$
+
+It is worth simplifying before multiplying, whenever possible: it is easier and the numbers stay
+smaller.
+
+</Explica>
+
+### The order of operations
+
+<Explica concepto="jerarquia-de-operaciones">
+
+When an expression has several operations, they are not carried out in the order they appear, but
+according to their **order of precedence**:
+
+1. Brackets (from the inside out).
+2. Powers and roots.
+3. Multiplication and division, from left to right.
+4. Addition and subtraction, from left to right.
+
+$$
+2 + 3 \cdot 4^2 = 2 + 3 \cdot 16 = 2 + 48 = 50, \qquad (2 + 3) \cdot 4^2 = 5 \cdot 16 = 80
+$$
+
+A very common trap: the minus sign in front of a power is applied **after** the power.
+$-3^2 = -(3^2) = -9$, while $(-3)^2 = 9$. Calculators and programming languages follow exactly
+these rules.
+
+</Explica>
+
+## Real numbers
+
+### Powers
+
+<Explica concepto="potencia">
+
+A **power** abbreviates a repeated multiplication: the **base** is multiplied by itself as many
+times as the **exponent** says.
+
+$$
+a^n = \underbrace{a \cdot a \cdots a}_{n \text{ times}}, \qquad 2^5 = 2 \cdot 2 \cdot 2 \cdot 2 \cdot 2 = 32
+$$
+
+So that the rules in the next section keep working, we also define:
+
+$$
+a^1 = a, \qquad a^0 = 1 \ (a \ne 0), \qquad a^{-n} = \frac{1}{a^n}
+$$
+
+A negative exponent does **not** make the result negative: it means the reciprocal.
+$2^{-4} = \frac{1}{2^4} = \frac{1}{16}$, and for a fraction,
+$\left(\frac{1}{13}\right)^{-7} = 13^7$, which is an integer.
+
+</Explica>
+
+<Explica concepto="propiedades-de-las-potencias">
+
+Powers **with the same base** combine like this:
+
+| Law | Rule | Example |
+|---|---|---|
+| Product | $a^m \cdot a^n = a^{m+n}$ | $2^7 \cdot 2^5 = 2^{12}$ |
+| Quotient | $a^m : a^n = a^{m-n}$ | $2^7 : 2^5 = 2^2$ |
+| Power of a power | $(a^m)^n = a^{m \cdot n}$ | $(2^6)^2 = 2^{12}$ |
+
+And a power distributes over products and quotients **with the same exponent**:
+
+| Law | Rule | Example |
+|---|---|---|
+| Product | $(a \cdot b)^n = a^n \cdot b^n$ | $(2 \cdot 5)^3 = 2^3 \cdot 5^3 = 1000$ |
+| Quotient | $\left(\frac{a}{b}\right)^n = \frac{a^n}{b^n}$ | $\left(\frac{2}{3}\right)^2 = \frac{4}{9}$ |
+
+With them you can check, for example, which expressions are equal to $2^{12}$:
+
+- $\left(\frac{1}{2^2}\right)^{-6} = (2^{-2})^{-6} = 2^{12}$. Yes.
+- $(-2^2)^6 = (-4)^6 = 4^6 = 2^{12}$. Yes: the exponent $6$ is even.
+- $(2^6)^2 \cdot 2^0 = 2^{12} \cdot 1 = 2^{12}$. Yes.
+- $-(2^6)^2 = -2^{12}$. No: the sign stays outside.
+
+There is no rule for **addition**: $2^3 + 2^4 = 8 + 16 = 24$, which is not $2^7$.
+
+</Explica>
+
+### Roots
+
+<Explica concepto="raiz">
+
+The **root** is the inverse operation of the power. The $n$-th root of $a$ is the number that,
+raised to $n$, gives $a$:
+
+$$
+\sqrt[n]{a} = b \iff b^n = a, \qquad \sqrt[3]{8} = 2 \text{ because } 2^3 = 8
+$$
+
+The number $n$ is the **index** (if it is $2$, it is not written: $\sqrt{9} = 3$) and $a$, the
+**radicand**. If the index is even, the radicand cannot be negative: no real number squared gives
+$-4$, so $\sqrt{-4}$ is not a real number. With an odd index there is no problem:
+$\sqrt[3]{-8} = -2$.
+
+The key to operating with roots is to see them as **powers with a fractional exponent**:
+
+$$
+\sqrt[n]{a^m} = a^{m/n}
+$$
+
+That way the laws of exponents apply to them:
+
+- $\sqrt[4]{2^{20}} = 2^{20/4} = 2^5 = 32$.
+- $\sqrt{a} \cdot \sqrt{b} = \sqrt{a \cdot b}$, and the other way round, to **take factors out**:
+  $\sqrt{12} = \sqrt{4 \cdot 3} = 2\sqrt{3}$.
+- $\sqrt[3]{2^4} = 2^{4/3} = 2\sqrt[3]{2}$, which is not an integer.
+
+Like powers, roots do not distribute over addition: $\sqrt{9 + 16} = \sqrt{25} = 5$, not $3 + 4$.
+Only equal roots can be added, as if they were letters: $3\sqrt{2} + 5\sqrt{2} = 8\sqrt{2}$.
+
+</Explica>
+
+### Irrational and real numbers
+
+<Explica concepto="numero-irracional">
+
+Some numbers are not rational: they cannot be written as a fraction and their decimals neither end
+**nor repeat**. They are the **irrational** numbers. The best known is $\sqrt{2} = 1{,}41421\dots$,
+the diagonal of a square with side $1$. So are $\pi = 3{,}14159\dots$ and the number
+$e = 2{,}71828\dots$, which will appear in topic 9.
+
+The root of a natural number that is not an exact power is irrational: $\sqrt{3}$, $\sqrt[3]{3}$
+and $\sqrt{5}$ are; on the other hand, $\sqrt{9} = 3$ and $\sqrt[3]{2^6} = 4$ are integers.
+
+</Explica>
+
+<Explica concepto="numero-real">
+
+Rational and irrational numbers together make up the **real numbers**, $\mathbb{R}$. With them the
+chain of sets is complete:
+
+$$
+\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}
+$$
+
+To classify a number, look for **the smallest set** it belongs to, after simplifying it:
+
+| Number | Simplified | Smallest set |
+|---|---|---|
+| $\sqrt[4]{2^{20}}$ | $32$ | $\mathbb{N}$ (natural) |
+| $(-2)^5$ | $-32$ | $\mathbb{Z}$ (integer) |
+| $2^{-4}$ | $\frac{1}{16}$ | $\mathbb{Q}$ (rational) |
+| $\sqrt[3]{3}$ | $1{,}442\dots$ | $\mathbb{R}$ (irrational) |
+
+And since the sets sit one inside the other, $32$ is also an integer, rational and real.
+
+</Explica>
+
+### Rationalising
+
+<Explica concepto="racionalizar">
+
+An expression with roots in the denominator is usually given **rationalised**: with no roots at
+the bottom. This is done by multiplying the numerator and the denominator by the same thing (so
+the value does not change):
+
+- If there is a square root at the bottom, multiply by that root:
+
+$$
+\frac{6}{\sqrt{3}} = \frac{6\sqrt{3}}{\sqrt{3}\sqrt{3}} = \frac{6\sqrt{3}}{3} = 2\sqrt{3}
+$$
+
+- If it is another root, multiply by the one needed to complete an exact power:
+  $\frac{1}{\sqrt[3]{2}} = \frac{\sqrt[3]{2^2}}{\sqrt[3]{2}\sqrt[3]{2^2}} = \frac{\sqrt[3]{4}}{2}$.
+
+- If there is a sum or difference with square roots at the bottom, multiply by the **conjugate**
+  (the same expression with the middle sign changed), and the sum times difference makes the
+  roots disappear:
+
+$$
+\frac{6}{\sqrt{6} + \sqrt{5}} = \frac{6(\sqrt{6} - \sqrt{5})}{(\sqrt{6} + \sqrt{5})(\sqrt{6} - \sqrt{5})} = \frac{6(\sqrt{6} - \sqrt{5})}{6 - 5} = 6\sqrt{6} - 6\sqrt{5}
+$$
+
+</Explica>
+
+## The real line and intervals
+
+<Explica concepto="recta-real">
+
+Real numbers can be placed on a line: mark $0$, choose a unit and each point corresponds to a
+number, negatives to the left and positives to the right. This is the **real number line**.
+Unlike the integers, there are no gaps: between any two real numbers there are **infinitely**
+many more.
+
+</Explica>
+
+<Explica concepto="intervalo">
+
+An **interval** is the piece of the line made up of all the numbers between two **endpoints**.
+For each endpoint we state whether it is included:
+
+- with a **square bracket**, the endpoint is inside (the interval is **closed** on that side);
+- with a **round bracket**, the endpoint is outside (the interval is **open** on that side).
+
+| Interval | Which numbers it contains | Example |
+|---|---|---|
+| $[a, b]$ | $a \le x \le b$ | $[-7, -5]$ |
+| $(a, b)$ | $a < x < b$ | $(0, 1)$ |
+| $(a, b]$ | $a < x \le b$ | $(-5, 6]$ |
+| $[a, b)$ | $a \le x < b$ | $[2, 3)$ |
+| $(-\infty, b]$ | $x \le b$ | $(-\infty, 5]$ |
+| $(a, +\infty)$ | $x > a$ | $(-3, +\infty)$ |
+
+The symbol $\infty$ (infinity) means there is no end on that side; since it is not a number, it
+always takes a round bracket.
+
+An interval contains **infinitely** many numbers, not only the integers. For example, $[-7, -5]$
+contains $-7$ and $-5$ (both endpoints are closed), but also $-6$, $-6{,}858$, $-5{,}5$ and any
+other number between them.
+
+When drawing it on the line, a filled dot marks an included endpoint and a hollow dot one that is
+not.
+
+</Explica>
+
+## Scientific notation
+
+<Explica concepto="notacion-cientifica">
+
+Astronomy works with huge distances and particle physics with tiny sizes. To avoid writing long
+strings of zeros we use **scientific notation**: a number with a single non-zero digit before the
+decimal comma, multiplied by a power of $10$.
+
+$$
+384\,000 = 3{,}84 \cdot 10^5, \qquad 0{,}00072 = 7{,}2 \cdot 10^{-4}
+$$
+
+The exponent counts how many places the comma has moved: to the left, positive exponent (large
+number); to the right, negative (small number).
+
+To operate, group the digits on one side and the powers of $10$ on the other:
+
+$$
+(3 \cdot 10^5) \cdot (4 \cdot 10^{-2}) = 12 \cdot 10^3 = 1{,}2 \cdot 10^4
+$$
+
+The last step readjusts the result so that it again has a single digit before the comma.
+
+</Explica>
+
+## Special products
+
+<Explica concepto="identidades-notables">
+
+Three products appear so often that they are worth knowing by heart. They are called **special
+products** (in Spanish, *identidades notables*):
+
+$$
+\begin{aligned}
+(a + b)^2 &= a^2 + 2ab + b^2 \\
+(a - b)^2 &= a^2 - 2ab + b^2 \\
+(a + b)(a - b) &= a^2 - b^2
+\end{aligned}
+$$
+
+All three come from multiplying term by term. For example,
+$(a + b)^2 = (a + b)(a + b) = a^2 + ab + ba + b^2 = a^2 + 2ab + b^2$. The term $2ab$, the
+**middle term**, is the one most often forgotten: $(x + 3)^2 = x^2 + 6x + 9$, not $x^2 + 9$.
+
+They are used in both directions. From left to right, to expand: $(2x - 1)^2 = 4x^2 - 4x + 1$.
+From right to left, to factorise, something we will do a lot in topic 4:
+$x^2 - 9 = (x + 3)(x - 3)$. The third one, **sum times difference**, is what makes the conjugate
+work when rationalising.
+
+</Explica>
+
+## Practice
+
+- Find the prime factorisation of $84$ and $126$ and work out their $\operatorname{mcd}$ and
+  $\operatorname{mcm}$.
+- Work out $\frac{3}{4} - \frac{5}{6} : \frac{10}{9}$ following the order of operations.
+- Turn $1{,}2\overline{6}$ into an irreducible fraction.
+- Simplify $\frac{2^{-3} \cdot 4^2}{8^{-1}}$ and write the result as a single power of $2$.
+- What is the smallest set that $\frac{-22}{-11}$, $\sqrt[3]{2^4}$ and
+  $\left(\frac{1}{13}\right)^{-7}$ belong to?
+- Rationalise $\frac{2}{\sqrt{5} - \sqrt{3}}$.
+- Does $-5$ belong to the interval $(-7, -5)$? What about $-6{,}9$?

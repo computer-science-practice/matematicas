@@ -8,7 +8,7 @@ ejemplo:
   es: '$[-7, -5]$ contiene infinitos números, entre ellos $-7$, $-6{,}858$ y $-5$. $(-3, +\infty)$ son los mayores que $-3$.'
   en: '$[-7, -5]$ contains infinitely many numbers, including $-7$, $-6{,}858$ and $-5$. $(-3, +\infty)$ are those greater than $-3$.'
 alias: { es: ["intervalo abierto", "intervalo cerrado", "semirrecta"], en: ["open interval", "closed interval", "half-line"] }
-relacionados: [recta-real]
+relacionados: [recta-real, inecuacion]
 errores:
   - es: 'Cerrar un extremo infinito: siempre va con paréntesis, $(-\infty, 5]$, porque $\infty$ no es un número.'
     en: 'Closing an infinite endpoint: it always takes a round bracket, $(-\infty, 5]$, because $\infty$ is not a number.'

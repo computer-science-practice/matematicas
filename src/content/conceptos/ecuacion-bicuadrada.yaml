@@ -1,0 +1,13 @@
+nombre: { es: "Ecuación bicuadrada", en: "Biquadratic equation" }
+tipo: metodo
+definicion:
+  es: 'Una ecuación de la forma $ax^4 + bx^2 + c = 0$. Con el cambio $t = x^2$ se convierte en una de segundo grado; cada solución positiva de $t$ da dos soluciones de $x$.'
+  en: 'An equation of the form $ax^4 + bx^2 + c = 0$. With the substitution $t = x^2$ it becomes a quadratic; each positive solution for $t$ gives two solutions for $x$.'
+ejemplo:
+  es: '$x^4 - 5x^2 + 4 = 0$: $t^2 - 5t + 4 = 0$ da $t = 4$ y $t = 1$, así que $x = \pm 2$ y $x = \pm 1$.'
+  en: '$x^4 - 5x^2 + 4 = 0$: $t^2 - 5t + 4 = 0$ gives $t = 4$ and $t = 1$, so $x = \pm 2$ and $x = \pm 1$.'
+alias: { es: ["cambio de variable"], en: ["substitution", "change of variable"] }
+relacionados: [ecuacion-de-segundo-grado]
+errores:
+  - es: 'Olvidar deshacer el cambio, o tomar solo la raíz positiva: $x^2 = 4$ da $x = 2$ y $x = -2$. Una $t$ negativa no da ninguna $x$ real.'
+    en: 'Forgetting to undo the substitution, or taking only the positive root: $x^2 = 4$ gives $x = 2$ and $x = -2$. A negative $t$ gives no real $x$.'

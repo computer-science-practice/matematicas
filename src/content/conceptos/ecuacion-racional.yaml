@@ -1,0 +1,10 @@
+nombre: { es: "Ecuación racional", en: "Rational equation" }
+tipo: metodo
+definicion:
+  es: 'Una ecuación con la incógnita en algún denominador. Se multiplica todo por el mcm de los denominadores y se resuelve la ecuación que queda; se descartan las soluciones que anulan un denominador.'
+  en: 'An equation with the unknown in some denominator. Multiply everything by the lcm of the denominators and solve the resulting equation; discard any solution that makes a denominator zero.'
+ejemplo:
+  es: '$\frac{1}{x} + \frac{1}{x - 1} = \frac{3}{2}$: por $2x(x - 1)$ queda $3x^2 - 7x + 2 = 0$, con soluciones $x = 2$ y $x = \frac{1}{3}$; ninguna anula un denominador.'
+  en: '$\frac{1}{x} + \frac{1}{x - 1} = \frac{3}{2}$: times $2x(x - 1)$ it becomes $3x^2 - 7x + 2 = 0$, with solutions $x = 2$ and $x = \frac{1}{3}$; neither makes a denominator zero.'
+alias: { es: ["ecuación con fracciones algebraicas"], en: ["equation with algebraic fractions"] }
+relacionados: [operaciones-con-fracciones, ecuacion-de-segundo-grado]

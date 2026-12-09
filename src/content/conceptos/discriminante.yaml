@@ -1,0 +1,10 @@
+nombre: { es: "Discriminante", en: "Discriminant" }
+tipo: teorema
+definicion:
+  es: 'El número $\Delta = b^2 - 4ac$, que está dentro de la raíz de la fórmula de segundo grado. Si es positivo hay dos soluciones reales; si es $0$, una (doble); si es negativo, ninguna real.'
+  en: 'The number $\Delta = b^2 - 4ac$, which sits inside the root of the quadratic formula. If it is positive there are two real solutions; if it is $0$, one (double); if it is negative, none that are real.'
+formula: '$\Delta = b^2 - 4ac$'
+ejemplo:
+  es: '$2x^2 - 8x + c = 0$ tiene una única solución cuando $\Delta = 64 - 8c = 0$, es decir, cuando $c = 8$.'
+  en: '$2x^2 - 8x + c = 0$ has a single solution when $\Delta = 64 - 8c = 0$, that is, when $c = 8$.'
+relacionados: [ecuacion-de-segundo-grado]

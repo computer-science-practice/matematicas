@@ -1,0 +1,13 @@
+nombre: { es: "Inecuación de segundo grado", en: "Quadratic inequality" }
+tipo: metodo
+definicion:
+  es: 'Una inecuación como $ax^2 + bx + c > 0$. Se buscan las raíces de $ax^2 + bx + c = 0$, que parten la recta en intervalos, y se mira el signo en un punto de cada intervalo.'
+  en: 'An inequality such as $ax^2 + bx + c > 0$. Find the roots of $ax^2 + bx + c = 0$, which split the line into intervals, and check the sign at one point of each interval.'
+ejemplo:
+  es: '$x^2 - 20x + 99 > 0$ tiene raíces $9$ y $11$. Es positiva fuera de ellas: $(-\infty, 9) \cup (11, +\infty)$.'
+  en: '$x^2 - 20x + 99 > 0$ has roots $9$ and $11$. It is positive outside them: $(-\infty, 9) \cup (11, +\infty)$.'
+alias: { es: ["tabla de signos", "estudio del signo"], en: ["sign chart", "sign analysis"] }
+relacionados: [inecuacion, ecuacion-de-segundo-grado, intervalo]
+errores:
+  - es: 'Resolver $x^2 > 4$ como $x > 2$: también valen los $x < -2$.'
+    en: 'Solving $x^2 > 4$ as $x > 2$: values $x < -2$ also work.'

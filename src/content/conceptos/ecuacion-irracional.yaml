@@ -1,0 +1,13 @@
+nombre: { es: "Ecuación irracional", en: "Radical equation" }
+tipo: metodo
+definicion:
+  es: 'Una ecuación con la incógnita dentro de una raíz. Se aísla la raíz, se elevan los dos miembros al cuadrado y se resuelve. Hay que comprobar las soluciones, porque elevar al cuadrado puede añadir soluciones falsas.'
+  en: 'An equation with the unknown inside a root. Isolate the root, square both sides and solve. The solutions must be checked, because squaring can add false ones.'
+ejemplo:
+  es: '$\sqrt{x + 3} = x - 3$: al cuadrado, $x + 3 = x^2 - 6x + 9$, que da $x = 6$ y $x = 1$. Comprobando, solo vale $x = 6$: con $x = 1$ queda $2 = -2$.'
+  en: '$\sqrt{x + 3} = x - 3$: squaring, $x + 3 = x^2 - 6x + 9$, which gives $x = 6$ and $x = 1$. Checking, only $x = 6$ works: with $x = 1$ we get $2 = -2$.'
+alias: { es: ["ecuación con radicales", "solución falsa", "solución extraña"], en: ["irrational equation", "extraneous solution"] }
+relacionados: [raiz, ecuacion-de-segundo-grado, ecuaciones-equivalentes]
+errores:
+  - es: 'Elevar al cuadrado sin aislar la raíz, o elevar cada sumando por separado: $(a + b)^2 \ne a^2 + b^2$.'
+    en: 'Squaring without isolating the root, or squaring each term separately: $(a + b)^2 \ne a^2 + b^2$.'

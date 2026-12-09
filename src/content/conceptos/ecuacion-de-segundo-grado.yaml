@@ -1,0 +1,16 @@
+nombre: { es: "Ecuación de segundo grado", en: "Quadratic equation" }
+tipo: metodo
+definicion:
+  es: 'Una ecuación que se puede escribir como $ax^2 + bx + c = 0$ con $a \ne 0$. Sus soluciones se obtienen con la fórmula general; si falta $b$ o $c$ (incompleta), es más rápido despejar o sacar factor común.'
+  en: 'An equation that can be written as $ax^2 + bx + c = 0$ with $a \ne 0$. Its solutions come from the quadratic formula; if $b$ or $c$ is missing (incomplete), it is quicker to isolate $x$ or take out a common factor.'
+formula: '$x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$'
+ejemplo:
+  es: '$x^2 - 5x + 6 = 0$: $x = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm 1}{2}$, es decir, $x = 3$ y $x = 2$.'
+  en: '$x^2 - 5x + 6 = 0$: $x = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm 1}{2}$, that is, $x = 3$ and $x = 2$.'
+alias: { es: ["ecuación cuadrática", "fórmula general", "ecuación incompleta"], en: ["second-degree equation", "quadratic formula", "incomplete quadratic"] }
+relacionados: [discriminante, ecuacion, ecuacion-bicuadrada, inecuacion-de-segundo-grado]
+errores:
+  - es: 'Dividir entre $x$ en $x^2 = 3x$: se pierde la solución $x = 0$. Lo correcto es $x(x - 3) = 0$.'
+    en: 'Dividing by $x$ in $x^2 = 3x$: the solution $x = 0$ is lost. The right way is $x(x - 3) = 0$.'
+  - es: 'Olvidar que $-b$ cambia el signo de $b$: si $b = -5$, $-b = 5$.'
+    en: 'Forgetting that $-b$ changes the sign of $b$: if $b = -5$, $-b = 5$.'

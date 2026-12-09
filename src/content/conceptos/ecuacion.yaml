@@ -1,0 +1,10 @@
+nombre: { es: "Ecuación", en: "Equation" }
+tipo: definicion
+definicion:
+  es: 'Una igualdad entre dos expresiones algebraicas que solo se cumple para algunos valores de las incógnitas: sus soluciones. Resolverla es encontrarlas todas.'
+  en: 'An equality between two algebraic expressions that only holds for some values of the unknowns: its solutions. Solving it means finding them all.'
+ejemplo:
+  es: '$2x + 1 = 7$ tiene una solución, $x = 3$; $x^2 = -1$ no tiene ninguna real; $x + 1 = x + 1$ es una identidad: la cumple cualquier $x$.'
+  en: '$2x + 1 = 7$ has one solution, $x = 3$; $x^2 = -1$ has no real one; $x + 1 = x + 1$ is an identity: every $x$ satisfies it.'
+alias: { es: ["incógnita", "solución", "miembro", "identidad", "grado de una ecuación"], en: ["unknown", "solution", "side", "identity", "degree of an equation"] }
+relacionados: [expresion-algebraica, ecuaciones-equivalentes, ecuacion-de-primer-grado, ecuacion-de-segundo-grado]

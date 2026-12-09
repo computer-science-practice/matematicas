@@ -1,0 +1,13 @@
+nombre: { es: "Inecuación", en: "Inequality" }
+tipo: metodo
+definicion:
+  es: 'Una desigualdad ($<$, $\le$, $>$, $\ge$) con incógnitas. Sus soluciones suelen formar intervalos. Se resuelve como una ecuación, pero al multiplicar o dividir por un número negativo se invierte el sentido de la desigualdad.'
+  en: 'An inequality ($<$, $\le$, $>$, $\ge$) with unknowns. Its solutions usually form intervals. It is solved like an equation, but multiplying or dividing by a negative number reverses the direction of the inequality.'
+ejemplo:
+  es: '$-3x + 2 > 8 \;\Rightarrow\; -3x > 6 \;\Rightarrow\; x < -2$, es decir, $(-\infty, -2)$.'
+  en: '$-3x + 2 > 8 \;\Rightarrow\; -3x > 6 \;\Rightarrow\; x < -2$, that is, $(-\infty, -2)$.'
+alias: { es: ["desigualdad", "inecuación de primer grado"], en: ["linear inequality"] }
+relacionados: [intervalo, inecuacion-de-segundo-grado, numero-entero]
+errores:
+  - es: 'No dar la vuelta a la desigualdad al dividir entre un negativo.'
+    en: 'Not reversing the inequality when dividing by a negative number.'

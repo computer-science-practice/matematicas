@@ -1,0 +1,14 @@
+nombre: { es: "Ecuación de primer grado", en: "Linear equation" }
+tipo: metodo
+definicion:
+  es: 'Una ecuación que, simplificada, queda $ax + b = 0$ con $a \ne 0$. Tiene una única solución, $x = -\frac{b}{a}$. Se resuelve quitando denominadores y paréntesis, agrupando las $x$ en un miembro y despejando.'
+  en: 'An equation that, once simplified, becomes $ax + b = 0$ with $a \ne 0$. It has a single solution, $x = -\frac{b}{a}$. It is solved by clearing denominators and brackets, gathering the $x$ terms on one side and isolating $x$.'
+formula: '$ax + b = 0 \;\Rightarrow\; x = -\frac{b}{a}$'
+ejemplo:
+  es: '$\frac{x}{2} - \frac{x - 1}{3} = 2$: por $6$, $3x - 2(x - 1) = 12$, así que $x + 2 = 12$ y $x = 10$.'
+  en: '$\frac{x}{2} - \frac{x - 1}{3} = 2$: times $6$, $3x - 2(x - 1) = 12$, so $x + 2 = 12$ and $x = 10$.'
+alias: { es: ["ecuación lineal", "despejar"], en: ["first-degree equation", "isolating the unknown"] }
+relacionados: [ecuacion, ecuaciones-equivalentes, minimo-comun-multiplo]
+errores:
+  - es: 'Al quitar denominadores, olvidar el paréntesis: $-\frac{x - 1}{3}$ por $6$ es $-2(x - 1) = -2x + 2$, no $-2x - 2$.'
+    en: 'Forgetting the bracket when clearing denominators: $-\frac{x - 1}{3}$ times $6$ is $-2(x - 1) = -2x + 2$, not $-2x - 2$.'

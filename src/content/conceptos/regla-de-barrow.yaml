@@ -1,0 +1,14 @@
+nombre: { es: "Regla de Barrow", en: "Fundamental theorem of calculus" }
+tipo: teorema
+definicion:
+  es: 'Para calcular una integral definida basta una primitiva: se evalúa en el extremo superior y se le resta su valor en el inferior. Une las derivadas con las áreas.'
+  en: 'To compute a definite integral, an antiderivative is enough: evaluate it at the upper limit and subtract its value at the lower one. It links derivatives with areas.'
+formula: '$\displaystyle \int_a^b f(x)\,dx = \bigl[F(x)\bigr]_a^b = F(b) - F(a)$'
+ejemplo:
+  es: '$\displaystyle \int_0^2 x^2\,dx = \left[\frac{x^3}{3}\right]_0^2 = \frac{8}{3}$.'
+  en: '$\displaystyle \int_0^2 x^2\,dx = \left[\frac{x^3}{3}\right]_0^2 = \frac{8}{3}$.'
+alias: { es: ["Barrow", "teorema fundamental del cálculo", "teorema fundamental del cálculo integral"], en: ["Barrow's rule", "fundamental theorem", "evaluation theorem"] }
+relacionados: [integral-definida, primitiva, area-con-integrales]
+errores:
+  - es: 'Restar en el orden equivocado: es $F(b) - F(a)$, el de arriba menos el de abajo.'
+    en: 'Subtracting in the wrong order: it is $F(b) - F(a)$, upper minus lower.'

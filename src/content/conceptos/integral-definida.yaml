@@ -1,0 +1,11 @@
+nombre: { es: "Integral definida", en: "Definite integral" }
+tipo: definicion
+definicion:
+  es: 'La integral de $f$ entre $a$ y $b$ es un número: el área con signo entre la gráfica y el eje $X$, donde las partes por encima del eje cuentan positivas y las de debajo, negativas. Se define como límite de sumas de rectángulos cada vez más finos.'
+  en: 'The integral of $f$ from $a$ to $b$ is a number: the signed area between the graph and the $x$-axis, where the parts above the axis count as positive and those below as negative. It is defined as the limit of sums of thinner and thinner rectangles.'
+formula: '$\displaystyle \int_a^b f(x)\,dx$'
+alias: { es: ["integral", "límites de integración", "sumas de Riemann", "área con signo", "propiedades de la integral definida"], en: ["integral", "limits of integration", "Riemann sums", "signed area", "properties of the definite integral"] }
+relacionados: [regla-de-barrow, area-con-integrales, primitiva]
+errores:
+  - es: 'Tomar la integral definida como área cuando la función cambia de signo: las partes negativas restan.'
+    en: 'Taking the definite integral as the area when the function changes sign: the negative parts subtract.'

@@ -1,0 +1,14 @@
+nombre: { es: "Cálculo de áreas", en: "Areas with integrals" }
+tipo: metodo
+definicion:
+  es: 'El área entre la gráfica de $f$ y el eje $X$ en $[a, b]$ se calcula integrando por trozos entre los cortes con el eje y sumando los valores absolutos. El área entre dos curvas es la integral de la de arriba menos la de abajo, entre sus puntos de corte.'
+  en: 'The area between the graph of $f$ and the $x$-axis on $[a, b]$ is found by integrating piece by piece between the $x$-intercepts and adding the absolute values. The area between two curves is the integral of the upper one minus the lower one, between their intersection points.'
+formula: '$\displaystyle A = \int_a^b \bigl(f(x) - g(x)\bigr)\,dx$'
+ejemplo:
+  es: 'El área entre $y = x$ e $y = x^2$, que se cortan en $0$ y $1$, es $\displaystyle \int_0^1 (x - x^2)\,dx = \frac{1}{2} - \frac{1}{3} = \frac{1}{6}$.'
+  en: 'The area between $y = x$ and $y = x^2$, which meet at $0$ and $1$, is $\displaystyle \int_0^1 (x - x^2)\,dx = \frac{1}{2} - \frac{1}{3} = \frac{1}{6}$.'
+alias: { es: ["área bajo una curva", "área entre dos curvas", "área de un recinto", "áreas"], en: ["area under a curve", "area between two curves", "area of a region"] }
+relacionados: [integral-definida, regla-de-barrow, volumen-de-revolucion]
+errores:
+  - es: 'Integrar de una vez en un intervalo donde la función cambia de signo: hay que partir en los cortes con el eje.'
+    en: 'Integrating in one go over an interval where the function changes sign: you must split at the $x$-intercepts.'

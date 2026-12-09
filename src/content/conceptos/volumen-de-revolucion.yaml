@@ -1,0 +1,14 @@
+nombre: { es: "Volumen de revolución", en: "Volume of revolution" }
+tipo: metodo
+definicion:
+  es: 'Al girar la gráfica de $f$ en $[a, b]$ alrededor del eje $X$ se forma un cuerpo cuyas secciones son círculos de radio $f(x)$. Su volumen es la integral de las áreas de esos círculos.'
+  en: 'Rotating the graph of $f$ on $[a, b]$ about the $x$-axis produces a solid whose cross-sections are circles of radius $f(x)$. Its volume is the integral of the areas of those circles.'
+formula: '$\displaystyle V = \pi \int_a^b f(x)^2\,dx$'
+ejemplo:
+  es: 'Girando $y = \sqrt{x}$ en $[0, 4]$: $\displaystyle V = \pi \int_0^4 x\,dx = 8\pi$.'
+  en: 'Rotating $y = \sqrt{x}$ on $[0, 4]$: $\displaystyle V = \pi \int_0^4 x\,dx = 8\pi$.'
+alias: { es: ["cuerpo de revolución", "sólido de revolución", "volúmenes", "método de los discos"], en: ["solid of revolution", "volumes", "disc method", "disk method"] }
+relacionados: [area-con-integrales, integral-definida]
+errores:
+  - es: 'Olvidar elevar al cuadrado o el factor $\pi$: el área de cada sección es $\pi f(x)^2$.'
+    en: 'Forgetting to square or the factor $\pi$: the area of each cross-section is $\pi f(x)^2$.'

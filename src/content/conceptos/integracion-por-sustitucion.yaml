@@ -1,0 +1,14 @@
+nombre: { es: "Integración por sustitución", en: "Integration by substitution" }
+tipo: metodo
+definicion:
+  es: 'Si en la integral aparece una función $u = g(x)$ y también, multiplicando, su derivada, se cambia de variable: $du = g''(x)\,dx$. La integral queda en función de $u$, más sencilla; al final se deshace el cambio. Es la regla de la cadena al revés.'
+  en: 'If the integrand contains a function $u = g(x)$ and, as a factor, its derivative, change variable: $du = g''(x)\,dx$. The integral becomes simpler in terms of $u$; at the end, undo the substitution. It is the chain rule in reverse.'
+formula: '$\displaystyle \int f(g(x))\, g''(x)\,dx = \int f(u)\,du$'
+ejemplo:
+  es: 'En $\displaystyle \int 2x \cos(x^2)\,dx$, con $u = x^2$ y $du = 2x\,dx$: $\displaystyle \int \cos u\,du = \operatorname{sen} u + C = \operatorname{sen}(x^2) + C$.'
+  en: 'In $\displaystyle \int 2x \cos(x^2)\,dx$, with $u = x^2$ and $du = 2x\,dx$: $\displaystyle \int \cos u\,du = \operatorname{sen} u + C = \operatorname{sen}(x^2) + C$.'
+alias: { es: ["cambio de variable", "método de sustitución en integrales", "sustitución"], en: ["change of variable", "u-substitution", "substitution"] }
+relacionados: [regla-de-la-cadena, tabla-de-integrales, integracion-por-partes]
+errores:
+  - es: 'Cambiar $x$ por $u$ y dejar el $dx$: también hay que sustituir $dx$ usando $du = g''(x)\,dx$.'
+    en: 'Replacing $x$ with $u$ but keeping $dx$: $dx$ must also be replaced using $du = g''(x)\,dx$.'

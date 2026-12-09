@@ -1,0 +1,14 @@
+nombre: { es: "Integración por partes", en: "Integration by parts" }
+tipo: metodo
+definicion:
+  es: 'Para integrar un producto, se llama $u$ a un factor (el que se simplifica al derivar) y $dv$ al otro (el que se sabe integrar), y se aplica la fórmula, que sale de la regla del producto.'
+  en: 'To integrate a product, call one factor $u$ (the one that gets simpler when differentiated) and the other $dv$ (one you can integrate), and apply the formula, which comes from the product rule.'
+formula: '$\displaystyle \int u\,dv = u v - \int v\,du$'
+ejemplo:
+  es: '$\displaystyle \int x e^x\,dx$ con $u = x$, $dv = e^x\,dx$: $x e^x - \displaystyle \int e^x\,dx = x e^x - e^x + C$.'
+  en: '$\displaystyle \int x e^x\,dx$ with $u = x$, $dv = e^x\,dx$: $x e^x - \displaystyle \int e^x\,dx = x e^x - e^x + C$.'
+alias: { es: ["por partes", "integral de un producto"], en: ["by parts", "integral of a product"] }
+relacionados: [integracion-por-sustitucion, reglas-de-derivacion]
+errores:
+  - es: 'Elegir $u$ y $dv$ al revés: la integral que queda se complica en lugar de simplificarse.'
+    en: 'Choosing $u$ and $dv$ the wrong way round: the remaining integral gets harder instead of easier.'

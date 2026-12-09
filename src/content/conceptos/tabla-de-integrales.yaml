@@ -1,0 +1,14 @@
+nombre: { es: "Integrales inmediatas", en: "Basic integrals" }
+tipo: regla
+definicion:
+  es: 'Las primitivas que salen de leer al revés la tabla de derivadas. La integral es lineal: la de una suma es la suma de las integrales y los números que multiplican salen fuera.'
+  en: 'The antiderivatives obtained by reading the table of derivatives backwards. The integral is linear: the integral of a sum is the sum of the integrals and constant factors come out.'
+formula: '$\displaystyle \int x^n\,dx = \frac{x^{n+1}}{n + 1} + C \ (n \ne -1) \quad \int \frac{dx}{x} = \ln|x| + C \quad \int e^x\,dx = e^x + C$'
+ejemplo:
+  es: '$\displaystyle \int (3x^2 - 4x + 5)\,dx = x^3 - 2x^2 + 5x + C$.'
+  en: '$\displaystyle \int (3x^2 - 4x + 5)\,dx = x^3 - 2x^2 + 5x + C$.'
+alias: { es: ["tabla de integrales", "integrales elementales", "linealidad de la integral", "integral de una potencia", "propiedades de la integral"], en: ["table of integrals", "elementary integrals", "linearity of the integral", "power rule for integrals", "properties of the integral"] }
+relacionados: [primitiva, tabla-de-derivadas, integracion-por-sustitucion]
+errores:
+  - es: 'Integrar $\frac{1}{x}$ con la regla de la potencia: daría una división entre $0$; su integral es $\ln|x|$.'
+    en: 'Integrating $\frac{1}{x}$ with the power rule: it would divide by $0$; its integral is $\ln|x|$.'

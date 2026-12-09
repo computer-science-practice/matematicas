@@ -1,0 +1,315 @@
+---
+title: 'Topic 12. Integrals'
+description: Antiderivatives and the indefinite integral, basic integrals, integration by substitution and by parts, the definite integral, the fundamental theorem of calculus, areas and volumes of revolution.
+sidebar:
+  label: '12. Integrals'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../../components/Grafica.astro';
+
+Integration is the reverse of differentiation. If you know the velocity of a moving object at every
+instant, integrating gives the distance it has travelled; if you know the flow into a tank, you get
+the accumulated volume. Geometrically, the integral measures **areas**, and from there volumes,
+work, masses and many other quantities obtained by “adding up” small contributions.
+
+## Antiderivatives
+
+<Explica concepto="primitiva">
+
+An **antiderivative** of a function $f$ is another function $F$ whose derivative is $f$:
+
+$$
+F'(x) = f(x).
+$$
+
+For example, $x^2$ is an antiderivative of $2x$. But so are $x^2 + 5$ and $x^2 - 3$, because the
+derivative of a constant is $0$. All the antiderivatives of a function differ by a constant, and the
+set of all of them is called the **indefinite integral**:
+
+$$
+\int 2x\,dx = x^2 + C.
+$$
+
+The symbol $\int$ is an elongated S (for “sum”), $f(x)$ is the **integrand**, $dx$ indicates the
+variable and $C$ is the **constant of integration**, which can be any number.
+
+An integral can always be **checked by differentiating**: if differentiating the result gives the
+integrand, it is correct.
+
+</Explica>
+
+## Basic integrals
+
+<Explica concepto="tabla-de-integrales">
+
+Reading the table of derivatives from topic 11 backwards gives the **basic integrals**. The second
+column is the general form, where $x$ is replaced by a function $f(x)$ and its derivative appears as
+a factor (justified in the next section):
+
+| Integral | General form |
+|---|---|
+| $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1} + C$ ($n \ne -1$) | $\int f^n f'\,dx = \dfrac{f^{n+1}}{n + 1} + C$ |
+| $\int \dfrac{1}{x}\,dx = \ln \lvert x \rvert + C$ | $\int \dfrac{f'}{f}\,dx = \ln \lvert f \rvert + C$ |
+| $\int e^x\,dx = e^x + C$ | $\int e^f f'\,dx = e^f + C$ |
+| $\int a^x\,dx = \dfrac{a^x}{\ln a} + C$ | $\int a^f f'\,dx = \dfrac{a^f}{\ln a} + C$ |
+| $\int \operatorname{sen} x\,dx = -\cos x + C$ | $\int \operatorname{sen} f \cdot f'\,dx = -\cos f + C$ |
+| $\int \cos x\,dx = \operatorname{sen} x + C$ | $\int \cos f \cdot f'\,dx = \operatorname{sen} f + C$ |
+| $\int \dfrac{1}{\cos^2 x}\,dx = \operatorname{tg} x + C$ | $\int \dfrac{f'}{\cos^2 f}\,dx = \operatorname{tg} f + C$ |
+| $\int \dfrac{1}{1 + x^2}\,dx = \operatorname{arctg} x + C$ | $\int \dfrac{f'}{1 + f^2}\,dx = \operatorname{arctg} f + C$ |
+| $\int \dfrac{1}{\sqrt{1 - x^2}}\,dx = \operatorname{arcsen} x + C$ | $\int \dfrac{f'}{\sqrt{1 - f^2}}\,dx = \operatorname{arcsen} f + C$ |
+
+The integral is **linear**: the integral of a sum is the sum of the integrals, and constant factors
+come out.
+
+$$
+\int (3x^2 - 4x + 5)\,dx = 3 \cdot \frac{x^3}{3} - 4 \cdot \frac{x^2}{2} + 5x + C = x^3 - 2x^2 + 5x + C.
+$$
+
+Roots and fractions are written as powers before integrating:
+
+$$
+\int \sqrt{x}\,dx = \int x^{1/2}\,dx = \frac{x^{3/2}}{3/2} + C = \frac{2}{3}\sqrt{x^3} + C, \qquad
+\int \frac{dx}{x^3} = \int x^{-3}\,dx = -\frac{1}{2x^2} + C.
+$$
+
+But there is no rule for products or quotients: $\int f \cdot g\,dx$ is **not**
+$\int f\,dx \cdot \int g\,dx$. That is what the following methods are for.
+
+</Explica>
+
+## Integration by substitution
+
+<Explica concepto="integracion-por-sustitucion">
+
+The chain rule says that $\bigl(F(g(x))\bigr)' = F'(g(x)) \cdot g'(x)$. In reverse: if the integrand
+contains a function $g(x)$ **and its derivative as a factor**, you can integrate with a **change of
+variable**:
+
+1. Call the “inner” function $u = g(x)$.
+2. Differentiate: $du = g'(x)\,dx$.
+3. Substitute everything, $dx$ included, so that the integral only involves $u$.
+4. Integrate and undo the substitution.
+
+**Example 1.** $\int 2x \cos(x^2)\,dx$. With $u = x^2$, $du = 2x\,dx$:
+
+$$
+\int \cos u\,du = \operatorname{sen} u + C = \operatorname{sen}(x^2) + C.
+$$
+
+**Example 2.** $\int x e^{x^2}\,dx$. With $u = x^2$, $du = 2x\,dx$, so $x\,dx = \frac{du}{2}$:
+
+$$
+\int e^u \frac{du}{2} = \frac{1}{2} e^u + C = \frac{1}{2} e^{x^2} + C.
+$$
+
+If a number is missing to get the exact derivative, adjust like this, multiplying and dividing. But
+if an $x$ is missing, you cannot: $\int e^{x^2}\,dx$ has no antiderivative that can be written with
+elementary functions.
+
+**Example 3.** $\int \frac{dx}{2x + 1}$. With $u = 2x + 1$, $du = 2\,dx$:
+$\frac{1}{2} \int \frac{du}{u} = \frac{1}{2} \ln \lvert 2x + 1 \rvert + C$.
+
+With practice, many of these integrals are done directly with the general form in the table.
+
+</Explica>
+
+## Integration by parts
+
+<Explica concepto="integracion-por-partes">
+
+Some **products** are integrated using the product rule in reverse. From $(uv)' = u'v + uv'$ we get
+the formula for **integration by parts**:
+
+$$
+\int u\,dv = uv - \int v\,du.
+$$
+
+Choose as $u$ the factor that gets simpler when differentiated (a polynomial, a logarithm) and as
+$dv$ the one you can integrate (an exponential, a sine, a cosine).
+
+**Example 1.** $\int x e^x\,dx$. With $u = x$ and $dv = e^x\,dx$: $du = dx$ and $v = e^x$.
+
+$$
+\int x e^x\,dx = x e^x - \int e^x\,dx = x e^x - e^x + C.
+$$
+
+Check by differentiating: $(x e^x - e^x)' = e^x + x e^x - e^x = x e^x$.
+
+**Example 2.** $\int \ln x\,dx$. Although it does not look like a product, take $u = \ln x$ and
+$dv = dx$: $du = \frac{1}{x}\,dx$ and $v = x$.
+
+$$
+\int \ln x\,dx = x \ln x - \int x \cdot \frac{1}{x}\,dx = x \ln x - x + C.
+$$
+
+If $u$ and $dv$ are chosen the wrong way round, the remaining integral is harder than the original:
+that is the sign to swap the choice.
+
+</Explica>
+
+## The definite integral
+
+<Explica concepto="integral-definida">
+
+What is the area under the parabola $y = x^2$ between $x = 0$ and $x = 2$? It can be approximated
+with rectangles: split the interval into pieces, raise a rectangle on each with the height of the
+function, and add up their areas.
+
+<Grafica
+	descripcion="Parabola y = x² between 0 and 2 with four rectangles of width 0.5 whose heights are the value of the function at the right end of each piece."
+	x={[-0.5, 2.5]} y={[-0.5, 4.5]} paso={[0.5, 1]} marcas={[2, 1]}
+	curvas={[{ f: (x) => x * x, etiqueta: '$y = x^2$' }]}
+	areas={[
+		{ f: () => 0.25, desde: 0, hasta: 0.5, color: 1 },
+		{ f: () => 1, desde: 0.5, hasta: 1, color: 1 },
+		{ f: () => 2.25, desde: 1, hasta: 1.5, color: 1 },
+		{ f: () => 4, desde: 1.5, hasta: 2, color: 1 },
+	]}
+	pie="With four rectangles: $0{,}5 \cdot (0{,}25 + 1 + 2{,}25 + 4) = 3{,}75$, a bit more than the real area."
+/>
+
+The more rectangles, the better the approximation. The limit of these sums as the rectangles become
+infinitely thin is the **definite integral** of $f$ from $a$ to $b$:
+
+$$
+\int_a^b f(x)\,dx.
+$$
+
+The numbers $a$ and $b$ are the **limits of integration**. Unlike the indefinite integral, the result
+is **a number**.
+
+If the function is negative, the rectangles lie below the axis and their “areas” count as negative.
+That is why the definite integral is a **signed area**: what lies above the axis adds and what lies
+below subtracts.
+
+Some properties:
+
+- $\int_a^a f(x)\,dx = 0$ and $\int_b^a f(x)\,dx = -\int_a^b f(x)\,dx$.
+- The interval can be split: $\int_a^b f\,dx = \int_a^c f\,dx + \int_c^b f\,dx$.
+- It is linear, like the indefinite integral.
+
+</Explica>
+
+<Explica concepto="regla-de-barrow">
+
+**The fundamental theorem of calculus.** Computing limits of sums would be very tedious. The
+**fundamental theorem of calculus** (called Barrow's rule in Spain) says that one antiderivative $F$
+of $f$ is enough:
+
+$$
+\int_a^b f(x)\,dx = \bigl[F(x)\bigr]_a^b = F(b) - F(a).
+$$
+
+For the area under the parabola:
+
+$$
+\int_0^2 x^2\,dx = \left[\frac{x^3}{3}\right]_0^2 = \frac{8}{3} - 0 = \frac{8}{3} \approx 2{,}67.
+$$
+
+<Grafica
+	descripcion="Area under the parabola y = x² between x = 0 and x = 2, shaded; it equals 8/3."
+	x={[-0.5, 2.5]} y={[-0.5, 4.5]} paso={[0.5, 1]} marcas={[2, 1]}
+	curvas={[{ f: (x) => x * x, etiqueta: '$y = x^2$' }]}
+	areas={[{ f: (x) => x * x, desde: 0, hasta: 2 }]}
+	pie="$\int_0^2 x^2\,dx = \frac{8}{3}$."
+/>
+
+Another example: $\int_0^{\pi} \operatorname{sen} x\,dx = \bigl[-\cos x\bigr]_0^{\pi} = -\cos \pi + \cos 0 = 1 + 1 = 2$.
+
+The constant $C$ is not needed: it would cancel when subtracting. This theorem is the great link in
+calculus: areas (integrals) are computed with antiderivatives, that is, by undoing derivatives.
+
+</Explica>
+
+## Areas
+
+<Explica concepto="area-con-integrales">
+
+Since the definite integral counts with sign, to compute an **area** you must take care with the
+parts below the axis.
+
+**Area between a curve and the $x$-axis.**
+
+1. Find the $x$-intercepts of $f$ inside $[a, b]$.
+2. Integrate separately on each piece.
+3. Add the **absolute values** of the results.
+
+For example, $f(x) = x^2 - 4x + 3$ is negative between its roots $1$ and $3$:
+
+$$
+\int_1^3 (x^2 - 4x + 3)\,dx = \left[\frac{x^3}{3} - 2x^2 + 3x\right]_1^3 = 0 - \frac{4}{3} = -\frac{4}{3}.
+$$
+
+The area of the region is $\frac{4}{3}$.
+
+<Grafica
+	descripcion="Parabola y = x² − 4x + 3 with the region between the curve and the x-axis for x between 1 and 3 shaded, below the axis."
+	x={[-0.5, 4.5]} y={[-2, 4]}
+	curvas={[{ f: (x) => x * x - 4 * x + 3, etiqueta: '$y = x^2 - 4x + 3$' }]}
+	areas={[{ f: (x) => x * x - 4 * x + 3, desde: 1, hasta: 3 }]}
+/>
+
+Without splitting the interval, the positive and negative parts cancel: $\int_{-1}^{1} (x^3 - x)\,dx = 0$,
+but the area between that curve and the axis is $2 \int_0^1 (x - x^3)\,dx = 2 \left(\frac{1}{2} - \frac{1}{4}\right) = \frac{1}{2}$.
+
+**Area between two curves.** Find where they meet (by solving $f(x) = g(x)$) and integrate **the
+upper one minus the lower one**:
+
+$$
+A = \int_a^b \bigl(f(x) - g(x)\bigr)\,dx.
+$$
+
+The curves $y = x$ and $y = x^2$ meet at $x = 0$ and $x = 1$, and in between the line is above:
+
+$$
+A = \int_0^1 (x - x^2)\,dx = \left[\frac{x^2}{2} - \frac{x^3}{3}\right]_0^1 = \frac{1}{2} - \frac{1}{3} = \frac{1}{6}.
+$$
+
+<Grafica
+	descripcion="Region shaded between the line y = x, above, and the parabola y = x², below, for x between 0 and 1."
+	x={[-0.5, 1.5]} y={[-0.5, 1.5]} paso={[0.5, 0.5]} marcas={[2, 2]}
+	curvas={[
+		{ f: (x) => x, etiqueta: '$y = x$' },
+		{ f: (x) => x * x, etiqueta: '$y = x^2$' },
+	]}
+	areas={[{ f: (x) => x, g: (x) => x * x, desde: 0, hasta: 1, color: 2 }]}
+/>
+
+If the curves cross several times, split at the intersection points, just as with the axis.
+
+</Explica>
+
+## Volumes of revolution
+
+<Explica concepto="volumen-de-revolucion">
+
+If the graph of $f$ on $[a, b]$ rotates about the $x$-axis, it generates a **solid of revolution**,
+like a vase on a lathe. Each cross-section perpendicular to the axis is a circle of radius $f(x)$
+and area $\pi f(x)^2$, and the volume is the “sum” of all of them:
+
+$$
+V = \pi \int_a^b f(x)^2\,dx.
+$$
+
+**Example.** Rotating $y = \sqrt{x}$ on $[0, 4]$ gives a paraboloid:
+
+$$
+V = \pi \int_0^4 (\sqrt{x})^2\,dx = \pi \int_0^4 x\,dx = \pi \left[\frac{x^2}{2}\right]_0^4 = 8\pi.
+$$
+
+This formula gives the familiar volumes. A cone with radius $r$ and height $h$ is the rotation of
+the line $y = \frac{r}{h}x$ on $[0, h]$:
+$V = \pi \int_0^h \frac{r^2}{h^2} x^2\,dx = \pi \frac{r^2}{h^2} \cdot \frac{h^3}{3} = \frac{1}{3}\pi r^2 h$.
+
+</Explica>
+
+## Practice
+
+- Compute $\int (x^3 - 2\sqrt{x} + \frac{3}{x})\,dx$ and check the result by differentiating.
+- Compute $\int 3x^2 (x^3 + 1)^4\,dx$, $\int \frac{2x}{x^2 + 5}\,dx$ and $\int \operatorname{sen}(3x)\,dx$.
+- Use integration by parts for $\int x \cos x\,dx$ and $\int x \ln x\,dx$.
+- Compute $\int_1^e \frac{1}{x}\,dx$ and $\int_0^1 (2x + 1)^3\,dx$.
+- Find the area of the region bounded by $y = x^2 - 2x$ and the $x$-axis, and of the region between $y = x^2$ and $y = 4$.
+- Find the volume of the solid obtained by rotating $y = x^2$ on $[0, 1]$ about the $x$-axis.

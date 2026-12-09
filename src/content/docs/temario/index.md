@@ -27,4 +27,4 @@ Explicación completa de cada tema de la asignatura. Los temas se irán publican
 
 10. [Límites y continuidad](tema-10/)
 11. [Derivadas](tema-11/)
-12. Integrales
+12. [Integrales](tema-12/)

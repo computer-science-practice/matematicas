@@ -1,0 +1,315 @@
+---
+title: 'Tema 12. Integrales'
+description: Primitivas e integral indefinida, integrales inmediatas, integración por sustitución y por partes, integral definida, regla de Barrow, cálculo de áreas y volúmenes de revolución.
+sidebar:
+  label: '12. Integrales'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '../../../components/Grafica.astro';
+
+Integrar es el camino inverso de derivar. Si se conoce la velocidad de un móvil en cada instante,
+integrando se obtiene la distancia que ha recorrido; si se conoce el caudal que entra en un depósito,
+se obtiene el volumen acumulado. Geométricamente, la integral mide **áreas**, y de ahí volúmenes,
+trabajos, masas y muchas otras magnitudes que se obtienen «sumando» pequeñas contribuciones.
+
+## Primitivas
+
+<Explica concepto="primitiva">
+
+Una **primitiva** de una función $f$ es otra función $F$ cuya derivada es $f$:
+
+$$
+F'(x) = f(x).
+$$
+
+Por ejemplo, $x^2$ es una primitiva de $2x$. Pero también lo son $x^2 + 5$ o $x^2 - 3$, porque la
+derivada de una constante es $0$. Todas las primitivas de una función se diferencian en una
+constante, y el conjunto de todas se llama **integral indefinida**:
+
+$$
+\int 2x\,dx = x^2 + C.
+$$
+
+El símbolo $\int$ es una S alargada (de «suma»), $f(x)$ es el **integrando**, $dx$ indica cuál es la
+variable y $C$ es la **constante de integración**, que puede ser cualquier número.
+
+Una integral siempre se puede **comprobar derivando**: si al derivar el resultado sale el
+integrando, es correcta.
+
+</Explica>
+
+## Integrales inmediatas
+
+<Explica concepto="tabla-de-integrales">
+
+Leyendo al revés la tabla de derivadas del tema 11 se obtienen las **integrales inmediatas**. La
+segunda columna es la forma general, en la que $x$ se sustituye por una función $f(x)$ y aparece su
+derivada multiplicando (se justifica en el apartado siguiente):
+
+| Integral | Forma general |
+|---|---|
+| $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1} + C$ ($n \ne -1$) | $\int f^n f'\,dx = \dfrac{f^{n+1}}{n + 1} + C$ |
+| $\int \dfrac{1}{x}\,dx = \ln \lvert x \rvert + C$ | $\int \dfrac{f'}{f}\,dx = \ln \lvert f \rvert + C$ |
+| $\int e^x\,dx = e^x + C$ | $\int e^f f'\,dx = e^f + C$ |
+| $\int a^x\,dx = \dfrac{a^x}{\ln a} + C$ | $\int a^f f'\,dx = \dfrac{a^f}{\ln a} + C$ |
+| $\int \operatorname{sen} x\,dx = -\cos x + C$ | $\int \operatorname{sen} f \cdot f'\,dx = -\cos f + C$ |
+| $\int \cos x\,dx = \operatorname{sen} x + C$ | $\int \cos f \cdot f'\,dx = \operatorname{sen} f + C$ |
+| $\int \dfrac{1}{\cos^2 x}\,dx = \operatorname{tg} x + C$ | $\int \dfrac{f'}{\cos^2 f}\,dx = \operatorname{tg} f + C$ |
+| $\int \dfrac{1}{1 + x^2}\,dx = \operatorname{arctg} x + C$ | $\int \dfrac{f'}{1 + f^2}\,dx = \operatorname{arctg} f + C$ |
+| $\int \dfrac{1}{\sqrt{1 - x^2}}\,dx = \operatorname{arcsen} x + C$ | $\int \dfrac{f'}{\sqrt{1 - f^2}}\,dx = \operatorname{arcsen} f + C$ |
+
+La integral es **lineal**: la de una suma es la suma de las integrales, y los números que
+multiplican salen fuera.
+
+$$
+\int (3x^2 - 4x + 5)\,dx = 3 \cdot \frac{x^3}{3} - 4 \cdot \frac{x^2}{2} + 5x + C = x^3 - 2x^2 + 5x + C.
+$$
+
+Las raíces y las fracciones se escriben como potencias antes de integrar:
+
+$$
+\int \sqrt{x}\,dx = \int x^{1/2}\,dx = \frac{x^{3/2}}{3/2} + C = \frac{2}{3}\sqrt{x^3} + C, \qquad
+\int \frac{dx}{x^3} = \int x^{-3}\,dx = -\frac{1}{2x^2} + C.
+$$
+
+Pero no hay regla para el producto ni el cociente: $\int f \cdot g\,dx$ **no** es
+$\int f\,dx \cdot \int g\,dx$. Para eso están los métodos que siguen.
+
+</Explica>
+
+## Integración por sustitución
+
+<Explica concepto="integracion-por-sustitucion">
+
+La regla de la cadena dice que $\bigl(F(g(x))\bigr)' = F'(g(x)) \cdot g'(x)$. Al revés: si en el
+integrando aparece una función $g(x)$ **y su derivada multiplicando**, se puede integrar con un
+**cambio de variable**:
+
+1. Se llama $u = g(x)$ a la función «de dentro».
+2. Se deriva: $du = g'(x)\,dx$.
+3. Se sustituye todo, también el $dx$, para que la integral quede solo con $u$.
+4. Se integra y se deshace el cambio.
+
+**Ejemplo 1.** $\int 2x \cos(x^2)\,dx$. Con $u = x^2$, $du = 2x\,dx$:
+
+$$
+\int \cos u\,du = \operatorname{sen} u + C = \operatorname{sen}(x^2) + C.
+$$
+
+**Ejemplo 2.** $\int x e^{x^2}\,dx$. Con $u = x^2$, $du = 2x\,dx$, así que $x\,dx = \frac{du}{2}$:
+
+$$
+\int e^u \frac{du}{2} = \frac{1}{2} e^u + C = \frac{1}{2} e^{x^2} + C.
+$$
+
+Si falta un número para tener la derivada exacta, se ajusta así, multiplicando y dividiendo. Pero
+si falta una $x$, no se puede: $\int e^{x^2}\,dx$ no tiene una primitiva que se pueda escribir con
+funciones elementales.
+
+**Ejemplo 3.** $\int \frac{dx}{2x + 1}$. Con $u = 2x + 1$, $du = 2\,dx$:
+$\frac{1}{2} \int \frac{du}{u} = \frac{1}{2} \ln \lvert 2x + 1 \rvert + C$.
+
+Con práctica, muchas de estas integrales se hacen directamente con la forma general de la tabla.
+
+</Explica>
+
+## Integración por partes
+
+<Explica concepto="integracion-por-partes">
+
+Para integrar algunos **productos** se usa la regla del producto al revés. De $(uv)' = u'v + uv'$ se
+obtiene la fórmula de **integración por partes**:
+
+$$
+\int u\,dv = uv - \int v\,du.
+$$
+
+Se elige como $u$ el factor que se simplifica al derivar (un polinomio, un logaritmo) y como $dv$
+el que se sabe integrar (una exponencial, un seno, un coseno).
+
+**Ejemplo 1.** $\int x e^x\,dx$. Con $u = x$ y $dv = e^x\,dx$: $du = dx$ y $v = e^x$.
+
+$$
+\int x e^x\,dx = x e^x - \int e^x\,dx = x e^x - e^x + C.
+$$
+
+Se comprueba derivando: $(x e^x - e^x)' = e^x + x e^x - e^x = x e^x$.
+
+**Ejemplo 2.** $\int \ln x\,dx$. Aunque no parece un producto, se toma $u = \ln x$ y $dv = dx$:
+$du = \frac{1}{x}\,dx$ y $v = x$.
+
+$$
+\int \ln x\,dx = x \ln x - \int x \cdot \frac{1}{x}\,dx = x \ln x - x + C.
+$$
+
+Si se eligen $u$ y $dv$ al revés, la integral que queda es más difícil que la de partida: es la
+señal para cambiar la elección.
+
+</Explica>
+
+## La integral definida
+
+<Explica concepto="integral-definida">
+
+¿Cuál es el área bajo la parábola $y = x^2$ entre $x = 0$ y $x = 2$? Se puede aproximar con
+rectángulos: se divide el intervalo en trozos, se levanta un rectángulo en cada uno con la altura de
+la función, y se suman sus áreas.
+
+<Grafica
+	descripcion="Parábola y = x² entre 0 y 2 con cuatro rectángulos de anchura 0,5 cuyas alturas son el valor de la función en el extremo derecho de cada trozo."
+	x={[-0.5, 2.5]} y={[-0.5, 4.5]} paso={[0.5, 1]} marcas={[2, 1]}
+	curvas={[{ f: (x) => x * x, etiqueta: '$y = x^2$' }]}
+	areas={[
+		{ f: () => 0.25, desde: 0, hasta: 0.5, color: 1 },
+		{ f: () => 1, desde: 0.5, hasta: 1, color: 1 },
+		{ f: () => 2.25, desde: 1, hasta: 1.5, color: 1 },
+		{ f: () => 4, desde: 1.5, hasta: 2, color: 1 },
+	]}
+	pie="Con cuatro rectángulos: $0{,}5 \cdot (0{,}25 + 1 + 2{,}25 + 4) = 3{,}75$, algo más que el área real."
+/>
+
+Cuantos más rectángulos, mejor la aproximación. El límite de esas sumas cuando los rectángulos son
+infinitamente finos es la **integral definida** de $f$ entre $a$ y $b$:
+
+$$
+\int_a^b f(x)\,dx.
+$$
+
+Los números $a$ y $b$ son los **límites de integración**. A diferencia de la integral indefinida, el
+resultado es **un número**.
+
+Si la función es negativa, los rectángulos quedan por debajo del eje y sus «áreas» cuentan con
+signo negativo. Por eso la integral definida es un **área con signo**: lo que queda por encima del
+eje suma y lo que queda por debajo resta.
+
+Algunas propiedades:
+
+- $\int_a^a f(x)\,dx = 0$ e $\int_b^a f(x)\,dx = -\int_a^b f(x)\,dx$.
+- Se puede partir el intervalo: $\int_a^b f\,dx = \int_a^c f\,dx + \int_c^b f\,dx$.
+- Es lineal, como la indefinida.
+
+</Explica>
+
+<Explica concepto="regla-de-barrow">
+
+**La regla de Barrow.** Calcular límites de sumas sería muy pesado. La **regla de Barrow** (o
+teorema fundamental del cálculo) dice que basta una primitiva $F$ de $f$:
+
+$$
+\int_a^b f(x)\,dx = \bigl[F(x)\bigr]_a^b = F(b) - F(a).
+$$
+
+Para el área bajo la parábola:
+
+$$
+\int_0^2 x^2\,dx = \left[\frac{x^3}{3}\right]_0^2 = \frac{8}{3} - 0 = \frac{8}{3} \approx 2{,}67.
+$$
+
+<Grafica
+	descripcion="Área bajo la parábola y = x² entre x = 0 y x = 2, sombreada; vale 8/3."
+	x={[-0.5, 2.5]} y={[-0.5, 4.5]} paso={[0.5, 1]} marcas={[2, 1]}
+	curvas={[{ f: (x) => x * x, etiqueta: '$y = x^2$' }]}
+	areas={[{ f: (x) => x * x, desde: 0, hasta: 2 }]}
+	pie="$\int_0^2 x^2\,dx = \frac{8}{3}$."
+/>
+
+Otro ejemplo: $\int_0^{\pi} \operatorname{sen} x\,dx = \bigl[-\cos x\bigr]_0^{\pi} = -\cos \pi + \cos 0 = 1 + 1 = 2$.
+
+La constante $C$ no hace falta: se anularía al restar. Este teorema es la gran conexión del cálculo:
+las áreas (integrales) se calculan con primitivas, es decir, deshaciendo derivadas.
+
+</Explica>
+
+## Cálculo de áreas
+
+<Explica concepto="area-con-integrales">
+
+Como la integral definida cuenta con signo, para calcular un **área** hay que tener cuidado con las
+partes que quedan por debajo del eje.
+
+**Área entre una curva y el eje $X$.**
+
+1. Se buscan los cortes de $f$ con el eje $X$ dentro de $[a, b]$.
+2. Se integra por separado en cada trozo.
+3. Se suman los **valores absolutos** de los resultados.
+
+Por ejemplo, $f(x) = x^2 - 4x + 3$ es negativa entre sus raíces $1$ y $3$:
+
+$$
+\int_1^3 (x^2 - 4x + 3)\,dx = \left[\frac{x^3}{3} - 2x^2 + 3x\right]_1^3 = 0 - \frac{4}{3} = -\frac{4}{3}.
+$$
+
+El área del recinto es $\frac{4}{3}$.
+
+<Grafica
+	descripcion="Parábola y = x² − 4x + 3 con el recinto sombreado entre la curva y el eje X para x entre 1 y 3, por debajo del eje."
+	x={[-0.5, 4.5]} y={[-2, 4]}
+	curvas={[{ f: (x) => x * x - 4 * x + 3, etiqueta: '$y = x^2 - 4x + 3$' }]}
+	areas={[{ f: (x) => x * x - 4 * x + 3, desde: 1, hasta: 3 }]}
+/>
+
+Si no se parte el intervalo, las partes positivas y negativas se compensan: $\int_{-1}^{1} (x^3 - x)\,dx = 0$,
+pero el área entre esa curva y el eje es $2 \int_0^1 (x - x^3)\,dx = 2 \left(\frac{1}{2} - \frac{1}{4}\right) = \frac{1}{2}$.
+
+**Área entre dos curvas.** Se buscan los puntos donde se cortan (resolviendo $f(x) = g(x)$) y se
+integra **la de arriba menos la de abajo**:
+
+$$
+A = \int_a^b \bigl(f(x) - g(x)\bigr)\,dx.
+$$
+
+Las rectas $y = x$ e $y = x^2$ se cortan en $x = 0$ y $x = 1$, y entre ellos la recta está por
+encima:
+
+$$
+A = \int_0^1 (x - x^2)\,dx = \left[\frac{x^2}{2} - \frac{x^3}{3}\right]_0^1 = \frac{1}{2} - \frac{1}{3} = \frac{1}{6}.
+$$
+
+<Grafica
+	descripcion="Recinto sombreado entre la recta y = x, por arriba, y la parábola y = x², por abajo, para x entre 0 y 1."
+	x={[-0.5, 1.5]} y={[-0.5, 1.5]} paso={[0.5, 0.5]} marcas={[2, 2]}
+	curvas={[
+		{ f: (x) => x, etiqueta: '$y = x$' },
+		{ f: (x) => x * x, etiqueta: '$y = x^2$' },
+	]}
+	areas={[{ f: (x) => x, g: (x) => x * x, desde: 0, hasta: 1, color: 2 }]}
+/>
+
+Si las curvas se cruzan varias veces, se parte en los puntos de corte, igual que con el eje.
+
+</Explica>
+
+## Volúmenes de revolución
+
+<Explica concepto="volumen-de-revolucion">
+
+Si la gráfica de $f$ en $[a, b]$ gira alrededor del eje $X$, genera un **cuerpo de revolución**,
+como un jarrón en un torno. Cada sección perpendicular al eje es un círculo de radio $f(x)$ y área
+$\pi f(x)^2$, y el volumen es la «suma» de todas ellas:
+
+$$
+V = \pi \int_a^b f(x)^2\,dx.
+$$
+
+**Ejemplo.** Al girar $y = \sqrt{x}$ en $[0, 4]$ se obtiene un paraboloide:
+
+$$
+V = \pi \int_0^4 (\sqrt{x})^2\,dx = \pi \int_0^4 x\,dx = \pi \left[\frac{x^2}{2}\right]_0^4 = 8\pi.
+$$
+
+Con esta fórmula salen los volúmenes conocidos. Un cono de radio $r$ y altura $h$ es el giro de la
+recta $y = \frac{r}{h}x$ en $[0, h]$:
+$V = \pi \int_0^h \frac{r^2}{h^2} x^2\,dx = \pi \frac{r^2}{h^2} \cdot \frac{h^3}{3} = \frac{1}{3}\pi r^2 h$.
+
+</Explica>
+
+## Para practicar
+
+- Calcula $\int (x^3 - 2\sqrt{x} + \frac{3}{x})\,dx$ y comprueba el resultado derivando.
+- Calcula $\int 3x^2 (x^3 + 1)^4\,dx$, $\int \frac{2x}{x^2 + 5}\,dx$ y $\int \operatorname{sen}(3x)\,dx$.
+- Calcula por partes $\int x \cos x\,dx$ y $\int x \ln x\,dx$.
+- Calcula $\int_1^e \frac{1}{x}\,dx$ y $\int_0^1 (2x + 1)^3\,dx$.
+- Halla el área del recinto limitado por $y = x^2 - 2x$ y el eje $X$, y el del recinto entre $y = x^2$ e $y = 4$.
+- Halla el volumen del cuerpo que se obtiene al girar $y = x^2$ en $[0, 1]$ alrededor del eje $X$.

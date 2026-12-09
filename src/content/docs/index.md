@@ -42,4 +42,4 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 
 10. [Límites y continuidad](temario/tema-10/) · [resumen](resumen/tema-10/)
 11. [Derivadas](temario/tema-11/) · [resumen](resumen/tema-11/)
-12. Integrales
+12. [Integrales](temario/tema-12/) · [resumen](resumen/tema-12/)

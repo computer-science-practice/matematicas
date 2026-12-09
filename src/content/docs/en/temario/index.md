@@ -27,4 +27,4 @@ A full explanation of each topic of the course. The topics will be published one
 
 10. [Limits and continuity](tema-10/)
 11. [Derivatives](tema-11/)
-12. Integrals
+12. [Integrals](tema-12/)

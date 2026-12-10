@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- redondeo
+enunciado:
+  es: Redondea $\dfrac{2}{3}$ a las centésimas.
+  en: Round $\dfrac{2}{3}$ to hundredths.
+respuesta:
+  valor: 0,67
+forma: decimal
+pistas:
+- es: 'Mira la primera cifra que se quita: si es $5$ o más, la anterior sube.'
+  en: 'Look at the first digit removed: if it is $5$ or more, the one before goes up.'
+explicacion:
+  es: Al [[redondeo|redondear]] a las centésimas, se escribe como decimal, $\frac{2}{3} = 0{,}666\dots$;
+    la primera cifra que se quita es un $6$, así que el segundo $6$ sube a $7$. Queda $0{,}67$.
+  en: When [[redondeo|rounding]] to hundredths, write it as a decimal, $\frac{2}{3} = 0{,}666\dots$; the
+    first digit removed is a $6$, so the second $6$ goes up to $7$. The result is $0{,}67$.

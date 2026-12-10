@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- redondeo
+enunciado:
+  es: Redondea $1\,284\,999$ a los millares.
+  en: Round $1\,284\,999$ to thousands.
+respuesta:
+  valor: '1285000'
+forma: decimal
+pistas:
+- es: 'Mira la primera cifra que se quita: si es $5$ o más, la anterior sube.'
+  en: 'Look at the first digit removed: if it is $5$ or more, the one before goes up.'
+explicacion:
+  es: Al [[redondeo|redondear]] a los millares, se mira la cifra de las centenas, un $9$, así que los
+    millares suben de $284$ a $285$ y el resto se cambia por ceros. Queda $1\,285\,000$.
+  en: When [[redondeo|rounding]] to thousands, look at the hundreds digit, a $9$, so the thousands go
+    up from $284$ to $285$ and the rest becomes zeros. The result is $1\,285\,000$.

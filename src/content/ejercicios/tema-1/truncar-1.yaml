@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- truncamiento
+enunciado:
+  es: Trunca $3{,}4762$ a las centésimas.
+  en: Truncate $3{,}4762$ to hundredths.
+respuesta:
+  valor: 3,47
+forma: decimal
+pistas:
+- es: Corta el número y quita las cifras que siguen, sin mirarlas.
+  en: Cut the number and remove the following digits, without looking at them.
+explicacion:
+  es: Al [[truncamiento|truncar]] a las centésimas, se cortan las cifras a partir de las milésimas, sin
+    mirarlas. Queda $3{,}47$.
+  en: When [[truncamiento|truncating]] to hundredths, the digits from the thousandths on are cut off,
+    without looking at them. The result is $3{,}47$.

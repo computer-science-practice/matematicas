@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- truncamiento
+- redondeo
+enunciado:
+  es: Un número truncado a las décimas da $2{,}7$ y redondeado a las décimas da $2{,}8$. ¿Cuál puede ser?
+  en: A number truncated to tenths gives $2{,}7$ and rounded to tenths gives $2{,}8$. Which one can it
+    be?
+opciones:
+- texto:
+    es: El número $2{,}76$
+    en: The number $2{,}76$
+  correcta: true
+  porque:
+    es: 'Sí: truncado a las décimas da $2{,}7$ y, como sigue un $6$, redondeado da $2{,}8$.'
+    en: 'Yes: truncated to tenths it gives $2{,}7$ and, since a $6$ follows, rounded it gives $2{,}8$.'
+- texto:
+    es: El número $2{,}74$
+    en: The number $2{,}74$
+  porque:
+    es: 'No: redondeado a las décimas da $2{,}7$, porque sigue un $4$.'
+    en: 'No: rounded to tenths it gives $2{,}7$, because a $4$ follows.'
+- texto:
+    es: El número $2{,}83$
+    en: The number $2{,}83$
+  porque:
+    es: 'No: truncado a las décimas da $2{,}8$, no $2{,}7$.'
+    en: 'No: truncated to tenths it gives $2{,}8$, not $2{,}7$.'
+- texto:
+    es: El número $2{,}69$
+    en: The number $2{,}69$
+  porque:
+    es: 'No: truncado a las décimas da $2{,}6$.'
+    en: 'No: truncated to tenths it gives $2{,}6$.'
+pistas:
+- es: Si truncado da $2{,}7$, el número está entre $2{,}7$ y $2{,}8$. ¿Qué tiene que pasar para que al
+    redondear suba?
+  en: If truncating gives $2{,}7$, the number is between $2{,}7$ and $2{,}8$. What must happen for rounding
+    to go up?
+explicacion:
+  es: Que el [[truncamiento|truncamiento]] dé $2{,}7$ quiere decir que el número empieza por $2{,}7$.
+    Para que el [[redondeo|redondeo]] suba a $2{,}8$, la cifra de las centésimas tiene que ser $5$ o más.
+    De las opciones, solo $2{,}76$ cumple las dos cosas.
+  en: '[[truncamiento|Truncation]] giving $2{,}7$ means that the number starts with $2{,}7$. For [[redondeo|rounding]]
+    to go up to $2{,}8$, the hundredths digit must be $5$ or more. Of the options, only $2{,}76$ meets
+    both conditions.'

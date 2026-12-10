@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-de-una-aproximacion
+enunciado:
+  es: Se aproxima $3{,}4762$ por $3{,}48$. ¿Cuál es el error absoluto?
+  en: $3{,}4762$ is approximated by $3{,}48$. What is the absolute error?
+respuesta:
+  valor: 0,0038
+pistas:
+- es: 'El error absoluto es la distancia entre el valor real y la aproximación: $|x - a|$.'
+  en: 'The absolute error is the distance between the true value and the approximation: $|x - a|$.'
+explicacion:
+  es: El [[error-de-una-aproximacion|error absoluto]] es $|3{,}4762 - 3{,}48| = |-0{,}0038| = 0{,}0038$.
+    Es menor que $0{,}005$, como pasa siempre al redondear a las centésimas.
+  en: The [[error-de-una-aproximacion|absolute error]] is $|3{,}4762 - 3{,}48| = |-0{,}0038| = 0{,}0038$.
+    It is less than $0{,}005$, as always happens when rounding to hundredths.

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- redondeo
+enunciado:
+  es: Redondea $3{,}4762$ a las centésimas.
+  en: Round $3{,}4762$ to hundredths.
+respuesta:
+  valor: 3,48
+forma: decimal
+pistas:
+- es: 'Mira la primera cifra que se quita: si es $5$ o más, la anterior sube.'
+  en: 'Look at the first digit removed: if it is $5$ or more, the one before goes up.'
+explicacion:
+  es: Al [[redondeo|redondear]] a las centésimas, la primera cifra que se quita es un $6$, que es $5$
+    o más, así que el $7$ sube a $8$. Queda $3{,}48$.
+  en: When [[redondeo|rounding]] to hundredths, the first digit removed is a $6$, which is $5$ or more,
+    so the $7$ goes up to $8$. The result is $3{,}48$.

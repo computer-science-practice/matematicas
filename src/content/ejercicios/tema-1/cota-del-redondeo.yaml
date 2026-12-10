@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- redondeo
+- error-de-una-aproximacion
+enunciado:
+  es: Al redondear un número cualquiera a las centésimas, ¿cuánto puede valer como máximo el error absoluto?
+  en: When rounding any number to hundredths, how large can the absolute error be at most?
+opciones:
+- texto:
+    es: Como mucho $0{,}005$, media centésima
+    en: At most $0{,}005$, half a hundredth
+  correcta: true
+  porque:
+    es: 'Sí: el redondeo elige la centésima más cercana, así que nunca se aleja más de la mitad de una
+      centésima.'
+    en: 'Yes: rounding picks the nearest hundredth, so it is never further away than half a hundredth.'
+- texto:
+    es: Menos de $0{,}01$, una centésima, pero puede pasar de $0{,}005$
+    en: Less than $0{,}01$, one hundredth, but it can exceed $0{,}005$
+  porque:
+    es: 'No: esa es la cota del truncamiento. Al redondear, si el error pasara de media centésima, la
+      otra centésima estaría más cerca.'
+    en: 'No: that is the bound for truncation. When rounding, if the error exceeded half a hundredth,
+      the other hundredth would be closer.'
+- texto:
+    es: Como mucho $0{,}05$, media décima
+    en: At most $0{,}05$, half a tenth
+  porque:
+    es: 'No: esa sería la cota al redondear a las décimas.'
+    en: 'No: that would be the bound when rounding to tenths.'
+- texto:
+    es: 'No hay ninguna cota: depende del número'
+    en: 'There is no bound: it depends on the number'
+  porque:
+    es: 'No: sea cual sea el número, la centésima más cercana está como mucho a media centésima.'
+    en: 'No: whatever the number, the nearest hundredth is at most half a hundredth away.'
+pistas:
+- es: 'Piensa en el peor caso: un número justo a mitad de camino entre dos centésimas, como $1{,}235$.'
+  en: 'Think of the worst case: a number exactly halfway between two hundredths, such as $1{,}235$.'
+explicacion:
+  es: El [[redondeo|redondeo]] se queda con la centésima más cercana. El peor caso es un número a mitad
+    de camino, como $1{,}235$, que está a $0{,}005$ de $1{,}23$ y de $1{,}24$. Por tanto, el [[error-de-una-aproximacion|error
+    absoluto]] es como mucho $0{,}005$, la mitad de lo que se puede perder al truncar.
+  en: '[[redondeo|Rounding]] keeps the nearest hundredth. The worst case is a number halfway, such as
+    $1{,}235$, which is $0{,}005$ from $1{,}23$ and from $1{,}24$. Therefore the [[error-de-una-aproximacion|absolute
+    error]] is at most $0{,}005$, half of what can be lost when truncating.'

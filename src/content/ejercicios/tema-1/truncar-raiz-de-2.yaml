@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- truncamiento
+enunciado:
+  es: Trunca $\sqrt{2} = 1{,}41421\dots$ a las milésimas.
+  en: Truncate $\sqrt{2} = 1{,}41421\dots$ to thousandths.
+respuesta:
+  valor: 1,414
+forma: decimal
+pistas:
+- es: Corta el número y quita las cifras que siguen, sin mirarlas.
+  en: Cut the number and remove the following digits, without looking at them.
+explicacion:
+  es: Al [[truncamiento|truncar]] a las milésimas, se quitan todas las cifras a partir de la cuarta decimal.
+    Queda $1{,}414$.
+  en: When [[truncamiento|truncating]] to thousandths, all the digits from the fourth decimal place on
+    are removed. The result is $1{,}414$.

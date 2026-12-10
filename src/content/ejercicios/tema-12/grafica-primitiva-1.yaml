@@ -1,0 +1,128 @@
+tipo: test
+dificultad: alta
+conceptos:
+- primitiva
+enunciado:
+  es: La gráfica del enunciado es la de $f(x) = x^2 - 1$. ¿Cuál es la gráfica de la primitiva $F$ de $f$
+    que cumple $F(0) = 0$?
+  en: The graph in the statement is that of $f(x) = x^2 - 1$. Which is the graph of the antiderivative
+    $F$ of $f$ with $F(0) = 0$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de f: parábola abierta hacia arriba que corta el eje X en x = −1 y x = 1, con el vértice
+        en (0, −1).'
+      en: 'Graph of f: upward parabola that crosses the X axis at x = −1 and x = 1, with its vertex at
+        (0, −1).'
+    x:
+    - -3
+    - 3
+    y:
+    - -2
+    - 4
+    curvas:
+    - f: x^2 - 1
+      etiqueta:
+        es: $y = f(x)$
+        en: $y = f(x)$
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Recta creciente que pasa por el origen.
+        en: Increasing line through the origin.
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: 2x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $f''$, la derivada de $f$, no su primitiva.'
+    en: 'No: it is $f''$, the derivative of $f$, not its antiderivative.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Curva que pasa por el origen con un mínimo en (−1, −2/3) y un máximo en (1, 2/3).
+        en: Curve through the origin with a minimum at (−1, −2/3) and a maximum at (1, 2/3).
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x - x^3/3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: crece entre $-1$ y $1$, donde $f$ es negativa.'
+    en: 'No: it increases between $-1$ and $1$, where $f$ is negative.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva que pasa por el origen con un máximo en (−1, 2) y un mínimo en (1, −2).
+        en: Curve through the origin with a maximum at (−1, 2) and a minimum at (1, −2).
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x^3 - 3x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: tiene los extremos en su sitio, pero su derivada es $3x^2 - 3 = 3f(x)$: es tres veces más
+      empinada.'
+    en: 'No: its extremes are in place, but its derivative is $3x^2 - 3 = 3f(x)$: it is three times steeper.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva que pasa por el origen con un máximo en (−1, 2/3) y un mínimo en (1, −2/3).
+        en: Curve through the origin with a maximum at (−1, 2/3) and a minimum at (1, −2/3).
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      paso:
+      - 1
+      - 1
+      curvas:
+      - f: x^3/3 - x
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: es $\frac{x^3}{3} - x$; tiene los extremos donde $f = 0$ y $F(1) - F(0) = \int_0^1 f = -\frac{2}{3}$.'
+    en: 'Yes: it is $\frac{x^3}{3} - x$; it has its extremes where $f = 0$ and $F(1) - F(0) = \int_0^1
+      f = -\frac{2}{3}$.'
+pistas:
+- es: '$F'' = f$: $F$ crece donde $f > 0$, decrece donde $f < 0$ y tiene extremos donde $f = 0$.'
+  en: '$F'' = f$: $F$ increases where $f > 0$, decreases where $f < 0$ and has extremes where $f = 0$.'
+explicacion:
+  es: 'Una [[primitiva]] de $x^2 - 1$ es $F(x) = \frac{x^3}{3} - x$, y cumple $F(0) = 0$. Como $F'' =
+    f$, $F$ crece fuera de $[-1, 1]$ y decrece dentro: máximo en $\left(-1, \frac{2}{3}\right)$ y mínimo
+    en $\left(1, -\frac{2}{3}\right)$. Es la gráfica D.'
+  en: 'An [[primitiva|antiderivative]] of $x^2 - 1$ is $F(x) = \frac{x^3}{3} - x$, and $F(0) = 0$. Since
+    $F'' = f$, $F$ increases outside $[-1, 1]$ and decreases inside: maximum at $\left(-1, \frac{2}{3}\right)$
+    and minimum at $\left(1, -\frac{2}{3}\right)$. It is graph D.'

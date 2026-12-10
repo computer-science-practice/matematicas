@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+- primitiva
+enunciado:
+  es: La gráfica es la de $F$, una primitiva de $f$, y pasa por los puntos marcados. ¿Cuánto vale $\int_1^3
+    f(x)\,dx$?
+  en: The graph is that of $F$, an antiderivative of $f$, and goes through the marked points. What is
+    $\int_1^3 f(x)\,dx$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de F: parábola abierta hacia abajo que pasa por los puntos marcados (1, 2) y (3, −1).'
+      en: 'Graph of F: downward parabola through the marked points (1, 2) and (3, −1).'
+    x:
+    - -2
+    - 4
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: 2 - 3(x^2 - 1)/8
+      etiqueta:
+        es: $y = F(x)$
+        en: $y = F(x)$
+    puntos:
+    - x: 1
+      y: 2
+    - x: 3
+      y: -1
+respuesta:
+  valor: '-3'
+pistas:
+- es: Con la regla de Barrow, la integral es $F(3) - F(1)$.
+  en: By the Barrow rule, the integral is $F(3) - F(1)$.
+explicacion:
+  es: 'Por la [[regla-de-barrow|regla de Barrow]], $\int_1^3 f(x)\,dx = F(3) - F(1)$. En la gráfica, $F(1)
+    = 2$ y $F(3) = -1$: la integral vale $-1 - 2 = -3$. No hace falta conocer $f$.'
+  en: 'By the [[regla-de-barrow|Barrow rule]], $\int_1^3 f(x)\,dx = F(3) - F(1)$. On the graph, $F(1)
+    = 2$ and $F(3) = -1$: the integral is $-1 - 2 = -3$. There is no need to know $f$.'

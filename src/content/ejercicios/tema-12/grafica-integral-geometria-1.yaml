@@ -1,0 +1,48 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+enunciado:
+  es: La gráfica es la de $f(x) = 2 - x$, con la región entre la recta y el eje $X$ sombreada de $x =
+    0$ a $x = 3$. ¿Cuánto vale $\int_0^3 f(x)\,dx$?
+  en: The graph is that of $f(x) = 2 - x$, with the region between the line and the $X$ axis shaded from
+    $x = 0$ to $x = 3$. What is $\int_0^3 f(x)\,dx$?
+figura:
+  grafica:
+    descripcion:
+      es: Recta decreciente y = 2 − x que corta el eje X en x = 2; sombreados, un triángulo sobre el eje
+        entre x = 0 y x = 2 y otro, más pequeño, bajo el eje entre x = 2 y x = 3.
+      en: Decreasing line y = 2 − x crossing the X axis at x = 2; shaded, a triangle above the axis between
+        x = 0 and x = 2 and a smaller one below the axis between x = 2 and x = 3.
+    x:
+    - -1
+    - 4
+    y:
+    - -2
+    - 3
+    curvas:
+    - f: 2 - x
+    areas:
+    - f: 2 - x
+      desde: 0
+      hasta: 2
+      color: 0
+    - f: 2 - x
+      desde: 2
+      hasta: 3
+      color: 1
+respuesta:
+  valor: 3/2
+pistas:
+- es: 'La integral suma con signo: lo que está bajo el eje cuenta en negativo.'
+  en: 'The integral adds with sign: what lies below the axis counts as negative.'
+- es: 'Son dos triángulos: uno de base $2$ y altura $2$ arriba y otro de base $1$ y altura $1$ abajo.'
+  en: 'There are two triangles: one with base $2$ and height $2$ above and one with base $1$ and height
+    $1$ below.'
+explicacion:
+  es: De $0$ a $2$, triángulo por encima del eje de área $\frac{2 \cdot 2}{2} = 2$; de $2$ a $3$, triángulo
+    por debajo de área $\frac{1 \cdot 1}{2} = \frac{1}{2}$, que cuenta en negativo. $\int_0^3 f(x)\,dx
+    = 2 - \frac{1}{2} = \frac{3}{2}$. La [[integral-definida|integral definida]] suma áreas con signo.
+  en: From $0$ to $2$, triangle above the axis with area $\frac{2 \cdot 2}{2} = 2$; from $2$ to $3$, triangle
+    below with area $\frac{1 \cdot 1}{2} = \frac{1}{2}$, which counts as negative. $\int_0^3 f(x)\,dx
+    = 2 - \frac{1}{2} = \frac{3}{2}$. The [[integral-definida|definite integral]] adds areas with sign.

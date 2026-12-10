@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-con-integrales
+- regla-de-barrow
+enunciado:
+  es: La región sombreada está entre $y = x^2$, el eje $X$ y la recta $x = 3$. ¿Cuánto vale su área?
+  en: The shaded region lies between $y = x^2$, the $X$ axis and the line $x = 3$. What is its area?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola y = x² con la región sombreada bajo ella entre x = 0 y x = 3.
+      en: Parabola y = x² with the region below it shaded between x = 0 and x = 3.
+    x:
+    - -2
+    - 4
+    y:
+    - -1
+    - 10
+    marcas:
+    - 1
+    - 2
+    curvas:
+    - f: x^2
+    areas:
+    - f: x^2
+      desde: 0
+      hasta: 3
+      color: 0
+respuesta:
+  valor: '9'
+pistas:
+- es: Es $\int_0^3 x^2\,dx$.
+  en: It is $\int_0^3 x^2\,dx$.
+explicacion:
+  es: 'La curva está por encima del eje entre $x = 0$ y $x = 3$: área $= \int_0^3 x^2\,dx = \left[\frac{x^3}{3}\right]_0^3
+    = 9$, con la [[regla-de-barrow|regla de Barrow]]. Es el [[area-con-integrales|área con integrales]].'
+  en: 'The curve lies above the axis between $x = 0$ and $x = 3$: area $= \int_0^3 x^2\,dx = \left[\frac{x^3}{3}\right]_0^3
+    = 9$, by the [[regla-de-barrow|Barrow rule]]. It is the [[area-con-integrales|area with integrals]].'

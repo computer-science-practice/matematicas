@@ -1,0 +1,54 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: La región sombreada está entre la parábola $y = 4 - x^2$ y la recta $y = x + 2$. ¿Cuánto vale su
+    área?
+  en: The shaded region lies between the parabola $y = 4 - x^2$ and the line $y = x + 2$. What is its
+    area?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia abajo y = 4 − x² y recta y = x + 2, que se cortan en (−2, 0) y (1, 3);
+        sombreada, la región entre las dos, con la parábola encima.
+      en: Downward parabola y = 4 − x² and line y = x + 2, which meet at (−2, 0) and (1, 3); shaded, the
+        region between them, with the parabola on top.
+    x:
+    - -3
+    - 3
+    y:
+    - -2
+    - 5
+    curvas:
+    - f: 4 - x^2
+      etiqueta:
+        es: $y = 4 - x^2$
+        en: $y = 4 - x^2$
+    - f: x + 2
+      color: 1
+      discontinua: true
+      etiqueta:
+        es: $y = x + 2$
+        en: $y = x + 2$
+    areas:
+    - f: 4 - x^2
+      desde: -2
+      hasta: 1
+      color: 0
+      g: x + 2
+respuesta:
+  valor: 9/2
+pistas:
+- es: Las curvas se cortan donde $4 - x^2 = x + 2$.
+  en: The curves meet where $4 - x^2 = x + 2$.
+- es: 'Entre los cortes, la parábola está por encima: integra (parábola) $-$ (recta).'
+  en: 'Between the intersections, the parabola is above: integrate (parabola) $-$ (line).'
+explicacion:
+  es: '$4 - x^2 = x + 2$ da $x^2 + x - 2 = 0$: $x = -2$ y $x = 1$. Entre ellas, la parábola va por encima:
+    $\int_{-2}^{1} (2 - x - x^2)\,dx = \left[2x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{-2}^{1} = \frac{7}{6}
+    - \left(-\frac{10}{3}\right) = \frac{9}{2}$. Es el [[area-con-integrales|área entre dos curvas]].'
+  en: '$4 - x^2 = x + 2$ gives $x^2 + x - 2 = 0$: $x = -2$ and $x = 1$. Between them, the parabola is
+    above: $\int_{-2}^{1} (2 - x - x^2)\,dx = \left[2x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{-2}^{1}
+    = \frac{7}{6} - \left(-\frac{10}{3}\right) = \frac{9}{2}$. It is the [[area-con-integrales|area between
+    two curves]].'

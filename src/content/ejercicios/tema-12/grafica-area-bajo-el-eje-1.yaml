@@ -1,0 +1,46 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-con-integrales
+- valor-absoluto
+enunciado:
+  es: La región sombreada está entre $y = x^2 - 2x$, el eje $X$ y la recta $x = 3$. ¿Cuánto vale su área?
+  en: The shaded region lies between $y = x^2 - 2x$, the $X$ axis and the line $x = 3$. What is its area?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola y = x² − 2x que corta el eje X en el origen y en x = 2; sombreadas, la región bajo
+        el eje entre 0 y 2 y la región sobre el eje entre 2 y 3.
+      en: Parabola y = x² − 2x crossing the X axis at the origin and at x = 2; shaded, the region below
+        the axis between 0 and 2 and the region above it between 2 and 3.
+    x:
+    - -1
+    - 4
+    y:
+    - -2
+    - 4
+    curvas:
+    - f: x^2 - 2x
+    areas:
+    - f: x^2 - 2x
+      desde: 0
+      hasta: 2
+      color: 1
+    - f: x^2 - 2x
+      desde: 2
+      hasta: 3
+      color: 0
+respuesta:
+  valor: 8/3
+pistas:
+- es: 'La curva corta el eje en $x = 2$: una parte está debajo. Calcula cada parte por separado.'
+  en: 'The curve crosses the axis at $x = 2$: one part is below. Compute each part separately.'
+explicacion:
+  es: '$x^2 - 2x = 0$ en $x = 0$ y $x = 2$. $\int_0^2 (x^2 - 2x)\,dx = \frac{8}{3} - 4 = -\frac{4}{3}$
+    (debajo del eje: área $\frac{4}{3}$) y $\int_2^3 (x^2 - 2x)\,dx = 0 - \left(-\frac{4}{3}\right) =
+    \frac{4}{3}$. Área $= \frac{4}{3} + \frac{4}{3} = \frac{8}{3}$. Es el [[area-con-integrales|área con
+    integrales]]: las partes bajo el eje se suman en [[valor-absoluto|valor absoluto]].'
+  en: '$x^2 - 2x = 0$ at $x = 0$ and $x = 2$. $\int_0^2 (x^2 - 2x)\,dx = \frac{8}{3} - 4 = -\frac{4}{3}$
+    (below the axis: area $\frac{4}{3}$) and $\int_2^3 (x^2 - 2x)\,dx = 0 - \left(-\frac{4}{3}\right)
+    = \frac{4}{3}$. Area $= \frac{4}{3} + \frac{4}{3} = \frac{8}{3}$. It is the [[area-con-integrales|area
+    with integrals]]: the parts below the axis are added in [[valor-absoluto|absolute value]].'

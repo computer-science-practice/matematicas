@@ -1,0 +1,75 @@
+tipo: test
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: La región sombreada está entre la recta $y = x + 2$ y la parábola $y = x^2$. ¿Qué integral da su
+    área?
+  en: The shaded region lies between the line $y = x + 2$ and the parabola $y = x^2$. Which integral gives
+    its area?
+figura:
+  grafica:
+    descripcion:
+      es: Recta y = x + 2 y parábola y = x², que se cortan en (−1, 1) y (2, 4); sombreada, la región entre
+        las dos, con la recta encima.
+      en: Line y = x + 2 and parabola y = x², which meet at (−1, 1) and (2, 4); shaded, the region between
+        them, with the line on top.
+    x:
+    - -3
+    - 3
+    y:
+    - -1
+    - 6
+    curvas:
+    - f: x + 2
+      etiqueta:
+        es: $y = x + 2$
+        en: $y = x + 2$
+    - f: x^2
+      color: 1
+      discontinua: true
+      etiqueta:
+        es: $y = x^2$
+        en: $y = x^2$
+    areas:
+    - f: x + 2
+      desde: -1
+      hasta: 2
+      color: 0
+      g: x^2
+opciones:
+- texto:
+    es: La integral $\int_{-1}^{2} (x^2 - x - 2)\,dx$
+    en: The integral $\int_{-1}^{2} (x^2 - x - 2)\,dx$
+  porque:
+    es: 'No: resta al revés (la de abajo menos la de arriba) y da un número negativo.'
+    en: 'No: it subtracts the wrong way round (bottom minus top) and gives a negative number.'
+- texto:
+    es: La integral $\int_{0}^{2} (x + 2 - x^2)\,dx$
+    en: The integral $\int_{0}^{2} (x + 2 - x^2)\,dx$
+  porque:
+    es: 'No: la región empieza en $x = -1$, no en $x = 0$.'
+    en: 'No: the region starts at $x = -1$, not at $x = 0$.'
+- texto:
+    es: La integral $\int_{-1}^{2} (x + 2 - x^2)\,dx$
+    en: The integral $\int_{-1}^{2} (x + 2 - x^2)\,dx$
+  correcta: true
+  porque:
+    es: 'Sí: entre los cortes, $x = -1$ y $x = 2$, la recta va por encima.'
+    en: 'Yes: between the intersections, $x = -1$ and $x = 2$, the line is on top.'
+- texto:
+    es: La integral $\int_{-1}^{2} (x + 2 + x^2)\,dx$
+    en: The integral $\int_{-1}^{2} (x + 2 + x^2)\,dx$
+  porque:
+    es: 'No: hay que restar la curva de abajo, no sumarla.'
+    en: 'No: the bottom curve has to be subtracted, not added.'
+pistas:
+- es: Halla dónde se cortan y cuál va por encima entre los cortes.
+  en: Find where they meet and which one is on top between the intersections.
+explicacion:
+  es: '$x + 2 = x^2$ da $x = -1$ y $x = 2$, y entre ellos la recta está encima (por ejemplo, en $x = 0$:
+    $2 > 0$). El área es $\int_{-1}^{2} (x + 2 - x^2)\,dx = \frac{9}{2}$. Es el [[area-con-integrales|área
+    entre dos curvas]].'
+  en: '$x + 2 = x^2$ gives $x = -1$ and $x = 2$, and between them the line is on top (for example, at
+    $x = 0$: $2 > 0$). The area is $\int_{-1}^{2} (x + 2 - x^2)\,dx = \frac{9}{2}$. It is the [[area-con-integrales|area
+    between two curves]].'

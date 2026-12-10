@@ -1,0 +1,76 @@
+tipo: test
+dificultad: media
+conceptos:
+- integral-definida
+enunciado:
+  es: La gráfica es la de $y = \operatorname{sen} x$ entre $0$ y $2\pi$, con la región entre la curva
+    y el eje sombreada. ¿Cuánto vale $\int_0^{2\pi} \operatorname{sen} x\,dx$?
+  en: The graph is that of $y = \sin x$ between $0$ and $2\pi$, with the region between the curve and
+    the axis shaded. What is $\int_0^{2\pi} \sin x\,dx$?
+figura:
+  grafica:
+    descripcion:
+      es: Onda del seno entre 0 y 2π; sombreados, el arco sobre el eje entre 0 y π y el arco bajo el eje
+        entre π y 2π, iguales.
+      en: Sine wave between 0 and 2π; shaded, the arch above the axis between 0 and π and the arch below
+        it between π and 2π, equal in size.
+    x:
+    - 0
+    - 6.283185307179586
+    y:
+    - -1.5
+    - 1.5
+    paso:
+    - 1.5707963267948966
+    - 0.5
+    marcas:
+    - 1
+    - 2
+    curvas:
+    - f: sen(x)
+    areas:
+    - f: sen(x)
+      desde: 0
+      hasta: 3.141592653589793
+      color: 0
+    - f: sen(x)
+      desde: 3.141592653589793
+      hasta: 6.283185307179586
+      color: 1
+    radianes: true
+opciones:
+- texto:
+    es: 'Vale $0$: la parte de arriba y la de abajo se compensan'
+    en: 'It is $0$: the top part and the bottom part cancel out'
+  correcta: true
+  porque:
+    es: 'Sí: las dos partes tienen la misma área y la de abajo cuenta en negativo.'
+    en: 'Yes: both parts have the same area and the bottom one counts as negative.'
+- texto:
+    es: Vale $4$, la suma de las dos áreas
+    en: It is $4$, the sum of both areas
+  porque:
+    es: 'No: $4$ es el área total; la integral cuenta en negativo lo que está bajo el eje.'
+    en: 'No: $4$ is the total area; the integral counts what is below the axis as negative.'
+- texto:
+    es: Vale $2$, el área de un arco
+    en: It is $2$, the area of one arch
+  porque:
+    es: 'No: eso es $\int_0^{\pi} \operatorname{sen} x\,dx$; falta el arco de abajo.'
+    en: 'No: that is $\int_0^{\pi} \sin x\,dx$; the bottom arch is missing.'
+- texto:
+    es: Es negativa
+    en: It is negative
+  porque:
+    es: 'No: el arco de abajo es igual que el de arriba; no pesa más.'
+    en: 'No: the bottom arch is the same as the top one; it does not weigh more.'
+pistas:
+- es: La integral definida suma áreas con signo.
+  en: The definite integral adds areas with sign.
+explicacion:
+  es: $\int_0^{2\pi} \operatorname{sen} x\,dx = [-\cos x]_0^{2\pi} = -1 - (-1) = 0$. El arco de arriba
+    (área $2$) y el de abajo (área $2$, en negativo) se compensan. La [[integral-definida|integral definida]]
+    no es lo mismo que el área.
+  en: $\int_0^{2\pi} \sin x\,dx = [-\cos x]_0^{2\pi} = -1 - (-1) = 0$. The top arch (area $2$) and the
+    bottom one (area $2$, negative) cancel out. The [[integral-definida|definite integral]] is not the
+    same as the area.

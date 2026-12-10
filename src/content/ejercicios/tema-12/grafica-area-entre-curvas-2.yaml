@@ -1,0 +1,57 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-con-integrales
+enunciado:
+  es: La región sombreada está entre $y = x^3$ y $y = x$, de $x = -1$ a $x = 1$. ¿Cuánto vale su área?
+  en: The shaded region lies between $y = x^3$ and $y = x$, from $x = -1$ to $x = 1$. What is its area?
+figura:
+  grafica:
+    descripcion:
+      es: La curva y = x³ y la recta y = x, que se cortan en (−1, −1), el origen y (1, 1); sombreadas,
+        las dos regiones entre ellas, una a cada lado del origen.
+      en: The curve y = x³ and the line y = x, which meet at (−1, −1), the origin and (1, 1); shaded,
+        the two regions between them, one on each side of the origin.
+    x:
+    - -2
+    - 2
+    y:
+    - -2
+    - 2
+    paso:
+    - 0.5
+    - 0.5
+    marcas:
+    - 2
+    - 2
+    curvas:
+    - f: x^3
+      etiqueta:
+        es: $y = x^3$
+        en: $y = x^3$
+    - f: x
+      color: 1
+      discontinua: true
+      etiqueta:
+        es: $y = x$
+        en: $y = x$
+    areas:
+    - f: x^3
+      desde: -1
+      hasta: 1
+      color: 0
+      g: x
+respuesta:
+  valor: 1/2
+pistas:
+- es: 'Las curvas se cruzan en $x = 0$: la de arriba cambia. Separa en dos integrales.'
+  en: 'The curves cross at $x = 0$: the top one changes. Split into two integrals.'
+explicacion:
+  es: 'Se cortan en $x = -1$, $0$ y $1$. En $[-1, 0]$ está encima $x^3$: $\int_{-1}^{0} (x^3 - x)\,dx
+    = \frac{1}{4}$. En $[0, 1]$ está encima $x$: $\int_0^1 (x - x^3)\,dx = \frac{1}{4}$. Área $= \frac{1}{2}$.
+    Una sola integral de $-1$ a $1$ daría $0$: las dos partes se anularían. Es el [[area-con-integrales|área
+    entre dos curvas]].'
+  en: 'They meet at $x = -1$, $0$ and $1$. On $[-1, 0]$, $x^3$ is on top: $\int_{-1}^{0} (x^3 - x)\,dx
+    = \frac{1}{4}$. On $[0, 1]$, $x$ is on top: $\int_0^1 (x - x^3)\,dx = \frac{1}{4}$. Area $= \frac{1}{2}$.
+    A single integral from $-1$ to $1$ would give $0$: the two parts would cancel. It is the [[area-con-integrales|area
+    between two curves]].'

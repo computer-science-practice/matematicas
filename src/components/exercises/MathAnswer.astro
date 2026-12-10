@@ -1,0 +1,374 @@
+---
+// Respuesta de un ejercicio de Matemáticas (`tipo: matematica`): un campo de texto que se
+// escribe con el teclado normal (`3/4`, `raiz(2)`, `x^2`), una vista previa con la fórmula tal
+// como se ha leído y una fila de botones para el móvil. Según la variante, una lista de
+// soluciones (con la casilla «No tiene solución»), un punto o un conjunto de intervalos. Se
+// corrige por lo que vale (src/math/answer.js). La tarjeta común (toolkit) pone el resto.
+import { variantOf } from '../../math/answer.js';
+
+interface Props {
+	exercise: any;
+	lang: 'es' | 'en';
+	inline: (text: string) => string;
+	id: string;
+}
+
+const { exercise, lang, inline, id } = Astro.props;
+const t = (key: string) => Astro.locals.t(key as any) as string;
+const variant = variantOf(exercise);
+
+/** Lo que se ve al pedir la solución, escrito como lo escribiría el alumno. */
+const solution: string =
+	variant === 'valor'
+		? exercise.respuesta.valor
+		: variant === 'soluciones'
+			? exercise.respuesta.soluciones.join('; ')
+			: variant === 'punto'
+				? `(${exercise.respuesta.punto.join('; ')})`
+				: exercise.respuesta.intervalo;
+
+const symbols = [
+	{ insert: '/', label: 'fraction', show: 'a/b' },
+	{ insert: '^', label: 'power', show: 'xⁿ' },
+	{ insert: 'raiz(', label: 'root', show: '√' },
+	{ insert: 'raiz(; )', label: 'nthRoot', show: 'ⁿ√', cursor: 5 },
+	{ insert: 'pi', label: 'pi', show: 'π' },
+	{ insert: '(', label: 'open', show: '(' },
+	{ insert: ')', label: 'close', show: ')' },
+	...(variant === 'intervalo'
+		? [
+				{ insert: '[', label: 'openBracket', show: '[' },
+				{ insert: ']', label: 'closeBracket', show: ']' },
+				{ insert: 'inf', label: 'infinity', show: '∞' },
+				{ insert: ' U ', label: 'union', show: '∪' },
+			]
+		: []),
+	...(variant !== 'valor' ? [{ insert: '; ', label: 'separator', show: ';' }] : []),
+	...exercise.variables.map((name: string) => ({ insert: name, label: null, show: name })),
+];
+
+const messageKeys = [
+	'preview',
+	'item',
+	...['missing', 'extra', 'none', 'some'].map((reason) => `reason.${reason}`),
+	...(exercise.forma ? [`form.${exercise.forma}`] : []),
+	...['empty', 'syntax', 'parenthesis', 'unknown', 'arguments', 'math', 'overflow', 'separator', 'bracket', 'infinity', 'order', 'size'].map(
+		(code) => `error.${code}`,
+	),
+];
+const messages = Object.fromEntries(messageKeys.map((key) => [key, t(`matematicas.answer.${key}`)]));
+const data = { respuesta: exercise.respuesta, variables: exercise.variables, forma: exercise.forma };
+---
+
+<matematicas-answer
+	class="matematicas-answer not-content"
+	data-csp-answer
+	data-exercise={JSON.stringify(data)}
+	data-variant={variant}
+	data-solution={solution}
+	data-messages={JSON.stringify(messages)}
+>
+	<label class="matematicas-answer-label" for={`${id}-respuesta`}>
+		{exercise.etiqueta ? <span set:html={inline(exercise.etiqueta[lang])} /> : t(`matematicas.answer.label.${variant}`)}
+	</label>
+	<input
+		id={`${id}-respuesta`}
+		class="matematicas-answer-input"
+		type="text"
+		autocomplete="off"
+		autocapitalize="off"
+		spellcheck="false"
+		inputmode="text"
+		aria-describedby={`${id}-ayuda ${id}-lectura`}
+	/>
+
+	<div class="matematicas-answer-toolbar" role="group" aria-label={t('matematicas.answer.symbols')}>
+		{
+			symbols.map(({ insert, label, show, cursor }) => (
+				<button
+					type="button"
+					data-insert={insert}
+					data-cursor={cursor}
+					aria-label={label ? t(`matematicas.answer.symbol.${label}`) : undefined}
+					title={label ? t(`matematicas.answer.symbol.${label}`) : undefined}
+				>
+					{show}
+				</button>
+			))
+		}
+		<span class="matematicas-answer-edit">
+			<button type="button" data-edit="back" title={t('matematicas.answer.back')}>
+				<span aria-hidden="true">⌫</span> {t('matematicas.answer.backShort')}
+			</button>
+			<button type="button" data-edit="clear">{t('matematicas.answer.clear')}</button>
+		</span>
+	</div>
+
+	{
+		variant === 'soluciones' && (
+			<label class="matematicas-answer-none">
+				<input type="checkbox" />
+				<span>{t('matematicas.answer.none')}</span>
+			</label>
+		)
+	}
+
+	<p class="matematicas-answer-help" id={`${id}-ayuda`}>{t(`matematicas.answer.help.${variant}`)}</p>
+	<p class="matematicas-answer-preview" id={`${id}-lectura`}></p>
+	<p class="matematicas-answer-result" aria-live="polite"></p>
+</matematicas-answer>
+
+<script>
+	import { AnswerError, checkAnswer, type MathExercise } from '../../math/answer.js';
+	import { previewLatex } from '../../math/latex.js';
+
+	type Katex = typeof import('katex').default;
+	let katexPromise: Promise<Katex> | null = null;
+	/** KaTeX solo se descarga al escribir la primera respuesta. */
+	const loadKatex = () => (katexPromise ??= import('katex').then((module) => module.default));
+
+	class MathAnswer extends HTMLElement {
+		exercise: MathExercise = JSON.parse(this.dataset.exercise ?? '{}');
+		variant = this.dataset.variant as 'valor' | 'soluciones' | 'punto' | 'intervalo';
+		messages: Record<string, string> = JSON.parse(this.dataset.messages ?? '{}');
+		input = this.querySelector('.matematicas-answer-input') as HTMLInputElement;
+		none = this.querySelector<HTMLInputElement>('.matematicas-answer-none input');
+		preview = this.querySelector('.matematicas-answer-preview') as HTMLElement;
+		result = this.querySelector('.matematicas-answer-result') as HTMLElement;
+
+		connectedCallback() {
+			this.input.addEventListener('input', () => this.update());
+			this.input.addEventListener('keydown', (event) => {
+				if (event.key !== 'Enter') return;
+				event.preventDefault();
+				// Solo si «Comprobar» está a la vista: en un examen no se corrige hasta entregar.
+				const check = this.closest('csp-exercise')?.querySelector<HTMLButtonElement>('[data-action="check"]');
+				if (check && check.offsetParent !== null) check.click();
+			});
+			this.none?.addEventListener('change', () => {
+				this.input.disabled = Boolean(this.none?.checked);
+				if (this.none?.checked) this.input.value = '';
+				this.update();
+			});
+
+			this.querySelectorAll<HTMLButtonElement>('button[data-insert]').forEach((button) => {
+				// Que pulsar el botón no quite el foco ni la selección del campo.
+				button.addEventListener('mousedown', (event) => event.preventDefault());
+				button.addEventListener('click', () => {
+					const insert = button.dataset.insert ?? '';
+					const offset = button.dataset.cursor ? Number(button.dataset.cursor) : insert.length;
+					const start = this.input.selectionStart ?? this.input.value.length;
+					const end = this.input.selectionEnd ?? start;
+					this.edit(this.input.value.slice(0, start) + insert + this.input.value.slice(end), start + offset);
+				});
+			});
+			this.querySelectorAll<HTMLButtonElement>('button[data-edit]').forEach((button) => {
+				button.addEventListener('mousedown', (event) => event.preventDefault());
+				button.addEventListener('click', () => {
+					if (button.dataset.edit === 'clear') return this.edit('', 0);
+					const start = this.input.selectionStart ?? this.input.value.length;
+					const end = this.input.selectionEnd ?? start;
+					const from = start === end ? Math.max(0, start - 1) : start;
+					this.edit(this.input.value.slice(0, from) + this.input.value.slice(end), from);
+				});
+			});
+		}
+
+		edit(text: string, cursor: number) {
+			if (this.input.disabled) return;
+			this.input.value = text;
+			this.input.focus();
+			this.input.setSelectionRange(cursor, cursor);
+			this.update();
+		}
+
+		/** Mensaje de un error de lectura, con el elemento de la lista donde está. */
+		errorMessage(error: { code: string; detail?: string; item?: number }) {
+			const message = (this.messages[`error.${error.code}`] ?? this.messages['error.syntax']).replace('{detail}', error.detail ?? '');
+			return error.item && this.variant !== 'valor' ? this.messages.item.replace('{item}', String(error.item)) + message : message;
+		}
+
+		/** Vista previa al escribir; los errores de lectura se dicen al comprobar o al pararse. */
+		async update() {
+			this.show('', '');
+			const text = this.input.value;
+			if (!text.trim()) {
+				this.preview.replaceChildren();
+				this.input.removeAttribute('aria-invalid');
+				return;
+			}
+			let tex: string;
+			try {
+				tex = previewLatex(text, this.variant, this.exercise.variables ?? []);
+				this.input.removeAttribute('aria-invalid');
+			} catch (error) {
+				if (!(error instanceof AnswerError)) throw error;
+				this.input.setAttribute('aria-invalid', 'true');
+				this.preview.replaceChildren(span('matematicas-answer-error', this.errorMessage(error as any)));
+				return;
+			}
+			const katex = await loadKatex();
+			if (this.input.value !== text) return;
+			const formula = span('matematicas-answer-formula', '');
+			katex.render(tex, formula, { throwOnError: false, output: 'htmlAndMathml' });
+			this.preview.replaceChildren(this.messages.preview + ' ', formula);
+		}
+
+		check() {
+			const none = Boolean(this.none?.checked);
+			if (!none && !this.input.value.trim()) return null;
+			const check = checkAnswer(this.exercise, { text: this.input.value, none });
+			switch (check.result) {
+				case 'correct':
+					this.show('', 'correct');
+					return { correct: true, score: 1 };
+				case 'incorrect':
+					this.show(check.reason ? this.messages[`reason.${check.reason}`] : '', 'incorrect');
+					break;
+				case 'form':
+					this.show(this.messages[`form.${check.form}`], 'partial');
+					break;
+				case 'error':
+					this.show(this.errorMessage(check), 'incorrect');
+					break;
+			}
+			return { correct: false, score: 0 };
+		}
+
+		reveal() {
+			const empty = this.variant === 'soluciones' && (this.exercise.respuesta.soluciones ?? []).length === 0;
+			if (this.none) this.none.checked = empty;
+			this.input.disabled = empty;
+			this.input.value = empty ? '' : (this.dataset.solution ?? '');
+			this.update();
+			this.show('', 'correct');
+		}
+
+		show(message: string, result: string) {
+			this.result.textContent = message;
+			if (result) this.dataset.result = result;
+			else delete this.dataset.result;
+		}
+	}
+
+	function span(className: string, text: string) {
+		const element = document.createElement('span');
+		element.className = className;
+		element.textContent = text;
+		return element;
+	}
+
+	if (!customElements.get('matematicas-answer')) customElements.define('matematicas-answer', MathAnswer);
+</script>
+
+<style>
+	@layer starlight.components {
+		.matematicas-answer {
+			display: grid;
+			gap: 0.5rem;
+			margin-top: 1rem;
+		}
+
+		.matematicas-answer-label {
+			font-weight: 600;
+			color: var(--sl-color-white);
+		}
+
+		.matematicas-answer-input {
+			width: 100%;
+			padding: 0.5rem 0.75rem;
+			font-size: var(--sl-text-lg);
+			font-family: var(--sl-font-mono);
+			color: var(--sl-color-white);
+			background: var(--sl-color-black);
+			border: 1px solid var(--sl-color-gray-5);
+			border-radius: 0.5rem;
+		}
+
+		.matematicas-answer-input:focus-visible {
+			outline: 2px solid var(--sl-color-text-accent);
+			outline-offset: 1px;
+		}
+
+		.matematicas-answer-input[aria-invalid='true'] {
+			border-color: var(--sl-color-red);
+		}
+
+		.matematicas-answer-input:disabled {
+			opacity: 0.5;
+		}
+
+		.matematicas-answer-toolbar {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.375rem;
+		}
+
+		/* Borrar, a la derecha: si no cabe, baja de línea. */
+		.matematicas-answer-edit {
+			display: flex;
+			gap: 0.375rem;
+			margin-inline-start: auto;
+		}
+
+		.matematicas-answer-toolbar button {
+			min-width: 2.75rem;
+			min-height: 2.75rem;
+			padding: 0 0.5rem;
+			font-size: var(--sl-text-base);
+			color: var(--sl-color-white);
+			background: var(--sl-color-gray-6);
+			border: 1px solid var(--sl-color-gray-5);
+			border-radius: 0.5rem;
+			cursor: pointer;
+		}
+
+		.matematicas-answer-toolbar button:hover {
+			border-color: var(--sl-color-text-accent);
+		}
+
+		.matematicas-answer-toolbar button:focus-visible {
+			outline: 2px solid var(--sl-color-text-accent);
+			outline-offset: 1px;
+		}
+
+		.matematicas-answer-none {
+			display: flex;
+			gap: 0.5rem;
+			align-items: center;
+		}
+
+		.matematicas-answer-help {
+			margin: 0;
+			font-size: var(--sl-text-sm);
+			color: var(--sl-color-gray-3);
+		}
+
+		.matematicas-answer-preview,
+		.matematicas-answer-result {
+			margin: 0;
+		}
+
+		.matematicas-answer-preview:empty,
+		.matematicas-answer-result:empty {
+			display: none;
+		}
+
+		.matematicas-answer-preview :global(.matematicas-answer-formula) {
+			font-size: var(--sl-text-lg);
+			color: var(--sl-color-white);
+		}
+
+		.matematicas-answer-preview :global(.matematicas-answer-error) {
+			color: var(--sl-color-gray-3);
+		}
+
+		.matematicas-answer[data-result='incorrect'] .matematicas-answer-result {
+			color: var(--sl-color-red-high);
+		}
+
+		.matematicas-answer[data-result='partial'] .matematicas-answer-result {
+			color: var(--sl-color-orange-high);
+		}
+	}
+</style>

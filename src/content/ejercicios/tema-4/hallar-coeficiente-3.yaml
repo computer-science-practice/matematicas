@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-resto
+enunciado:
+  es: ¿Qué valor tiene que tener $k$ para que $p(x) = 2x^3 - x^2 + kx + 4$ sea divisible entre $x + 2$?
+  en: What value must $k$ take for $p(x) = 2x^3 - x^2 + kx + 4$ to be divisible by $x + 2$?
+respuesta:
+  valor: '-8'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Por el teorema del resto, el resto de dividir entre $x - a$ es $p(a)$.
+  en: By the remainder theorem, the remainder on dividing by $x - a$ is $p(a)$.
+- es: 'Plantea $p(-2) = 0$: es una ecuación de primer grado en $k$.'
+  en: 'Set up $p(-2) = 0$: it is a linear equation in $k$.'
+explicacion:
+  es: Por el [[teorema-del-resto|teorema del resto]], $p(-2) = -16 - 2k$ tiene que valer $0$, así que
+    $k = -8$.
+  en: By the [[teorema-del-resto|remainder theorem]], $p(-2) = -16 - 2k$ must equal $0$, so $k = -8$.

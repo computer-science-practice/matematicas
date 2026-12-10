@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-resto
+enunciado:
+  es: ¿Qué valor tiene que tener $m$ para que $p(x) = x^3 - mx + 6$ sea divisible entre $x - 3$?
+  en: What value must $m$ take for $p(x) = x^3 - mx + 6$ to be divisible by $x - 3$?
+respuesta:
+  valor: '11'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: Por el teorema del resto, el resto de dividir entre $x - a$ es $p(a)$.
+  en: By the remainder theorem, the remainder on dividing by $x - a$ is $p(a)$.
+- es: 'Plantea $p(3) = 0$: es una ecuación de primer grado en $m$.'
+  en: 'Set up $p(3) = 0$: it is a linear equation in $m$.'
+explicacion:
+  es: Por el [[teorema-del-resto|teorema del resto]], $p(3) = 33 - 3m$ tiene que valer $0$, así que $m
+    = 11$.
+  en: By the [[teorema-del-resto|remainder theorem]], $p(3) = 33 - 3m$ must equal $0$, so $m = 11$.

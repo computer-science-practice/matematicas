@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: 'Calcula y simplifica: $(-2x^2)(x^2 - 3)$'
+  en: 'Multiply out and simplify: $(-2x^2)(x^2 - 3)$'
+respuesta:
+  valor: -2x^4 + 6x^2
+variables:
+- x
+forma: expandida
+pistas:
+- es: Multiplica cada término del primero por cada término del segundo y junta los semejantes.
+  en: Multiply each term of the first by each term of the second and combine like terms.
+explicacion:
+  es: 'Con la propiedad distributiva ([[operaciones-con-polinomios|producto de polinomios]]): $(-2x^2)(x^2
+    - 3) = -2x^4 + 6x^2$. El grado del producto es la suma de los grados.'
+  en: 'With the distributive property ([[operaciones-con-polinomios|product of polynomials]]): $(-2x^2)(x^2
+    - 3) = -2x^4 + 6x^2$. The degree of the product is the sum of the degrees.'

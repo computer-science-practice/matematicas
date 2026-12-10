@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+- raiz-de-un-polinomio
+enunciado:
+  es: Escribe, desarrollado, el polinomio de menor grado cuya única raíz es $-1$ (doble) y cumple $p(0)
+    = 3$.
+  en: Write, expanded, the lowest-degree polynomial whose only root is $-1$ (double) and which satisfies
+    $p(0) = 3$.
+respuesta:
+  valor: 3x^2 + 6x + 3
+variables:
+- x
+forma: expandida
+pistas:
+- es: Si $r$ es raíz, $x - r$ es un factor. Empieza por $p(x) = k \cdot (\dots)$.
+  en: If $r$ is a root, $x - r$ is a factor. Start from $p(x) = k \cdot (\dots)$.
+- es: $p(x) = k(x + 1)^2$. Usa $p(0) = 3$ para hallar $k$.
+  en: $p(x) = k(x + 1)^2$. Use $p(0) = 3$ to find $k$.
+explicacion:
+  es: 'Cada [[raiz-de-un-polinomio|raíz]] da un factor: $p(x) = k(x + 1)^2$. Con $p(0) = 3$ sale $k =
+    3$, así que $p(x) = 3(x + 1)^2 = 3x^2 + 6x + 3$ ([[factorizacion-de-polinomios|factorización]] al
+    revés).'
+  en: 'Each [[raiz-de-un-polinomio|root]] gives a factor: $p(x) = k(x + 1)^2$. From $p(0) = 3$, $k = 3$,
+    so $p(x) = 3(x + 1)^2 = 3x^2 + 6x + 3$ ([[factorizacion-de-polinomios|factorisation]] in reverse).'

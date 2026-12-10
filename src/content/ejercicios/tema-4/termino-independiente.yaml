@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio
+enunciado:
+  es: ¿Cuál es el término independiente de $p(x) = (x - 2)(x + 3)$?
+  en: What is the constant term of $p(x) = (x - 2)(x + 3)$?
+respuesta:
+  valor: '-6'
+pistas:
+- es: Ordena el polinomio de mayor a menor grado y junta los términos semejantes.
+  en: Write the polynomial from highest to lowest degree and combine like terms.
+explicacion:
+  es: Al multiplicar, el término sin $x$ es $(-2) \cdot 3 = -6$. Repasa la definición de [[polinomio]]
+    si tienes dudas.
+  en: Multiplying out, the term without $x$ is $(-2) \cdot 3 = -6$. Review the definition of a [[polinomio|polynomial]]
+    if in doubt.

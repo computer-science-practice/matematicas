@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: 'Calcula y simplifica: $(x - 1)(3x + 4)$'
+  en: 'Multiply out and simplify: $(x - 1)(3x + 4)$'
+respuesta:
+  valor: 3x^2 + x - 4
+variables:
+- x
+forma: expandida
+pistas:
+- es: Multiplica cada término del primero por cada término del segundo y junta los semejantes.
+  en: Multiply each term of the first by each term of the second and combine like terms.
+explicacion:
+  es: 'Con la propiedad distributiva ([[operaciones-con-polinomios|producto de polinomios]]): $(x - 1)(3x
+    + 4) = 3x^2 + x - 4$. El grado del producto es la suma de los grados.'
+  en: 'With the distributive property ([[operaciones-con-polinomios|product of polynomials]]): $(x - 1)(3x
+    + 4) = 3x^2 + x - 4$. The degree of the product is the sum of the degrees.'

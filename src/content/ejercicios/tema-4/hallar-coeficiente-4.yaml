@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-resto
+enunciado:
+  es: ¿Qué valor tiene que tener $k$ para que $p(x) = x^4 - 3x^2 + kx$ dé resto $6$ al dividirlo entre
+    $x - 2$?
+  en: What value must $k$ take for $p(x) = x^4 - 3x^2 + kx$ to leave remainder $6$ when divided by $x
+    - 2$?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Por el teorema del resto, el resto de dividir entre $x - a$ es $p(a)$.
+  en: By the remainder theorem, the remainder on dividing by $x - a$ is $p(a)$.
+- es: 'Plantea $p(2) = 6$: es una ecuación de primer grado en $k$.'
+  en: 'Set up $p(2) = 6$: it is a linear equation in $k$.'
+explicacion:
+  es: Por el [[teorema-del-resto|teorema del resto]], $p(2) = 4 + 2k$ tiene que valer $6$, así que $k
+    = 1$.
+  en: By the [[teorema-del-resto|remainder theorem]], $p(2) = 4 + 2k$ must equal $6$, so $k = 1$.

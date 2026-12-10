@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- factorizacion-de-polinomios
+- regla-de-ruffini
+enunciado:
+  es: 'Factoriza: $x^4 - 5x^2 + 4$'
+  en: 'Factorise: $x^4 - 5x^2 + 4$'
+respuesta:
+  valor: (x - 2)(x - 1)(x + 1)(x + 2)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: '$1$ es raíz (el resto de Ruffini es $0$): $\begin{array}{r|rrrrr} & 1 & 0 & -5 & 0 & 4 \\ 1 &  &
+    1 & 1 & -4 & -4 \\ \hline & 1 & 1 & -4 & -4 & 0\end{array}$, así que $x^4 - 5x^2 + 4 = (x - 1)(x^3
+    + x^2 - 4x - 4)$.'
+  en: '$1$ is a root (the Ruffini remainder is $0$): $\begin{array}{r|rrrrr} & 1 & 0 & -5 & 0 & 4 \\ 1
+    &  & 1 & 1 & -4 & -4 \\ \hline & 1 & 1 & -4 & -4 & 0\end{array}$, so $x^4 - 5x^2 + 4 = (x - 1)(x^3
+    + x^2 - 4x - 4)$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. $1$ es raíz (el resto de
+    Ruffini es $0$): $\begin{array}{r|rrrrr} & 1 & 0 & -5 & 0 & 4 \\ 1 &  & 1 & 1 & -4 & -4 \\ \hline
+    & 1 & 1 & -4 & -4 & 0\end{array}$, así que $x^4 - 5x^2 + 4 = (x - 1)(x^3 + x^2 - 4x - 4)$. $-1$ es
+    raíz (el resto de Ruffini es $0$): $\begin{array}{r|rrrr} & 1 & 1 & -4 & -4 \\ -1 &  & -1 & 0 & 4
+    \\ \hline & 1 & 0 & -4 & 0\end{array}$, así que $x^3 + x^2 - 4x - 4 = (x + 1)(x^2 - 4)$. $x^2 - 4$
+    se iguala a $0$ y se despeja: $x = -2$ o $x = 2$. Por tanto, $x^4 - 5x^2 + 4 = (x - 2)(x - 1)(x +
+    1)(x + 2)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. $1$ is a root (the Ruffini remainder
+    is $0$): $\begin{array}{r|rrrrr} & 1 & 0 & -5 & 0 & 4 \\ 1 &  & 1 & 1 & -4 & -4 \\ \hline & 1 & 1
+    & -4 & -4 & 0\end{array}$, so $x^4 - 5x^2 + 4 = (x - 1)(x^3 + x^2 - 4x - 4)$. $-1$ is a root (the
+    Ruffini remainder is $0$): $\begin{array}{r|rrrr} & 1 & 1 & -4 & -4 \\ -1 &  & -1 & 0 & 4 \\ \hline
+    & 1 & 0 & -4 & 0\end{array}$, so $x^3 + x^2 - 4x - 4 = (x + 1)(x^2 - 4)$. Set $x^2 - 4$ to $0$ and
+    solve: $x = -2$ or $x = 2$. Therefore, $x^4 - 5x^2 + 4 = (x - 2)(x - 1)(x + 1)(x + 2)$.'

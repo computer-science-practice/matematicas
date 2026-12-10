@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fraccion-algebraica
+enunciado:
+  es: 'Calcula y simplifica: $\dfrac{1}{x - 2} - \dfrac{1}{x + 2}$'
+  en: 'Work out and simplify: $\dfrac{1}{x - 2} - \dfrac{1}{x + 2}$'
+respuesta:
+  valor: 4/(x^2 - 4)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: El denominador común es el producto de los dos denominadores.
+  en: The common denominator is the product of the two denominators.
+- es: Queda $\dfrac{(x + 2) - (x - 2)}{(x - 2)(x + 2)}$.
+  en: You get $\dfrac{(x + 2) - (x - 2)}{(x - 2)(x + 2)}$.
+explicacion:
+  es: 'Con denominador común $(x - 2)(x + 2)$, como en las [[fraccion-algebraica|fracciones algebraicas]]:
+    $\dfrac{(x + 2) - (x - 2)}{(x - 2)(x + 2)} = \dfrac{4}{x^2 - 4}$. El numerador no tiene factores comunes
+    con el denominador.'
+  en: 'With common denominator $(x - 2)(x + 2)$, as with [[fraccion-algebraica|algebraic fractions]]:
+    $\dfrac{(x + 2) - (x - 2)}{(x - 2)(x + 2)} = \dfrac{4}{x^2 - 4}$. The numerator shares no factor with
+    the denominator.'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $5x^2 + 5x$'
+  en: 'Factorise: $5x^2 + 5x$'
+respuesta:
+  valor: 5x(x + 1)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Se saca factor común $5x$: queda $5x(x + 1)$.'
+  en: 'Take out the common factor $5x$: you get $5x(x + 1)$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Se saca factor común $5x$:
+    queda $5x(x + 1)$. Por tanto, $5x^2 + 5x = 5x(x + 1)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. Take out the common factor $5x$:
+    you get $5x(x + 1)$. Therefore, $5x^2 + 5x = 5x(x + 1)$.'

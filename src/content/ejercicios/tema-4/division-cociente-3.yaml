@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-polinomios
+enunciado:
+  es: Divide $3x^3 + 2x^2 - x + 4$ entre $x^2 - 2$ y escribe el cociente.
+  en: Divide $3x^3 + 2x^2 - x + 4$ by $x^2 - 2$ and write the quotient.
+respuesta:
+  valor: 3x + 2
+variables:
+- x
+forma: expandida
+pistas:
+- es: Divide el término de mayor grado del dividendo entre el del divisor, multiplica, resta y repite.
+  en: Divide the leading term of the dividend by that of the divisor, multiply, subtract and repeat.
+- es: El primer término del cociente es $3x$.
+  en: The first term of the quotient is $3x$.
+explicacion:
+  es: 'Con la [[division-de-polinomios|división de polinomios]] se obtiene cociente $C(x) = 3x + 2$ y
+    resto $R(x) = 5x + 8$. Comprobación: $(x^2 - 2)(3x + 2) + (5x + 8) = 3x^3 + 2x^2 - x + 4$.'
+  en: '[[division-de-polinomios|Polynomial division]] gives quotient $C(x) = 3x + 2$ and remainder $R(x)
+    = 5x + 8$. Check: $(x^2 - 2)(3x + 2) + (5x + 8) = 3x^3 + 2x^2 - x + 4$.'

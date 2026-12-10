@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fraccion-algebraica
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Simplifica: $\dfrac{x^2 - 8x + 16}{x^2 - 16}$'
+  en: 'Simplify: $\dfrac{x^2 - 8x + 16}{x^2 - 16}$'
+respuesta:
+  valor: (x - 4)/(x + 4)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: Factoriza el numerador y el denominador.
+  en: Factorise the numerator and the denominator.
+- es: $\dfrac{(x - 4)^2}{(x - 4)(x + 4)}$. Ahora tacha los factores comunes.
+  en: $\dfrac{(x - 4)^2}{(x - 4)(x + 4)}$. Now cancel the common factors.
+explicacion:
+  es: 'Se [[factorizacion-de-polinomios|factorizan]] los dos: $\dfrac{(x - 4)^2}{(x - 4)(x + 4)}$. El
+    factor común $(x - 4)$ se simplifica ([[fraccion-algebraica|fracción algebraica]]) y queda $\dfrac{x
+    - 4}{x + 4}$. Solo se tachan factores, nunca sumandos.'
+  en: '[[factorizacion-de-polinomios|Factorise]] both: $\dfrac{(x - 4)^2}{(x - 4)(x + 4)}$. The common
+    factor $(x - 4)$ cancels ([[fraccion-algebraica|algebraic fraction]]), leaving $\dfrac{x - 4}{x +
+    4}$. Only factors cancel, never terms.'

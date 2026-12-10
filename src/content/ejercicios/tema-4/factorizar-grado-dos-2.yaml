@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $2x^2 - 5x - 3$'
+  en: 'Factorise: $2x^2 - 5x - 3$'
+respuesta:
+  valor: (x - 3)(2x + 1)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Las raíces de $2x^2 - 5x - 3$ salen de la ecuación de segundo grado: $x = -\dfrac{1}{2}$ y $x =
+    3$.'
+  en: 'The roots of $2x^2 - 5x - 3$ come from the quadratic equation: $x = -\dfrac{1}{2}$ and $x = 3$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Las raíces de $2x^2 - 5x
+    - 3$ salen de la ecuación de segundo grado: $x = -\dfrac{1}{2}$ y $x = 3$. El coeficiente principal,
+    $2$, se junta con el factor de la raíz fraccionaria: $2(x + \frac{1}{2}) = 2x + 1$. Por tanto, $2x^2
+    - 5x - 3 = (x - 3)(2x + 1)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. The roots of $2x^2 - 5x - 3$
+    come from the quadratic equation: $x = -\dfrac{1}{2}$ and $x = 3$. The leading coefficient, $2$, is
+    combined with the factor of the fractional root: $2(x + \frac{1}{2}) = 2x + 1$. Therefore, $2x^2 -
+    5x - 3 = (x - 3)(2x + 1)$.'

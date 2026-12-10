@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $-x^2 + 5x - 4$'
+  en: 'Factorise: $-x^2 + 5x - 4$'
+respuesta:
+  valor: -(x - 4)(x - 1)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Las raíces de $-x^2 + 5x - 4$ salen de la ecuación de segundo grado: $x = 1$ y $x = 4$.'
+  en: 'The roots of $-x^2 + 5x - 4$ come from the quadratic equation: $x = 1$ and $x = 4$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Las raíces de $-x^2 + 5x
+    - 4$ salen de la ecuación de segundo grado: $x = 1$ y $x = 4$. El coeficiente principal, $-1$, queda
+    delante de los factores. Por tanto, $-x^2 + 5x - 4 = -(x - 4)(x - 1)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. The roots of $-x^2 + 5x - 4$
+    come from the quadratic equation: $x = 1$ and $x = 4$. The leading coefficient, $-1$, stays in front
+    of the factors. Therefore, $-x^2 + 5x - 4 = -(x - 4)(x - 1)$.'

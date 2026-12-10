@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fraccion-algebraica
+enunciado:
+  es: 'Calcula y simplifica: $\dfrac{1}{x - 1} + \dfrac{2}{x + 1}$'
+  en: 'Work out and simplify: $\dfrac{1}{x - 1} + \dfrac{2}{x + 1}$'
+respuesta:
+  valor: (3x - 1)/(x^2 - 1)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: El denominador común es el producto de los dos denominadores.
+  en: The common denominator is the product of the two denominators.
+- es: Queda $\dfrac{(x + 1) + 2(x - 1)}{(x - 1)(x + 1)}$.
+  en: You get $\dfrac{(x + 1) + 2(x - 1)}{(x - 1)(x + 1)}$.
+explicacion:
+  es: 'Con denominador común $(x - 1)(x + 1)$, como en las [[fraccion-algebraica|fracciones algebraicas]]:
+    $\dfrac{(x + 1) + 2(x - 1)}{(x - 1)(x + 1)} = \dfrac{3x - 1}{x^2 - 1}$. El numerador no tiene factores
+    comunes con el denominador.'
+  en: 'With common denominator $(x - 1)(x + 1)$, as with [[fraccion-algebraica|algebraic fractions]]:
+    $\dfrac{(x + 1) + 2(x - 1)}{(x - 1)(x + 1)} = \dfrac{3x - 1}{x^2 - 1}$. The numerator shares no factor
+    with the denominator.'

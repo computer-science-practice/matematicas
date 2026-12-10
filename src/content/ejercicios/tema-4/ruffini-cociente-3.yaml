@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-ruffini
+enunciado:
+  es: Usa la regla de Ruffini para dividir $x^3 - 5x^2 + 2x + 8$ entre $x - 4$ y escribe el cociente.
+  en: Use Ruffini’s rule to divide $x^3 - 5x^2 + 2x + 8$ by $x - 4$ and write the quotient.
+respuesta:
+  valor: x^2 - x - 2
+variables:
+- x
+forma: expandida
+pistas:
+- es: 'Escribe los coeficientes sin olvidar los ceros: $1, -5, 2, 8$. A la izquierda va $a = 4$.'
+  en: 'Write the coefficients without forgetting the zeros: $1, -5, 2, 8$. On the left goes $a = 4$.'
+explicacion:
+  es: 'Por la [[regla-de-ruffini|regla de Ruffini]]: $\begin{array}{r|rrrr} & 1 & -5 & 2 & 8 \\ 4 &  &
+    4 & -4 & -8 \\ \hline & 1 & -1 & -2 & 0\end{array}$. El último número, $0$, es el resto, y los demás
+    son los coeficientes del cociente, un grado menor: $x^2 - x - 2$.'
+  en: 'By [[regla-de-ruffini|Ruffini’s rule]]: $\begin{array}{r|rrrr} & 1 & -5 & 2 & 8 \\ 4 &  & 4 & -4
+    & -8 \\ \hline & 1 & -1 & -2 & 0\end{array}$. The last number, $0$, is the remainder, and the others
+    are the coefficients of the quotient, one degree lower: $x^2 - x - 2$.'

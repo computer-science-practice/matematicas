@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz-de-un-polinomio
+- regla-de-ruffini
+enunciado:
+  es: Calcula las raíces reales de $p(x) = x^3 - 25x$.
+  en: Find the real roots of $p(x) = x^3 - 25x$.
+respuesta:
+  soluciones:
+  - '-5'
+  - '0'
+  - '5'
+etiqueta:
+  es: Raíces
+  en: Roots
+pistas:
+- es: Las raíces enteras están entre los divisores del término independiente. Prueba con Ruffini.
+  en: The integer roots are among the divisors of the constant term. Try them with Ruffini.
+- es: 'Se saca factor común $x$: queda $x(x^2 - 25)$.'
+  en: 'Take out the common factor $x$: you get $x(x^2 - 25)$.'
+explicacion:
+  es: 'Las [[raiz-de-un-polinomio|raíces]] son los valores que anulan $p(x)$. Se saca factor común $x$:
+    queda $x(x^2 - 25)$. $x^2 - 25$ se iguala a $0$ y se despeja: $x = -5$ o $x = 5$. Raíces: $-5$, $0$
+    y $5$.'
+  en: 'The [[raiz-de-un-polinomio|roots]] are the values that make $p(x)$ zero. Take out the common factor
+    $x$: you get $x(x^2 - 25)$. Set $x^2 - 25$ to $0$ and solve: $x = -5$ or $x = 5$. Roots: $-5$, $0$
+    and $5$.'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio
+enunciado:
+  es: Si $p(x) = x^3 + x^2 + x + 1$, calcula $p(\dfrac{1}{2})$.
+  en: If $p(x) = x^3 + x^2 + x + 1$, find $p(\dfrac{1}{2})$.
+respuesta:
+  valor: 15/8
+pistas:
+- es: Sustituye cada $x$ por $\dfrac{1}{2}$, entre paréntesis.
+  en: Replace each $x$ by $\dfrac{1}{2}$, in brackets.
+explicacion:
+  es: 'El valor numérico de un [[polinomio]] se obtiene sustituyendo: $p(\dfrac{1}{2}) = \dfrac{15}{8}$.
+    Los paréntesis evitan errores con los signos y las potencias.'
+  en: 'The value of a [[polinomio|polynomial]] comes from substituting: $p(\dfrac{1}{2}) = \dfrac{15}{8}$.
+    Brackets avoid mistakes with signs and powers.'

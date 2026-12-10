@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- factorizacion-de-polinomios
+- raiz-de-un-polinomio
+enunciado:
+  es: Escribe factorizado el polinomio de grado $3$ cuyas raíces son $0$ (doble) y $3$ y que cumple $p(1)
+    = 4$.
+  en: Write in factorised form the degree-$3$ polynomial whose roots are $0$ (double) and $3$ and which
+    satisfies $p(1) = 4$.
+respuesta:
+  valor: -2x^2(x - 3)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Una raíz doble aporta su factor al cuadrado.
+  en: A double root contributes its factor squared.
+- es: $p(x) = kx^2(x - 3)$; calcula $k$ con la condición.
+  en: $p(x) = kx^2(x - 3)$; find $k$ from the condition.
+explicacion:
+  es: 'Con las [[raiz-de-un-polinomio|raíces]] (la doble, al cuadrado): $p(x) = kx^2(x - 3)$. De $p(1)
+    = 4$ sale $k = -2$: $p(x) = -2x^2(x - 3)$ ([[factorizacion-de-polinomios|factorización]]).'
+  en: 'With the [[raiz-de-un-polinomio|roots]] (the double one squared): $p(x) = kx^2(x - 3)$. From $p(1)
+    = 4$, $k = -2$: $p(x) = -2x^2(x - 3)$ ([[factorizacion-de-polinomios|factorisation]]).'

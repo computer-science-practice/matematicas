@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz-de-un-polinomio
+- regla-de-ruffini
+enunciado:
+  es: Calcula las raíces reales de $p(x) = 2x^3 - 4x^2 - 22x + 24$.
+  en: Find the real roots of $p(x) = 2x^3 - 4x^2 - 22x + 24$.
+respuesta:
+  soluciones:
+  - '-3'
+  - '1'
+  - '4'
+etiqueta:
+  es: Raíces
+  en: Roots
+pistas:
+- es: Las raíces enteras están entre los divisores del término independiente. Prueba con Ruffini.
+  en: The integer roots are among the divisors of the constant term. Try them with Ruffini.
+- es: '$1$ es raíz (el resto de Ruffini es $0$): $\begin{array}{r|rrrr} & 2 & -4 & -22 & 24 \\ 1 &  &
+    2 & -2 & -24 \\ \hline & 2 & -2 & -24 & 0\end{array}$, así que $2x^3 - 4x^2 - 22x + 24 = (x - 1)(2x^2
+    - 2x - 24)$.'
+  en: '$1$ is a root (the Ruffini remainder is $0$): $\begin{array}{r|rrrr} & 2 & -4 & -22 & 24 \\ 1 &  &
+    2 & -2 & -24 \\ \hline & 2 & -2 & -24 & 0\end{array}$, so $2x^3 - 4x^2 - 22x + 24 = (x - 1)(2x^2 -
+    2x - 24)$.'
+explicacion:
+  es: 'Las [[raiz-de-un-polinomio|raíces]] son los valores que anulan $p(x)$. $1$ es raíz (el resto de
+    Ruffini es $0$): $\begin{array}{r|rrrr} & 2 & -4 & -22 & 24 \\ 1 &  & 2 & -2 & -24 \\ \hline & 2 &
+    -2 & -24 & 0\end{array}$, así que $2x^3 - 4x^2 - 22x + 24 = (x - 1)(2x^2 - 2x - 24)$. Las raíces de
+    $2x^2 - 2x - 24$ salen de la ecuación de segundo grado: $x = -3$ y $x = 4$. El coeficiente principal,
+    $2$, queda delante de los factores. Raíces: $-3$, $1$ y $4$.'
+  en: 'The [[raiz-de-un-polinomio|roots]] are the values that make $p(x)$ zero. $1$ is a root (the Ruffini
+    remainder is $0$): $\begin{array}{r|rrrr} & 2 & -4 & -22 & 24 \\ 1 &  & 2 & -2 & -24 \\ \hline & 2
+    & -2 & -24 & 0\end{array}$, so $2x^3 - 4x^2 - 22x + 24 = (x - 1)(2x^2 - 2x - 24)$. The roots of $2x^2
+    - 2x - 24$ come from the quadratic equation: $x = -3$ and $x = 4$. The leading coefficient, $2$, stays
+    in front of the factors. Roots: $-3$, $1$ and $4$.'

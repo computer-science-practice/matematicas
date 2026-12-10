@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $3x^2 + 5x - 2$'
+  en: 'Factorise: $3x^2 + 5x - 2$'
+respuesta:
+  valor: (3x - 1)(x + 2)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Las raíces de $3x^2 + 5x - 2$ salen de la ecuación de segundo grado: $x = -2$ y $x = \dfrac{1}{3}$.'
+  en: 'The roots of $3x^2 + 5x - 2$ come from the quadratic equation: $x = -2$ and $x = \dfrac{1}{3}$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Las raíces de $3x^2 + 5x
+    - 2$ salen de la ecuación de segundo grado: $x = -2$ y $x = \dfrac{1}{3}$. El coeficiente principal,
+    $3$, se junta con el factor de la raíz fraccionaria: $3(x - \frac{1}{3}) = 3x - 1$. Por tanto, $3x^2
+    + 5x - 2 = (3x - 1)(x + 2)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. The roots of $3x^2 + 5x - 2$
+    come from the quadratic equation: $x = -2$ and $x = \dfrac{1}{3}$. The leading coefficient, $3$, is
+    combined with the factor of the fractional root: $3(x - \frac{1}{3}) = 3x - 1$. Therefore, $3x^2 +
+    5x - 2 = (3x - 1)(x + 2)$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: 'Calcula y simplifica: $(x + 2)(x^2 - 3x + 1)$'
+  en: 'Multiply out and simplify: $(x + 2)(x^2 - 3x + 1)$'
+respuesta:
+  valor: x^3 - x^2 - 5x + 2
+variables:
+- x
+forma: expandida
+pistas:
+- es: Cada término del primer paréntesis multiplica a todos los del segundo.
+  en: Each term in the first bracket multiplies every term in the second.
+- es: El resultado tiene grado $3$. Ordena por grados antes de juntar.
+  en: The result has degree $3$. Sort by degree before combining.
+explicacion:
+  es: 'Con la propiedad distributiva ([[operaciones-con-polinomios|producto de polinomios]]) y juntando
+    términos semejantes: $x^3 - x^2 - 5x + 2$.'
+  en: 'With the distributive property ([[operaciones-con-polinomios|product of polynomials]]) and combining
+    like terms: $x^3 - x^2 - 5x + 2$.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- raiz-de-un-polinomio
+enunciado:
+  es: ¿Cuáles de estos números son raíces de $p(x) = 2x^2 - 3x - 2$?
+  en: Which of these numbers are roots of $p(x) = 2x^2 - 3x - 2$?
+opciones:
+- texto:
+    es: El número $2$
+    en: The number $2$
+  correcta: true
+  porque:
+    es: $p(2) = 0$.
+    en: $p(2) = 0$.
+- texto:
+    es: El número $-2$
+    en: The number $-2$
+  porque:
+    es: $p(-2) = 12$.
+    en: $p(-2) = 12$.
+- texto:
+    es: El número $\dfrac{1}{2}$
+    en: The number $\dfrac{1}{2}$
+  porque:
+    es: $p(\dfrac{1}{2}) = -3$.
+    en: $p(\dfrac{1}{2}) = -3$.
+- texto:
+    es: El número $-\dfrac{1}{2}$
+    en: The number $-\dfrac{1}{2}$
+  correcta: true
+  porque:
+    es: $p(-\dfrac{1}{2}) = 0$.
+    en: $p(-\dfrac{1}{2}) = 0$.
+pistas:
+- es: Un número $a$ es raíz si $p(a) = 0$.
+  en: A number $a$ is a root if $p(a) = 0$.
+explicacion:
+  es: 'Se sustituye cada candidato: es [[raiz-de-un-polinomio|raíz]] si el valor numérico es $0$. $p(2)
+    = 0$. $p(-2) = 12$. $p(\dfrac{1}{2}) = -3$. $p(-\dfrac{1}{2}) = 0$.'
+  en: 'Substitute each candidate: it is a [[raiz-de-un-polinomio|root]] if the value is $0$. $p(2) = 0$.
+    $p(-2) = 12$. $p(\dfrac{1}{2}) = -3$. $p(-\dfrac{1}{2}) = 0$.'

@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raiz-de-un-polinomio
+enunciado:
+  es: Calcula las raíces de $p(x) = 3x^2 - 4x - 4$. (Alguna no es entera.)
+  en: Find the roots of $p(x) = 3x^2 - 4x - 4$. (Some are not integers.)
+respuesta:
+  soluciones:
+  - -2/3
+  - '2'
+etiqueta:
+  es: Raíces
+  en: Roots
+pistas:
+- es: Las raíces fraccionarias $\dfrac{p}{q}$ tienen $p$ divisor del término independiente y $q$ divisor
+    del coeficiente principal.
+  en: Fractional roots $\dfrac{p}{q}$ have $p$ dividing the constant term and $q$ dividing the leading
+    coefficient.
+- es: Si encuentras una raíz entera, divide por Ruffini y termina con la ecuación de segundo grado.
+  en: If you find an integer root, divide using Ruffini and finish with the quadratic equation.
+explicacion:
+  es: 'Las [[raiz-de-un-polinomio|raíces]] son $-\dfrac{2}{3}$ y $2$: $p(x) = (x - 2)(3x + 2)$. Las fraccionarias
+    se encuentran entre los cocientes $\dfrac{p}{q}$ de divisores, o resolviendo la ecuación de segundo
+    grado que queda tras Ruffini.'
+  en: 'The [[raiz-de-un-polinomio|roots]] are $-\dfrac{2}{3}$ and $2$: $p(x) = (x - 2)(3x + 2)$. The fractional
+    ones are found among the quotients $\dfrac{p}{q}$ of divisors, or by solving the quadratic left after
+    Ruffini.'

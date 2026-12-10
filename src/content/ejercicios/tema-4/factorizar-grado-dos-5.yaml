@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $x^3 + 4x$'
+  en: 'Factorise: $x^3 + 4x$'
+respuesta:
+  valor: x(x^2 + 4)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Se saca factor común $x$: queda $x(x^2 + 4)$.'
+  en: 'Take out the common factor $x$: you get $x(x^2 + 4)$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Se saca factor común $x$:
+    queda $x(x^2 + 4)$. $x^2 + 4$ no tiene raíces reales ($\Delta = -16 < 0$): es irreducible. Por tanto,
+    $x^3 + 4x = x(x^2 + 4)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. Take out the common factor $x$:
+    you get $x(x^2 + 4)$. $x^2 + 4$ has no real roots ($\Delta = -16 < 0$): it is irreducible. Therefore,
+    $x^3 + 4x = x(x^2 + 4)$.'

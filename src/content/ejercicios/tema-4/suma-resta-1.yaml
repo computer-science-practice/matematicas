@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: Con $A(x) = 3x^3 - 2x + 1$ y $B(x) = x^2 + 4x - 5$, calcula $A(x) + B(x)$.
+  en: With $A(x) = 3x^3 - 2x + 1$ and $B(x) = x^2 + 4x - 5$, find $A(x) + B(x)$.
+respuesta:
+  valor: 3x^3 + x^2 + 2x - 4
+variables:
+- x
+forma: expandida
+pistas:
+- es: Suma (o resta) los coeficientes de los términos del mismo grado.
+  en: Add (or subtract) the coefficients of the terms of the same degree.
+explicacion:
+  es: 'Se suman los coeficientes grado a grado ([[operaciones-con-polinomios|operaciones con polinomios]]):
+    $A(x) + B(x) = 3x^3 + x^2 + 2x - 4$.'
+  en: 'Add the coefficients degree by degree ([[operaciones-con-polinomios|operations with polynomials]]):
+    $A(x) + B(x) = 3x^3 + x^2 + 2x - 4$.'

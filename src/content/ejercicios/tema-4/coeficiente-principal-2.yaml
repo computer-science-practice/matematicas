@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio
+enunciado:
+  es: ¿Cuál es el coeficiente principal de $p(x) = \dfrac{x^4}{2} + 3x - 5$?
+  en: What is the leading coefficient of $p(x) = \dfrac{x^4}{2} + 3x - 5$?
+respuesta:
+  valor: 1/2
+pistas:
+- es: Ordena el polinomio de mayor a menor grado y junta los términos semejantes.
+  en: Write the polynomial from highest to lowest degree and combine like terms.
+explicacion:
+  es: El término de mayor grado es $\dfrac{x^4}{2} = \dfrac{1}{2}x^4$. Repasa la definición de [[polinomio]]
+    si tienes dudas.
+  en: The highest-degree term is $\dfrac{x^4}{2} = \dfrac{1}{2}x^4$. Review the definition of a [[polinomio|polynomial]]
+    if in doubt.

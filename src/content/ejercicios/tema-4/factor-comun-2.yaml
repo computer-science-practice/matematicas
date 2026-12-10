@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $2x^4 + 2x^2$'
+  en: 'Factorise: $2x^4 + 2x^2$'
+respuesta:
+  valor: 2x^2(x^2 + 1)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Se saca factor común $2x^2$: queda $2x^2(x^2 + 1)$.'
+  en: 'Take out the common factor $2x^2$: you get $2x^2(x^2 + 1)$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Se saca factor común $2x^2$:
+    queda $2x^2(x^2 + 1)$. $x^2 + 1$ no tiene raíces reales ($\Delta = -4 < 0$): es irreducible. Por tanto,
+    $2x^4 + 2x^2 = 2x^2(x^2 + 1)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. Take out the common factor $2x^2$:
+    you get $2x^2(x^2 + 1)$. $x^2 + 1$ has no real roots ($\Delta = -4 < 0$): it is irreducible. Therefore,
+    $2x^4 + 2x^2 = 2x^2(x^2 + 1)$.'

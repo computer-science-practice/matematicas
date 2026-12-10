@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: 'Calcula y simplifica: $(3x)(2x^2 - x + 4)$'
+  en: 'Multiply out and simplify: $(3x)(2x^2 - x + 4)$'
+respuesta:
+  valor: 6x^3 - 3x^2 + 12x
+variables:
+- x
+forma: expandida
+pistas:
+- es: Multiplica cada término del primero por cada término del segundo y junta los semejantes.
+  en: Multiply each term of the first by each term of the second and combine like terms.
+explicacion:
+  es: 'Con la propiedad distributiva ([[operaciones-con-polinomios|producto de polinomios]]): $(3x)(2x^2
+    - x + 4) = 6x^3 - 3x^2 + 12x$. El grado del producto es la suma de los grados.'
+  en: 'With the distributive property ([[operaciones-con-polinomios|product of polynomials]]): $(3x)(2x^2
+    - x + 4) = 6x^3 - 3x^2 + 12x$. The degree of the product is the sum of the degrees.'

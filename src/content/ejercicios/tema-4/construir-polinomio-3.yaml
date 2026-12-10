@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+- raiz-de-un-polinomio
+enunciado:
+  es: Escribe, desarrollado, el polinomio de menor grado que tiene como raíces $0$ y $4$ y cumple $p(2)
+    = -8$.
+  en: Write, expanded, the lowest-degree polynomial whose roots are $0$ and $4$ and which satisfies $p(2)
+    = -8$.
+respuesta:
+  valor: 2x^2 - 8x
+variables:
+- x
+forma: expandida
+pistas:
+- es: Si $r$ es raíz, $x - r$ es un factor. Empieza por $p(x) = k \cdot (\dots)$.
+  en: If $r$ is a root, $x - r$ is a factor. Start from $p(x) = k \cdot (\dots)$.
+- es: $p(x) = kx(x - 4)$. Usa $p(2) = -8$ para hallar $k$.
+  en: $p(x) = kx(x - 4)$. Use $p(2) = -8$ to find $k$.
+explicacion:
+  es: 'Cada [[raiz-de-un-polinomio|raíz]] da un factor: $p(x) = kx(x - 4)$. Con $p(2) = -8$ sale $k =
+    2$, así que $p(x) = 2x(x - 4) = 2x^2 - 8x$ ([[factorizacion-de-polinomios|factorización]] al revés).'
+  en: 'Each [[raiz-de-un-polinomio|root]] gives a factor: $p(x) = kx(x - 4)$. From $p(2) = -8$, $k = 2$,
+    so $p(x) = 2x(x - 4) = 2x^2 - 8x$ ([[factorizacion-de-polinomios|factorisation]] in reverse).'

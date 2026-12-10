@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- factorizacion-de-polinomios
+- raiz-de-un-polinomio
+enunciado:
+  es: Escribe factorizado el polinomio de grado $2$ cuya única raíz es $-2$ (doble) y que cumple $p(1)
+    = 18$.
+  en: Write in factorised form the degree-$2$ polynomial whose only root is $-2$ (double) and which satisfies
+    $p(1) = 18$.
+respuesta:
+  valor: 2(x + 2)^2
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Una raíz doble aporta su factor al cuadrado.
+  en: A double root contributes its factor squared.
+- es: $p(x) = k(x + 2)^2$; calcula $k$ con la condición.
+  en: $p(x) = k(x + 2)^2$; find $k$ from the condition.
+explicacion:
+  es: 'Con las [[raiz-de-un-polinomio|raíces]] (la doble, al cuadrado): $p(x) = k(x + 2)^2$. De $p(1)
+    = 18$ sale $k = 2$: $p(x) = 2(x + 2)^2$ ([[factorizacion-de-polinomios|factorización]]).'
+  en: 'With the [[raiz-de-un-polinomio|roots]] (the double one squared): $p(x) = k(x + 2)^2$. From $p(1)
+    = 18$, $k = 2$: $p(x) = 2(x + 2)^2$ ([[factorizacion-de-polinomios|factorisation]]).'

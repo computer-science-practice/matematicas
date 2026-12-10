@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: Con $A(x) = x^3 - 2x^2 + 3$ y $B(x) = 2x^2 + x - 1$, calcula $3A(x) - 2B(x)$.
+  en: With $A(x) = x^3 - 2x^2 + 3$ and $B(x) = 2x^2 + x - 1$, find $3A(x) - 2B(x)$.
+respuesta:
+  valor: 3x^3 - 10x^2 - 2x + 11
+variables:
+- x
+forma: expandida
+pistas:
+- es: Multiplica primero cada polinomio por su número y después suma grado a grado.
+  en: First multiply each polynomial by its number, then add degree by degree.
+- es: $3A(x) = 3x^3 - 6x^2 + 9$ y $-2B(x) = -4x^2 - 2x + 2$.
+  en: $3A(x) = 3x^3 - 6x^2 + 9$ and $-2B(x) = -4x^2 - 2x + 2$.
+explicacion:
+  es: 'Se multiplica cada polinomio por su número, $3A(x) = 3x^3 - 6x^2 + 9$ y $-2B(x) = -4x^2 - 2x +
+    2$, y se suman los términos del mismo grado ([[operaciones-con-polinomios|operaciones con polinomios]]):
+    $3x^3 - 10x^2 - 2x + 11$.'
+  en: 'Multiply each polynomial by its number, $3A(x) = 3x^3 - 6x^2 + 9$ and $-2B(x) = -4x^2 - 2x + 2$,
+    and add the terms of the same degree ([[operaciones-con-polinomios|operations with polynomials]]):
+    $3x^3 - 10x^2 - 2x + 11$.'

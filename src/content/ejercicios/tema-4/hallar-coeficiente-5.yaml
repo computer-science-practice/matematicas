@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-resto
+enunciado:
+  es: ¿Qué valor tiene que tener $k$ para que $p(x) = kx^2 + 5x - 3$ sea divisible entre $x + 3$?
+  en: What value must $k$ take for $p(x) = kx^2 + 5x - 3$ to be divisible by $x + 3$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Por el teorema del resto, el resto de dividir entre $x - a$ es $p(a)$.
+  en: By the remainder theorem, the remainder on dividing by $x - a$ is $p(a)$.
+- es: 'Plantea $p(-3) = 0$: es una ecuación de primer grado en $k$.'
+  en: 'Set up $p(-3) = 0$: it is a linear equation in $k$.'
+explicacion:
+  es: Por el [[teorema-del-resto|teorema del resto]], $p(-3) = -18 + 9k$ tiene que valer $0$, así que
+    $k = 2$.
+  en: By the [[teorema-del-resto|remainder theorem]], $p(-3) = -18 + 9k$ must equal $0$, so $k = 2$.

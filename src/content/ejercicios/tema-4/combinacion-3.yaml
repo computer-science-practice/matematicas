@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: Con $A(x) = x^3 + x^2 + x + 1$ y $B(x) = x^3 - x^2$, calcula $-A(x) + 2B(x)$.
+  en: With $A(x) = x^3 + x^2 + x + 1$ and $B(x) = x^3 - x^2$, find $-A(x) + 2B(x)$.
+respuesta:
+  valor: x^3 - 3x^2 - x - 1
+variables:
+- x
+forma: expandida
+pistas:
+- es: Multiplica primero cada polinomio por su número y después suma grado a grado.
+  en: First multiply each polynomial by its number, then add degree by degree.
+- es: $-A(x) = -x^3 - x^2 - x - 1$ y $2B(x) = 2x^3 - 2x^2$.
+  en: $-A(x) = -x^3 - x^2 - x - 1$ and $2B(x) = 2x^3 - 2x^2$.
+explicacion:
+  es: 'Se multiplica cada polinomio por su número, $-A(x) = -x^3 - x^2 - x - 1$ y $2B(x) = 2x^3 - 2x^2$,
+    y se suman los términos del mismo grado ([[operaciones-con-polinomios|operaciones con polinomios]]):
+    $x^3 - 3x^2 - x - 1$.'
+  en: 'Multiply each polynomial by its number, $-A(x) = -x^3 - x^2 - x - 1$ and $2B(x) = 2x^3 - 2x^2$,
+    and add the terms of the same degree ([[operaciones-con-polinomios|operations with polynomials]]):
+    $x^3 - 3x^2 - x - 1$.'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fraccion-algebraica
+enunciado:
+  es: 'Calcula y simplifica: $\dfrac{2}{x + 3} + \dfrac{1}{x - 3}$'
+  en: 'Work out and simplify: $\dfrac{2}{x + 3} + \dfrac{1}{x - 3}$'
+respuesta:
+  valor: (3x - 3)/(x^2 - 9)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: El denominador común es el producto de los dos denominadores.
+  en: The common denominator is the product of the two denominators.
+- es: Queda $\dfrac{2(x - 3) + (x + 3)}{(x + 3)(x - 3)}$.
+  en: You get $\dfrac{2(x - 3) + (x + 3)}{(x + 3)(x - 3)}$.
+explicacion:
+  es: 'Con denominador común $(x + 3)(x - 3)$, como en las [[fraccion-algebraica|fracciones algebraicas]]:
+    $\dfrac{2(x - 3) + (x + 3)}{(x + 3)(x - 3)} = \dfrac{3x - 3}{x^2 - 9}$. El numerador no tiene factores
+    comunes con el denominador.'
+  en: 'With common denominator $(x + 3)(x - 3)$, as with [[fraccion-algebraica|algebraic fractions]]:
+    $\dfrac{2(x - 3) + (x + 3)}{(x + 3)(x - 3)} = \dfrac{3x - 3}{x^2 - 9}$. The numerator shares no factor
+    with the denominator.'

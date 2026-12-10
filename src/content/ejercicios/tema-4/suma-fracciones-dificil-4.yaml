@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fraccion-algebraica
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Calcula y simplifica: $\dfrac{x + 1}{x^2 - 4} - \dfrac{1}{x + 2}$'
+  en: 'Work out and simplify: $\dfrac{x + 1}{x^2 - 4} - \dfrac{1}{x + 2}$'
+respuesta:
+  valor: 3/((x - 2)(x + 2))
+variables:
+- x
+forma: simplificada
+pistas:
+- es: 'Factoriza los denominadores: $x^2 - 4 = (x + 2)(x - 2)$.'
+  en: 'Factorise the denominators: $x^2 - 4 = (x + 2)(x - 2)$.'
+- es: 'El denominador común es el mínimo común múltiplo: cada factor con su mayor exponente.'
+  en: 'The common denominator is the least common multiple: each factor with its largest exponent.'
+explicacion:
+  es: 'Como $x^2 - 4 = (x + 2)(x - 2)$, el denominador común sale enseguida: $\dfrac{x + 1 - (x - 2)}{(x
+    + 2)(x - 2)} = \dfrac{3}{(x + 2)(x - 2)}$. Al final se simplifica la [[fraccion-algebraica|fracción
+    algebraica]] si queda algún factor común.'
+  en: 'Since $x^2 - 4 = (x + 2)(x - 2)$, the common denominator is easy to find: $\dfrac{x + 1 - (x -
+    2)}{(x + 2)(x - 2)} = \dfrac{3}{(x + 2)(x - 2)}$. At the end, simplify the [[fraccion-algebraica|algebraic
+    fraction]] if a common factor is left.'

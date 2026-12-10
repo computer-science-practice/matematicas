@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raiz-de-un-polinomio
+- regla-de-ruffini
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^3 - 3x^2 + x + 1 = 0$'
+  en: 'Solve: $x^3 - 3x^2 + x + 1 = 0$'
+respuesta:
+  soluciones:
+  - 1 - raiz(2)
+  - '1'
+  - 1 + raiz(2)
+pistas:
+- es: Busca una raíz entera entre los divisores del término independiente y divide por Ruffini.
+  en: Look for an integer root among the divisors of the constant term and divide using Ruffini.
+- es: $1$ es raíz. El cociente es $x^2 - 2x - 1$, de segundo grado.
+  en: $1$ is a root. The quotient is $x^2 - 2x - 1$, a quadratic.
+explicacion:
+  es: '$1$ es [[raiz-de-un-polinomio|raíz]]: con la [[regla-de-ruffini|regla de Ruffini]], $\begin{array}{r|rrrr}
+    & 1 & -3 & 1 & 1 \\ 1 &  & 1 & -2 & -1 \\ \hline & 1 & -2 & -1 & 0\end{array}$, así que $x^3 - 3x^2
+    + x + 1 = (x - 1)(x^2 - 2x - 1)$. El segundo factor da $x = \dfrac{2 \pm \sqrt{8}}{2} = \dfrac{2 \pm
+    2\sqrt{2}}{2}$. Soluciones: $x = 1 - \sqrt{2}$, $x = 1 + \sqrt{2}$ y $x = 1$.'
+  en: '$1$ is a [[raiz-de-un-polinomio|root]]: with [[regla-de-ruffini|Ruffini’s rule]], $\begin{array}{r|rrrr}
+    & 1 & -3 & 1 & 1 \\ 1 &  & 1 & -2 & -1 \\ \hline & 1 & -2 & -1 & 0\end{array}$, so $x^3 - 3x^2 + x
+    + 1 = (x - 1)(x^2 - 2x - 1)$. The second factor gives $x = \dfrac{2 \pm \sqrt{8}}{2} = \dfrac{2 \pm
+    2\sqrt{2}}{2}$. Solutions: $x = 1 - \sqrt{2}$, $x = 1 + \sqrt{2}$ and $x = 1$.'

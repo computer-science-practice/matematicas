@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fraccion-algebraica
+enunciado:
+  es: 'Calcula y simplifica: $\dfrac{3}{x} - \dfrac{1}{x - 2}$'
+  en: 'Work out and simplify: $\dfrac{3}{x} - \dfrac{1}{x - 2}$'
+respuesta:
+  valor: (2x - 6)/(x^2 - 2x)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: El denominador común es el producto de los dos denominadores.
+  en: The common denominator is the product of the two denominators.
+- es: Queda $\dfrac{3(x - 2) - x}{x(x - 2)}$.
+  en: You get $\dfrac{3(x - 2) - x}{x(x - 2)}$.
+explicacion:
+  es: 'Con denominador común $x(x - 2)$, como en las [[fraccion-algebraica|fracciones algebraicas]]: $\dfrac{3(x
+    - 2) - x}{x(x - 2)} = \dfrac{2x - 6}{x^2 - 2x}$. El numerador no tiene factores comunes con el denominador.'
+  en: 'With common denominator $x(x - 2)$, as with [[fraccion-algebraica|algebraic fractions]]: $\dfrac{3(x
+    - 2) - x}{x(x - 2)} = \dfrac{2x - 6}{x^2 - 2x}$. The numerator shares no factor with the denominator.'

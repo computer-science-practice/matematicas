@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: Con $A(x) = 4x^2 - 3$ y $B(x) = 2x^2 + 1$, calcula $A(x) - 3B(x)$.
+  en: With $A(x) = 4x^2 - 3$ and $B(x) = 2x^2 + 1$, find $A(x) - 3B(x)$.
+respuesta:
+  valor: -2x^2 - 6
+variables:
+- x
+forma: expandida
+pistas:
+- es: Multiplica primero cada polinomio por su número y después suma grado a grado.
+  en: First multiply each polynomial by its number, then add degree by degree.
+- es: $A(x) = 4x^2 - 3$ y $-3B(x) = -6x^2 - 3$.
+  en: $A(x) = 4x^2 - 3$ and $-3B(x) = -6x^2 - 3$.
+explicacion:
+  es: 'Se multiplica cada polinomio por su número, $A(x) = 4x^2 - 3$ y $-3B(x) = -6x^2 - 3$, y se suman
+    los términos del mismo grado ([[operaciones-con-polinomios|operaciones con polinomios]]): $-2x^2 -
+    6$.'
+  en: 'Multiply each polynomial by its number, $A(x) = 4x^2 - 3$ and $-3B(x) = -6x^2 - 3$, and add the
+    terms of the same degree ([[operaciones-con-polinomios|operations with polynomials]]): $-2x^2 - 6$.'

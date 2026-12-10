@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio
+enunciado:
+  es: Si $p(x) = 3x^4 - 2x + 1$, calcula $p(-2)$.
+  en: If $p(x) = 3x^4 - 2x + 1$, find $p(-2)$.
+respuesta:
+  valor: '53'
+pistas:
+- es: Sustituye cada $x$ por $(-2)$, entre paréntesis.
+  en: Replace each $x$ by $(-2)$, in brackets.
+explicacion:
+  es: 'El valor numérico de un [[polinomio]] se obtiene sustituyendo: $p(-2) = 53$. Los paréntesis evitan
+    errores con los signos y las potencias.'
+  en: 'The value of a [[polinomio|polynomial]] comes from substituting: $p(-2) = 53$. Brackets avoid mistakes
+    with signs and powers.'

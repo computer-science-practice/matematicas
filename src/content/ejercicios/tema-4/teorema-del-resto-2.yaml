@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-resto
+enunciado:
+  es: Sin hacer la división, calcula el resto de dividir $2x^3 - 3x^2 + 4$ entre $x - 2$.
+  en: Without dividing, find the remainder of $2x^3 - 3x^2 + 4$ divided by $x - 2$.
+respuesta:
+  valor: '8'
+pistas:
+- es: El resto de dividir $p(x)$ entre $x - a$ es $p(a)$.
+  en: The remainder of $p(x)$ divided by $x - a$ is $p(a)$.
+- es: Aquí $a = 2$.
+  en: Here $a = 2$.
+explicacion:
+  es: Por el [[teorema-del-resto|teorema del resto]], el resto es $p(2) = 8$.
+  en: By the [[teorema-del-resto|remainder theorem]], the remainder is $p(2) = 8$.

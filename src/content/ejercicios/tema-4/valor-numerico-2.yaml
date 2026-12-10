@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio
+enunciado:
+  es: Si $p(x) = x^3 - 3x^2 + 4$, calcula $p(-1)$.
+  en: If $p(x) = x^3 - 3x^2 + 4$, find $p(-1)$.
+respuesta:
+  valor: '0'
+pistas:
+- es: Sustituye cada $x$ por $(-1)$, entre paréntesis.
+  en: Replace each $x$ by $(-1)$, in brackets.
+explicacion:
+  es: 'El valor numérico de un [[polinomio]] se obtiene sustituyendo: $p(-1) = 0$. Los paréntesis evitan
+    errores con los signos y las potencias.'
+  en: 'The value of a [[polinomio|polynomial]] comes from substituting: $p(-1) = 0$. Brackets avoid mistakes
+    with signs and powers.'

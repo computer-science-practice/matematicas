@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-resto
+enunciado:
+  es: Sin hacer la división, calcula el resto de dividir $x^3 - 2x + 5$ entre $x + 1$.
+  en: Without dividing, find the remainder of $x^3 - 2x + 5$ divided by $x + 1$.
+respuesta:
+  valor: '6'
+pistas:
+- es: El resto de dividir $p(x)$ entre $x - a$ es $p(a)$.
+  en: The remainder of $p(x)$ divided by $x - a$ is $p(a)$.
+- es: 'Aquí $a = -1$: fíjate en que $x + 1 = x - (-1)$.'
+  en: 'Here $a = -1$: note that $x + 1 = x - (-1)$.'
+explicacion:
+  es: Por el [[teorema-del-resto|teorema del resto]], el resto es $p(-1) = 6$.
+  en: By the [[teorema-del-resto|remainder theorem]], the remainder is $p(-1) = 6$.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-ruffini
+enunciado:
+  es: Usa la regla de Ruffini para dividir $2x^3 - 3x^2 + 4$ entre $x - 2$ y escribe el cociente.
+  en: Use Ruffini’s rule to divide $2x^3 - 3x^2 + 4$ by $x - 2$ and write the quotient.
+respuesta:
+  valor: 2x^2 + x + 2
+variables:
+- x
+forma: expandida
+pistas:
+- es: 'Escribe los coeficientes sin olvidar los ceros: $2, -3, 0, 4$. A la izquierda va $a = 2$.'
+  en: 'Write the coefficients without forgetting the zeros: $2, -3, 0, 4$. On the left goes $a = 2$.'
+explicacion:
+  es: 'Por la [[regla-de-ruffini|regla de Ruffini]]: $\begin{array}{r|rrrr} & 2 & -3 & 0 & 4 \\ 2 &  &
+    4 & 2 & 4 \\ \hline & 2 & 1 & 2 & 8\end{array}$. El último número, $8$, es el resto, y los demás son
+    los coeficientes del cociente, un grado menor: $2x^2 + x + 2$.'
+  en: 'By [[regla-de-ruffini|Ruffini’s rule]]: $\begin{array}{r|rrrr} & 2 & -3 & 0 & 4 \\ 2 &  & 4 & 2
+    & 4 \\ \hline & 2 & 1 & 2 & 8\end{array}$. The last number, $8$, is the remainder, and the others
+    are the coefficients of the quotient, one degree lower: $2x^2 + x + 2$.'

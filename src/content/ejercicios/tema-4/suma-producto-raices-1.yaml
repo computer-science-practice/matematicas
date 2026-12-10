@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- raiz-de-un-polinomio
+enunciado:
+  es: Sin calcularlas, ¿cuánto suman y cuánto da el producto de las raíces de $2x^2 - 10x + 12$?
+  en: Without finding them, what are the sum and the product of the roots of $2x^2 - 10x + 12$?
+opciones:
+- texto:
+    es: Suman $5$ y su producto es $6$
+    en: They add up to $5$ and their product is $6$
+  correcta: true
+  porque:
+    es: Es $-\dfrac{b}{a}$ y $\dfrac{c}{a}$.
+    en: It is $-\dfrac{b}{a}$ and $\dfrac{c}{a}$.
+- texto:
+    es: Suman $-5$ y su producto es $6$
+    en: They add up to $-5$ and their product is $6$
+  porque:
+    es: 'La suma lleva el signo cambiado: $-\dfrac{b}{a}$.'
+    en: 'The sum has the opposite sign: $-\dfrac{b}{a}$.'
+- texto:
+    es: Suman $10$ y su producto es $12$
+    en: They add up to $10$ and their product is $12$
+  porque:
+    es: Falta dividir entre el coeficiente principal.
+    en: You need to divide by the leading coefficient.
+pistas:
+- es: En $ax^2 + bx + c$, las raíces suman $-\dfrac{b}{a}$ y su producto es $\dfrac{c}{a}$.
+  en: In $ax^2 + bx + c$, the roots add up to $-\dfrac{b}{a}$ and their product is $\dfrac{c}{a}$.
+explicacion:
+  es: 'Por las propiedades de las [[raiz-de-un-polinomio|raíces]]: suma $-\dfrac{-10}{2} = 5$ y producto
+    $\dfrac{12}{2} = 6$.'
+  en: 'By the properties of [[raiz-de-un-polinomio|roots]]: sum $-\dfrac{-10}{2} = 5$ and product $\dfrac{12}{2}
+    = 6$.'

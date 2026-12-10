@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fraccion-algebraica
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Simplifica: $\dfrac{x^2 - 5x + 6}{x^2 - 9}$'
+  en: 'Simplify: $\dfrac{x^2 - 5x + 6}{x^2 - 9}$'
+respuesta:
+  valor: (x - 2)/(x + 3)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: Factoriza el numerador y el denominador.
+  en: Factorise the numerator and the denominator.
+- es: $\dfrac{(x - 3)(x - 2)}{(x - 3)(x + 3)}$. Ahora tacha los factores comunes.
+  en: $\dfrac{(x - 3)(x - 2)}{(x - 3)(x + 3)}$. Now cancel the common factors.
+explicacion:
+  es: 'Se [[factorizacion-de-polinomios|factorizan]] los dos: $\dfrac{(x - 3)(x - 2)}{(x - 3)(x + 3)}$.
+    El factor común $(x - 3)$ se simplifica ([[fraccion-algebraica|fracción algebraica]]) y queda $\dfrac{x
+    - 2}{x + 3}$. Solo se tachan factores, nunca sumandos.'
+  en: '[[factorizacion-de-polinomios|Factorise]] both: $\dfrac{(x - 3)(x - 2)}{(x - 3)(x + 3)}$. The common
+    factor $(x - 3)$ cancels ([[fraccion-algebraica|algebraic fraction]]), leaving $\dfrac{x - 2}{x +
+    3}$. Only factors cancel, never terms.'

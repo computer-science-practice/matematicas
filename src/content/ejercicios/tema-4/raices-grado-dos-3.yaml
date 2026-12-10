@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- raiz-de-un-polinomio
+enunciado:
+  es: Calcula las raíces reales de $p(x) = x^2 + 6x$.
+  en: Find the real roots of $p(x) = x^2 + 6x$.
+respuesta:
+  soluciones:
+  - '-6'
+  - '0'
+etiqueta:
+  es: Raíces
+  en: Roots
+pistas:
+- es: Las raíces enteras están entre los divisores del término independiente. Prueba con Ruffini.
+  en: The integer roots are among the divisors of the constant term. Try them with Ruffini.
+- es: 'Se saca factor común $x$: queda $x(x + 6)$.'
+  en: 'Take out the common factor $x$: you get $x(x + 6)$.'
+explicacion:
+  es: 'Las [[raiz-de-un-polinomio|raíces]] son los valores que anulan $p(x)$. Se saca factor común $x$:
+    queda $x(x + 6)$. Raíces: $-6$ y $0$.'
+  en: 'The [[raiz-de-un-polinomio|roots]] are the values that make $p(x)$ zero. Take out the common factor
+    $x$: you get $x(x + 6)$. Roots: $-6$ and $0$.'

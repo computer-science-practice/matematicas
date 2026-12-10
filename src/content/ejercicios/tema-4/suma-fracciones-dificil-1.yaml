@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fraccion-algebraica
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Calcula y simplifica: $\dfrac{1}{x - 1} - \dfrac{2}{x^2 - 1}$'
+  en: 'Work out and simplify: $\dfrac{1}{x - 1} - \dfrac{2}{x^2 - 1}$'
+respuesta:
+  valor: 1/(x + 1)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: 'Factoriza los denominadores: $x^2 - 1 = (x - 1)(x + 1)$.'
+  en: 'Factorise the denominators: $x^2 - 1 = (x - 1)(x + 1)$.'
+- es: 'El denominador común es el mínimo común múltiplo: cada factor con su mayor exponente.'
+  en: 'The common denominator is the least common multiple: each factor with its largest exponent.'
+explicacion:
+  es: 'Como $x^2 - 1 = (x - 1)(x + 1)$, el denominador común sale enseguida: $\dfrac{x + 1 - 2}{(x - 1)(x
+    + 1)} = \dfrac{x - 1}{(x - 1)(x + 1)} = \dfrac{1}{x + 1}$. Al final se simplifica la [[fraccion-algebraica|fracción
+    algebraica]] si queda algún factor común.'
+  en: 'Since $x^2 - 1 = (x - 1)(x + 1)$, the common denominator is easy to find: $\dfrac{x + 1 - 2}{(x
+    - 1)(x + 1)} = \dfrac{x - 1}{(x - 1)(x + 1)} = \dfrac{1}{x + 1}$. At the end, simplify the [[fraccion-algebraica|algebraic
+    fraction]] if a common factor is left.'

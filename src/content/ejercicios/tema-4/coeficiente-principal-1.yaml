@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio
+enunciado:
+  es: ¿Cuál es el coeficiente principal de $p(x) = 4x^2 - 7x^3 + 1$?
+  en: What is the leading coefficient of $p(x) = 4x^2 - 7x^3 + 1$?
+respuesta:
+  valor: '-7'
+pistas:
+- es: Ordena el polinomio de mayor a menor grado y junta los términos semejantes.
+  en: Write the polynomial from highest to lowest degree and combine like terms.
+explicacion:
+  es: El término de mayor grado es $-7x^3$. Repasa la definición de [[polinomio]] si tienes dudas.
+  en: The highest-degree term is $-7x^3$. Review the definition of a [[polinomio|polynomial]] if in doubt.

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $x^2 + 3x - 10$'
+  en: 'Factorise: $x^2 + 3x - 10$'
+respuesta:
+  valor: (x - 2)(x + 5)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Las raíces de $x^2 + 3x - 10$ salen de la ecuación de segundo grado: $x = -5$ y $x = 2$.'
+  en: 'The roots of $x^2 + 3x - 10$ come from the quadratic equation: $x = -5$ and $x = 2$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Las raíces de $x^2 + 3x
+    - 10$ salen de la ecuación de segundo grado: $x = -5$ y $x = 2$. Por tanto, $x^2 + 3x - 10 = (x -
+    2)(x + 5)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. The roots of $x^2 + 3x - 10$
+    come from the quadratic equation: $x = -5$ and $x = 2$. Therefore, $x^2 + 3x - 10 = (x - 2)(x + 5)$.'

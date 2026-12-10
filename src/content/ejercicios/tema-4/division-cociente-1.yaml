@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-polinomios
+enunciado:
+  es: Divide $2x^4 - x^3 + 3x - 5$ entre $x^2 - x + 1$ y escribe el cociente.
+  en: Divide $2x^4 - x^3 + 3x - 5$ by $x^2 - x + 1$ and write the quotient.
+respuesta:
+  valor: 2x^2 + x - 1
+variables:
+- x
+forma: expandida
+pistas:
+- es: Divide el término de mayor grado del dividendo entre el del divisor, multiplica, resta y repite.
+  en: Divide the leading term of the dividend by that of the divisor, multiply, subtract and repeat.
+- es: El primer término del cociente es $2x^2$.
+  en: The first term of the quotient is $2x^2$.
+explicacion:
+  es: 'Con la [[division-de-polinomios|división de polinomios]] se obtiene cociente $C(x) = 2x^2 + x -
+    1$ y resto $R(x) = x - 4$. Comprobación: $(x^2 - x + 1)(2x^2 + x - 1) + (x - 4) = 2x^4 - x^3 + 3x
+    - 5$.'
+  en: '[[division-de-polinomios|Polynomial division]] gives quotient $C(x) = 2x^2 + x - 1$ and remainder
+    $R(x) = x - 4$. Check: $(x^2 - x + 1)(2x^2 + x - 1) + (x - 4) = 2x^4 - x^3 + 3x - 5$.'

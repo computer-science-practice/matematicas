@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raiz-de-un-polinomio
+- regla-de-ruffini
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^3 + x^2 - 11x - 3 = 0$'
+  en: 'Solve: $x^3 + x^2 - 11x - 3 = 0$'
+respuesta:
+  soluciones:
+  - -2 - raiz(3)
+  - -2 + raiz(3)
+  - '3'
+pistas:
+- es: Busca una raíz entera entre los divisores del término independiente y divide por Ruffini.
+  en: Look for an integer root among the divisors of the constant term and divide using Ruffini.
+- es: $3$ es raíz. El cociente es $x^2 + 4x + 1$, de segundo grado.
+  en: $3$ is a root. The quotient is $x^2 + 4x + 1$, a quadratic.
+explicacion:
+  es: '$3$ es [[raiz-de-un-polinomio|raíz]]: con la [[regla-de-ruffini|regla de Ruffini]], $\begin{array}{r|rrrr}
+    & 1 & 1 & -11 & -3 \\ 3 &  & 3 & 12 & 3 \\ \hline & 1 & 4 & 1 & 0\end{array}$, así que $x^3 + x^2
+    - 11x - 3 = (x - 3)(x^2 + 4x + 1)$. El segundo factor da $x = \dfrac{-4 \pm \sqrt{12}}{2} = \dfrac{-4
+    \pm 2\sqrt{3}}{2}$. Soluciones: $x = -2 - \sqrt{3}$, $x = -2 + \sqrt{3}$ y $x = 3$.'
+  en: '$3$ is a [[raiz-de-un-polinomio|root]]: with [[regla-de-ruffini|Ruffini’s rule]], $\begin{array}{r|rrrr}
+    & 1 & 1 & -11 & -3 \\ 3 &  & 3 & 12 & 3 \\ \hline & 1 & 4 & 1 & 0\end{array}$, so $x^3 + x^2 - 11x
+    - 3 = (x - 3)(x^2 + 4x + 1)$. The second factor gives $x = \dfrac{-4 \pm \sqrt{12}}{2} = \dfrac{-4
+    \pm 2\sqrt{3}}{2}$. Solutions: $x = -2 - \sqrt{3}$, $x = -2 + \sqrt{3}$ and $x = 3$.'

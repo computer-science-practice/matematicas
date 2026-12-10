@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+- raiz-de-un-polinomio
+enunciado:
+  es: Escribe, desarrollado, el polinomio de menor grado que tiene como raíces $1$, $2$ y $3$ y cumple
+    $p(0) = 12$.
+  en: Write, expanded, the lowest-degree polynomial whose roots are $1$, $2$ and $3$ and which satisfies
+    $p(0) = 12$.
+respuesta:
+  valor: -2x^3 + 12x^2 - 22x + 12
+variables:
+- x
+forma: expandida
+pistas:
+- es: Si $r$ es raíz, $x - r$ es un factor. Empieza por $p(x) = k \cdot (\dots)$.
+  en: If $r$ is a root, $x - r$ is a factor. Start from $p(x) = k \cdot (\dots)$.
+- es: $p(x) = k(x - 3)(x - 2)(x - 1)$. Usa $p(0) = 12$ para hallar $k$.
+  en: $p(x) = k(x - 3)(x - 2)(x - 1)$. Use $p(0) = 12$ to find $k$.
+explicacion:
+  es: 'Cada [[raiz-de-un-polinomio|raíz]] da un factor: $p(x) = k(x - 3)(x - 2)(x - 1)$. Con $p(0) = 12$
+    sale $k = -2$, así que $p(x) = -2(x - 3)(x - 2)(x - 1) = -2x^3 + 12x^2 - 22x + 12$ ([[factorizacion-de-polinomios|factorización]]
+    al revés).'
+  en: 'Each [[raiz-de-un-polinomio|root]] gives a factor: $p(x) = k(x - 3)(x - 2)(x - 1)$. From $p(0)
+    = 12$, $k = -2$, so $p(x) = -2(x - 3)(x - 2)(x - 1) = -2x^3 + 12x^2 - 22x + 12$ ([[factorizacion-de-polinomios|factorisation]]
+    in reverse).'

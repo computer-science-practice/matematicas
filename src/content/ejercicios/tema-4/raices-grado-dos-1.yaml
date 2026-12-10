@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- raiz-de-un-polinomio
+enunciado:
+  es: Calcula las raíces reales de $p(x) = x^2 - 7x + 10$.
+  en: Find the real roots of $p(x) = x^2 - 7x + 10$.
+respuesta:
+  soluciones:
+  - '2'
+  - '5'
+etiqueta:
+  es: Raíces
+  en: Roots
+pistas:
+- es: Las raíces enteras están entre los divisores del término independiente. Prueba con Ruffini.
+  en: The integer roots are among the divisors of the constant term. Try them with Ruffini.
+- es: 'Las raíces de $x^2 - 7x + 10$ salen de la ecuación de segundo grado: $x = 2$ y $x = 5$.'
+  en: 'The roots of $x^2 - 7x + 10$ come from the quadratic equation: $x = 2$ and $x = 5$.'
+explicacion:
+  es: 'Las [[raiz-de-un-polinomio|raíces]] son los valores que anulan $p(x)$. Las raíces de $x^2 - 7x
+    + 10$ salen de la ecuación de segundo grado: $x = 2$ y $x = 5$. Raíces: $2$ y $5$.'
+  en: 'The [[raiz-de-un-polinomio|roots]] are the values that make $p(x)$ zero. The roots of $x^2 - 7x
+    + 10$ come from the quadratic equation: $x = 2$ and $x = 5$. Roots: $2$ and $5$.'

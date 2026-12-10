@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- factorizacion-de-polinomios
+- regla-de-ruffini
+enunciado:
+  es: 'Factoriza: $x^3 + 2x^2 - 5x - 6$'
+  en: 'Factorise: $x^3 + 2x^2 - 5x - 6$'
+respuesta:
+  valor: (x - 2)(x + 1)(x + 3)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: '$-1$ es raíz (el resto de Ruffini es $0$): $\begin{array}{r|rrrr} & 1 & 2 & -5 & -6 \\ -1 &  &
+    -1 & -1 & 6 \\ \hline & 1 & 1 & -6 & 0\end{array}$, así que $x^3 + 2x^2 - 5x - 6 = (x + 1)(x^2 + x
+    - 6)$.'
+  en: '$-1$ is a root (the Ruffini remainder is $0$): $\begin{array}{r|rrrr} & 1 & 2 & -5 & -6 \\ -1 &  &
+    -1 & -1 & 6 \\ \hline & 1 & 1 & -6 & 0\end{array}$, so $x^3 + 2x^2 - 5x - 6 = (x + 1)(x^2 + x - 6)$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. $-1$ es raíz (el resto de
+    Ruffini es $0$): $\begin{array}{r|rrrr} & 1 & 2 & -5 & -6 \\ -1 &  & -1 & -1 & 6 \\ \hline & 1 & 1
+    & -6 & 0\end{array}$, así que $x^3 + 2x^2 - 5x - 6 = (x + 1)(x^2 + x - 6)$. Las raíces de $x^2 + x
+    - 6$ salen de la ecuación de segundo grado: $x = -3$ y $x = 2$. Por tanto, $x^3 + 2x^2 - 5x - 6 =
+    (x - 2)(x + 1)(x + 3)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. $-1$ is a root (the Ruffini remainder
+    is $0$): $\begin{array}{r|rrrr} & 1 & 2 & -5 & -6 \\ -1 &  & -1 & -1 & 6 \\ \hline & 1 & 1 & -6 &
+    0\end{array}$, so $x^3 + 2x^2 - 5x - 6 = (x + 1)(x^2 + x - 6)$. The roots of $x^2 + x - 6$ come from
+    the quadratic equation: $x = -3$ and $x = 2$. Therefore, $x^3 + 2x^2 - 5x - 6 = (x - 2)(x + 1)(x +
+    3)$.'

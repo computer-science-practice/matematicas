@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- raiz-de-un-polinomio
+enunciado:
+  es: ¿Cuáles de estos números son raíces de $p(x) = x^3 - 7x + 6$?
+  en: Which of these numbers are roots of $p(x) = x^3 - 7x + 6$?
+opciones:
+- texto:
+    es: El número $-3$
+    en: The number $-3$
+  correcta: true
+  porque:
+    es: $p(-3) = 0$.
+    en: $p(-3) = 0$.
+- texto:
+    es: El número $0$
+    en: The number $0$
+  porque:
+    es: $p(0) = 6$.
+    en: $p(0) = 6$.
+- texto:
+    es: El número $2$
+    en: The number $2$
+  correcta: true
+  porque:
+    es: $p(2) = 0$.
+    en: $p(2) = 0$.
+- texto:
+    es: El número $3$
+    en: The number $3$
+  porque:
+    es: $p(3) = 12$.
+    en: $p(3) = 12$.
+pistas:
+- es: Un número $a$ es raíz si $p(a) = 0$.
+  en: A number $a$ is a root if $p(a) = 0$.
+explicacion:
+  es: 'Se sustituye cada candidato: es [[raiz-de-un-polinomio|raíz]] si el valor numérico es $0$. $p(-3)
+    = 0$. $p(0) = 6$. $p(2) = 0$. $p(3) = 12$.'
+  en: 'Substitute each candidate: it is a [[raiz-de-un-polinomio|root]] if the value is $0$. $p(-3) =
+    0$. $p(0) = 6$. $p(2) = 0$. $p(3) = 12$.'

@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- factorizacion-de-polinomios
+- regla-de-ruffini
+enunciado:
+  es: 'Factoriza: $x^4 - x^3 - x^2 - x - 2$'
+  en: 'Factorise: $x^4 - x^3 - x^2 - x - 2$'
+respuesta:
+  valor: (x - 2)(x + 1)(x^2 + 1)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: '$-1$ es raíz (el resto de Ruffini es $0$): $\begin{array}{r|rrrrr} & 1 & -1 & -1 & -1 & -2 \\ -1
+    &  & -1 & 2 & -1 & 2 \\ \hline & 1 & -2 & 1 & -2 & 0\end{array}$, así que $x^4 - x^3 - x^2 - x - 2
+    = (x + 1)(x^3 - 2x^2 + x - 2)$.'
+  en: '$-1$ is a root (the Ruffini remainder is $0$): $\begin{array}{r|rrrrr} & 1 & -1 & -1 & -1 & -2
+    \\ -1 &  & -1 & 2 & -1 & 2 \\ \hline & 1 & -2 & 1 & -2 & 0\end{array}$, so $x^4 - x^3 - x^2 - x -
+    2 = (x + 1)(x^3 - 2x^2 + x - 2)$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. $-1$ es raíz (el resto de
+    Ruffini es $0$): $\begin{array}{r|rrrrr} & 1 & -1 & -1 & -1 & -2 \\ -1 &  & -1 & 2 & -1 & 2 \\ \hline
+    & 1 & -2 & 1 & -2 & 0\end{array}$, así que $x^4 - x^3 - x^2 - x - 2 = (x + 1)(x^3 - 2x^2 + x - 2)$.
+    $2$ es raíz (el resto de Ruffini es $0$): $\begin{array}{r|rrrr} & 1 & -2 & 1 & -2 \\ 2 &  & 2 & 0
+    & 2 \\ \hline & 1 & 0 & 1 & 0\end{array}$, así que $x^3 - 2x^2 + x - 2 = (x - 2)(x^2 + 1)$. $x^2 +
+    1$ no tiene raíces reales ($\Delta = -4 < 0$): es irreducible. Por tanto, $x^4 - x^3 - x^2 - x - 2
+    = (x - 2)(x + 1)(x^2 + 1)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. $-1$ is a root (the Ruffini remainder
+    is $0$): $\begin{array}{r|rrrrr} & 1 & -1 & -1 & -1 & -2 \\ -1 &  & -1 & 2 & -1 & 2 \\ \hline & 1
+    & -2 & 1 & -2 & 0\end{array}$, so $x^4 - x^3 - x^2 - x - 2 = (x + 1)(x^3 - 2x^2 + x - 2)$. $2$ is
+    a root (the Ruffini remainder is $0$): $\begin{array}{r|rrrr} & 1 & -2 & 1 & -2 \\ 2 &  & 2 & 0 &
+    2 \\ \hline & 1 & 0 & 1 & 0\end{array}$, so $x^3 - 2x^2 + x - 2 = (x - 2)(x^2 + 1)$. $x^2 + 1$ has
+    no real roots ($\Delta = -4 < 0$): it is irreducible. Therefore, $x^4 - x^3 - x^2 - x - 2 = (x - 2)(x
+    + 1)(x^2 + 1)$.'

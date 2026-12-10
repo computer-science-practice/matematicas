@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-resto
+enunciado:
+  es: Sin hacer la división, calcula el resto de dividir $x^4 - 1$ entre $x - 3$.
+  en: Without dividing, find the remainder of $x^4 - 1$ divided by $x - 3$.
+respuesta:
+  valor: '80'
+pistas:
+- es: El resto de dividir $p(x)$ entre $x - a$ es $p(a)$.
+  en: The remainder of $p(x)$ divided by $x - a$ is $p(a)$.
+- es: Aquí $a = 3$.
+  en: Here $a = 3$.
+explicacion:
+  es: Por el [[teorema-del-resto|teorema del resto]], el resto es $p(3) = 80$.
+  en: By the [[teorema-del-resto|remainder theorem]], the remainder is $p(3) = 80$.

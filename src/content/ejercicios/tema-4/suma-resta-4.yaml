@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: Con $A(x) = x^3 - 4$ y $B(x) = -x^3 + 2x^2 + 4$, calcula $A(x) + B(x)$.
+  en: With $A(x) = x^3 - 4$ and $B(x) = -x^3 + 2x^2 + 4$, find $A(x) + B(x)$.
+respuesta:
+  valor: 2x^2
+variables:
+- x
+forma: expandida
+pistas:
+- es: Suma (o resta) los coeficientes de los términos del mismo grado.
+  en: Add (or subtract) the coefficients of the terms of the same degree.
+explicacion:
+  es: 'Se suman los coeficientes grado a grado ([[operaciones-con-polinomios|operaciones con polinomios]]):
+    $A(x) + B(x) = 2x^2$.'
+  en: 'Add the coefficients degree by degree ([[operaciones-con-polinomios|operations with polynomials]]):
+    $A(x) + B(x) = 2x^2$.'

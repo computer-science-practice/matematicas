@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-resto
+enunciado:
+  es: Sin hacer la división, calcula el resto de dividir $x^4 - 3x^2 + x - 2$ entre $x + 2$.
+  en: Without dividing, find the remainder of $x^4 - 3x^2 + x - 2$ divided by $x + 2$.
+respuesta:
+  valor: '0'
+pistas:
+- es: El resto de dividir $p(x)$ entre $x - a$ es $p(a)$.
+  en: The remainder of $p(x)$ divided by $x - a$ is $p(a)$.
+- es: 'Aquí $a = -2$: fíjate en que $x + 2 = x - (-2)$.'
+  en: 'Here $a = -2$: note that $x + 2 = x - (-2)$.'
+explicacion:
+  es: Por el [[teorema-del-resto|teorema del resto]], el resto es $p(-2) = 0$.
+  en: By the [[teorema-del-resto|remainder theorem]], the remainder is $p(-2) = 0$.

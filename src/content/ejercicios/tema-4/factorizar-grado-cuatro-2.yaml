@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- factorizacion-de-polinomios
+- regla-de-ruffini
+enunciado:
+  es: 'Factoriza: $2x^4 - 18x^2$'
+  en: 'Factorise: $2x^4 - 18x^2$'
+respuesta:
+  valor: 2x^2(x - 3)(x + 3)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Se saca factor común $2x^2$: queda $2x^2(x^2 - 9)$.'
+  en: 'Take out the common factor $2x^2$: you get $2x^2(x^2 - 9)$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Se saca factor común $2x^2$:
+    queda $2x^2(x^2 - 9)$. $x^2 - 9$ se iguala a $0$ y se despeja: $x = -3$ o $x = 3$. Por tanto, $2x^4
+    - 18x^2 = 2x^2(x - 3)(x + 3)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. Take out the common factor $2x^2$:
+    you get $2x^2(x^2 - 9)$. Set $x^2 - 9$ to $0$ and solve: $x = -3$ or $x = 3$. Therefore, $2x^4 - 18x^2
+    = 2x^2(x - 3)(x + 3)$.'

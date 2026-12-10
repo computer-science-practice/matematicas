@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: Con $A(x) = 2x^2 - 1$ y $B(x) = x^2 + 3x + 2$, calcula $2A(x) + 3B(x)$.
+  en: With $A(x) = 2x^2 - 1$ and $B(x) = x^2 + 3x + 2$, find $2A(x) + 3B(x)$.
+respuesta:
+  valor: 7x^2 + 9x + 4
+variables:
+- x
+forma: expandida
+pistas:
+- es: Multiplica primero cada polinomio por su número y después suma grado a grado.
+  en: First multiply each polynomial by its number, then add degree by degree.
+- es: $2A(x) = 4x^2 - 2$ y $3B(x) = 3x^2 + 9x + 6$.
+  en: $2A(x) = 4x^2 - 2$ and $3B(x) = 3x^2 + 9x + 6$.
+explicacion:
+  es: 'Se multiplica cada polinomio por su número, $2A(x) = 4x^2 - 2$ y $3B(x) = 3x^2 + 9x + 6$, y se
+    suman los términos del mismo grado ([[operaciones-con-polinomios|operaciones con polinomios]]): $7x^2
+    + 9x + 4$.'
+  en: 'Multiply each polynomial by its number, $2A(x) = 4x^2 - 2$ and $3B(x) = 3x^2 + 9x + 6$, and add
+    the terms of the same degree ([[operaciones-con-polinomios|operations with polynomials]]): $7x^2 +
+    9x + 4$.'

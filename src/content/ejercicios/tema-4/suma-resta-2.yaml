@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: Con $A(x) = 3x^3 - 2x + 1$ y $B(x) = x^2 + 4x - 5$, calcula $A(x) - B(x)$.
+  en: With $A(x) = 3x^3 - 2x + 1$ and $B(x) = x^2 + 4x - 5$, find $A(x) - B(x)$.
+respuesta:
+  valor: 3x^3 - x^2 - 6x + 6
+variables:
+- x
+forma: expandida
+pistas:
+- es: Al restar, el signo menos cambia el signo de todos los términos de $B(x)$.
+  en: When subtracting, the minus sign changes the sign of every term of $B(x)$.
+explicacion:
+  es: 'Se restan los coeficientes grado a grado ([[operaciones-con-polinomios|operaciones con polinomios]]):
+    $A(x) - B(x) = 3x^3 - x^2 - 6x + 6$. Restar es sumar el opuesto: $-B(x) = -x^2 - 4x + 5$.'
+  en: 'Subtract the coefficients degree by degree ([[operaciones-con-polinomios|operations with polynomials]]):
+    $A(x) - B(x) = 3x^3 - x^2 - 6x + 6$. Subtracting is adding the opposite: $-B(x) = -x^2 - 4x + 5$.'

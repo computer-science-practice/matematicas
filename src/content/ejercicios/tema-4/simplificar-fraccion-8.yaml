@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fraccion-algebraica
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Simplifica: $\dfrac{x^2 + x - 6}{x^2 - 4x + 4}$'
+  en: 'Simplify: $\dfrac{x^2 + x - 6}{x^2 - 4x + 4}$'
+respuesta:
+  valor: (x + 3)/(x - 2)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: Factoriza el numerador y el denominador.
+  en: Factorise the numerator and the denominator.
+- es: $\dfrac{(x - 2)(x + 3)}{(x - 2)^2}$. Ahora tacha los factores comunes.
+  en: $\dfrac{(x - 2)(x + 3)}{(x - 2)^2}$. Now cancel the common factors.
+explicacion:
+  es: 'Se [[factorizacion-de-polinomios|factorizan]] los dos: $\dfrac{(x - 2)(x + 3)}{(x - 2)^2}$. El
+    factor común $(x - 2)$ se simplifica ([[fraccion-algebraica|fracción algebraica]]) y queda $\dfrac{x
+    + 3}{x - 2}$. Solo se tachan factores, nunca sumandos.'
+  en: '[[factorizacion-de-polinomios|Factorise]] both: $\dfrac{(x - 2)(x + 3)}{(x - 2)^2}$. The common
+    factor $(x - 2)$ cancels ([[fraccion-algebraica|algebraic fraction]]), leaving $\dfrac{x + 3}{x -
+    2}$. Only factors cancel, never terms.'

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- raiz-de-un-polinomio
+enunciado:
+  es: Sin calcularlas, ¿cuánto suman y cuánto da el producto de las raíces de $3x^2 + 6x - 9$?
+  en: Without finding them, what are the sum and the product of the roots of $3x^2 + 6x - 9$?
+opciones:
+- texto:
+    es: Suman $-2$ y su producto es $-3$
+    en: They add up to $-2$ and their product is $-3$
+  correcta: true
+  porque:
+    es: Es $-\dfrac{b}{a}$ y $\dfrac{c}{a}$.
+    en: It is $-\dfrac{b}{a}$ and $\dfrac{c}{a}$.
+- texto:
+    es: Suman $2$ y su producto es $-3$
+    en: They add up to $2$ and their product is $-3$
+  porque:
+    es: 'La suma lleva el signo cambiado: $-\dfrac{b}{a}$.'
+    en: 'The sum has the opposite sign: $-\dfrac{b}{a}$.'
+- texto:
+    es: Suman $-6$ y su producto es $-9$
+    en: They add up to $-6$ and their product is $-9$
+  porque:
+    es: Falta dividir entre el coeficiente principal.
+    en: You need to divide by the leading coefficient.
+pistas:
+- es: En $ax^2 + bx + c$, las raíces suman $-\dfrac{b}{a}$ y su producto es $\dfrac{c}{a}$.
+  en: In $ax^2 + bx + c$, the roots add up to $-\dfrac{b}{a}$ and their product is $\dfrac{c}{a}$.
+explicacion:
+  es: 'Por las propiedades de las [[raiz-de-un-polinomio|raíces]]: suma $-\dfrac{6}{3} = -2$ y producto
+    $\dfrac{-9}{3} = -3$.'
+  en: 'By the properties of [[raiz-de-un-polinomio|roots]]: sum $-\dfrac{6}{3} = -2$ and product $\dfrac{-9}{3}
+    = -3$.'

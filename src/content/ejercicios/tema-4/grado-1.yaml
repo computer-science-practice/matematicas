@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio
+enunciado:
+  es: ¿Cuál es el grado de $p(x) = 5x^3 - 2x^4 + x - 7$?
+  en: What is the degree of $p(x) = 5x^3 - 2x^4 + x - 7$?
+respuesta:
+  valor: '4'
+pistas:
+- es: Ordena el polinomio de mayor a menor grado y junta los términos semejantes.
+  en: Write the polynomial from highest to lowest degree and combine like terms.
+explicacion:
+  es: El mayor exponente con coeficiente distinto de $0$ es el de $-2x^4$. Repasa la definición de [[polinomio]]
+    si tienes dudas.
+  en: The largest exponent with a non-zero coefficient is that of $-2x^4$. Review the definition of a
+    [[polinomio|polynomial]] if in doubt.

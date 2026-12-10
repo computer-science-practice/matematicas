@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz-de-un-polinomio
+- regla-de-ruffini
+enunciado:
+  es: Calcula las raíces reales de $p(x) = x^3 + 6x^2 + 11x + 6$.
+  en: Find the real roots of $p(x) = x^3 + 6x^2 + 11x + 6$.
+respuesta:
+  soluciones:
+  - '-3'
+  - '-2'
+  - '-1'
+etiqueta:
+  es: Raíces
+  en: Roots
+pistas:
+- es: Las raíces enteras están entre los divisores del término independiente. Prueba con Ruffini.
+  en: The integer roots are among the divisors of the constant term. Try them with Ruffini.
+- es: '$-1$ es raíz (el resto de Ruffini es $0$): $\begin{array}{r|rrrr} & 1 & 6 & 11 & 6 \\ -1 &  & -1
+    & -5 & -6 \\ \hline & 1 & 5 & 6 & 0\end{array}$, así que $x^3 + 6x^2 + 11x + 6 = (x + 1)(x^2 + 5x
+    + 6)$.'
+  en: '$-1$ is a root (the Ruffini remainder is $0$): $\begin{array}{r|rrrr} & 1 & 6 & 11 & 6 \\ -1 &  &
+    -1 & -5 & -6 \\ \hline & 1 & 5 & 6 & 0\end{array}$, so $x^3 + 6x^2 + 11x + 6 = (x + 1)(x^2 + 5x +
+    6)$.'
+explicacion:
+  es: 'Las [[raiz-de-un-polinomio|raíces]] son los valores que anulan $p(x)$. $-1$ es raíz (el resto de
+    Ruffini es $0$): $\begin{array}{r|rrrr} & 1 & 6 & 11 & 6 \\ -1 &  & -1 & -5 & -6 \\ \hline & 1 & 5
+    & 6 & 0\end{array}$, así que $x^3 + 6x^2 + 11x + 6 = (x + 1)(x^2 + 5x + 6)$. Las raíces de $x^2 +
+    5x + 6$ salen de la ecuación de segundo grado: $x = -3$ y $x = -2$. Raíces: $-3$, $-2$ y $-1$.'
+  en: 'The [[raiz-de-un-polinomio|roots]] are the values that make $p(x)$ zero. $-1$ is a root (the Ruffini
+    remainder is $0$): $\begin{array}{r|rrrr} & 1 & 6 & 11 & 6 \\ -1 &  & -1 & -5 & -6 \\ \hline & 1 &
+    5 & 6 & 0\end{array}$, so $x^3 + 6x^2 + 11x + 6 = (x + 1)(x^2 + 5x + 6)$. The roots of $x^2 + 5x +
+    6$ come from the quadratic equation: $x = -3$ and $x = -2$. Roots: $-3$, $-2$ and $-1$.'

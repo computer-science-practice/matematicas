@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $4x^2 - 25$'
+  en: 'Factorise: $4x^2 - 25$'
+respuesta:
+  valor: (2x - 5)(2x + 5)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: '$4x^2 - 25$ se iguala a $0$ y se despeja: $x = -\dfrac{5}{2}$ o $x = \dfrac{5}{2}$.'
+  en: 'Set $4x^2 - 25$ to $0$ and solve: $x = -\dfrac{5}{2}$ or $x = \dfrac{5}{2}$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. $4x^2 - 25$ se iguala a
+    $0$ y se despeja: $x = -\dfrac{5}{2}$ o $x = \dfrac{5}{2}$. El coeficiente principal, $4$, queda delante
+    de los factores. Por tanto, $4x^2 - 25 = (2x - 5)(2x + 5)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. Set $4x^2 - 25$ to $0$ and solve:
+    $x = -\dfrac{5}{2}$ or $x = \dfrac{5}{2}$. The leading coefficient, $4$, stays in front of the factors.
+    Therefore, $4x^2 - 25 = (2x - 5)(2x + 5)$.'

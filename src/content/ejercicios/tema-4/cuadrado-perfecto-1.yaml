@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $x^2 + 10x + 25$'
+  en: 'Factorise: $x^2 + 10x + 25$'
+respuesta:
+  valor: (x + 5)^2
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: $x^2 + 10x + 25$ tiene una raíz doble, $x = -5$ (es una identidad notable).
+  en: $x^2 + 10x + 25$ has a double root, $x = -5$ (it is a special product).
+explicacion:
+  es: Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. $x^2 + 10x + 25$ tiene una
+    raíz doble, $x = -5$ (es una identidad notable). Por tanto, $x^2 + 10x + 25 = (x + 5)^2$.
+  en: To [[factorizacion-de-polinomios|factorise]], follow these steps. $x^2 + 10x + 25$ has a double
+    root, $x = -5$ (it is a special product). Therefore, $x^2 + 10x + 25 = (x + 5)^2$.

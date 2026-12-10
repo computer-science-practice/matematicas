@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-resto
+- regla-de-ruffini
+enunciado:
+  es: Halla $m$ para que $p(x) = x^3 - 2x^2 + mx + 6$ sea divisible entre $x - 3$.
+  en: Find $m$ so that $p(x) = x^3 - 2x^2 + mx + 6$ is divisible by $x - 3$.
+respuesta:
+  valor: '-5'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: Divisible entre $x - a$ significa resto $0$, es decir, $p(a) = 0$.
+  en: Divisible by $x - a$ means remainder $0$, that is, $p(a) = 0$.
+explicacion:
+  es: 'Por el [[teorema-del-resto|teorema del resto]], $p(3) = 15 + 3m = 0$, así que $m = -5$. Comprobación
+    con la [[regla-de-ruffini|regla de Ruffini]]: $\begin{array}{r|rrrr} & 1 & -2 & -5 & 6 \\ 3 &  & 3
+    & 3 & -6 \\ \hline & 1 & 1 & -2 & 0\end{array}$, resto $0$.'
+  en: 'By the [[teorema-del-resto|remainder theorem]], $p(3) = 15 + 3m = 0$, so $m = -5$. Check with [[regla-de-ruffini|Ruffini’s
+    rule]]: $\begin{array}{r|rrrr} & 1 & -2 & -5 & 6 \\ 3 &  & 3 & 3 & -6 \\ \hline & 1 & 1 & -2 & 0\end{array}$,
+    remainder $0$.'

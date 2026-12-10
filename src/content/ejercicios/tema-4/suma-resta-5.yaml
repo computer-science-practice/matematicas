@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-polinomios
+enunciado:
+  es: Con $A(x) = 5x^2 - 3x$ y $B(x) = 2x^3 - 3x + 6$, calcula $A(x) - B(x)$.
+  en: With $A(x) = 5x^2 - 3x$ and $B(x) = 2x^3 - 3x + 6$, find $A(x) - B(x)$.
+respuesta:
+  valor: -2x^3 + 5x^2 - 6
+variables:
+- x
+forma: expandida
+pistas:
+- es: Al restar, el signo menos cambia el signo de todos los términos de $B(x)$.
+  en: When subtracting, the minus sign changes the sign of every term of $B(x)$.
+explicacion:
+  es: 'Se restan los coeficientes grado a grado ([[operaciones-con-polinomios|operaciones con polinomios]]):
+    $A(x) - B(x) = -2x^3 + 5x^2 - 6$. Restar es sumar el opuesto: $-B(x) = -2x^3 + 3x - 6$.'
+  en: 'Subtract the coefficients degree by degree ([[operaciones-con-polinomios|operations with polynomials]]):
+    $A(x) - B(x) = -2x^3 + 5x^2 - 6$. Subtracting is adding the opposite: $-B(x) = -2x^3 + 3x - 6$.'

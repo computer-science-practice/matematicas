@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-resto
+- raiz-de-un-polinomio
+enunciado:
+  es: Halla $a$ y $b$ para que $p(x) = 2x^3 + ax^2 + bx + 3$ sea divisible entre $x + 1$ y $p(1) = 8$.
+  en: Find $a$ and $b$ so that $p(x) = 2x^3 + ax^2 + bx + 3$ is divisible by $x + 1$ and $p(1) = 8$.
+respuesta:
+  punto:
+  - '1'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Cada condición, con el teorema del resto, da una ecuación en $a$ y $b$.
+  en: Each condition, with the remainder theorem, gives an equation in $a$ and $b$.
+- es: Queda el sistema $\begin{cases} a - b = -1 \\ a + b = 3 \end{cases}$.
+  en: You get the system $\begin{cases} a - b = -1 \\ a + b = 3 \end{cases}$.
+explicacion:
+  es: 'Por el [[teorema-del-resto|teorema del resto]], cada condición es un valor de $p$: $p(-1) = 0$
+    y $p(1) = 8$. Eso da el sistema $\begin{cases} a - b = -1 \\ a + b = 3 \end{cases}$, cuya solución
+    es $a = 1$, $b = 2$.'
+  en: 'By the [[teorema-del-resto|remainder theorem]], each condition is a value of $p$: $p(-1) = 0$ and
+    $p(1) = 8$. That gives the system $\begin{cases} a - b = -1 \\ a + b = 3 \end{cases}$, whose solution
+    is $a = 1$, $b = 2$.'

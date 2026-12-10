@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Factoriza: $3x^2 - 6x$'
+  en: 'Factorise: $3x^2 - 6x$'
+respuesta:
+  valor: 3x(x - 2)
+variables:
+- x
+forma: factorizada
+pistas:
+- es: Saca primero factor común si puedes; después busca raíces entre los divisores del término independiente
+    y divide por Ruffini.
+  en: First take out a common factor if you can; then look for roots among the divisors of the constant
+    term and divide using Ruffini.
+- es: 'Se saca factor común $3x$: queda $3x(x - 2)$.'
+  en: 'Take out the common factor $3x$: you get $3x(x - 2)$.'
+explicacion:
+  es: 'Para [[factorizacion-de-polinomios|factorizar]] se siguen estos pasos. Se saca factor común $3x$:
+    queda $3x(x - 2)$. Por tanto, $3x^2 - 6x = 3x(x - 2)$.'
+  en: 'To [[factorizacion-de-polinomios|factorise]], follow these steps. Take out the common factor $3x$:
+    you get $3x(x - 2)$. Therefore, $3x^2 - 6x = 3x(x - 2)$.'

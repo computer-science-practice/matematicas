@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-ruffini
+enunciado:
+  es: Usa la regla de Ruffini para dividir $x^4 + 2x^3 - 3$ entre $x - 1$ y escribe el cociente.
+  en: Use Ruffini’s rule to divide $x^4 + 2x^3 - 3$ by $x - 1$ and write the quotient.
+respuesta:
+  valor: x^3 + 3x^2 + 3x + 3
+variables:
+- x
+forma: expandida
+pistas:
+- es: 'Escribe los coeficientes sin olvidar los ceros: $1, 2, 0, 0, -3$. A la izquierda va $a = 1$.'
+  en: 'Write the coefficients without forgetting the zeros: $1, 2, 0, 0, -3$. On the left goes $a = 1$.'
+explicacion:
+  es: 'Por la [[regla-de-ruffini|regla de Ruffini]]: $\begin{array}{r|rrrrr} & 1 & 2 & 0 & 0 & -3 \\ 1
+    &  & 1 & 3 & 3 & 3 \\ \hline & 1 & 3 & 3 & 3 & 0\end{array}$. El último número, $0$, es el resto,
+    y los demás son los coeficientes del cociente, un grado menor: $x^3 + 3x^2 + 3x + 3$.'
+  en: 'By [[regla-de-ruffini|Ruffini’s rule]]: $\begin{array}{r|rrrrr} & 1 & 2 & 0 & 0 & -3 \\ 1 &  &
+    1 & 3 & 3 & 3 \\ \hline & 1 & 3 & 3 & 3 & 0\end{array}$. The last number, $0$, is the remainder, and
+    the others are the coefficients of the quotient, one degree lower: $x^3 + 3x^2 + 3x + 3$.'

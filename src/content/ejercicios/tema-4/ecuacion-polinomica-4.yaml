@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raiz-de-un-polinomio
+- regla-de-ruffini
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $2x^3 - 6x^2 + 3x + 2 = 0$'
+  en: 'Solve: $2x^3 - 6x^2 + 3x + 2 = 0$'
+respuesta:
+  soluciones:
+  - (1 - raiz(3))/2
+  - (1 + raiz(3))/2
+  - '2'
+pistas:
+- es: Busca una raíz entera entre los divisores del término independiente y divide por Ruffini.
+  en: Look for an integer root among the divisors of the constant term and divide using Ruffini.
+- es: $2$ es raíz. El cociente es $2x^2 - 2x - 1$, de segundo grado.
+  en: $2$ is a root. The quotient is $2x^2 - 2x - 1$, a quadratic.
+explicacion:
+  es: '$2$ es [[raiz-de-un-polinomio|raíz]]: con la [[regla-de-ruffini|regla de Ruffini]], $\begin{array}{r|rrrr}
+    & 2 & -6 & 3 & 2 \\ 2 &  & 4 & -4 & -2 \\ \hline & 2 & -2 & -1 & 0\end{array}$, así que $2x^3 - 6x^2
+    + 3x + 2 = (x - 2)(2x^2 - 2x - 1)$. El segundo factor da $x = \dfrac{2 \pm \sqrt{12}}{4} = \dfrac{2
+    \pm 2\sqrt{3}}{4}$. Soluciones: $x = \dfrac{1 - \sqrt{3}}{2}$, $x = \dfrac{1 + \sqrt{3}}{2}$ y $x
+    = 2$.'
+  en: '$2$ is a [[raiz-de-un-polinomio|root]]: with [[regla-de-ruffini|Ruffini’s rule]], $\begin{array}{r|rrrr}
+    & 2 & -6 & 3 & 2 \\ 2 &  & 4 & -4 & -2 \\ \hline & 2 & -2 & -1 & 0\end{array}$, so $2x^3 - 6x^2 +
+    3x + 2 = (x - 2)(2x^2 - 2x - 1)$. The second factor gives $x = \dfrac{2 \pm \sqrt{12}}{4} = \dfrac{2
+    \pm 2\sqrt{3}}{4}$. Solutions: $x = \dfrac{1 - \sqrt{3}}{2}$, $x = \dfrac{1 + \sqrt{3}}{2}$ and $x
+    = 2$.'

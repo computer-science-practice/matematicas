@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio
+enunciado:
+  es: Si $p(x) = -x^2 + 2x + 7$, calcula $p(3)$.
+  en: If $p(x) = -x^2 + 2x + 7$, find $p(3)$.
+respuesta:
+  valor: '4'
+pistas:
+- es: Sustituye cada $x$ por $3$, entre paréntesis.
+  en: Replace each $x$ by $3$, in brackets.
+explicacion:
+  es: 'El valor numérico de un [[polinomio]] se obtiene sustituyendo: $p(3) = 4$. Los paréntesis evitan
+    errores con los signos y las potencias.'
+  en: 'The value of a [[polinomio|polynomial]] comes from substituting: $p(3) = 4$. Brackets avoid mistakes
+    with signs and powers.'

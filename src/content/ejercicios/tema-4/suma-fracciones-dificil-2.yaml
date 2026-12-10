@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fraccion-algebraica
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Calcula y simplifica: $\dfrac{x}{x - 2} + \dfrac{4}{2 - x}$'
+  en: 'Work out and simplify: $\dfrac{x}{x - 2} + \dfrac{4}{2 - x}$'
+respuesta:
+  valor: (x - 4)/(x - 2)
+variables:
+- x
+forma: simplificada
+pistas:
+- es: 'Factoriza los denominadores: $2 - x = -(x - 2)$.'
+  en: 'Factorise the denominators: $2 - x = -(x - 2)$.'
+- es: 'El denominador común es el mínimo común múltiplo: cada factor con su mayor exponente.'
+  en: 'The common denominator is the least common multiple: each factor with its largest exponent.'
+explicacion:
+  es: 'Como $2 - x = -(x - 2)$, el denominador común sale enseguida: $\dfrac{x}{x - 2} - \dfrac{4}{x -
+    2} = \dfrac{x - 4}{x - 2}$. Al final se simplifica la [[fraccion-algebraica|fracción algebraica]]
+    si queda algún factor común.'
+  en: 'Since $2 - x = -(x - 2)$, the common denominator is easy to find: $\dfrac{x}{x - 2} - \dfrac{4}{x
+    - 2} = \dfrac{x - 4}{x - 2}$. At the end, simplify the [[fraccion-algebraica|algebraic fraction]]
+    if a common factor is left.'

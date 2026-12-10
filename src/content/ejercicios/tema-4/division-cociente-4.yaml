@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-polinomios
+enunciado:
+  es: Divide $x^4 - 4x^3 + 5x + 2$ entre $x^2 + 2x - 1$ y escribe el cociente.
+  en: Divide $x^4 - 4x^3 + 5x + 2$ by $x^2 + 2x - 1$ and write the quotient.
+respuesta:
+  valor: x^2 - 6x + 13
+variables:
+- x
+forma: expandida
+pistas:
+- es: Divide el término de mayor grado del dividendo entre el del divisor, multiplica, resta y repite.
+  en: Divide the leading term of the dividend by that of the divisor, multiply, subtract and repeat.
+- es: El primer término del cociente es $x^2$.
+  en: The first term of the quotient is $x^2$.
+explicacion:
+  es: 'Con la [[division-de-polinomios|división de polinomios]] se obtiene cociente $C(x) = x^2 - 6x +
+    13$ y resto $R(x) = -27x + 15$. Comprobación: $(x^2 + 2x - 1)(x^2 - 6x + 13) + (-27x + 15) = x^4 -
+    4x^3 + 5x + 2$.'
+  en: '[[division-de-polinomios|Polynomial division]] gives quotient $C(x) = x^2 - 6x + 13$ and remainder
+    $R(x) = -27x + 15$. Check: $(x^2 + 2x - 1)(x^2 - 6x + 13) + (-27x + 15) = x^4 - 4x^3 + 5x + 2$.'

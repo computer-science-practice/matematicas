@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fraccion-algebraica
+- factorizacion-de-polinomios
+enunciado:
+  es: 'Simplifica: $\dfrac{2x^2 - 3x + 1}{x^2 - x}$'
+  en: 'Simplify: $\dfrac{2x^2 - 3x + 1}{x^2 - x}$'
+respuesta:
+  valor: (2x - 1)/x
+variables:
+- x
+forma: simplificada
+pistas:
+- es: Factoriza el numerador y el denominador.
+  en: Factorise the numerator and the denominator.
+- es: $\dfrac{(x - 1)(2x - 1)}{x(x - 1)}$. Ahora tacha los factores comunes.
+  en: $\dfrac{(x - 1)(2x - 1)}{x(x - 1)}$. Now cancel the common factors.
+explicacion:
+  es: 'Se [[factorizacion-de-polinomios|factorizan]] los dos: $\dfrac{(x - 1)(2x - 1)}{x(x - 1)}$. El
+    factor común $(x - 1)$ se simplifica ([[fraccion-algebraica|fracción algebraica]]) y queda $\dfrac{2x
+    - 1}{x}$. Solo se tachan factores, nunca sumandos.'
+  en: '[[factorizacion-de-polinomios|Factorise]] both: $\dfrac{(x - 1)(2x - 1)}{x(x - 1)}$. The common
+    factor $(x - 1)$ cancels ([[fraccion-algebraica|algebraic fraction]]), leaving $\dfrac{2x - 1}{x}$.
+    Only factors cancel, never terms.'

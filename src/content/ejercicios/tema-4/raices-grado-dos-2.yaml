@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- raiz-de-un-polinomio
+enunciado:
+  es: Calcula las raíces reales de $p(x) = 2x^2 - 4x - 6$.
+  en: Find the real roots of $p(x) = 2x^2 - 4x - 6$.
+respuesta:
+  soluciones:
+  - '-1'
+  - '3'
+etiqueta:
+  es: Raíces
+  en: Roots
+pistas:
+- es: Las raíces enteras están entre los divisores del término independiente. Prueba con Ruffini.
+  en: The integer roots are among the divisors of the constant term. Try them with Ruffini.
+- es: 'Las raíces de $2x^2 - 4x - 6$ salen de la ecuación de segundo grado: $x = -1$ y $x = 3$.'
+  en: 'The roots of $2x^2 - 4x - 6$ come from the quadratic equation: $x = -1$ and $x = 3$.'
+explicacion:
+  es: 'Las [[raiz-de-un-polinomio|raíces]] son los valores que anulan $p(x)$. Las raíces de $2x^2 - 4x
+    - 6$ salen de la ecuación de segundo grado: $x = -1$ y $x = 3$. El coeficiente principal, $2$, queda
+    delante de los factores. Raíces: $-1$ y $3$.'
+  en: 'The [[raiz-de-un-polinomio|roots]] are the values that make $p(x)$ zero. The roots of $2x^2 - 4x
+    - 6$ come from the quadratic equation: $x = -1$ and $x = 3$. The leading coefficient, $2$, stays in
+    front of the factors. Roots: $-1$ and $3$.'

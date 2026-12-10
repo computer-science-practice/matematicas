@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- pendiente-de-una-recta
+- funcion-afin
+enunciado:
+  es: La gráfica es la de una función afín $f$ y pasa por los dos puntos marcados. Escribe $f(x)$.
+  en: The graph is that of an affine function $f$ and goes through the two marked points. Write $f(x)$.
+figura:
+  grafica:
+    descripcion:
+      es: Recta creciente que pasa por los puntos marcados (0, −2) y (1, 1).
+      en: Increasing line through the marked points (0, −2) and (1, 1).
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: 3x - 2
+    puntos:
+    - x: 0
+      y: -2
+    - x: 1
+      y: 1
+respuesta:
+  valor: 3x - 2
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: La pendiente es lo que sube $y$ dividido entre lo que avanza $x$ de un punto al otro.
+  en: The slope is how much $y$ rises divided by how much $x$ moves from one point to the other.
+explicacion:
+  es: 'De $(0, -2)$ a $(1, 1)$, $y$ cambia $3$ y $x$ cambia $1$: la [[pendiente-de-una-recta|pendiente]]
+    es $m = 3$. Con el punto $(0, -2)$: $n = -2 - (3) \cdot (0) = -2$. Así, $f(x) = 3x - 2$.'
+  en: 'From $(0, -2)$ to $(1, 1)$, $y$ changes by $3$ and $x$ by $1$: the [[pendiente-de-una-recta|slope]]
+    is $m = 3$. With the point $(0, -2)$: $n = -2 - (3) \cdot (0) = -2$. So $f(x) = 3x - 2$.'

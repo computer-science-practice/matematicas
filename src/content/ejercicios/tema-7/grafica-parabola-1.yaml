@@ -1,0 +1,107 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- vertice-de-la-parabola
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = x^2 - 4x + 3$?
+  en: Which is the graph of $f(x) = x^2 - 4x + 3$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba con el vértice en (−2, −1) que corta el eje X en x = −3 y x
+          = −1.
+        en: Upward parabola with its vertex at (−2, −1) that crosses the X axis at x = −3 and x = −1.
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 5
+      curvas:
+      - f: x^2 + 4x + 3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $x^2 + 4x + 3$; el vértice de $f$ está en $x = -\frac{-4}{2} = 2$, no en $x = -2$.'
+    en: 'No: it is $x^2 + 4x + 3$; the vertex of $f$ is at $x = -\frac{-4}{2} = 2$, not at $x = -2$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo con el vértice en (2, 1) que corta el eje X en x = 1 y x = 3.
+        en: Downward parabola with its vertex at (2, 1) that crosses the X axis at x = 1 and x = 3.
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 5
+      curvas:
+      - f: -x^2 + 4x - 3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: está abierta hacia abajo, y el coeficiente de $x^2$ en $f$ es positivo.'
+    en: 'No: it opens downwards, and the coefficient of $x^2$ in $f$ is positive.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba con el vértice en (2, −7) que corta el eje Y en (0, −3).
+        en: Upward parabola with its vertex at (2, −7) that crosses the Y axis at (0, −3).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 5
+      curvas:
+      - f: x^2 - 4x - 3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: corta el eje $Y$ en $(0, -3)$, y $f(0) = 3$.'
+    en: 'No: it crosses the $Y$ axis at $(0, -3)$, and $f(0) = 3$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba con el vértice en (2, −1) que corta el eje X en x = 1 y x =
+          3 y el eje Y en (0, 3).
+        en: Upward parabola with its vertex at (2, −1) that crosses the X axis at x = 1 and x = 3 and
+          the Y axis at (0, 3).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 5
+      curvas:
+      - f: x^2 - 4x + 3
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: vértice en $(2, -1)$, cortes en $x = 1$ y $x = 3$ y corte con el eje $Y$ en $(0, 3)$.'
+    en: 'Yes: vertex at $(2, -1)$, $X$-intercepts at $x = 1$ and $x = 3$ and $Y$-intercept at $(0, 3)$.'
+pistas:
+- es: Halla el vértice ($x_V = -\frac{b}{2a}$) y el corte con el eje $Y$, $f(0)$.
+  en: Find the vertex ($x_V = -\frac{b}{2a}$) and the $Y$-intercept, $f(0)$.
+explicacion:
+  es: '$a = 1 > 0$: abierta hacia arriba. [[vertice-de-la-parabola|Vértice]]: $x_V = -\frac{-4}{2} = 2$,
+    $f(2) = -1$. Corta el eje $Y$ en $(0, 3)$ y el eje $X$ en $x = 1$ y $x = 3$. Es la gráfica D. Es una
+    [[funcion-cuadratica|función cuadrática]].'
+  en: '$a = 1 > 0$: it opens upwards. [[vertice-de-la-parabola|Vertex]]: $x_V = -\frac{-4}{2} = 2$, $f(2)
+    = -1$. It crosses the $Y$ axis at $(0, 3)$ and the $X$ axis at $x = 1$ and $x = 3$. It is graph D.
+    It is a [[funcion-cuadratica|quadratic function]].'

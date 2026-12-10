@@ -1,0 +1,107 @@
+tipo: test
+dificultad: alta
+conceptos:
+- discriminante
+- funcion-cuadratica
+enunciado:
+  es: De $f(x) = ax^2 + bx + c$ se sabe que $a < 0$ y que su discriminante es negativo. ¿Cuál puede ser
+    su gráfica?
+  en: For $f(x) = ax^2 + bx + c$ it is known that $a < 0$ and its discriminant is negative. Which can
+    be its graph?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo con el vértice en (1, 2), que corta el eje X dos veces.
+        en: Downward parabola with its vertex at (1, 2), which crosses the X axis twice.
+      x:
+      - -3
+      - 4
+      y:
+      - -4
+      - 3
+      curvas:
+      - f: -(x - 1)^2 + 2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: corta el eje $X$ dos veces, así que su discriminante es positivo.'
+    en: 'No: it crosses the $X$ axis twice, so its discriminant is positive.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo con el vértice en (1, −1), toda por debajo del eje X.
+        en: Downward parabola with its vertex at (1, −1), entirely below the X axis.
+      x:
+      - -3
+      - 4
+      y:
+      - -4
+      - 3
+      curvas:
+      - f: -(x - 1)^2 - 1
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: abierta hacia abajo ($a < 0$) y sin cortes con el eje $X$ (discriminante negativo).'
+    en: 'Yes: it opens downwards ($a < 0$) and does not cross the $X$ axis (negative discriminant).'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo con el vértice en (1, 0), que toca el eje X en un solo punto.
+        en: Downward parabola with its vertex at (1, 0), which touches the X axis at a single point.
+      x:
+      - -3
+      - 4
+      y:
+      - -4
+      - 3
+      curvas:
+      - f: -(x - 1)^2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: toca el eje $X$ en un punto, así que su discriminante es cero.'
+    en: 'No: it touches the $X$ axis at one point, so its discriminant is zero.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba con el vértice en (1, 1), toda por encima del eje X.
+        en: Upward parabola with its vertex at (1, 1), entirely above the X axis.
+      x:
+      - -3
+      - 4
+      y:
+      - -4
+      - 3
+      curvas:
+      - f: (x - 1)^2 + 1
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: no corta el eje $X$, pero está abierta hacia arriba, así que $a > 0$.'
+    en: 'No: it does not cross the $X$ axis, but it opens upwards, so $a > 0$.'
+pistas:
+- es: El signo de $a$ dice hacia dónde se abre; el del [[discriminante]], cuántas veces corta el eje $X$.
+  en: The sign of $a$ tells which way it opens; that of the [[discriminante|discriminant]], how many times
+    it crosses the $X$ axis.
+explicacion:
+  es: 'Con $a < 0$ la parábola se abre hacia abajo, y con el [[discriminante]] negativo $f(x) = 0$ no
+    tiene soluciones: la gráfica no corta el eje $X$. Tiene que quedar entera por debajo del eje: es la
+    gráfica B.'
+  en: 'With $a < 0$ the parabola opens downwards, and with a negative [[discriminante|discriminant]] $f(x)
+    = 0$ has no solutions: the graph does not cross the $X$ axis. It must lie entirely below the axis:
+    it is graph B.'

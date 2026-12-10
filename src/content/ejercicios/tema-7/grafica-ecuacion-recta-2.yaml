@@ -1,0 +1,43 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+- funcion-afin
+enunciado:
+  es: La gráfica es la de una función afín $f$ y pasa por los dos puntos marcados. Escribe $f(x)$.
+  en: The graph is that of an affine function $f$ and goes through the two marked points. Write $f(x)$.
+figura:
+  grafica:
+    descripcion:
+      es: Recta decreciente que pasa por los puntos marcados (−2, 3) y (2, 1).
+      en: Decreasing line through the marked points (−2, 3) and (2, 1).
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: -x/2 + 2
+    puntos:
+    - x: -2
+      y: 3
+    - x: 2
+      y: 1
+respuesta:
+  valor: -x/2 + 2
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: La pendiente es lo que sube $y$ dividido entre lo que avanza $x$ de un punto al otro.
+  en: The slope is how much $y$ rises divided by how much $x$ moves from one point to the other.
+explicacion:
+  es: 'De $(-2, 3)$ a $(2, 1)$, $y$ cambia $-2$ y $x$ cambia $4$: la [[pendiente-de-una-recta|pendiente]]
+    es $m = -\frac{1}{2}$. Con el punto $(-2, 3)$: $n = 3 - (-\frac{1}{2}) \cdot (-2) = 2$. Así, $f(x)
+    = -\frac{1}{2}x + 2$.'
+  en: 'From $(-2, 3)$ to $(2, 1)$, $y$ changes by $-2$ and $x$ by $4$: the [[pendiente-de-una-recta|slope]]
+    is $m = -\frac{1}{2}$. With the point $(-2, 3)$: $n = 3 - (-\frac{1}{2}) \cdot (-2) = 2$. So $f(x)
+    = -\frac{1}{2}x + 2$.'

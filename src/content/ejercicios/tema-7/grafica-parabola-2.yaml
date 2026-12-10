@@ -1,0 +1,107 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- vertice-de-la-parabola
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = -\frac{1}{2}x^2 + x + \frac{3}{2}$?
+  en: Which is the graph of $f(x) = -\frac{1}{2}x^2 + x + \frac{3}{2}$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo con el vértice en (1, 2) que corta el eje X en x = −1 y x = 3.
+        en: Downward parabola with its vertex at (1, 2) that crosses the X axis at x = −1 and x = 3.
+      x:
+      - -4
+      - 5
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: -x^2/2 + x + 3/2
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: vértice en $(1, 2)$ y cortes con el eje $X$ en $x = -1$ y $x = 3$.'
+    en: 'Yes: vertex at $(1, 2)$ and $X$-intercepts at $x = -1$ and $x = 3$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo con el vértice en (−1, 2) que corta el eje X en x = −3 y x =
+          1.
+        en: Downward parabola with its vertex at (−1, 2) that crosses the X axis at x = −3 and x = 1.
+      x:
+      - -4
+      - 5
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: -x^2/2 - x + 3/2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: su vértice está en $x = -1$; el de $f$, en $x = -\frac{1}{2 \cdot (-1/2)} = 1$.'
+    en: 'No: its vertex is at $x = -1$; that of $f$ is at $x = -\frac{1}{2 \cdot (-1/2)} = 1$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba con el vértice en (1, 1) que corta el eje Y en (0, 1,5).
+        en: Upward parabola with its vertex at (1, 1) that crosses the Y axis at (0, 1.5).
+      x:
+      - -4
+      - 5
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: x^2/2 - x + 3/2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: está abierta hacia arriba, y en $f$ el coeficiente de $x^2$ es negativo.'
+    en: 'No: it opens upwards, and in $f$ the coefficient of $x^2$ is negative.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo, más estrecha, con el vértice en (1, 4) que corta el eje X en
+          x = −1 y x = 3.
+        en: Narrower downward parabola with its vertex at (1, 4) that crosses the X axis at x = −1 and
+          x = 3.
+      x:
+      - -4
+      - 5
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: -x^2 + 2x + 3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: tiene los mismos cortes, pero es $-x^2 + 2x + 3$: su vértice está en $(1, 4)$ y el de $f$,
+      en $(1, 2)$.'
+    en: 'No: it has the same intercepts, but it is $-x^2 + 2x + 3$: its vertex is at $(1, 4)$ and that
+      of $f$ at $(1, 2)$.'
+pistas:
+- es: Calcula el vértice y mira hacia dónde se abre (el signo de $a$).
+  en: Find the vertex and see which way it opens (the sign of $a$).
+explicacion:
+  es: '$a = -\frac{1}{2} < 0$: abierta hacia abajo. [[vertice-de-la-parabola|Vértice]]: $x_V = -\frac{1}{2
+    \cdot (-1/2)} = 1$ y $f(1) = 2$. Los cortes con el eje $X$ son $x = -1$ y $x = 3$. Es la gráfica A.'
+  en: '$a = -\frac{1}{2} < 0$: it opens downwards. [[vertice-de-la-parabola|Vertex]]: $x_V = -\frac{1}{2
+    \cdot (-1/2)} = 1$ and $f(1) = 2$. The $X$-intercepts are $x = -1$ and $x = 3$. It is graph A.'

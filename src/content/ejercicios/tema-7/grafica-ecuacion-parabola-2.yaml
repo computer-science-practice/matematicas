@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: 'La gráfica es una parábola: están marcados su vértice y otro punto. Escribe $f(x)$.'
+  en: 'The graph is a parabola: its vertex and another point are marked. Write $f(x)$.'
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia abajo con el vértice marcado en (2, 3) que pasa por el punto marcado
+        (0, 1).
+      en: Downward parabola with its vertex marked at (2, 3) that goes through the marked point (0, 1).
+    x:
+    - -3
+    - 5
+    y:
+    - -5
+    - 4
+    curvas:
+    - f: -(x - 2)^2/2 + 3
+    puntos:
+    - x: 2
+      y: 3
+      etiqueta: V
+    - x: 0
+      y: 1
+respuesta:
+  valor: -(x - 2)^2/2 + 3
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: Con el vértice $(2, 3)$, la parábola es $f(x) = a(x - 2)^2 + 3$.
+  en: With the vertex $(2, 3)$, the parabola is $f(x) = a(x - 2)^2 + 3$.
+- es: Usa el otro punto, $(0, 1)$, para hallar $a$.
+  en: Use the other point, $(0, 1)$, to find $a$.
+explicacion:
+  es: 'Con el [[vertice-de-la-parabola|vértice]] $(2, 3)$: $f(x) = a(x - 2)^2 + 3$. Como pasa por $(0,
+    1)$: $1 = a \cdot (-2)^2 + 3$, así que $a = -\frac{1}{2}$ y $f(x) = -\frac{1}{2}(x - 2)^2 + 3$.'
+  en: 'With the [[vertice-de-la-parabola|vertex]] $(2, 3)$: $f(x) = a(x - 2)^2 + 3$. Since it goes through
+    $(0, 1)$: $1 = a \cdot (-2)^2 + 3$, so $a = -\frac{1}{2}$ and $f(x) = -\frac{1}{2}(x - 2)^2 + 3$.'

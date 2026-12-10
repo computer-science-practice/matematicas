@@ -1,0 +1,47 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-polinomica
+- raiz-de-un-polinomio
+enunciado:
+  es: 'La gráfica es la de un polinomio $f$ de grado $3$: corta el eje $X$ solo en los tres puntos que
+    se ven y pasa por el punto marcado. Escribe $f(x)$.'
+  en: 'The graph is that of a polynomial $f$ of degree $3$: it only crosses the $X$ axis at the three
+    points shown and goes through the marked point. Write $f(x)$.'
+figura:
+  grafica:
+    descripcion:
+      es: Curva de grado 3 que sube desde abajo, corta el eje X en x = −2, pasa por el punto marcado (0,
+        3), baja cortándolo en x = 1, sigue bajando y vuelve a subir cortándolo en x = 3.
+      en: Degree-3 curve that rises from below, crosses the X axis at x = −2, goes through the marked
+        point (0, 3), falls crossing it at x = 1, keeps falling and rises again crossing it at x = 3.
+    x:
+    - -3
+    - 4
+    y:
+    - -4
+    - 5
+    curvas:
+    - f: (x + 2)(x - 1)(x - 3)/2
+    puntos:
+    - x: 0
+      y: 3
+respuesta:
+  valor: (x + 2)(x - 1)(x - 3)/2
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: 'Con las raíces $-2$, $1$ y $3$: $f(x) = a(x + 2)(x - 1)(x - 3)$.'
+  en: 'With the roots $-2$, $1$ and $3$: $f(x) = a(x + 2)(x - 1)(x - 3)$.'
+- es: Usa el punto $(0, 3)$ para hallar $a$.
+  en: Use the point $(0, 3)$ to find $a$.
+explicacion:
+  es: 'Las [[raiz-de-un-polinomio|raíces]] son $-2$, $1$ y $3$, así que $f(x) = a(x + 2)(x - 1)(x - 3)$.
+    En $x = 0$: $f(0) = a \cdot 2 \cdot (-1) \cdot (-3) = 6a = 3$, de donde $a = \frac{1}{2}$ y $f(x)
+    = \frac{1}{2}(x + 2)(x - 1)(x - 3)$.'
+  en: 'The [[raiz-de-un-polinomio|roots]] are $-2$, $1$ and $3$, so $f(x) = a(x + 2)(x - 1)(x - 3)$. At
+    $x = 0$: $f(0) = a \cdot 2 \cdot (-1) \cdot (-3) = 6a = 3$, hence $a = \frac{1}{2}$ and $f(x) = \frac{1}{2}(x
+    + 2)(x - 1)(x - 3)$.'

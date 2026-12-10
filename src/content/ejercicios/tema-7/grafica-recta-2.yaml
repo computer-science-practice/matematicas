@@ -1,0 +1,101 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-afin
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = 3 - x$?
+  en: Which is the graph of $f(x) = 3 - x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Recta creciente que corta los ejes en (0, 3) y (−3, 0).
+        en: Increasing line that crosses the axes at (0, 3) and (−3, 0).
+      x:
+      - -4
+      - 4
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: 1x + (3)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es creciente; la pendiente de $f$ es $-1$.'
+    en: 'No: it is increasing; the slope of $f$ is $-1$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Recta decreciente que corta los ejes en (0, −3) y (−3, 0).
+        en: Decreasing line that crosses the axes at (0, −3) and (−3, 0).
+      x:
+      - -4
+      - 4
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: -1x + (-3)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: corta el eje $Y$ en $(0, -3)$, no en $(0, 3)$.'
+    en: 'No: it crosses the $Y$ axis at $(0, -3)$, not at $(0, 3)$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Recta decreciente que corta los ejes en (0, 3) y (3, 0).
+        en: Decreasing line that crosses the axes at (0, 3) and (3, 0).
+      x:
+      - -4
+      - 4
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: -1x + (3)
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: corta el eje $Y$ en $(0, 3)$ y baja $1$ por cada unidad hacia la derecha.'
+    en: 'Yes: it crosses the $Y$ axis at $(0, 3)$ and falls $1$ for each unit to the right.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Recta decreciente que corta el eje Y en (0, 1) y pasa por (1, −2).
+        en: Decreasing line that crosses the Y axis at (0, 1) and goes through (1, −2).
+      x:
+      - -4
+      - 4
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: -3x + (1)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $y = -3x + 1$: se han cambiado la pendiente y la ordenada en el origen.'
+    en: 'No: it is $y = -3x + 1$: the slope and the $y$-intercept have been swapped.'
+pistas:
+- es: 'Escríbela como $f(x) = -x + 3$: ¿qué pendiente y qué ordenada en el origen tiene?'
+  en: 'Write it as $f(x) = -x + 3$: what slope and $y$-intercept does it have?'
+explicacion:
+  es: '$f(x) = -x + 3$ tiene pendiente $-1$ (decrece) y ordenada en el origen $3$: corta los ejes en $(0,
+    3)$ y $(3, 0)$. Es la gráfica C. Es una [[funcion-afin|función afín]].'
+  en: '$f(x) = -x + 3$ has slope $-1$ (it decreases) and $y$-intercept $3$: it crosses the axes at $(0,
+    3)$ and $(3, 0)$. It is graph C. It is an [[funcion-afin|affine function]].'

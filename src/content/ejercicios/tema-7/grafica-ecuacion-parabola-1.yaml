@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: 'La gráfica es una parábola: están marcados su vértice y otro punto. Escribe $f(x)$.'
+  en: 'The graph is a parabola: its vertex and another point are marked. Write $f(x)$.'
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia arriba con el vértice marcado en (1, −4) que pasa por el punto marcado
+        (3, 0).
+      en: Upward parabola with its vertex marked at (1, −4) that goes through the marked point (3, 0).
+    x:
+    - -3
+    - 5
+    y:
+    - -5
+    - 4
+    curvas:
+    - f: (x - 1)^2 - 4
+    puntos:
+    - x: 1
+      y: -4
+      etiqueta: V
+    - x: 3
+      y: 0
+respuesta:
+  valor: (x - 1)^2 - 4
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: Con el vértice $(1, -4)$, la parábola es $f(x) = a(x - 1)^2 - 4$.
+  en: With the vertex $(1, -4)$, the parabola is $f(x) = a(x - 1)^2 - 4$.
+- es: Usa el otro punto, $(3, 0)$, para hallar $a$.
+  en: Use the other point, $(3, 0)$, to find $a$.
+explicacion:
+  es: 'Con el [[vertice-de-la-parabola|vértice]] $(1, -4)$: $f(x) = a(x - 1)^2 - 4$. Como pasa por $(3,
+    0)$: $0 = a \cdot (2)^2 - 4$, así que $a = 1$ y $f(x) = (x - 1)^2 - 4$.'
+  en: 'With the [[vertice-de-la-parabola|vertex]] $(1, -4)$: $f(x) = a(x - 1)^2 - 4$. Since it goes through
+    $(3, 0)$: $0 = a \cdot (2)^2 - 4$, so $a = 1$ and $f(x) = (x - 1)^2 - 4$.'

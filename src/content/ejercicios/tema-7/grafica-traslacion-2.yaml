@@ -1,0 +1,50 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformaciones-de-funciones
+- funcion-cuadratica
+enunciado:
+  es: La curva azul (continua) es $y = x^2$ y la naranja (discontinua), una traslación suya. Escribe la
+    función de la naranja.
+  en: The blue curve (solid) is $y = x^2$ and the orange one (dashed), a translation of it. Write the
+    function of the orange one.
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos parábolas iguales abiertas hacia arriba: y = x² con el vértice en el origen y otra con
+        el vértice marcado en (−1, −3).'
+      en: 'Two equal upward parabolas: y = x² with its vertex at the origin and another one with its vertex
+        marked at (−1, −3).'
+    x:
+    - -4
+    - 3
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: x^2
+      etiqueta:
+        es: $y = x^2$
+        en: $y = x^2$
+    - f: (x + 1)^2 - 3
+      color: 1
+      discontinua: true
+    puntos:
+    - x: -1
+      y: -3
+      color: 1
+respuesta:
+  valor: (x + 1)^2 - 3
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Mira adónde ha ido el vértice, que estaba en $(0, 0)$.
+  en: See where the vertex, which was at $(0, 0)$, has gone.
+explicacion:
+  es: 'El vértice pasa de $(0, 0)$ a $(-1, -3)$: la parábola se ha movido $1$ a la izquierda y $3$ hacia
+    abajo, así que es $y = (x + 1)^2 - 3$. Son las [[transformaciones-de-funciones|traslaciones]].'
+  en: 'The vertex goes from $(0, 0)$ to $(-1, -3)$: the parabola has moved $1$ to the left and $3$ down,
+    so it is $y = (x + 1)^2 - 3$. They are [[transformaciones-de-funciones|translations]].'

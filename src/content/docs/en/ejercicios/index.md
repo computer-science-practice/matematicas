@@ -15,5 +15,6 @@ the value of the answer and not by how it is written.
 2. [Equations and inequalities](tema-2/) · [exam](tema-2/examen/)
 3. [Systems of equations](tema-3/) · [exam](tema-3/examen/)
 4. [Polynomials](tema-4/) · [exam](tema-4/examen/)
+5. [Matrices](tema-5/) · [exam](tema-5/examen/)
 
 The exercises for the other topics are coming soon.

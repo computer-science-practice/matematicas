@@ -15,5 +15,6 @@ por lo que vale la respuesta, no por cómo se escribe.
 2. [Ecuaciones e inecuaciones](tema-2/) · [examen](tema-2/examen/)
 3. [Sistemas de ecuaciones](tema-3/) · [examen](tema-3/examen/)
 4. [Polinomios](tema-4/) · [examen](tema-4/examen/)
+5. [Matrices](tema-5/) · [examen](tema-5/examen/)
 
 Los ejercicios de los demás temas están en preparación.

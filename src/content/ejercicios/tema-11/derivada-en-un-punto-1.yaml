@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada-en-un-punto
+- tabla-de-derivadas
+enunciado:
+  es: Con $f(x) = x^3 - 2x$, calcula $f'\left(2\right)$.
+  en: With $f(x) = x^3 - 2x$, find $f'\left(2\right)$.
+respuesta:
+  valor: '10'
+pistas:
+- es: Deriva con la tabla y sustituye el punto en la derivada.
+  en: Differentiate with the table and substitute the point into the derivative.
+explicacion:
+  es: $f'(x) = 3x^2 - 2$, así que $f'\left(2\right) = 3 \cdot 4 - 2 = 10$ ([[derivada-en-un-punto|derivada
+    en un punto]]).
+  en: $f'(x) = 3x^2 - 2$, so $f'\left(2\right) = 3 \cdot 4 - 2 = 10$ ([[derivada-en-un-punto|derivative
+    at a point]]).

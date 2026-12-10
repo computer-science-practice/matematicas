@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada-en-un-punto
+enunciado:
+  es: Calcula $f'(1)$ con la definición de derivada, para $f(x) = x^2 + 4x$.
+  en: Find $f'(1)$ using the definition of the derivative, for $f(x) = x^2 + 4x$.
+respuesta:
+  valor: '6'
+pistas:
+- es: Escribe $\dfrac{f(a + h) - f(a)}{h}$, simplifica la $h$ y haz $h \to 0$.
+  en: Write $\dfrac{f(a + h) - f(a)}{h}$, cancel the $h$ and let $h \to 0$.
+explicacion:
+  es: $\dfrac{(1 + h)^2 + 4(1 + h) - 5}{h} = \dfrac{6h + h^2}{h} = 6 + h$ para $h \ne 0$; haciendo $h
+    \to 0$, $f'(1) = 6$ ([[derivada-en-un-punto|derivada en un punto]]).
+  en: $\dfrac{(1 + h)^2 + 4(1 + h) - 5}{h} = \dfrac{6h + h^2}{h} = 6 + h$ for $h \ne 0$; letting $h \to
+    0$, $f'(1) = 6$ ([[derivada-en-un-punto|derivative at a point]]).

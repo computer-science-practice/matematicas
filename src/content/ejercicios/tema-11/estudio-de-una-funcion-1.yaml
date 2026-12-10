@@ -1,0 +1,58 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estudio-de-una-funcion
+- monotonia-y-extremos
+enunciado:
+  es: ¿Cuál de estas descripciones de $f(x) = \dfrac{x^2 + 4}{x}$ es correcta?
+  en: Which of these descriptions of $f(x) = \dfrac{x^2 + 4}{x}$ is correct?
+opciones:
+- texto:
+    es: Máximo relativo en $(-2, -4)$ y mínimo relativo en $(2, 4)$
+    en: Relative maximum at $(-2, -4)$ and relative minimum at $(2, 4)$
+  correcta: true
+  porque:
+    es: '$f''(x) = \dfrac{x^2 - 4}{x^2}$ se anula en $\pm 2$. Es positiva fuera de $[-2, 2]$ y negativa
+      dentro (salvo en $0$, que no está en el dominio): en $-2$ pasa de crecer a decrecer (máximo, $f(-2)
+      = -4$) y en $2$ al revés (mínimo, $f(2) = 4$). El máximo vale menos que el mínimo porque están en
+      ramas distintas.'
+    en: '$f''(x) = \dfrac{x^2 - 4}{x^2}$ is zero at $\pm 2$. It is positive outside $[-2, 2]$ and negative
+      inside (except at $0$, which is not in the domain): at $-2$ it goes from increasing to decreasing
+      (maximum, $f(-2) = -4$) and at $2$ the other way (minimum, $f(2) = 4$). The maximum is smaller than
+      the minimum because they are on different branches.'
+- texto:
+    es: Mínimo relativo en $(-2, -4)$ y máximo relativo en $(2, 4)$
+    en: Relative minimum at $(-2, -4)$ and relative maximum at $(2, 4)$
+  porque:
+    es: 'No. $f''(x) = \dfrac{x^2 - 4}{x^2}$ se anula en $\pm 2$. Es positiva fuera de $[-2, 2]$ y negativa
+      dentro (salvo en $0$, que no está en el dominio): en $-2$ pasa de crecer a decrecer (máximo, $f(-2)
+      = -4$) y en $2$ al revés (mínimo, $f(2) = 4$). El máximo vale menos que el mínimo porque están en
+      ramas distintas.'
+    en: 'No. $f''(x) = \dfrac{x^2 - 4}{x^2}$ is zero at $\pm 2$. It is positive outside $[-2, 2]$ and
+      negative inside (except at $0$, which is not in the domain): at $-2$ it goes from increasing to
+      decreasing (maximum, $f(-2) = -4$) and at $2$ the other way (minimum, $f(2) = 4$). The maximum is
+      smaller than the minimum because they are on different branches.'
+- texto:
+    es: No tiene extremos relativos
+    en: It has no relative extrema
+  porque:
+    es: 'No. $f''(x) = \dfrac{x^2 - 4}{x^2}$ se anula en $\pm 2$. Es positiva fuera de $[-2, 2]$ y negativa
+      dentro (salvo en $0$, que no está en el dominio): en $-2$ pasa de crecer a decrecer (máximo, $f(-2)
+      = -4$) y en $2$ al revés (mínimo, $f(2) = 4$). El máximo vale menos que el mínimo porque están en
+      ramas distintas.'
+    en: 'No. $f''(x) = \dfrac{x^2 - 4}{x^2}$ is zero at $\pm 2$. It is positive outside $[-2, 2]$ and
+      negative inside (except at $0$, which is not in the domain): at $-2$ it goes from increasing to
+      decreasing (maximum, $f(-2) = -4$) and at $2$ the other way (minimum, $f(2) = 4$). The maximum is
+      smaller than the minimum because they are on different branches.'
+pistas:
+- es: Deriva, estudia el signo de $f'$ y busca las asíntotas como en el tema 10.
+  en: Differentiate, study the sign of $f'$ and look for asymptotes as in topic 10.
+explicacion:
+  es: '$f''(x) = \dfrac{x^2 - 4}{x^2}$ se anula en $\pm 2$. Es positiva fuera de $[-2, 2]$ y negativa
+    dentro (salvo en $0$, que no está en el dominio): en $-2$ pasa de crecer a decrecer (máximo, $f(-2)
+    = -4$) y en $2$ al revés (mínimo, $f(2) = 4$). El máximo vale menos que el mínimo porque están en
+    ramas distintas. Ver [[estudio-de-una-funcion|estudio de una función]].'
+  en: '$f''(x) = \dfrac{x^2 - 4}{x^2}$ is zero at $\pm 2$. It is positive outside $[-2, 2]$ and negative
+    inside (except at $0$, which is not in the domain): at $-2$ it goes from increasing to decreasing
+    (maximum, $f(-2) = -4$) and at $2$ the other way (minimum, $f(2) = 4$). The maximum is smaller than
+    the minimum because they are on different branches. See [[estudio-de-una-funcion|curve sketching]].'

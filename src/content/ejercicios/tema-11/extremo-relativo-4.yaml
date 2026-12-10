@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Halla el mínimo relativo de $f(x) = 2x^3 - 3x^2 - 12x + 5$.
+  en: Find the relative minimum of $f(x) = 2x^3 - 3x^2 - 12x + 5$.
+respuesta:
+  punto:
+  - '2'
+  - '-15'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Busca los puntos críticos, estudia el signo de $f'$ a su alrededor y calcula la $y$ con $f$.
+  en: Find the critical points, study the sign of $f'$ around them and get $y$ from $f$.
+explicacion:
+  es: $f'(x) = 6x^2 - 6x - 12 = 6(x - 2)(x + 1)$; en $x = 2$ pasa de decrecer a crecer. Como $f(2) = -15$,
+    el mínimo relativo está en $(2, -15)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 6x^2 - 6x - 12 = 6(x - 2)(x + 1)$; at $x = 2$ it goes from decreasing to increasing. Since
+    $f(2) = -15$, the relative minimum is at $(2, -15)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

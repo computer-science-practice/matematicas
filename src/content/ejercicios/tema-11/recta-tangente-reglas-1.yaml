@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+- reglas-de-derivacion
+enunciado:
+  es: Halla la recta tangente a $f(x) = x \ln x$ en $x = 1$.
+  en: Find the tangent line to $f(x) = x \ln x$ at $x = 1$.
+respuesta:
+  valor: x - 1
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Calcula $f(a)$ y $f'(a)$ y usa $y - f(a) = f'(a)(x - a)$.
+  en: Find $f(a)$ and $f'(a)$ and use $y - f(a) = f'(a)(x - a)$.
+explicacion:
+  es: $f(1) = 0$ y $f'(x) = \ln x + 1$, así que $f'(1) = 1$. La tangente es $y = x - 1$ ([[recta-tangente|recta
+    tangente]]).
+  en: $f(1) = 0$ and $f'(x) = \ln x + 1$, so $f'(1) = 1$. The tangent is $y = x - 1$ ([[recta-tangente|tangent
+    line]]).

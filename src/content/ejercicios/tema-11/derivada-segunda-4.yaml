@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-derivada
+- tabla-de-derivadas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = \operatorname{sen}(3x)$.
+  en: Find the second derivative of $f(x) = \sin(3x)$.
+respuesta:
+  valor: -9sen(3x)
+variables:
+- x
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+pistas:
+- es: Deriva dos veces.
+  en: Differentiate twice.
+explicacion:
+  es: $f'(x) = 3\cos(3x)$ y, derivando otra vez, $f''(x) = -9 \operatorname{sen}(3x)$ ([[funcion-derivada|función
+    derivada]]).
+  en: $f'(x) = 3\cos(3x)$ and, differentiating again, $f''(x) = -9 \sin(3x)$ ([[funcion-derivada|derivative
+    function]]).

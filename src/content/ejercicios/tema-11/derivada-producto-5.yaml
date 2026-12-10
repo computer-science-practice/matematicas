@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \sqrt{x} \ln x$.
+  en: Differentiate $f(x) = \sqrt{x} \ln x$.
+respuesta:
+  valor: (ln(x) + 2)/(2raiz(x))
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del producto: $(f \cdot g)'' = f''g + fg''$.'
+  en: 'Product rule: $(f \cdot g)'' = f''g + fg''$.'
+explicacion:
+  es: $\dfrac{1}{2\sqrt{x}} \ln x + \sqrt{x} \cdot \dfrac{1}{x}$, y como $\dfrac{\sqrt{x}}{x} = \dfrac{2}{2\sqrt{x}}$,
+    se suman con el denominador común $2\sqrt{x}$. Por tanto, $f'(x) = \dfrac{\ln x + 2}{2\sqrt{x}}$ ([[reglas-de-derivacion|reglas
+    de derivación]]).
+  en: $\dfrac{1}{2\sqrt{x}} \ln x + \sqrt{x} \cdot \dfrac{1}{x}$, and since $\dfrac{\sqrt{x}}{x} = \dfrac{2}{2\sqrt{x}}$,
+    they add up over the common denominator $2\sqrt{x}$. Therefore $f'(x) = \dfrac{\ln x + 2}{2\sqrt{x}}$
+    ([[reglas-de-derivacion|differentiation rules]]).

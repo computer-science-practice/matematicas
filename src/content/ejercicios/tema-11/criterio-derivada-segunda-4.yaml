@@ -1,0 +1,36 @@
+tipo: test
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+- concavidad
+enunciado:
+  es: $x = 1$ es un punto crítico de $f(x) = x e^{-x}$. ¿Qué dice el criterio de la derivada segunda?
+  en: $x = 1$ is a critical point of $f(x) = x e^{-x}$. What does the second derivative test say?
+opciones:
+- texto:
+    es: Un máximo relativo
+    en: A relative maximum
+  correcta: true
+  porque:
+    es: 'Sí: $f''''(a) < 0$.'
+    en: 'Yes: $f''''(a) < 0$.'
+- texto:
+    es: Un mínimo relativo
+    en: A relative minimum
+  porque:
+    es: 'No: eso pasa cuando $f''''(a) > 0$.'
+    en: 'No: that happens when $f''''(a) > 0$.'
+- texto:
+    es: El criterio no decide
+    en: The test is inconclusive
+  porque:
+    es: 'No: eso pasa cuando $f''''(a) = 0$.'
+    en: 'No: that happens when $f''''(a) = 0$.'
+pistas:
+- es: Calcula $f''$ en el punto y mira su signo.
+  en: Evaluate $f''$ at the point and look at its sign.
+explicacion:
+  es: '$f''''(x) = e^{-x}(x - 2)$ y $f''''(1) = -e^{-1} < 0$: es un máximo relativo ([[monotonia-y-extremos|crecimiento
+    y extremos]]).'
+  en: '$f''''(x) = e^{-x}(x - 2)$ and $f''''(1) = -e^{-1} < 0$: it is a relative maximum ([[monotonia-y-extremos|monotonicity
+    and extrema]]).'

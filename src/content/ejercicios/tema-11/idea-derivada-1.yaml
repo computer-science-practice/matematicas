@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Si $f'(x) > 0$ para todo $x$ de un intervalo, ¿qué se puede decir de $f$ en ese intervalo?
+  en: If $f'(x) > 0$ for every $x$ in an interval, what can be said about $f$ on that interval?
+opciones:
+- texto:
+    es: Que es creciente
+    en: That it is increasing
+  correcta: true
+  porque:
+    es: 'Sí: las tangentes tienen pendiente positiva.'
+    en: 'Yes: the tangents have positive slope.'
+- texto:
+    es: Que es positiva
+    en: That it is positive
+  porque:
+    es: 'No: el signo de $f''$ habla de si $f$ sube o baja, no del signo de $f$ ($x - 10$ crece y es negativa
+      en $(0, 1)$).'
+    en: 'No: the sign of $f''$ tells whether $f$ goes up or down, not the sign of $f$ ($x - 10$ increases
+      and is negative on $(0, 1)$).'
+- texto:
+    es: Que tiene forma de $\cup$
+    en: That it is $\cup$-shaped
+  porque:
+    es: 'No: la forma la da el signo de $f''''$.'
+    en: 'No: the shape comes from the sign of $f''''$.'
+pistas:
+- es: La derivada es la pendiente de la tangente.
+  en: The derivative is the slope of the tangent.
+explicacion:
+  es: 'Si la pendiente de la tangente es positiva en todo el intervalo, la gráfica sube: $f$ es creciente
+    ([[monotonia-y-extremos|crecimiento y extremos]]).'
+  en: 'If the slope of the tangent is positive on the whole interval, the graph goes up: $f$ is increasing
+    ([[monotonia-y-extremos|monotonicity and extrema]]).'

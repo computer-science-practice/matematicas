@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- concavidad
+enunciado:
+  es: ¿En qué intervalos tiene forma de $\cup$ la gráfica de $f(x) = x^4 - 6x^2$?
+  en: On which intervals is the graph of $f(x) = x^4 - 6x^2$ $\cup$-shaped?
+respuesta:
+  intervalo: (-inf; -1) U (1; inf)
+pistas:
+- es: La forma $\cup$ corresponde a $f''(x) > 0$.
+  en: The $\cup$ shape corresponds to $f''(x) > 0$.
+explicacion:
+  es: '$f''''(x) = 12x^2 - 12 = 12(x - 1)(x + 1)$, positiva fuera de $[-1, 1]$: forma $\cup$ en $(-\infty,
+    -1) \cup (1, +\infty)$ ([[concavidad|curvatura]]).'
+  en: '$f''''(x) = 12x^2 - 12 = 12(x - 1)(x + 1)$, positive outside $[-1, 1]$: $\cup$-shaped on $(-\infty,
+    -1) \cup (1, +\infty)$ ([[concavidad|concavity]]).'

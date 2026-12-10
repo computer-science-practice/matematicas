@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- monotonia-y-extremos
+- sistema-de-ecuaciones
+enunciado:
+  es: Halla $a$ y $b$ para que $f(x) = ax^2 + bx + 1$ tenga un mínimo relativo en el punto $(1, -2)$.
+  en: Find $a$ and $b$ so that $f(x) = ax^2 + bx + 1$ has a relative minimum at the point $(1, -2)$.
+respuesta:
+  punto:
+  - '3'
+  - '-6'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Traduce cada condición a una ecuación con $a$ y $b$ (usando $f$, $f'$ o $f''$) y resuelve el sistema.
+  en: Turn each condition into an equation in $a$ and $b$ (using $f$, $f'$ or $f''$) and solve the system.
+explicacion:
+  es: '$f''(1) = 2a + b = 0$ y $f(1) = a + b + 1 = -2$. Restando, $a = 3$ y $b = -6$ (con $a > 0$ es,
+    en efecto, un mínimo): $(a, b) = (3, -6)$ ([[funcion-derivada|función derivada]]).'
+  en: '$f''(1) = 2a + b = 0$ and $f(1) = a + b + 1 = -2$. Subtracting, $a = 3$ and $b = -6$ (with $a >
+    0$ it is indeed a minimum): $(a, b) = (3, -6)$ ([[funcion-derivada|derivative function]]).'

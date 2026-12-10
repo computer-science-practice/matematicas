@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \ln(3x + 1)$.
+  en: Differentiate $f(x) = \ln(3x + 1)$.
+respuesta:
+  valor: 3/(3x + 1)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla de la cadena: deriva la función de fuera dejando dentro lo que hay y multiplica por la derivada
+    de la de dentro.'
+  en: 'Chain rule: differentiate the outer function leaving the inside as it is, and multiply by the derivative
+    of the inner one.'
+explicacion:
+  es: 'Fuera, el logaritmo: $\dfrac{1}{3x + 1}$; dentro, $3x + 1$, de derivada $3$. Por tanto, $f''(x)
+    = \dfrac{3}{3x + 1}$ ([[regla-de-la-cadena|regla de la cadena]]).'
+  en: 'Outside, the logarithm: $\dfrac{1}{3x + 1}$; inside, $3x + 1$, whose derivative is $3$. Therefore
+    $f''(x) = \dfrac{3}{3x + 1}$ ([[regla-de-la-cadena|chain rule]]).'

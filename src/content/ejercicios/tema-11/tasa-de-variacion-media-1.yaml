@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tasa-de-variacion-media
+enunciado:
+  es: Calcula la tasa de variación media de $f(x) = x^2 + 2x$ en el intervalo $[1, 4]$.
+  en: Find the average rate of change of $f(x) = x^2 + 2x$ on the interval $[1, 4]$.
+respuesta:
+  valor: '7'
+pistas:
+- es: Divide lo que cambia $f$ entre lo que cambia $x$.
+  en: Divide the change in $f$ by the change in $x$.
+explicacion:
+  es: $\text{TVM}[1, 4] = \dfrac{f(4) - f(1)}{4 - 1} = \dfrac{24 - 3}{3} = 7$ ([[tasa-de-variacion-media|tasa
+    de variación media]]).
+  en: $\text{TVM}[1, 4] = \dfrac{f(4) - f(1)}{4 - 1} = \dfrac{24 - 3}{3} = 7$ ([[tasa-de-variacion-media|average
+    rate of change]]).

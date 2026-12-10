@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: Dos números positivos suman $30$. ¿Cuánto debe valer uno de ellos, $x$, para que su producto sea
+    el mayor posible?
+  en: Two positive numbers add up to $30$. What must one of them, $x$, be for their product to be as large
+    as possible?
+respuesta:
+  valor: '15'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe la magnitud como función de una sola variable, deriva e iguala a $0$.
+  en: Write the quantity as a function of a single variable, differentiate and set equal to $0$.
+explicacion:
+  es: 'El producto es $P(x) = x(30 - x) = 30x - x^2$, con $0 < x < 30$. $P''(x) = 30 - 2x = 0$ da $x =
+    15$, y $P'''' = -2 < 0$: es un máximo. Los dos números valen $15$ ([[optimizacion|optimización]]).'
+  en: 'The product is $P(x) = x(30 - x) = 30x - x^2$, with $0 < x < 30$. $P''(x) = 30 - 2x = 0$ gives
+    $x = 15$, and $P'''' = -2 < 0$: it is a maximum. Both numbers are $15$ ([[optimizacion|optimisation]]).'

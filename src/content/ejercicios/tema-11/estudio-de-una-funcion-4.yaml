@@ -1,0 +1,57 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estudio-de-una-funcion
+- monotonia-y-extremos
+enunciado:
+  es: ¿Cuál de estas descripciones de $f(x) = \dfrac{x^3}{x^2 - 1}$ es correcta?
+  en: Which of these descriptions of $f(x) = \dfrac{x^3}{x^2 - 1}$ is correct?
+opciones:
+- texto:
+    es: Máximo en $x = -\sqrt{3}$, mínimo en $x = \sqrt{3}$ y ningún extremo en $x = 0$
+    en: Maximum at $x = -\sqrt{3}$, minimum at $x = \sqrt{3}$ and no extremum at $x = 0$
+  correcta: true
+  porque:
+    es: '$f''(x) = \dfrac{3x^2(x^2 - 1) - x^3 \cdot 2x}{(x^2 - 1)^2} = \dfrac{x^2(x^2 - 3)}{(x^2 - 1)^2}$.
+      Se anula en $0$ y en $\pm\sqrt{3}$, pero en $0$ no cambia de signo (el factor $x^2$ no es negativo):
+      allí no hay extremo. En $-\sqrt{3}$ pasa de $+$ a $-$ (máximo) y en $\sqrt{3}$ de $-$ a $+$ (mínimo).'
+    en: '$f''(x) = \dfrac{3x^2(x^2 - 1) - x^3 \cdot 2x}{(x^2 - 1)^2} = \dfrac{x^2(x^2 - 3)}{(x^2 - 1)^2}$.
+      It is zero at $0$ and at $\pm\sqrt{3}$, but at $0$ it does not change sign (the factor $x^2$ is
+      not negative): there is no extremum there. At $-\sqrt{3}$ it goes from $+$ to $-$ (maximum) and
+      at $\sqrt{3}$ from $-$ to $+$ (minimum).'
+- texto:
+    es: Extremos relativos en $x = -\sqrt{3}$, $x = 0$ y $x = \sqrt{3}$
+    en: Relative extrema at $x = -\sqrt{3}$, $x = 0$ and $x = \sqrt{3}$
+  porque:
+    es: 'No. $f''(x) = \dfrac{3x^2(x^2 - 1) - x^3 \cdot 2x}{(x^2 - 1)^2} = \dfrac{x^2(x^2 - 3)}{(x^2 -
+      1)^2}$. Se anula en $0$ y en $\pm\sqrt{3}$, pero en $0$ no cambia de signo (el factor $x^2$ no es
+      negativo): allí no hay extremo. En $-\sqrt{3}$ pasa de $+$ a $-$ (máximo) y en $\sqrt{3}$ de $-$
+      a $+$ (mínimo).'
+    en: 'No. $f''(x) = \dfrac{3x^2(x^2 - 1) - x^3 \cdot 2x}{(x^2 - 1)^2} = \dfrac{x^2(x^2 - 3)}{(x^2 -
+      1)^2}$. It is zero at $0$ and at $\pm\sqrt{3}$, but at $0$ it does not change sign (the factor $x^2$
+      is not negative): there is no extremum there. At $-\sqrt{3}$ it goes from $+$ to $-$ (maximum) and
+      at $\sqrt{3}$ from $-$ to $+$ (minimum).'
+- texto:
+    es: Mínimo en $x = -\sqrt{3}$ y máximo en $x = \sqrt{3}$
+    en: Minimum at $x = -\sqrt{3}$ and maximum at $x = \sqrt{3}$
+  porque:
+    es: 'No. $f''(x) = \dfrac{3x^2(x^2 - 1) - x^3 \cdot 2x}{(x^2 - 1)^2} = \dfrac{x^2(x^2 - 3)}{(x^2 -
+      1)^2}$. Se anula en $0$ y en $\pm\sqrt{3}$, pero en $0$ no cambia de signo (el factor $x^2$ no es
+      negativo): allí no hay extremo. En $-\sqrt{3}$ pasa de $+$ a $-$ (máximo) y en $\sqrt{3}$ de $-$
+      a $+$ (mínimo).'
+    en: 'No. $f''(x) = \dfrac{3x^2(x^2 - 1) - x^3 \cdot 2x}{(x^2 - 1)^2} = \dfrac{x^2(x^2 - 3)}{(x^2 -
+      1)^2}$. It is zero at $0$ and at $\pm\sqrt{3}$, but at $0$ it does not change sign (the factor $x^2$
+      is not negative): there is no extremum there. At $-\sqrt{3}$ it goes from $+$ to $-$ (maximum) and
+      at $\sqrt{3}$ from $-$ to $+$ (minimum).'
+pistas:
+- es: Deriva, estudia el signo de $f'$ y busca las asíntotas como en el tema 10.
+  en: Differentiate, study the sign of $f'$ and look for asymptotes as in topic 10.
+explicacion:
+  es: '$f''(x) = \dfrac{3x^2(x^2 - 1) - x^3 \cdot 2x}{(x^2 - 1)^2} = \dfrac{x^2(x^2 - 3)}{(x^2 - 1)^2}$.
+    Se anula en $0$ y en $\pm\sqrt{3}$, pero en $0$ no cambia de signo (el factor $x^2$ no es negativo):
+    allí no hay extremo. En $-\sqrt{3}$ pasa de $+$ a $-$ (máximo) y en $\sqrt{3}$ de $-$ a $+$ (mínimo).
+    Ver [[estudio-de-una-funcion|estudio de una función]].'
+  en: '$f''(x) = \dfrac{3x^2(x^2 - 1) - x^3 \cdot 2x}{(x^2 - 1)^2} = \dfrac{x^2(x^2 - 3)}{(x^2 - 1)^2}$.
+    It is zero at $0$ and at $\pm\sqrt{3}$, but at $0$ it does not change sign (the factor $x^2$ is not
+    negative): there is no extremum there. At $-\sqrt{3}$ it goes from $+$ to $-$ (maximum) and at $\sqrt{3}$
+    from $-$ to $+$ (minimum). See [[estudio-de-una-funcion|curve sketching]].'

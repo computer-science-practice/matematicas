@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿En qué intervalo es creciente $f(x) = -x^2 + 4x$?
+  en: On which interval is $f(x) = -x^2 + 4x$ increasing?
+respuesta:
+  intervalo: (-inf; 2)
+pistas:
+- es: $f$ es creciente donde $f'(x) > 0$.
+  en: $f$ is increasing where $f'(x) > 0$.
+explicacion:
+  es: $f'(x) = -2x + 4$, y $-2x + 4 > 0$ cuando $x < 2$. Es creciente en $(-\infty, 2)$ ([[monotonia-y-extremos|crecimiento
+    y extremos]]).
+  en: $f'(x) = -2x + 4$, and $-2x + 4 > 0$ when $x < 2$. It is increasing on $(-\infty, 2)$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+- reglas-de-derivacion
+enunciado:
+  es: ¿En qué puntos tiene tangente horizontal la gráfica de $f(x) = \dfrac{x^2}{x + 1}$? Da los valores
+    de $x$.
+  en: At which points does the graph of $f(x) = \dfrac{x^2}{x + 1}$ have a horizontal tangent? Give the
+    values of $x$.
+respuesta:
+  soluciones:
+  - '-2'
+  - '0'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La tangente es horizontal donde $f'(x) = 0$.
+  en: The tangent is horizontal where $f'(x) = 0$.
+explicacion:
+  es: $f'(x) = \dfrac{2x(x + 1) - x^2}{(x + 1)^2} = \dfrac{x(x + 2)}{(x + 1)^2}$, que se anula en $x =
+    -2$ y $x = 0$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = \dfrac{2x(x + 1) - x^2}{(x + 1)^2} = \dfrac{x(x + 2)}{(x + 1)^2}$, which is zero at $x
+    = -2$ and $x = 0$ ([[monotonia-y-extremos|monotonicity and extrema]]).

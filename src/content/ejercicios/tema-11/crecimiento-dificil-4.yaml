@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- monotonia-y-extremos
+- reglas-de-derivacion
+enunciado:
+  es: ¿Dónde es creciente $f(x) = \dfrac{x}{(x - 2)^2}$?
+  en: Where is $f(x) = \dfrac{x}{(x - 2)^2}$ increasing?
+respuesta:
+  intervalo: (-2; 2)
+pistas:
+- es: Deriva, simplifica a una sola fracción y estudia su signo dentro del dominio.
+  en: Differentiate, simplify to a single fraction and study its sign within the domain.
+explicacion:
+  es: $f'(x) = \dfrac{(x - 2)^2 - 2x(x - 2)}{(x - 2)^4} = -\dfrac{x + 2}{(x - 2)^3}$; por la tabla de
+    signos, es positiva entre $-2$ y $2$. Es creciente en $(-2, 2)$ ([[monotonia-y-extremos|crecimiento
+    y extremos]]).
+  en: $f'(x) = \dfrac{(x - 2)^2 - 2x(x - 2)}{(x - 2)^4} = -\dfrac{x + 2}{(x - 2)^3}$; by the sign table,
+    it is positive between $-2$ and $2$. It is increasing on $(-2, 2)$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

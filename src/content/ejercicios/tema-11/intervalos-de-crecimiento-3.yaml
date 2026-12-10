@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿Dónde es creciente $f(x) = -x^3 + 12x$?
+  en: Where is $f(x) = -x^3 + 12x$ increasing?
+respuesta:
+  intervalo: (-2; 2)
+pistas:
+- es: 'Factoriza $f''$ y estudia su signo: $f$ es creciente donde $f''(x) > 0$.'
+  en: 'Factorise $f''$ and study its sign: $f$ is increasing where $f''(x) > 0$.'
+explicacion:
+  es: $f'(x) = -3(x - 2)(x + 2)$, positiva entre $-2$ y $2$ (el coeficiente principal es negativo). Es
+    creciente en $(-2, 2)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = -3(x - 2)(x + 2)$, positive between $-2$ and $2$ (the leading coefficient is negative).
+    It is increasing on $(-2, 2)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

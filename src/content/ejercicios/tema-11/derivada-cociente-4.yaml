@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{\ln x}{x^2}$.
+  en: Differentiate $f(x) = \dfrac{\ln x}{x^2}$.
+respuesta:
+  valor: (1 - 2ln(x))/x^3
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del cociente: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+  en: 'Quotient rule: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+explicacion:
+  es: $\dfrac{\frac{1}{x} \cdot x^2 - \ln x \cdot 2x}{x^4} = \dfrac{x - 2x\ln x}{x^4}$, y simplificando
+    una $x$ queda $\dfrac{1 - 2\ln x}{x^3}$. Por tanto, $f'(x) = \dfrac{1 - 2\ln x}{x^3}$ ([[reglas-de-derivacion|reglas
+    de derivación]]).
+  en: $\dfrac{\frac{1}{x} \cdot x^2 - \ln x \cdot 2x}{x^4} = \dfrac{x - 2x\ln x}{x^4}$, and cancelling
+    an $x$ gives $\dfrac{1 - 2\ln x}{x^3}$. Therefore $f'(x) = \dfrac{1 - 2\ln x}{x^3}$ ([[reglas-de-derivacion|differentiation
+    rules]]).

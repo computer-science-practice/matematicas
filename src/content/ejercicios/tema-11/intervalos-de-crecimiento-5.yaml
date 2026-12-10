@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿Dónde es creciente $f(x) = x e^{-x}$?
+  en: Where is $f(x) = x e^{-x}$ increasing?
+respuesta:
+  intervalo: (-inf; 1)
+pistas:
+- es: 'Factoriza $f''$ y estudia su signo: $f$ es creciente donde $f''(x) > 0$.'
+  en: 'Factorise $f''$ and study its sign: $f$ is increasing where $f''(x) > 0$.'
+explicacion:
+  es: $f'(x) = e^{-x} - x e^{-x} = e^{-x}(1 - x)$, positiva cuando $1 - x > 0$, porque $e^{-x}$ siempre
+    es positivo. Es creciente en $(-\infty, 1)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = e^{-x} - x e^{-x} = e^{-x}(1 - x)$, positive when $1 - x > 0$, because $e^{-x}$ is always
+    positive. It is increasing on $(-\infty, 1)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

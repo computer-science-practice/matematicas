@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿En qué intervalo es creciente $f(x) = x^2 - 6x + 1$?
+  en: On which interval is $f(x) = x^2 - 6x + 1$ increasing?
+respuesta:
+  intervalo: (3; inf)
+pistas:
+- es: $f$ es creciente donde $f'(x) > 0$.
+  en: $f$ is increasing where $f'(x) > 0$.
+explicacion:
+  es: $f'(x) = 2x - 6$, y $2x - 6 > 0$ cuando $x > 3$. Es creciente en $(3, +\infty)$ ([[monotonia-y-extremos|crecimiento
+    y extremos]]).
+  en: $f'(x) = 2x - 6$, and $2x - 6 > 0$ when $x > 3$. It is increasing on $(3, +\infty)$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

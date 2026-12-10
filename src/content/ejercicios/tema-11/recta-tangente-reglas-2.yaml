@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+- reglas-de-derivacion
+enunciado:
+  es: Halla la recta tangente a $f(x) = \dfrac{x + 1}{x - 1}$ en $x = 2$.
+  en: Find the tangent line to $f(x) = \dfrac{x + 1}{x - 1}$ at $x = 2$.
+respuesta:
+  valor: -2x + 7
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Calcula $f(a)$ y $f'(a)$ y usa $y - f(a) = f'(a)(x - a)$.
+  en: Find $f(a)$ and $f'(a)$ and use $y - f(a) = f'(a)(x - a)$.
+explicacion:
+  es: $f(2) = 3$ y $f'(x) = -\dfrac{2}{(x - 1)^2}$, así que $f'(2) = -2$. La tangente es $y - 3 = -2(x
+    - 2)$, es decir, $y = -2x + 7$ ([[recta-tangente|recta tangente]]).
+  en: $f(2) = 3$ and $f'(x) = -\dfrac{2}{(x - 1)^2}$, so $f'(2) = -2$. The tangent is $y - 3 = -2(x -
+    2)$, that is, $y = -2x + 7$ ([[recta-tangente|tangent line]]).

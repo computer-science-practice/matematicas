@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = (x^2 + 1)\cos x$.
+  en: Differentiate $f(x) = (x^2 + 1)\cos x$.
+respuesta:
+  valor: 2x cos(x) - (x^2 + 1)sen(x)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del producto: $(f \cdot g)'' = f''g + fg''$.'
+  en: 'Product rule: $(f \cdot g)'' = f''g + fg''$.'
+explicacion:
+  es: $2x \cdot \cos x + (x^2 + 1) \cdot (-\operatorname{sen} x)$. Por tanto, $f'(x) = 2x\cos x - (x^2
+    + 1) \operatorname{sen} x$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $2x \cdot \cos x + (x^2 + 1) \cdot (-\operatorname{sen} x)$. Therefore $f'(x) = 2x\cos x - (x^2
+    + 1) \sin x$ ([[reglas-de-derivacion|differentiation rules]]).

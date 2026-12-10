@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = 4x^3 - 6x^2 + 5$.
+  en: Differentiate $f(x) = 4x^3 - 6x^2 + 5$.
+respuesta:
+  valor: 12x^2 - 12x
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Usa $(x^n)' = n x^{n-1}$, también con exponentes negativos o fraccionarios, y deriva cada sumando
+    por separado.
+  en: Use $(x^n)' = n x^{n-1}$, also with negative or fractional exponents, and differentiate each term
+    separately.
+explicacion:
+  es: 'Sumando a sumando: $(4x^3)'' = 12x^2$, $(6x^2)'' = 12x$ y la constante $5$ da $0$. Por tanto, $f''(x)
+    = 12x^2 - 12x$ ([[reglas-de-derivacion|reglas de derivación]]).'
+  en: 'Term by term: $(4x^3)'' = 12x^2$, $(6x^2)'' = 12x$ and the constant $5$ gives $0$. Therefore $f''(x)
+    = 12x^2 - 12x$ ([[reglas-de-derivacion|differentiation rules]]).'

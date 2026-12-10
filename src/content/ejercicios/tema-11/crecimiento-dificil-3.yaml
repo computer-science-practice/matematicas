@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- monotonia-y-extremos
+- reglas-de-derivacion
+enunciado:
+  es: ¿Dónde es creciente $f(x) = \dfrac{e^x}{x + 1}$?
+  en: Where is $f(x) = \dfrac{e^x}{x + 1}$ increasing?
+respuesta:
+  intervalo: (0; inf)
+pistas:
+- es: Deriva, simplifica a una sola fracción y estudia su signo dentro del dominio.
+  en: Differentiate, simplify to a single fraction and study its sign within the domain.
+explicacion:
+  es: $f'(x) = \dfrac{e^x(x + 1) - e^x}{(x + 1)^2} = \dfrac{x e^x}{(x + 1)^2}$; el signo es el de $x$.
+    Es creciente en $(0, +\infty)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = \dfrac{e^x(x + 1) - e^x}{(x + 1)^2} = \dfrac{x e^x}{(x + 1)^2}$; the sign is that of $x$.
+    It is increasing on $(0, +\infty)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

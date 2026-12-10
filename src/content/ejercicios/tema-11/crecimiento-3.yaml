@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿En qué intervalo es creciente $f(x) = x^3 - 12x$?
+  en: On which interval is $f(x) = x^3 - 12x$ increasing?
+respuesta:
+  intervalo: (-inf; -2) U (2; inf)
+pistas:
+- es: $f$ es creciente donde $f'(x) > 0$.
+  en: $f$ is increasing where $f'(x) > 0$.
+explicacion:
+  es: $f'(x) = 3x^2 - 12 = 3(x - 2)(x + 2)$, y $3(x - 2)(x + 2) > 0$ cuando $x < -2 \text{ o } x > 2$.
+    Es creciente en $(-\infty, -2) \cup (2, +\infty)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 3x^2 - 12 = 3(x - 2)(x + 2)$, and $3(x - 2)(x + 2) > 0$ when $x < -2 \text{ or } x > 2$.
+    It is increasing on $(-\infty, -2) \cup (2, +\infty)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

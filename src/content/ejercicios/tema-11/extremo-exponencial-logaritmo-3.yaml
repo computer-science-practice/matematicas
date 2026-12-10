@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- monotonia-y-extremos
+- reglas-de-derivacion
+enunciado:
+  es: Halla el máximo relativo de $f(x) = x^2 e^{-x}$.
+  en: Find the relative maximum of $f(x) = x^2 e^{-x}$.
+respuesta:
+  punto:
+  - '2'
+  - 4/e^2
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Deriva con la regla del producto y saca factor común para ver el signo.
+  en: Differentiate with the product rule and take out a common factor to see the sign.
+explicacion:
+  es: $f'(x) = e^{-x}(2x - x^2) = x e^{-x}(2 - x)$, que pasa de positiva a negativa en $x = 2$ (en $x
+    = 0$ hay un mínimo). El máximo relativo está en $\left(2, \dfrac{4}{e^2}\right)$ ([[monotonia-y-extremos|crecimiento
+    y extremos]]).
+  en: $f'(x) = e^{-x}(2x - x^2) = x e^{-x}(2 - x)$, which goes from positive to negative at $x = 2$ (there
+    is a minimum at $x = 0$). The relative maximum is at $\left(2, \dfrac{4}{e^2}\right)$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

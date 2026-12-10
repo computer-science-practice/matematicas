@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{e^x}{x}$.
+  en: Differentiate $f(x) = \dfrac{e^x}{x}$.
+respuesta:
+  valor: e^x (x - 1)/x^2
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del cociente: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+  en: 'Quotient rule: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+explicacion:
+  es: $\dfrac{e^x \cdot x - e^x \cdot 1}{x^2}$, con $e^x$ como factor común. Por tanto, $f'(x) = \dfrac{e^x
+    (x - 1)}{x^2}$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $\dfrac{e^x \cdot x - e^x \cdot 1}{x^2}$, with $e^x$ as a common factor. Therefore $f'(x) = \dfrac{e^x
+    (x - 1)}{x^2}$ ([[reglas-de-derivacion|differentiation rules]]).

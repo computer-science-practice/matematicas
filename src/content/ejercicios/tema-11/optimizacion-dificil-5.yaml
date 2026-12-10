@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Al fabricar $x$ piezas, el coste medio por pieza es $C(x) = \dfrac{x}{20} + 5 + \dfrac{80}{x}$ euros.
+    ¿Cuántas piezas hay que fabricar para que el coste medio sea mínimo?
+  en: When making $x$ parts, the average cost per part is $C(x) = \dfrac{x}{20} + 5 + \dfrac{80}{x}$ euros.
+    How many parts should be made for the average cost to be as small as possible?
+respuesta:
+  valor: '40'
+etiqueta:
+  es: $x$ =
+  en: $x$ =
+pistas:
+- es: Escribe la magnitud como función de una sola variable (usa el dato para eliminar la otra), deriva
+    e iguala a $0$.
+  en: Write the quantity as a function of a single variable (use the given condition to eliminate the
+    other), differentiate and set equal to $0$.
+explicacion:
+  es: '$C''(x) = \dfrac{1}{20} - \dfrac{80}{x^2} = 0$ da $x^2 = 1600$, $x = 40$; $C''''(x) = \dfrac{160}{x^3}
+    > 0$: mínimo. Con $40$ piezas el coste medio es $C(40) = 2 + 5 + 2 = 9$ euros ([[optimizacion|optimización]]).'
+  en: '$C''(x) = \dfrac{1}{20} - \dfrac{80}{x^2} = 0$ gives $x^2 = 1600$, $x = 40$; $C''''(x) = \dfrac{160}{x^3}
+    > 0$: a minimum. With $40$ parts the average cost is $C(40) = 2 + 5 + 2 = 9$ euros ([[optimizacion|optimisation]]).'

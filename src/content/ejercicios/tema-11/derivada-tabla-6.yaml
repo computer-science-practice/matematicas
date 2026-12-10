@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = 2\operatorname{arctg} x + \operatorname{arcsen} x$.
+  en: Differentiate $f(x) = 2\arctan x + \arcsin x$.
+respuesta:
+  valor: 2/(1 + x^2) + 1/raiz(1 - x^2)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Busca cada función en la tabla de derivadas y deriva sumando a sumando.
+  en: Look up each function in the table of derivatives and differentiate term by term.
+explicacion:
+  es: $(\operatorname{arctg} x)' = \dfrac{1}{1 + x^2}$ y $(\operatorname{arcsen} x)' = \dfrac{1}{\sqrt{1
+    - x^2}}$. Por tanto, $f'(x) = \dfrac{2}{1 + x^2} + \dfrac{1}{\sqrt{1 - x^2}}$ ([[tabla-de-derivadas|tabla
+    de derivadas]]).
+  en: $(\operatorname{arctg} x)' = \dfrac{1}{1 + x^2}$ and $(\operatorname{arcsen} x)' = \dfrac{1}{\sqrt{1
+    - x^2}}$. Therefore $f'(x) = \dfrac{2}{1 + x^2} + \dfrac{1}{\sqrt{1 - x^2}}$ ([[tabla-de-derivadas|table
+    of derivatives]]).

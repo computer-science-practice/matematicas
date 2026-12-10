@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{\operatorname{sen} x}{x}$.
+  en: Differentiate $f(x) = \dfrac{\sin x}{x}$.
+respuesta:
+  valor: (x cos(x) - sen(x))/x^2
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del cociente: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+  en: 'Quotient rule: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+explicacion:
+  es: $\dfrac{\cos x \cdot x - \operatorname{sen} x \cdot 1}{x^2}$. Por tanto, $f'(x) = \dfrac{x\cos x
+    - \operatorname{sen} x}{x^2}$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $\dfrac{\cos x \cdot x - \operatorname{sen} x \cdot 1}{x^2}$. Therefore $f'(x) = \dfrac{x\cos x
+    - \sin x}{x^2}$ ([[reglas-de-derivacion|differentiation rules]]).

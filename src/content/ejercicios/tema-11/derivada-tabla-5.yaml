@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = \operatorname{tg} x - 4x$.
+  en: Differentiate $f(x) = \tan x - 4x$.
+respuesta:
+  valor: 1/cos(x)^2 - 4
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Busca cada función en la tabla de derivadas y deriva sumando a sumando.
+  en: Look up each function in the table of derivatives and differentiate term by term.
+explicacion:
+  es: $(\operatorname{tg} x)' = \dfrac{1}{\cos^2 x}$ y $(4x)' = 4$. Por tanto, $f'(x) = \dfrac{1}{\cos^2
+    x} - 4$ ([[tabla-de-derivadas|tabla de derivadas]]).
+  en: $(\operatorname{tg} x)' = \dfrac{1}{\cos^2 x}$ and $(4x)' = 4$. Therefore $f'(x) = \dfrac{1}{\cos^2
+    x} - 4$ ([[tabla-de-derivadas|table of derivatives]]).

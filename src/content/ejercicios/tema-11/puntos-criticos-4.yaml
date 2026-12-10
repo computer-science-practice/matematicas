@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Halla los puntos críticos de $f(x) = x + \dfrac{4}{x}$ (los $x$ con $f'(x) = 0$).
+  en: Find the critical points of $f(x) = x + \dfrac{4}{x}$ (the $x$ with $f'(x) = 0$).
+respuesta:
+  soluciones:
+  - '-2'
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Deriva, iguala a $0$ y resuelve; factorizar ayuda.
+  en: Differentiate, set equal to $0$ and solve; factorising helps.
+explicacion:
+  es: $f'(x) = 1 - \dfrac{4}{x^2}$, que se anula en $x = -2$ y $x = 2$ ([[monotonia-y-extremos|crecimiento
+    y extremos]]).
+  en: $f'(x) = 1 - \dfrac{4}{x^2}$, which is zero at $x = -2$ and $x = 2$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

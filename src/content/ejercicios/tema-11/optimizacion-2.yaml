@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: Un rectángulo tiene $64$ m² de área. ¿Cuánto debe medir su base $x$ para que el perímetro sea el
+    menor posible?
+  en: A rectangle has an area of $64$ m². How long must its base $x$ be for the perimeter to be as small
+    as possible?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe la magnitud como función de una sola variable, deriva e iguala a $0$.
+  en: Write the quantity as a function of a single variable, differentiate and set equal to $0$.
+explicacion:
+  es: 'La altura es $\dfrac{64}{x}$ y el perímetro, $P(x) = 2x + \dfrac{128}{x}$. $P''(x) = 2 - \dfrac{128}{x^2}
+    = 0$ da $x^2 = 64$, $x = 8$; $P''$ pasa de negativa a positiva: mínimo. Es un cuadrado de lado $8$
+    m ([[optimizacion|optimización]]).'
+  en: 'The height is $\dfrac{64}{x}$ and the perimeter is $P(x) = 2x + \dfrac{128}{x}$. $P''(x) = 2 -
+    \dfrac{128}{x^2} = 0$ gives $x^2 = 64$, $x = 8$; $P''$ goes from negative to positive: a minimum.
+    It is a square with side $8$ m ([[optimizacion|optimisation]]).'

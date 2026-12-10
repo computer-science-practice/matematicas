@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- concavidad
+- reglas-de-derivacion
+enunciado:
+  es: ¿En qué valores de $x$ tiene puntos de inflexión $f(x) = x^2 e^x$?
+  en: At which values of $x$ does $f(x) = x^2 e^x$ have inflection points?
+respuesta:
+  soluciones:
+  - -2 - raiz(2)
+  - -2 + raiz(2)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Calcula $f''$, saca $e^x$ factor común y resuelve la ecuación de segundo grado.
+  en: Find $f''$, take out $e^x$ as a common factor and solve the quadratic equation.
+explicacion:
+  es: '$f''(x) = e^x(x^2 + 2x)$ y $f''''(x) = e^x(x^2 + 4x + 2)$. Como $e^x > 0$, $f''''$ cambia de signo
+    en las raíces de $x^2 + 4x + 2$: $x = -2 \pm \sqrt{2}$ ([[concavidad|curvatura]]).'
+  en: '$f''(x) = e^x(x^2 + 2x)$ and $f''''(x) = e^x(x^2 + 4x + 2)$. Since $e^x > 0$, $f''''$ changes sign
+    at the roots of $x^2 + 4x + 2$: $x = -2 \pm \sqrt{2}$ ([[concavidad|concavity]]).'

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- concavidad
+enunciado:
+  es: ¿En qué intervalos tiene forma de $\cap$ la gráfica de $f(x) = -x^3 + 3x^2$?
+  en: On which intervals is the graph of $f(x) = -x^3 + 3x^2$ $\cap$-shaped?
+respuesta:
+  intervalo: (1; inf)
+pistas:
+- es: La forma $\cap$ corresponde a $f''(x) < 0$.
+  en: The $\cap$ shape corresponds to $f''(x) < 0$.
+explicacion:
+  es: '$f''''(x) = -6x + 6$, negativa para $x > 1$: forma $\cap$ en $(1, +\infty)$ ([[concavidad|curvatura]]).'
+  en: '$f''''(x) = -6x + 6$, negative for $x > 1$: $\cap$-shaped on $(1, +\infty)$ ([[concavidad|concavity]]).'

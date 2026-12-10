@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \cos(4x)$.
+  en: Differentiate $f(x) = \cos(4x)$.
+respuesta:
+  valor: -4sen(4x)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla de la cadena: deriva la función de fuera dejando dentro lo que hay y multiplica por la derivada
+    de la de dentro.'
+  en: 'Chain rule: differentiate the outer function leaving the inside as it is, and multiply by the derivative
+    of the inner one.'
+explicacion:
+  es: 'Fuera, el coseno: $-\operatorname{sen}(4x)$; dentro, $4x$, de derivada $4$. Por tanto, $f''(x)
+    = -4 \operatorname{sen}(4x)$ ([[regla-de-la-cadena|regla de la cadena]]).'
+  en: 'Outside, the cosine: $-\sin(4x)$; inside, $4x$, whose derivative is $4$. Therefore $f''(x) = -4
+    \sin(4x)$ ([[regla-de-la-cadena|chain rule]]).'

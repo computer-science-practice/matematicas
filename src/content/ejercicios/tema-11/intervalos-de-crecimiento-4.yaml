@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿Dónde es decreciente $f(x) = x^4 - 2x^2$?
+  en: Where is $f(x) = x^4 - 2x^2$ decreasing?
+respuesta:
+  intervalo: (-inf; -1) U (0; 1)
+pistas:
+- es: 'Factoriza $f''$ y estudia su signo: $f$ es decreciente donde $f''(x) < 0$.'
+  en: 'Factorise $f''$ and study its sign: $f$ is decreasing where $f''(x) < 0$.'
+explicacion:
+  es: $f'(x) = 4x(x - 1)(x + 1)$, negativa en $(-\infty, -1)$ y en $(0, 1)$, según la tabla de signos.
+    Es decreciente en $(-\infty, -1) \cup (0, 1)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 4x(x - 1)(x + 1)$, negative on $(-\infty, -1)$ and on $(0, 1)$, by the sign table. It is
+    decreasing on $(-\infty, -1) \cup (0, 1)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

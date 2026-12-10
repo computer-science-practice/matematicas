@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- monotonia-y-extremos
+- reglas-de-derivacion
+enunciado:
+  es: ¿Dónde es creciente $f(x) = \dfrac{x^2 + 4}{x}$?
+  en: Where is $f(x) = \dfrac{x^2 + 4}{x}$ increasing?
+respuesta:
+  intervalo: (-inf; -2) U (2; inf)
+pistas:
+- es: Deriva, simplifica a una sola fracción y estudia su signo dentro del dominio.
+  en: Differentiate, simplify to a single fraction and study its sign within the domain.
+explicacion:
+  es: $f'(x) = \dfrac{x^2 - 4}{x^2}$; el denominador es positivo, así que manda $x^2 - 4$, positivo fuera
+    de $[-2, 2]$. Es creciente en $(-\infty, -2) \cup (2, +\infty)$ ([[monotonia-y-extremos|crecimiento
+    y extremos]]).
+  en: $f'(x) = \dfrac{x^2 - 4}{x^2}$; the denominator is positive, so $x^2 - 4$ decides, positive outside
+    $[-2, 2]$. It is increasing on $(-\infty, -2) \cup (2, +\infty)$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

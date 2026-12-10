@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Si $f'(2) = 0$, ¿qué se sabe seguro?
+  en: If $f'(2) = 0$, what is known for sure?
+opciones:
+- texto:
+    es: Que en $x = 2$ la tangente es horizontal
+    en: That at $x = 2$ the tangent is horizontal
+  correcta: true
+  porque:
+    es: 'Sí: su pendiente es $0$.'
+    en: 'Yes: its slope is $0$.'
+- texto:
+    es: Que en $x = 2$ hay un máximo o un mínimo
+    en: That there is a maximum or a minimum at $x = 2$
+  porque:
+    es: 'No siempre: $(x - 2)^3$ tiene derivada $0$ en $2$ y sigue creciendo a los dos lados.'
+    en: 'Not always: $(x - 2)^3$ has derivative $0$ at $2$ and keeps increasing on both sides.'
+- texto:
+    es: Que $f(2) = 0$
+    en: That $f(2) = 0$
+  porque:
+    es: 'No: $f''(2) = 0$ no dice nada del valor de $f$.'
+    en: 'No: $f''(2) = 0$ says nothing about the value of $f$.'
+pistas:
+- es: Piensa en la pendiente de la tangente.
+  en: Think about the slope of the tangent.
+explicacion:
+  es: '$x = 2$ es un punto crítico: la tangente es horizontal. Puede ser un extremo o no ([[monotonia-y-extremos|crecimiento
+    y extremos]]).'
+  en: '$x = 2$ is a critical point: the tangent is horizontal. It may or may not be an extremum ([[monotonia-y-extremos|monotonicity
+    and extrema]]).'

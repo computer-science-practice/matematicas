@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reglas-de-derivacion
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = x\sqrt{1 - x^2}$.
+  en: Differentiate $f(x) = x\sqrt{1 - x^2}$.
+respuesta:
+  valor: (1 - 2x^2)/raiz(1 - x^2)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Identifica la operación principal (producto, cociente o composición) y aplica las reglas de fuera
+    hacia dentro.
+  en: Identify the main operation (product, quotient or composition) and apply the rules from the outside
+    in.
+explicacion:
+  es: 'Producto y cadena: $\sqrt{1 - x^2} + x \cdot \dfrac{-2x}{2\sqrt{1 - x^2}} = \dfrac{(1 - x^2) -
+    x^2}{\sqrt{1 - x^2}}$. Por tanto, $f''(x) = \dfrac{1 - 2x^2}{\sqrt{1 - x^2}}$ ([[reglas-de-derivacion|reglas
+    de derivación]]).'
+  en: 'Product and chain rules: $\sqrt{1 - x^2} + x \cdot \dfrac{-2x}{2\sqrt{1 - x^2}} = \dfrac{(1 - x^2)
+    - x^2}{\sqrt{1 - x^2}}$. Therefore $f''(x) = \dfrac{1 - 2x^2}{\sqrt{1 - x^2}}$ ([[reglas-de-derivacion|differentiation
+    rules]]).'

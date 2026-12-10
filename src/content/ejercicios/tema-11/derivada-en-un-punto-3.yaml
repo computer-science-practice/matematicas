@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada-en-un-punto
+- tabla-de-derivadas
+enunciado:
+  es: Con $f(x) = e^x + x^2$, calcula $f'\left(0\right)$.
+  en: With $f(x) = e^x + x^2$, find $f'\left(0\right)$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Deriva con la tabla y sustituye el punto en la derivada.
+  en: Differentiate with the table and substitute the point into the derivative.
+explicacion:
+  es: $f'(x) = e^x + 2x$, así que $f'\left(0\right) = e^0 + 0 = 1$ ([[derivada-en-un-punto|derivada en
+    un punto]]).
+  en: $f'(x) = e^x + 2x$, so $f'\left(0\right) = e^0 + 0 = 1$ ([[derivada-en-un-punto|derivative at a
+    point]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- concavidad
+enunciado:
+  es: ¿En qué valores de $x$ tiene puntos de inflexión $f(x) = x^4 - 24x^2$?
+  en: At which values of $x$ does $f(x) = x^4 - 24x^2$ have inflection points?
+respuesta:
+  soluciones:
+  - '-2'
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Busca los ceros de $f''$ y comprueba que $f''$ cambia de signo en ellos.
+  en: Find the zeros of $f''$ and check that $f''$ changes sign there.
+explicacion:
+  es: '$f''''(x) = 12x^2 - 48 = 12(x - 2)(x + 2)$, que cambia de signo en $x = -2$ y en $x = 2$: ahí cambia
+    la curvatura ([[concavidad|curvatura]]).'
+  en: '$f''''(x) = 12x^2 - 48 = 12(x - 2)(x + 2)$, which changes sign at $x = -2$ and at $x = 2$: the
+    concavity changes there ([[concavidad|concavity]]).'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: Con $100$ m de valla se quiere cercar un terreno rectangular junto a un muro, que hace de cuarto
+    lado. Si $x$ es el lado perpendicular al muro, ¿cuánto debe valer para que el área sea máxima?
+  en: With $100$ m of fencing, a rectangular plot is to be enclosed next to a wall, which acts as the
+    fourth side. If $x$ is the side perpendicular to the wall, what must it be for the area to be as large
+    as possible?
+respuesta:
+  valor: '25'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe la magnitud como función de una sola variable, deriva e iguala a $0$.
+  en: Write the quantity as a function of a single variable, differentiate and set equal to $0$.
+explicacion:
+  es: 'El lado paralelo al muro mide $100 - 2x$ y el área es $A(x) = x(100 - 2x) = 100x - 2x^2$. $A''(x)
+    = 100 - 4x = 0$ da $x = 25$, y $A'''' = -4 < 0$: es un máximo (el otro lado mide $50$ m) ([[optimizacion|optimización]]).'
+  en: 'The side parallel to the wall is $100 - 2x$ and the area is $A(x) = x(100 - 2x) = 100x - 2x^2$.
+    $A''(x) = 100 - 4x = 0$ gives $x = 25$, and $A'''' = -4 < 0$: it is a maximum (the other side is $50$
+    m) ([[optimizacion|optimisation]]).'

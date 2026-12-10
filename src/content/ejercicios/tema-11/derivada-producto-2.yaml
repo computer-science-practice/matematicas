@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = x \ln x$.
+  en: Differentiate $f(x) = x \ln x$.
+respuesta:
+  valor: ln(x) + 1
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del producto: $(f \cdot g)'' = f''g + fg''$.'
+  en: 'Product rule: $(f \cdot g)'' = f''g + fg''$.'
+explicacion:
+  es: $1 \cdot \ln x + x \cdot \dfrac{1}{x} = \ln x + 1$. Por tanto, $f'(x) = \ln x + 1$ ([[reglas-de-derivacion|reglas
+    de derivación]]).
+  en: $1 \cdot \ln x + x \cdot \dfrac{1}{x} = \ln x + 1$. Therefore $f'(x) = \ln x + 1$ ([[reglas-de-derivacion|differentiation
+    rules]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Halla el máximo relativo de $f(x) = x^4 - 2x^2$.
+  en: Find the relative maximum of $f(x) = x^4 - 2x^2$.
+respuesta:
+  punto:
+  - '0'
+  - '0'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Busca los puntos críticos, estudia el signo de $f'$ a su alrededor y calcula la $y$ con $f$.
+  en: Find the critical points, study the sign of $f'$ around them and get $y$ from $f$.
+explicacion:
+  es: $f'(x) = 4x^3 - 4x = 4x(x - 1)(x + 1)$; en $x = 0$ pasa de crecer a decrecer (en $\pm 1$ hay mínimos).
+    Como $f(0) = 0$, el máximo relativo está en $(0, 0)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 4x^3 - 4x = 4x(x - 1)(x + 1)$; at $x = 0$ it goes from increasing to decreasing (there
+    are minima at $\pm 1$). Since $f(0) = 0$, the relative maximum is at $(0, 0)$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

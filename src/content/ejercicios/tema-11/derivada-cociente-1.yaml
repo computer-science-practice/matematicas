@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{x + 2}{x - 3}$.
+  en: Differentiate $f(x) = \dfrac{x + 2}{x - 3}$.
+respuesta:
+  valor: -5/(x - 3)^2
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del cociente: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+  en: 'Quotient rule: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+explicacion:
+  es: $\dfrac{1 \cdot (x - 3) - (x + 2) \cdot 1}{(x - 3)^2} = \dfrac{-5}{(x - 3)^2}$. Por tanto, $f'(x)
+    = -\dfrac{5}{(x - 3)^2}$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $\dfrac{1 \cdot (x - 3) - (x + 2) \cdot 1}{(x - 3)^2} = \dfrac{-5}{(x - 3)^2}$. Therefore $f'(x)
+    = -\dfrac{5}{(x - 3)^2}$ ([[reglas-de-derivacion|differentiation rules]]).

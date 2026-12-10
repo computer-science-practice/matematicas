@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Halla los puntos críticos de $f(x) = x^2 - 5x + 2$ (los $x$ con $f'(x) = 0$).
+  en: Find the critical points of $f(x) = x^2 - 5x + 2$ (the $x$ with $f'(x) = 0$).
+respuesta:
+  soluciones:
+  - 5/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Deriva, iguala a $0$ y resuelve; factorizar ayuda.
+  en: Differentiate, set equal to $0$ and solve; factorising helps.
+explicacion:
+  es: $f'(x) = 2x - 5$, que se anula en $x = \dfrac{5}{2}$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 2x - 5$, which is zero at $x = \dfrac{5}{2}$ ([[monotonia-y-extremos|monotonicity and extrema]]).

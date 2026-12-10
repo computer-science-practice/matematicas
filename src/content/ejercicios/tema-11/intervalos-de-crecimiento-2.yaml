@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿Dónde es decreciente $f(x) = x^3 - 3x^2 - 9x + 1$?
+  en: Where is $f(x) = x^3 - 3x^2 - 9x + 1$ decreasing?
+respuesta:
+  intervalo: (-1; 3)
+pistas:
+- es: 'Factoriza $f''$ y estudia su signo: $f$ es decreciente donde $f''(x) < 0$.'
+  en: 'Factorise $f''$ and study its sign: $f$ is decreasing where $f''(x) < 0$.'
+explicacion:
+  es: $f'(x) = 3(x - 3)(x + 1)$, negativa entre las raíces $-1$ y $3$. Es decreciente en $(-1, 3)$ ([[monotonia-y-extremos|crecimiento
+    y extremos]]).
+  en: $f'(x) = 3(x - 3)(x + 1)$, negative between the roots $-1$ and $3$. It is decreasing on $(-1, 3)$
+    ([[monotonia-y-extremos|monotonicity and extrema]]).

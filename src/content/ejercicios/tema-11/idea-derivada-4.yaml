@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- derivada-en-un-punto
+enunciado:
+  es: ¿Cuál de estas afirmaciones es cierta?
+  en: Which of these statements is true?
+opciones:
+- texto:
+    es: Si $f$ es derivable en $a$, es continua en $a$
+    en: If $f$ is differentiable at $a$, it is continuous at $a$
+  correcta: true
+  porque:
+    es: 'Sí: derivable implica continua.'
+    en: 'Yes: differentiable implies continuous.'
+- texto:
+    es: Si $f$ es continua en $a$, es derivable en $a$
+    en: If $f$ is continuous at $a$, it is differentiable at $a$
+  porque:
+    es: 'No: $|x|$ es continua en $0$ pero tiene un pico y no es derivable allí.'
+    en: 'No: $|x|$ is continuous at $0$ but has a corner and is not differentiable there.'
+- texto:
+    es: La derivada de $f \cdot g$ es $f' \cdot g'$
+    en: The derivative of $f \cdot g$ is $f' \cdot g'$
+  porque:
+    es: 'No: es $f''g + fg''$.'
+    en: 'No: it is $f''g + fg''$.'
+pistas:
+- es: Recuerda el ejemplo de $|x|$ en $0$.
+  en: Remember the example of $|x|$ at $0$.
+explicacion:
+  es: 'Derivable implica continua, pero no al revés: $|x|$ es continua y no derivable en $0$ ([[derivada-en-un-punto|derivada
+    en un punto]]).'
+  en: 'Differentiable implies continuous, but not the other way round: $|x|$ is continuous and not differentiable
+    at $0$ ([[derivada-en-un-punto|derivative at a point]]).'

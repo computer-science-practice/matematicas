@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- concavidad
+enunciado:
+  es: ¿En qué intervalos tiene forma de $\cup$ la gráfica de $f(x) = x^3 - 6x^2 + 2$?
+  en: On which intervals is the graph of $f(x) = x^3 - 6x^2 + 2$ $\cup$-shaped?
+respuesta:
+  intervalo: (2; inf)
+pistas:
+- es: La forma $\cup$ corresponde a $f''(x) > 0$.
+  en: The $\cup$ shape corresponds to $f''(x) > 0$.
+explicacion:
+  es: '$f''''(x) = 6x - 12$, positiva para $x > 2$: forma $\cup$ en $(2, +\infty)$ ([[concavidad|curvatura]]).'
+  en: '$f''''(x) = 6x - 12$, positive for $x > 2$: $\cup$-shaped on $(2, +\infty)$ ([[concavidad|concavity]]).'

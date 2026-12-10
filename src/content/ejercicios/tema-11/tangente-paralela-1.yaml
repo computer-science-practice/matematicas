@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-tangente
+- pendiente-de-una-recta
+enunciado:
+  es: ¿En qué valores de $x$ la tangente a $f(x) = x^3 - 2x^2$ es paralela a la recta $y = 4x + 1$?
+  en: At which values of $x$ does the tangent to $f(x) = x^3 - 2x^2$ is parallel to the line $y = 4x +
+    1$?
+respuesta:
+  soluciones:
+  - -2/3
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Dos rectas paralelas tienen la misma pendiente. Iguala $f'(x)$ a esa pendiente.
+  en: Parallel lines have the same slope. Set $f'(x)$ equal to that slope.
+explicacion:
+  es: 'La pendiente pedida es $4$. Hay que resolver $3x^2 - 4x = 4$: $3x^2 - 4x - 4 = (3x + 2)(x - 2)
+    = 0$, así que $x = -\dfrac{2}{3}$ o $x = 2$ ([[recta-tangente|recta tangente]]).'
+  en: 'The required slope is $4$. Solve $3x^2 - 4x = 4$: $3x^2 - 4x - 4 = (3x + 2)(x - 2) = 0$, so $x
+    = -\dfrac{2}{3}$ or $x = 2$ ([[recta-tangente|tangent line]]).'

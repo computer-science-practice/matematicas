@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-derivada
+- tabla-de-derivadas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = e^{-2x}$.
+  en: Find the second derivative of $f(x) = e^{-2x}$.
+respuesta:
+  valor: 4e^(-2x)
+variables:
+- x
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+pistas:
+- es: Deriva dos veces.
+  en: Differentiate twice.
+explicacion:
+  es: $f'(x) = -2e^{-2x}$ y, derivando otra vez, $f''(x) = 4e^{-2x}$ ([[funcion-derivada|función derivada]]).
+  en: $f'(x) = -2e^{-2x}$ and, differentiating again, $f''(x) = 4e^{-2x}$ ([[funcion-derivada|derivative
+    function]]).

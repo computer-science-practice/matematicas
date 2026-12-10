@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: La altura de una pelota lanzada hacia arriba es $h(t) = 20t - 5t^2$ metros, con $t$ en segundos.
+    ¿En qué instante alcanza la altura máxima?
+  en: The height of a ball thrown upwards is $h(t) = 20t - 5t^2$ metres, with $t$ in seconds. At what
+    instant does it reach its maximum height?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: Escribe la magnitud como función de una sola variable, deriva e iguala a $0$.
+  en: Write the quantity as a function of a single variable, differentiate and set equal to $0$.
+explicacion:
+  es: '$h''(t) = 20 - 10t = 0$ da $t = 2$, y $h'''' = -10 < 0$: es un máximo. A los $2$ s está a $h(2)
+    = 20$ m ([[optimizacion|optimización]]).'
+  en: '$h''(t) = 20 - 10t = 0$ gives $t = 2$, and $h'''' = -10 < 0$: it is a maximum. After $2$ s it is
+    at $h(2) = 20$ m ([[optimizacion|optimisation]]).'

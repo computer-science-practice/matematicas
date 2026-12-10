@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Halla el mínimo relativo de $f(x) = x^3 - 3x^2 - 9x + 1$.
+  en: Find the relative minimum of $f(x) = x^3 - 3x^2 - 9x + 1$.
+respuesta:
+  punto:
+  - '3'
+  - '-26'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Busca los puntos críticos, estudia el signo de $f'$ a su alrededor y calcula la $y$ con $f$.
+  en: Find the critical points, study the sign of $f'$ around them and get $y$ from $f$.
+explicacion:
+  es: $f'(x) = 3x^2 - 6x - 9 = 3(x - 3)(x + 1)$; en $x = 3$ pasa de decrecer a crecer. Como $f(3) = -26$,
+    el mínimo relativo está en $(3, -26)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 3x^2 - 6x - 9 = 3(x - 3)(x + 1)$; at $x = 3$ it goes from decreasing to increasing. Since
+    $f(3) = -26$, the relative minimum is at $(3, -26)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

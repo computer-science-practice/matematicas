@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada-en-un-punto
+- tabla-de-derivadas
+enunciado:
+  es: Con $f(x) = \ln x + 2x$, calcula $f'\left(\dfrac{1}{2}\right)$.
+  en: With $f(x) = \ln x + 2x$, find $f'\left(\dfrac{1}{2}\right)$.
+respuesta:
+  valor: '4'
+pistas:
+- es: Deriva con la tabla y sustituye el punto en la derivada.
+  en: Differentiate with the table and substitute the point into the derivative.
+explicacion:
+  es: $f'(x) = \dfrac{1}{x} + 2$, así que $f'\left(\dfrac{1}{2}\right) = 2 + 2 = 4$ ([[derivada-en-un-punto|derivada
+    en un punto]]).
+  en: $f'(x) = \dfrac{1}{x} + 2$, so $f'\left(\dfrac{1}{2}\right) = 2 + 2 = 4$ ([[derivada-en-un-punto|derivative
+    at a point]]).

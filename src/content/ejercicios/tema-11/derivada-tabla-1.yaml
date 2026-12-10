@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = e^x + \ln x$.
+  en: Differentiate $f(x) = e^x + \ln x$.
+respuesta:
+  valor: e^x + 1/x
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Busca cada función en la tabla de derivadas y deriva sumando a sumando.
+  en: Look up each function in the table of derivatives and differentiate term by term.
+explicacion:
+  es: $(e^x)' = e^x$ y $(\ln x)' = \dfrac{1}{x}$. Por tanto, $f'(x) = e^x + \dfrac{1}{x}$ ([[tabla-de-derivadas|tabla
+    de derivadas]]).
+  en: $(e^x)' = e^x$ and $(\ln x)' = \dfrac{1}{x}$. Therefore $f'(x) = e^x + \dfrac{1}{x}$ ([[tabla-de-derivadas|table
+    of derivatives]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-tangente
+- derivada-en-un-punto
+enunciado:
+  es: Halla la recta tangente a la gráfica de $f(x) = \ln x$ en $x = 1$.
+  en: Find the tangent line to the graph of $f(x) = \ln x$ at $x = 1$.
+respuesta:
+  valor: x - 1
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Usa $y - f(a) = f'(a)(x - a)$.
+  en: Use $y - f(a) = f'(a)(x - a)$.
+explicacion:
+  es: $f(1) = 0$ y $f'(x) = \dfrac{1}{x}$, así que $f'(1) = 1$. La tangente es $y - 0 = 1 \cdot (x - 1)$,
+    es decir, $y = x - 1$ ([[recta-tangente|recta tangente]]).
+  en: $f(1) = 0$ and $f'(x) = \dfrac{1}{x}$, so $f'(1) = 1$. The tangent is $y - 0 = 1 \cdot (x - 1)$,
+    that is, $y = x - 1$ ([[recta-tangente|tangent line]]).

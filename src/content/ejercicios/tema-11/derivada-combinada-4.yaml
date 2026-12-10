@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reglas-de-derivacion
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \operatorname{sen}^2 x \cos x$.
+  en: Differentiate $f(x) = \sin^2 x \cos x$.
+respuesta:
+  valor: 2sen(x)cos(x)^2 - sen(x)^3
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Identifica la operación principal (producto, cociente o composición) y aplica las reglas de fuera
+    hacia dentro.
+  en: Identify the main operation (product, quotient or composition) and apply the rules from the outside
+    in.
+explicacion:
+  es: 'Producto: $(2 \operatorname{sen} x \cos x)\cos x + \operatorname{sen}^2 x \cdot (-\operatorname{sen}
+    x)$. Por tanto, $f''(x) = 2 \operatorname{sen} x \cos^2 x - \operatorname{sen}^3 x$ ([[reglas-de-derivacion|reglas
+    de derivación]]).'
+  en: 'Product rule: $(2 \sin x \cos x)\cos x + \sin^2 x \cdot (-\sin x)$. Therefore $f''(x) = 2 \sin
+    x \cos^2 x - \sin^3 x$ ([[reglas-de-derivacion|differentiation rules]]).'

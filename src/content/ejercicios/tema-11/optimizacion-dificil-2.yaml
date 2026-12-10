@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Una lata cilíndrica cerrada debe tener $250\pi$ cm³ de volumen. ¿Qué radio $r$ hace mínima su superficie?
+  en: A closed cylindrical can must have a volume of $250\pi$ cm³. What radius $r$ minimises its surface
+    area?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $r$ =
+  en: $r$ =
+pistas:
+- es: Escribe la magnitud como función de una sola variable (usa el dato para eliminar la otra), deriva
+    e iguala a $0$.
+  en: Write the quantity as a function of a single variable (use the given condition to eliminate the
+    other), differentiate and set equal to $0$.
+explicacion:
+  es: 'De $\pi r^2 h = 250\pi$ sale $h = \dfrac{250}{r^2}$, y la superficie es $S(r) = 2\pi r^2 + 2\pi
+    r h = 2\pi r^2 + \dfrac{500\pi}{r}$. $S''(r) = 4\pi r - \dfrac{500\pi}{r^2} = 0$ da $r^3 = 125$, $r
+    = 5$ cm; $S''$ pasa de negativa a positiva: mínimo ([[optimizacion|optimización]]).'
+  en: 'From $\pi r^2 h = 250\pi$ we get $h = \dfrac{250}{r^2}$, and the surface area is $S(r) = 2\pi r^2
+    + 2\pi r h = 2\pi r^2 + \dfrac{500\pi}{r}$. $S''(r) = 4\pi r - \dfrac{500\pi}{r^2} = 0$ gives $r^3
+    = 125$, $r = 5$ cm; $S''$ goes from negative to positive: a minimum ([[optimizacion|optimisation]]).'

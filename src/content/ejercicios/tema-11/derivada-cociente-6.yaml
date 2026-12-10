@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{3x - 1}{x^2 + 1}$.
+  en: Differentiate $f(x) = \dfrac{3x - 1}{x^2 + 1}$.
+respuesta:
+  valor: (-3x^2 + 2x + 3)/(x^2 + 1)^2
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del cociente: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+  en: 'Quotient rule: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+explicacion:
+  es: $\dfrac{3(x^2 + 1) - (3x - 1) \cdot 2x}{(x^2 + 1)^2} = \dfrac{3x^2 + 3 - 6x^2 + 2x}{(x^2 + 1)^2}$.
+    Por tanto, $f'(x) = \dfrac{-3x^2 + 2x + 3}{(x^2 + 1)^2}$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $\dfrac{3(x^2 + 1) - (3x - 1) \cdot 2x}{(x^2 + 1)^2} = \dfrac{3x^2 + 3 - 6x^2 + 2x}{(x^2 + 1)^2}$.
+    Therefore $f'(x) = \dfrac{-3x^2 + 2x + 3}{(x^2 + 1)^2}$ ([[reglas-de-derivacion|differentiation rules]]).

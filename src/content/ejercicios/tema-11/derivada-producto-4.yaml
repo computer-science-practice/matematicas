@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = e^x \operatorname{sen} x$.
+  en: Differentiate $f(x) = e^x \sin x$.
+respuesta:
+  valor: e^x (sen(x) + cos(x))
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del producto: $(f \cdot g)'' = f''g + fg''$.'
+  en: 'Product rule: $(f \cdot g)'' = f''g + fg''$.'
+explicacion:
+  es: $e^x \operatorname{sen} x + e^x \cos x$, con $e^x$ como factor común. Por tanto, $f'(x) = e^x (\operatorname{sen}
+    x + \cos x)$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $e^x \operatorname{sen} x + e^x \cos x$, with $e^x$ as a common factor. Therefore $f'(x) = e^x (\sin
+    x + \cos x)$ ([[reglas-de-derivacion|differentiation rules]]).

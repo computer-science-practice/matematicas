@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-derivada
+- derivada-en-un-punto
+enunciado:
+  es: Calcula con la definición la función derivada de $f(x) = 3x^2 + x$.
+  en: Use the definition to find the derivative function of $f(x) = 3x^2 + x$.
+respuesta:
+  valor: 6x + 1
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Escribe $\dfrac{f(x + h) - f(x)}{h}$, simplifica la $h$ y haz $h \to 0$.
+  en: Write $\dfrac{f(x + h) - f(x)}{h}$, cancel the $h$ and let $h \to 0$.
+explicacion:
+  es: $\dfrac{3(x + h)^2 + (x + h) - 3x^2 - x}{h} = \dfrac{6xh + 3h^2 + h}{h} = 6x + 3h + 1$, que tiende
+    a $6x + 1$ cuando $h \to 0$. Así, $f'(x) = 6x + 1$ ([[funcion-derivada|función derivada]]).
+  en: $\dfrac{3(x + h)^2 + (x + h) - 3x^2 - x}{h} = \dfrac{6xh + 3h^2 + h}{h} = 6x + 3h + 1$, which tends
+    to $6x + 1$ as $h \to 0$. So $f'(x) = 6x + 1$ ([[funcion-derivada|derivative function]]).

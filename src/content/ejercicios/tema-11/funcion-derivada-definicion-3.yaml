@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-derivada
+- derivada-en-un-punto
+enunciado:
+  es: Calcula con la definición la función derivada de $f(x) = \dfrac{1}{x + 1}$.
+  en: Use the definition to find the derivative function of $f(x) = \dfrac{1}{x + 1}$.
+respuesta:
+  valor: -1/(x + 1)^2
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Escribe $\dfrac{f(x + h) - f(x)}{h}$, simplifica la $h$ y haz $h \to 0$.
+  en: Write $\dfrac{f(x + h) - f(x)}{h}$, cancel the $h$ and let $h \to 0$.
+explicacion:
+  es: $\dfrac{\frac{1}{x + h + 1} - \frac{1}{x + 1}}{h} = \dfrac{-h}{h(x + h + 1)(x + 1)} = \dfrac{-1}{(x
+    + h + 1)(x + 1)}$, que tiende a $-\dfrac{1}{(x + 1)^2}$ cuando $h \to 0$. Así, $f'(x) = -\dfrac{1}{(x
+    + 1)^2}$ ([[funcion-derivada|función derivada]]).
+  en: $\dfrac{\frac{1}{x + h + 1} - \frac{1}{x + 1}}{h} = \dfrac{-h}{h(x + h + 1)(x + 1)} = \dfrac{-1}{(x
+    + h + 1)(x + 1)}$, which tends to $-\dfrac{1}{(x + 1)^2}$ as $h \to 0$. So $f'(x) = -\dfrac{1}{(x
+    + 1)^2}$ ([[funcion-derivada|derivative function]]).

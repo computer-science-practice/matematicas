@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = 3 \operatorname{sen} x - 2\cos x$.
+  en: Differentiate $f(x) = 3 \sin x - 2\cos x$.
+respuesta:
+  valor: 3cos(x) + 2sen(x)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Busca cada función en la tabla de derivadas y deriva sumando a sumando.
+  en: Look up each function in the table of derivatives and differentiate term by term.
+explicacion:
+  es: $(\operatorname{sen} x)' = \cos x$ y $(\cos x)' = -\operatorname{sen} x$, así que el $-2\cos x$
+    da $+2 \operatorname{sen} x$. Por tanto, $f'(x) = 3\cos x + 2 \operatorname{sen} x$ ([[tabla-de-derivadas|tabla
+    de derivadas]]).
+  en: $(\operatorname{sen} x)' = \cos x$ and $(\cos x)' = -\operatorname{sen} x$, so $-2\cos x$ gives
+    $+2 \operatorname{sen} x$. Therefore $f'(x) = 3\cos x + 2 \sin x$ ([[tabla-de-derivadas|table of derivatives]]).

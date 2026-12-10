@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = x^7$.
+  en: Differentiate $f(x) = x^7$.
+respuesta:
+  valor: 7x^6
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Usa $(x^n)' = n x^{n-1}$, también con exponentes negativos o fraccionarios, y deriva cada sumando
+    por separado.
+  en: Use $(x^n)' = n x^{n-1}$, also with negative or fractional exponents, and differentiate each term
+    separately.
+explicacion:
+  es: Con la regla de la potencia, el exponente baja y se le resta $1$. Por tanto, $f'(x) = 7x^6$ ([[tabla-de-derivadas|tabla
+    de derivadas]]).
+  en: By the power rule, the exponent comes down and $1$ is subtracted from it. Therefore $f'(x) = 7x^6$
+    ([[tabla-de-derivadas|table of derivatives]]).

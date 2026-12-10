@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- concavidad
+enunciado:
+  es: Si $f''(x) > 0$ en un intervalo, ¿cómo es allí la gráfica de $f$?
+  en: If $f''(x) > 0$ on an interval, what is the graph of $f$ like there?
+opciones:
+- texto:
+    es: Se curva hacia arriba, con forma de $\cup$
+    en: It bends upwards, $\cup$-shaped
+  correcta: true
+  porque:
+    es: 'Sí: la pendiente va aumentando.'
+    en: 'Yes: the slope keeps increasing.'
+- texto:
+    es: Se curva hacia abajo, con forma de $\cap$
+    en: It bends downwards, $\cap$-shaped
+  porque:
+    es: 'No: eso pasa cuando $f'''' < 0$.'
+    en: 'No: that happens when $f'''' < 0$.'
+- texto:
+    es: Es creciente
+    en: It is increasing
+  porque:
+    es: 'No necesariamente: $x^2$ tiene $f'''' > 0$ y decrece para $x < 0$.'
+    en: 'Not necessarily: $x^2$ has $f'''' > 0$ and decreases for $x < 0$.'
+pistas:
+- es: $f''$ es la derivada de la pendiente.
+  en: $f''$ is the derivative of the slope.
+explicacion:
+  es: Con $f'' > 0$ la pendiente aumenta y la gráfica se curva hacia arriba ([[concavidad|curvatura]]).
+  en: With $f'' > 0$ the slope increases and the graph bends upwards ([[concavidad|concavity]]).

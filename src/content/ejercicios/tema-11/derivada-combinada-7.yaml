@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reglas-de-derivacion
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = e^{\operatorname{sen} x} \cos x$.
+  en: Differentiate $f(x) = e^{\sin x} \cos x$.
+respuesta:
+  valor: e^(sen(x))(cos(x)^2 - sen(x))
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Identifica la operación principal (producto, cociente o composición) y aplica las reglas de fuera
+    hacia dentro.
+  en: Identify the main operation (product, quotient or composition) and apply the rules from the outside
+    in.
+explicacion:
+  es: 'Producto, con la cadena en $e^{\operatorname{sen} x}$: $e^{\operatorname{sen} x}\cos x \cdot \cos
+    x + e^{\operatorname{sen} x} \cdot (-\operatorname{sen} x)$. Por tanto, $f''(x) = e^{\operatorname{sen}
+    x}(\cos^2 x - \operatorname{sen} x)$ ([[reglas-de-derivacion|reglas de derivación]]).'
+  en: 'Product rule, with the chain rule in $e^{\sin x}$: $e^{\sin x}\cos x \cdot \cos x + e^{\sin x}
+    \cdot (-\sin x)$. Therefore $f''(x) = e^{\sin x}(\cos^2 x - \sin x)$ ([[reglas-de-derivacion|differentiation
+    rules]]).'

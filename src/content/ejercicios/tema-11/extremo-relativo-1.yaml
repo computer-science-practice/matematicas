@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Halla el máximo relativo de $f(x) = x^3 - 3x^2 - 9x + 1$.
+  en: Find the relative maximum of $f(x) = x^3 - 3x^2 - 9x + 1$.
+respuesta:
+  punto:
+  - '-1'
+  - '6'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Busca los puntos críticos, estudia el signo de $f'$ a su alrededor y calcula la $y$ con $f$.
+  en: Find the critical points, study the sign of $f'$ around them and get $y$ from $f$.
+explicacion:
+  es: $f'(x) = 3x^2 - 6x - 9 = 3(x - 3)(x + 1)$; en $x = -1$ pasa de crecer a decrecer. Como $f(-1) =
+    6$, el máximo relativo está en $(-1, 6)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 3x^2 - 6x - 9 = 3(x - 3)(x + 1)$; at $x = -1$ it goes from increasing to decreasing. Since
+    $f(-1) = 6$, the relative maximum is at $(-1, 6)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

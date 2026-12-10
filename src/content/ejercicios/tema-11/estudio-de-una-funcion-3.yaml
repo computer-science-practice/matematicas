@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estudio-de-una-funcion
+- monotonia-y-extremos
+enunciado:
+  es: ¿Cuál de estas descripciones de $f(x) = \dfrac{e^x}{x}$ es correcta?
+  en: Which of these descriptions of $f(x) = \dfrac{e^x}{x}$ is correct?
+opciones:
+- texto:
+    es: Mínimo relativo en $(1, e)$, asíntota vertical $x = 0$ y horizontal $y = 0$ cuando $x \to -\infty$
+    en: Relative minimum at $(1, e)$, vertical asymptote $x = 0$ and horizontal $y = 0$ as $x \to -\infty$
+  correcta: true
+  porque:
+    es: '$f''(x) = \dfrac{e^x(x - 1)}{x^2}$ cambia de negativa a positiva en $x = 1$: mínimo en $(1, e)$.
+      En $x = 0$ sale $\dfrac{1}{0}$ (asíntota vertical); cuando $x \to -\infty$, $e^x \to 0$ y $f \to
+      0$; cuando $x \to +\infty$, $f$ crece sin límite.'
+    en: '$f''(x) = \dfrac{e^x(x - 1)}{x^2}$ changes from negative to positive at $x = 1$: a minimum at
+      $(1, e)$. At $x = 0$ you get $\dfrac{1}{0}$ (vertical asymptote); as $x \to -\infty$, $e^x \to 0$
+      and $f \to 0$; as $x \to +\infty$, $f$ grows without bound.'
+- texto:
+    es: Máximo relativo en $(1, e)$ y asíntota horizontal $y = 0$ por los dos lados
+    en: Relative maximum at $(1, e)$ and horizontal asymptote $y = 0$ on both sides
+  porque:
+    es: 'No. $f''(x) = \dfrac{e^x(x - 1)}{x^2}$ cambia de negativa a positiva en $x = 1$: mínimo en $(1,
+      e)$. En $x = 0$ sale $\dfrac{1}{0}$ (asíntota vertical); cuando $x \to -\infty$, $e^x \to 0$ y $f
+      \to 0$; cuando $x \to +\infty$, $f$ crece sin límite.'
+    en: 'No. $f''(x) = \dfrac{e^x(x - 1)}{x^2}$ changes from negative to positive at $x = 1$: a minimum
+      at $(1, e)$. At $x = 0$ you get $\dfrac{1}{0}$ (vertical asymptote); as $x \to -\infty$, $e^x \to
+      0$ and $f \to 0$; as $x \to +\infty$, $f$ grows without bound.'
+- texto:
+    es: Mínimo relativo en $(1, e)$ y ninguna asíntota
+    en: Relative minimum at $(1, e)$ and no asymptotes
+  porque:
+    es: 'No. $f''(x) = \dfrac{e^x(x - 1)}{x^2}$ cambia de negativa a positiva en $x = 1$: mínimo en $(1,
+      e)$. En $x = 0$ sale $\dfrac{1}{0}$ (asíntota vertical); cuando $x \to -\infty$, $e^x \to 0$ y $f
+      \to 0$; cuando $x \to +\infty$, $f$ crece sin límite.'
+    en: 'No. $f''(x) = \dfrac{e^x(x - 1)}{x^2}$ changes from negative to positive at $x = 1$: a minimum
+      at $(1, e)$. At $x = 0$ you get $\dfrac{1}{0}$ (vertical asymptote); as $x \to -\infty$, $e^x \to
+      0$ and $f \to 0$; as $x \to +\infty$, $f$ grows without bound.'
+pistas:
+- es: Deriva, estudia el signo de $f'$ y busca las asíntotas como en el tema 10.
+  en: Differentiate, study the sign of $f'$ and look for asymptotes as in topic 10.
+explicacion:
+  es: '$f''(x) = \dfrac{e^x(x - 1)}{x^2}$ cambia de negativa a positiva en $x = 1$: mínimo en $(1, e)$.
+    En $x = 0$ sale $\dfrac{1}{0}$ (asíntota vertical); cuando $x \to -\infty$, $e^x \to 0$ y $f \to 0$;
+    cuando $x \to +\infty$, $f$ crece sin límite. Ver [[estudio-de-una-funcion|estudio de una función]].'
+  en: '$f''(x) = \dfrac{e^x(x - 1)}{x^2}$ changes from negative to positive at $x = 1$: a minimum at $(1,
+    e)$. At $x = 0$ you get $\dfrac{1}{0}$ (vertical asymptote); as $x \to -\infty$, $e^x \to 0$ and $f
+    \to 0$; as $x \to +\infty$, $f$ grows without bound. See [[estudio-de-una-funcion|curve sketching]].'

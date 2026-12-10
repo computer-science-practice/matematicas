@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- monotonia-y-extremos
+- reglas-de-derivacion
+enunciado:
+  es: ¿Dónde es decreciente $f(x) = x^2 - 8\ln x$?
+  en: Where is $f(x) = x^2 - 8\ln x$ decreasing?
+respuesta:
+  intervalo: (0; 2)
+pistas:
+- es: Deriva, simplifica a una sola fracción y estudia su signo dentro del dominio.
+  en: Differentiate, simplify to a single fraction and study its sign within the domain.
+explicacion:
+  es: $f'(x) = 2x - \dfrac{8}{x} = \dfrac{2(x^2 - 4)}{x}$; en el dominio, $x > 0$, es negativa para $x
+    < 2$. Es decreciente en $(0, 2)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 2x - \dfrac{8}{x} = \dfrac{2(x^2 - 4)}{x}$; on the domain, $x > 0$, it is negative for
+    $x < 2$. It is decreasing on $(0, 2)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

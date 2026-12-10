@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = e^{x^2 - x}$.
+  en: Differentiate $f(x) = e^{x^2 - x}$.
+respuesta:
+  valor: (2x - 1)e^(x^2 - x)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla de la cadena: deriva la función de fuera dejando dentro lo que hay y multiplica por la derivada
+    de la de dentro.'
+  en: 'Chain rule: differentiate the outer function leaving the inside as it is, and multiply by the derivative
+    of the inner one.'
+explicacion:
+  es: Fuera, la exponencial, que se queda igual; dentro, $x^2 - x$, de derivada $2x - 1$. Por tanto, $f'(x)
+    = (2x - 1)e^{x^2 - x}$ ([[regla-de-la-cadena|regla de la cadena]]).
+  en: Outside, the exponential, which stays the same; inside, $x^2 - x$, whose derivative is $2x - 1$.
+    Therefore $f'(x) = (2x - 1)e^{x^2 - x}$ ([[regla-de-la-cadena|chain rule]]).

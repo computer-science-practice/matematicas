@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = 5^x$.
+  en: Differentiate $f(x) = 5^x$.
+respuesta:
+  valor: 5^x ln(5)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Busca cada función en la tabla de derivadas y deriva sumando a sumando.
+  en: Look up each function in the table of derivatives and differentiate term by term.
+explicacion:
+  es: 'Es una exponencial, no una potencia: $(a^x)'' = a^x \ln a$. Por tanto, $f''(x) = 5^x \ln 5$ ([[tabla-de-derivadas|tabla
+    de derivadas]]).'
+  en: 'It is an exponential, not a power: $(a^x)'' = a^x \ln a$. Therefore $f''(x) = 5^x \ln 5$ ([[tabla-de-derivadas|table
+    of derivatives]]).'

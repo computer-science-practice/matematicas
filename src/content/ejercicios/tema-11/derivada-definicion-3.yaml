@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada-en-un-punto
+enunciado:
+  es: Calcula $f'(2)$ con la definición de derivada, para $f(x) = \dfrac{1}{x}$.
+  en: Find $f'(2)$ using the definition of the derivative, for $f(x) = \dfrac{1}{x}$.
+respuesta:
+  valor: -1/4
+pistas:
+- es: Escribe $\dfrac{f(a + h) - f(a)}{h}$, simplifica la $h$ y haz $h \to 0$.
+  en: Write $\dfrac{f(a + h) - f(a)}{h}$, cancel the $h$ and let $h \to 0$.
+explicacion:
+  es: $\dfrac{\frac{1}{2 + h} - \frac{1}{2}}{h} = \dfrac{-h}{2(2 + h)h} = \dfrac{-1}{2(2 + h)}$ para $h
+    \ne 0$; haciendo $h \to 0$, $f'(2) = -\dfrac{1}{4}$ ([[derivada-en-un-punto|derivada en un punto]]).
+  en: $\dfrac{\frac{1}{2 + h} - \frac{1}{2}}{h} = \dfrac{-h}{2(2 + h)h} = \dfrac{-1}{2(2 + h)}$ for $h
+    \ne 0$; letting $h \to 0$, $f'(2) = -\dfrac{1}{4}$ ([[derivada-en-un-punto|derivative at a point]]).

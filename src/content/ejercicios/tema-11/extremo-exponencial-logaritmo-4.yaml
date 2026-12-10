@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- monotonia-y-extremos
+- reglas-de-derivacion
+enunciado:
+  es: Halla el mínimo relativo de $f(x) = x - 2\ln x$.
+  en: Find the relative minimum of $f(x) = x - 2\ln x$.
+respuesta:
+  punto:
+  - '2'
+  - 2 - 2ln(2)
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Deriva con la regla del producto y saca factor común para ver el signo.
+  en: Differentiate with the product rule and take out a common factor to see the sign.
+explicacion:
+  es: $f'(x) = 1 - \dfrac{2}{x} = \dfrac{x - 2}{x}$, que pasa de negativa a positiva en $x = 2$. El mínimo
+    relativo está en $(2, 2 - 2\ln 2)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 1 - \dfrac{2}{x} = \dfrac{x - 2}{x}$, which goes from negative to positive at $x = 2$.
+    The relative minimum is at $(2, 2 - 2\ln 2)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

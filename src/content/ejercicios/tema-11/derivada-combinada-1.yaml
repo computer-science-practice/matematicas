@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reglas-de-derivacion
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{e^x}{1 + e^x}$.
+  en: Differentiate $f(x) = \dfrac{e^x}{1 + e^x}$.
+respuesta:
+  valor: e^x/(1 + e^x)^2
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Identifica la operación principal (producto, cociente o composición) y aplica las reglas de fuera
+    hacia dentro.
+  en: Identify the main operation (product, quotient or composition) and apply the rules from the outside
+    in.
+explicacion:
+  es: $\dfrac{e^x(1 + e^x) - e^x \cdot e^x}{(1 + e^x)^2}$, y en el numerador se van los $e^{2x}$. Por
+    tanto, $f'(x) = \dfrac{e^x}{(1 + e^x)^2}$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $\dfrac{e^x(1 + e^x) - e^x \cdot e^x}{(1 + e^x)^2}$, and the $e^{2x}$ terms cancel in the numerator.
+    Therefore $f'(x) = \dfrac{e^x}{(1 + e^x)^2}$ ([[reglas-de-derivacion|differentiation rules]]).

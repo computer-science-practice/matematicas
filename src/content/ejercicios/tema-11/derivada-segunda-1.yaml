@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-derivada
+- tabla-de-derivadas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = x^4 - 3x^3 + x$.
+  en: Find the second derivative of $f(x) = x^4 - 3x^3 + x$.
+respuesta:
+  valor: 12x^2 - 18x
+variables:
+- x
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+pistas:
+- es: Deriva dos veces.
+  en: Differentiate twice.
+explicacion:
+  es: $f'(x) = 4x^3 - 9x^2 + 1$ y, derivando otra vez, $f''(x) = 12x^2 - 18x$ ([[funcion-derivada|función
+    derivada]]).
+  en: $f'(x) = 4x^3 - 9x^2 + 1$ and, differentiating again, $f''(x) = 12x^2 - 18x$ ([[funcion-derivada|derivative
+    function]]).

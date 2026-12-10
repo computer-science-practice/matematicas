@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \sqrt{5 - 2x}$.
+  en: Differentiate $f(x) = \sqrt{5 - 2x}$.
+respuesta:
+  valor: -1/raiz(5 - 2x)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla de la cadena: deriva la función de fuera dejando dentro lo que hay y multiplica por la derivada
+    de la de dentro.'
+  en: 'Chain rule: differentiate the outer function leaving the inside as it is, and multiply by the derivative
+    of the inner one.'
+explicacion:
+  es: 'Fuera, la raíz: $\dfrac{1}{2\sqrt{5 - 2x}}$; dentro, $5 - 2x$, de derivada $-2$. El $2$ se simplifica.
+    Por tanto, $f''(x) = -\dfrac{1}{\sqrt{5 - 2x}}$ ([[regla-de-la-cadena|regla de la cadena]]).'
+  en: 'Outside, the root: $\dfrac{1}{2\sqrt{5 - 2x}}$; inside, $5 - 2x$, whose derivative is $-2$. The
+    $2$ cancels. Therefore $f''(x) = -\dfrac{1}{\sqrt{5 - 2x}}$ ([[regla-de-la-cadena|chain rule]]).'

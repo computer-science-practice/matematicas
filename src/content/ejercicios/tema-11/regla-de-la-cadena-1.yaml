@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = (3x - 2)^4$.
+  en: Differentiate $f(x) = (3x - 2)^4$.
+respuesta:
+  valor: 12(3x - 2)^3
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla de la cadena: deriva la función de fuera dejando dentro lo que hay y multiplica por la derivada
+    de la de dentro.'
+  en: 'Chain rule: differentiate the outer function leaving the inside as it is, and multiply by the derivative
+    of the inner one.'
+explicacion:
+  es: 'Fuera, la potencia: $4(3x - 2)^3$; dentro, $3x - 2$, de derivada $3$. Queda $4(3x - 2)^3 \cdot
+    3$. Por tanto, $f''(x) = 12(3x - 2)^3$ ([[regla-de-la-cadena|regla de la cadena]]).'
+  en: 'Outside, the power: $4(3x - 2)^3$; inside, $3x - 2$, whose derivative is $3$. This gives $4(3x
+    - 2)^3 \cdot 3$. Therefore $f''(x) = 12(3x - 2)^3$ ([[regla-de-la-cadena|chain rule]]).'

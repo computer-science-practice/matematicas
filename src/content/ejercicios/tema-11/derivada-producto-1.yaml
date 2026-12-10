@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = x^3 e^x$.
+  en: Differentiate $f(x) = x^3 e^x$.
+respuesta:
+  valor: x^2 e^x (x + 3)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del producto: $(f \cdot g)'' = f''g + fg''$.'
+  en: 'Product rule: $(f \cdot g)'' = f''g + fg''$.'
+explicacion:
+  es: $3x^2 \cdot e^x + x^3 \cdot e^x$, y se saca factor común $x^2 e^x$. Por tanto, $f'(x) = x^2 e^x
+    (x + 3)$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $3x^2 \cdot e^x + x^3 \cdot e^x$, and $x^2 e^x$ is taken out as a common factor. Therefore $f'(x)
+    = x^2 e^x (x + 3)$ ([[reglas-de-derivacion|differentiation rules]]).

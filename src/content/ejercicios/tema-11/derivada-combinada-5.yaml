@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reglas-de-derivacion
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Deriva $f(x) = \ln\dfrac{x - 1}{x + 1}$.
+  en: Differentiate $f(x) = \ln\dfrac{x - 1}{x + 1}$.
+respuesta:
+  valor: 2/(x^2 - 1)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Identifica la operación principal (producto, cociente o composición) y aplica las reglas de fuera
+    hacia dentro.
+  en: Identify the main operation (product, quotient or composition) and apply the rules from the outside
+    in.
+explicacion:
+  es: Con las propiedades de los logaritmos, $f(x) = \ln(x - 1) - \ln(x + 1)$, así que $f'(x) = \dfrac{1}{x
+    - 1} - \dfrac{1}{x + 1} = \dfrac{(x + 1) - (x - 1)}{x^2 - 1}$. Por tanto, $f'(x) = \dfrac{2}{x^2 -
+    1}$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: By the properties of logarithms, $f(x) = \ln(x - 1) - \ln(x + 1)$, so $f'(x) = \dfrac{1}{x - 1}
+    - \dfrac{1}{x + 1} = \dfrac{(x + 1) - (x - 1)}{x^2 - 1}$. Therefore $f'(x) = \dfrac{2}{x^2 - 1}$ ([[reglas-de-derivacion|differentiation
+    rules]]).

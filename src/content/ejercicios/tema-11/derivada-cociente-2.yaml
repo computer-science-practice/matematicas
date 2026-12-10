@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{x^2 + 1}{x}$.
+  en: Differentiate $f(x) = \dfrac{x^2 + 1}{x}$.
+respuesta:
+  valor: (x^2 - 1)/x^2
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla del cociente: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+  en: 'Quotient rule: $\left(\dfrac{f}{g}\right)'' = \dfrac{f''g - fg''}{g^2}$.'
+explicacion:
+  es: $\dfrac{2x \cdot x - (x^2 + 1) \cdot 1}{x^2} = \dfrac{x^2 - 1}{x^2}$ (también sale escribiendo $f(x)
+    = x + \dfrac{1}{x}$). Por tanto, $f'(x) = \dfrac{x^2 - 1}{x^2}$ ([[reglas-de-derivacion|reglas de
+    derivación]]).
+  en: $\dfrac{2x \cdot x - (x^2 + 1) \cdot 1}{x^2} = \dfrac{x^2 - 1}{x^2}$ (it also follows by writing
+    $f(x) = x + \dfrac{1}{x}$). Therefore $f'(x) = \dfrac{x^2 - 1}{x^2}$ ([[reglas-de-derivacion|differentiation
+    rules]]).

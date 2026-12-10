@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = 2^{3x}$.
+  en: Differentiate $f(x) = 2^{3x}$.
+respuesta:
+  valor: 3*2^(3x) ln(2)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla de la cadena: deriva la función de fuera dejando dentro lo que hay y multiplica por la derivada
+    de la de dentro.'
+  en: 'Chain rule: differentiate the outer function leaving the inside as it is, and multiply by the derivative
+    of the inner one.'
+explicacion:
+  es: 'Fuera, la exponencial de base $2$: $2^{3x} \ln 2$; dentro, $3x$, de derivada $3$. Por tanto, $f''(x)
+    = 3 \cdot 2^{3x} \ln 2$ ([[regla-de-la-cadena|regla de la cadena]]).'
+  en: 'Outside, the exponential with base $2$: $2^{3x} \ln 2$; inside, $3x$, whose derivative is $3$.
+    Therefore $f''(x) = 3 \cdot 2^{3x} \ln 2$ ([[regla-de-la-cadena|chain rule]]).'

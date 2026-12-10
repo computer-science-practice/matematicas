@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \operatorname{sen}^3 x$.
+  en: Differentiate $f(x) = \sin^3 x$.
+respuesta:
+  valor: 3sen(x)^2 cos(x)
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla de la cadena: deriva la función de fuera dejando dentro lo que hay y multiplica por la derivada
+    de la de dentro.'
+  en: 'Chain rule: differentiate the outer function leaving the inside as it is, and multiply by the derivative
+    of the inner one.'
+explicacion:
+  es: '$\operatorname{sen}^3 x = (\operatorname{sen} x)^3$: fuera, la potencia, $3 \operatorname{sen}^2
+    x$; dentro, el seno, de derivada $\cos x$. Por tanto, $f''(x) = 3 \operatorname{sen}^2 x \cos x$ ([[regla-de-la-cadena|regla
+    de la cadena]]).'
+  en: '$\sin^3 x = (\sin x)^3$: outside, the power, $3 \sin^2 x$; inside, the sine, whose derivative is
+    $\cos x$. Therefore $f''(x) = 3 \sin^2 x \cos x$ ([[regla-de-la-cadena|chain rule]]).'

@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Bajo la parábola $y = 12 - x^2$ y sobre el eje $X$ se inscribe un rectángulo con un lado en el eje
+    y simétrico respecto del eje $Y$. Si $x > 0$ es la mitad de la base, ¿cuánto debe valer para que el
+    área sea máxima?
+  en: Under the parabola $y = 12 - x^2$ and above the $X$ axis, a rectangle is inscribed with one side
+    on the axis, symmetric about the $Y$ axis. If $x > 0$ is half the base, what must it be for the area
+    to be as large as possible?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x$ =
+  en: $x$ =
+pistas:
+- es: Escribe la magnitud como función de una sola variable (usa el dato para eliminar la otra), deriva
+    e iguala a $0$.
+  en: Write the quantity as a function of a single variable (use the given condition to eliminate the
+    other), differentiate and set equal to $0$.
+explicacion:
+  es: 'La base mide $2x$ y la altura, $12 - x^2$: $A(x) = 2x(12 - x^2) = 24x - 2x^3$, con $0 < x < \sqrt{12}$.
+    $A''(x) = 24 - 6x^2 = 0$ da $x = 2$, y $A''''(2) = -24 < 0$: máximo. El área máxima es $A(2) = 32$
+    ([[optimizacion|optimización]]).'
+  en: 'The base is $2x$ and the height $12 - x^2$: $A(x) = 2x(12 - x^2) = 24x - 2x^3$, with $0 < x < \sqrt{12}$.
+    $A''(x) = 24 - 6x^2 = 0$ gives $x = 2$, and $A''''(2) = -24 < 0$: a maximum. The largest area is $A(2)
+    = 32$ ([[optimizacion|optimisation]]).'

@@ -1,0 +1,52 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estudio-de-una-funcion
+- monotonia-y-extremos
+enunciado:
+  es: ¿Cuál de estas descripciones de $f(x) = \dfrac{x^2}{x^2 + 3}$ es correcta?
+  en: Which of these descriptions of $f(x) = \dfrac{x^2}{x^2 + 3}$ is correct?
+opciones:
+- texto:
+    es: Mínimo relativo en $(0, 0)$ y asíntota horizontal $y = 1$
+    en: Relative minimum at $(0, 0)$ and horizontal asymptote $y = 1$
+  correcta: true
+  porque:
+    es: '$f''(x) = \dfrac{2x(x^2 + 3) - x^2 \cdot 2x}{(x^2 + 3)^2} = \dfrac{6x}{(x^2 + 3)^2}$: negativa
+      para $x < 0$ y positiva para $x > 0$, así que hay un mínimo en $(0, 0)$. El denominador nunca se
+      anula (no hay verticales) y, con grados iguales, la asíntota horizontal es $y = 1$.'
+    en: '$f''(x) = \dfrac{2x(x^2 + 3) - x^2 \cdot 2x}{(x^2 + 3)^2} = \dfrac{6x}{(x^2 + 3)^2}$: negative
+      for $x < 0$ and positive for $x > 0$, so there is a minimum at $(0, 0)$. The denominator is never
+      zero (no vertical asymptotes) and, with equal degrees, the horizontal asymptote is $y = 1$.'
+- texto:
+    es: Máximo relativo en $(0, 0)$ y asíntota horizontal $y = 1$
+    en: Relative maximum at $(0, 0)$ and horizontal asymptote $y = 1$
+  porque:
+    es: 'No. $f''(x) = \dfrac{2x(x^2 + 3) - x^2 \cdot 2x}{(x^2 + 3)^2} = \dfrac{6x}{(x^2 + 3)^2}$: negativa
+      para $x < 0$ y positiva para $x > 0$, así que hay un mínimo en $(0, 0)$. El denominador nunca se
+      anula (no hay verticales) y, con grados iguales, la asíntota horizontal es $y = 1$.'
+    en: 'No. $f''(x) = \dfrac{2x(x^2 + 3) - x^2 \cdot 2x}{(x^2 + 3)^2} = \dfrac{6x}{(x^2 + 3)^2}$: negative
+      for $x < 0$ and positive for $x > 0$, so there is a minimum at $(0, 0)$. The denominator is never
+      zero (no vertical asymptotes) and, with equal degrees, the horizontal asymptote is $y = 1$.'
+- texto:
+    es: Mínimo relativo en $(0, 0)$ y asíntotas verticales $x = \pm\sqrt{3}$
+    en: Relative minimum at $(0, 0)$ and vertical asymptotes $x = \pm\sqrt{3}$
+  porque:
+    es: 'No. $f''(x) = \dfrac{2x(x^2 + 3) - x^2 \cdot 2x}{(x^2 + 3)^2} = \dfrac{6x}{(x^2 + 3)^2}$: negativa
+      para $x < 0$ y positiva para $x > 0$, así que hay un mínimo en $(0, 0)$. El denominador nunca se
+      anula (no hay verticales) y, con grados iguales, la asíntota horizontal es $y = 1$.'
+    en: 'No. $f''(x) = \dfrac{2x(x^2 + 3) - x^2 \cdot 2x}{(x^2 + 3)^2} = \dfrac{6x}{(x^2 + 3)^2}$: negative
+      for $x < 0$ and positive for $x > 0$, so there is a minimum at $(0, 0)$. The denominator is never
+      zero (no vertical asymptotes) and, with equal degrees, the horizontal asymptote is $y = 1$.'
+pistas:
+- es: Deriva, estudia el signo de $f'$ y busca las asíntotas como en el tema 10.
+  en: Differentiate, study the sign of $f'$ and look for asymptotes as in topic 10.
+explicacion:
+  es: '$f''(x) = \dfrac{2x(x^2 + 3) - x^2 \cdot 2x}{(x^2 + 3)^2} = \dfrac{6x}{(x^2 + 3)^2}$: negativa
+    para $x < 0$ y positiva para $x > 0$, así que hay un mínimo en $(0, 0)$. El denominador nunca se anula
+    (no hay verticales) y, con grados iguales, la asíntota horizontal es $y = 1$. Ver [[estudio-de-una-funcion|estudio
+    de una función]].'
+  en: '$f''(x) = \dfrac{2x(x^2 + 3) - x^2 \cdot 2x}{(x^2 + 3)^2} = \dfrac{6x}{(x^2 + 3)^2}$: negative
+    for $x < 0$ and positive for $x > 0$, so there is a minimum at $(0, 0)$. The denominator is never
+    zero (no vertical asymptotes) and, with equal degrees, the horizontal asymptote is $y = 1$. See [[estudio-de-una-funcion|curve
+    sketching]].'

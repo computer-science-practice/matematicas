@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+- reglas-de-derivacion
+enunciado:
+  es: ¿En qué puntos tiene tangente horizontal la gráfica de $f(x) = \operatorname{sen} x + \cos x$ en
+    $[0, 2\pi)$? Da los valores de $x$.
+  en: At which points does the graph of $f(x) = \sin x + \cos x$ have a horizontal tangent in $[0, 2\pi)$?
+    Give the values of $x$.
+respuesta:
+  soluciones:
+  - pi/4
+  - 5pi/4
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La tangente es horizontal donde $f'(x) = 0$.
+  en: The tangent is horizontal where $f'(x) = 0$.
+explicacion:
+  es: $f'(x) = \cos x - \operatorname{sen} x$, que se anula en $x = \dfrac{\pi}{4}$ y $x = \dfrac{5\pi}{4}$
+    ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = \cos x - \sin x$, which is zero at $x = \dfrac{\pi}{4}$ and $x = \dfrac{5\pi}{4}$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: ¿Qué punto de la parábola $y = x^2$ con $x > 0$ está más cerca del punto $(0, 2)$? Da su abscisa
+    $x$.
+  en: Which point of the parabola $y = x^2$ with $x > 0$ is closest to the point $(0, 2)$? Give its $x$-coordinate.
+respuesta:
+  valor: raiz(6)/2
+etiqueta:
+  es: $x$ =
+  en: $x$ =
+pistas:
+- es: Escribe la magnitud como función de una sola variable (usa el dato para eliminar la otra), deriva
+    e iguala a $0$.
+  en: Write the quantity as a function of a single variable (use the given condition to eliminate the
+    other), differentiate and set equal to $0$.
+explicacion:
+  es: 'La distancia al cuadrado es $d^2 = x^2 + (x^2 - 2)^2 = x^4 - 3x^2 + 4$; minimizarla equivale a
+    minimizar la distancia. Su derivada, $4x^3 - 6x = 2x(2x^2 - 3)$, se anula para $x > 0$ en $x = \sqrt{\dfrac{3}{2}}
+    = \dfrac{\sqrt{6}}{2}$, y pasa de negativa a positiva: mínimo ([[optimizacion|optimización]]).'
+  en: 'The squared distance is $d^2 = x^2 + (x^2 - 2)^2 = x^4 - 3x^2 + 4$; minimising it is the same as
+    minimising the distance. Its derivative, $4x^3 - 6x = 2x(2x^2 - 3)$, vanishes for $x > 0$ at $x =
+    \sqrt{\dfrac{3}{2}} = \dfrac{\sqrt{6}}{2}$, and goes from negative to positive: a minimum ([[optimizacion|optimisation]]).'

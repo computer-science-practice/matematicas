@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = \dfrac{1}{x^4}$.
+  en: Differentiate $f(x) = \dfrac{1}{x^4}$.
+respuesta:
+  valor: -4/x^5
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Usa $(x^n)' = n x^{n-1}$, también con exponentes negativos o fraccionarios, y deriva cada sumando
+    por separado.
+  en: Use $(x^n)' = n x^{n-1}$, also with negative or fractional exponents, and differentiate each term
+    separately.
+explicacion:
+  es: Se escribe $\dfrac{1}{x^4} = x^{-4}$, cuya derivada es $-4x^{-5}$. Por tanto, $f'(x) = -\dfrac{4}{x^5}$
+    ([[tabla-de-derivadas|tabla de derivadas]]).
+  en: Write $\dfrac{1}{x^4} = x^{-4}$, whose derivative is $-4x^{-5}$. Therefore $f'(x) = -\dfrac{4}{x^5}$
+    ([[tabla-de-derivadas|table of derivatives]]).

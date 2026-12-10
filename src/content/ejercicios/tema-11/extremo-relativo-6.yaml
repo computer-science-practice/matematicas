@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Halla el máximo relativo de $f(x) = x^3 + 3x^2 - 4$.
+  en: Find the relative maximum of $f(x) = x^3 + 3x^2 - 4$.
+respuesta:
+  punto:
+  - '-2'
+  - '0'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Busca los puntos críticos, estudia el signo de $f'$ a su alrededor y calcula la $y$ con $f$.
+  en: Find the critical points, study the sign of $f'$ around them and get $y$ from $f$.
+explicacion:
+  es: $f'(x) = 3x^2 + 6x = 3x(x + 2)$; en $x = -2$ pasa de crecer a decrecer. Como $f(-2) = 0$, el máximo
+    relativo está en $(-2, 0)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 3x^2 + 6x = 3x(x + 2)$; at $x = -2$ it goes from increasing to decreasing. Since $f(-2)
+    = 0$, the relative maximum is at $(-2, 0)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

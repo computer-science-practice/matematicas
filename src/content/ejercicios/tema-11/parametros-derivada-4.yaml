@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-tangente
+- sistema-de-ecuaciones
+enunciado:
+  es: Halla $a$ y $b$ para que la tangente a $f(x) = ae^x + bx$ en $x = 0$ sea la recta $y = 3x + 1$.
+  en: Find $a$ and $b$ so that the tangent to $f(x) = ae^x + bx$ at $x = 0$ is the line $y = 3x + 1$.
+respuesta:
+  punto:
+  - '1'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Traduce cada condición a una ecuación con $a$ y $b$ (usando $f$, $f'$ o $f''$) y resuelve el sistema.
+  en: Turn each condition into an equation in $a$ and $b$ (using $f$, $f'$ or $f''$) and solve the system.
+explicacion:
+  es: 'La tangente pasa por $(0, f(0)) = (0, a)$, así que $a = 1$; su pendiente es $f''(0) = a + b = 3$,
+    así que $b = 2$: $(a, b) = (1, 2)$ ([[funcion-derivada|función derivada]]).'
+  en: 'The tangent passes through $(0, f(0)) = (0, a)$, so $a = 1$; its slope is $f''(0) = a + b = 3$,
+    so $b = 2$: $(a, b) = (1, 2)$ ([[funcion-derivada|derivative function]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿Dónde es creciente $f(x) = x - \ln x$?
+  en: Where is $f(x) = x - \ln x$ increasing?
+respuesta:
+  intervalo: (1; inf)
+pistas:
+- es: 'Factoriza $f''$ y estudia su signo: $f$ es creciente donde $f''(x) > 0$.'
+  en: 'Factorise $f''$ and study its sign: $f$ is increasing where $f''(x) > 0$.'
+explicacion:
+  es: $f'(x) = 1 - \dfrac{1}{x} = \dfrac{x - 1}{x}$, positiva para $x > 1$ (el dominio es $x > 0$). Es
+    creciente en $(1, +\infty)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 1 - \dfrac{1}{x} = \dfrac{x - 1}{x}$, positive for $x > 1$ (the domain is $x > 0$). It
+    is increasing on $(1, +\infty)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- concavidad
+enunciado:
+  es: ¿En qué intervalos tiene forma de $\cap$ la gráfica de $f(x) = x^4 + 4x^3$?
+  en: On which intervals is the graph of $f(x) = x^4 + 4x^3$ $\cap$-shaped?
+respuesta:
+  intervalo: (-2; 0)
+pistas:
+- es: La forma $\cap$ corresponde a $f''(x) < 0$.
+  en: The $\cap$ shape corresponds to $f''(x) < 0$.
+explicacion:
+  es: '$f''''(x) = 12x^2 + 24x = 12x(x + 2)$, negativa entre $-2$ y $0$: forma $\cap$ en $(-2, 0)$ ([[concavidad|curvatura]]).'
+  en: '$f''''(x) = 12x^2 + 24x = 12x(x + 2)$, negative between $-2$ and $0$: $\cap$-shaped on $(-2, 0)$
+    ([[concavidad|concavity]]).'

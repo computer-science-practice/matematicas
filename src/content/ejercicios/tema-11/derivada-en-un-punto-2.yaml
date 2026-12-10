@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada-en-un-punto
+- tabla-de-derivadas
+enunciado:
+  es: Con $f(x) = 4\sqrt{x}$, calcula $f'\left(9\right)$.
+  en: With $f(x) = 4\sqrt{x}$, find $f'\left(9\right)$.
+respuesta:
+  valor: 2/3
+pistas:
+- es: Deriva con la tabla y sustituye el punto en la derivada.
+  en: Differentiate with the table and substitute the point into the derivative.
+explicacion:
+  es: $f'(x) = \dfrac{2}{\sqrt{x}}$, así que $f'\left(9\right) = \dfrac{2}{3} = \dfrac{2}{3}$ ([[derivada-en-un-punto|derivada
+    en un punto]]).
+  en: $f'(x) = \dfrac{2}{\sqrt{x}}$, so $f'\left(9\right) = \dfrac{2}{3} = \dfrac{2}{3}$ ([[derivada-en-un-punto|derivative
+    at a point]]).

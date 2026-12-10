@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \operatorname{tg}(2x)$.
+  en: Differentiate $f(x) = \tan(2x)$.
+respuesta:
+  valor: 2/cos(2x)^2
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: 'Regla de la cadena: deriva la función de fuera dejando dentro lo que hay y multiplica por la derivada
+    de la de dentro.'
+  en: 'Chain rule: differentiate the outer function leaving the inside as it is, and multiply by the derivative
+    of the inner one.'
+explicacion:
+  es: 'Fuera, la tangente: $\dfrac{1}{\cos^2(2x)}$; dentro, $2x$, de derivada $2$. Por tanto, $f''(x)
+    = \dfrac{2}{\cos^2(2x)}$ ([[regla-de-la-cadena|regla de la cadena]]).'
+  en: 'Outside, the tangent: $\dfrac{1}{\cos^2(2x)}$; inside, $2x$, whose derivative is $2$. Therefore
+    $f''(x) = \dfrac{2}{\cos^2(2x)}$ ([[regla-de-la-cadena|chain rule]]).'

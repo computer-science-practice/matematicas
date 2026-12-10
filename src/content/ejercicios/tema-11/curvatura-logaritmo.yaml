@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- concavidad
+- tabla-de-derivadas
+enunciado:
+  es: ¿En qué intervalo tiene forma de $\cup$ la gráfica de $f(x) = x^2 + \ln x$?
+  en: On which interval is the graph of $f(x) = x^2 + \ln x$ $\cup$-shaped?
+respuesta:
+  intervalo: (raiz(2)/2; inf)
+pistas:
+- es: Calcula $f''$ y ten en cuenta el dominio, $x > 0$.
+  en: Find $f''$ and keep the domain, $x > 0$, in mind.
+explicacion:
+  es: '$f''(x) = 2x + \dfrac{1}{x}$ y $f''''(x) = 2 - \dfrac{1}{x^2}$, positiva cuando $x^2 > \dfrac{1}{2}$.
+    En el dominio eso es $x > \dfrac{\sqrt{2}}{2}$: forma $\cup$ en $\left(\dfrac{\sqrt{2}}{2}, +\infty\right)$
+    ([[concavidad|curvatura]]).'
+  en: '$f''(x) = 2x + \dfrac{1}{x}$ and $f''''(x) = 2 - \dfrac{1}{x^2}$, positive when $x^2 > \dfrac{1}{2}$.
+    On the domain that is $x > \dfrac{\sqrt{2}}{2}$: $\cup$-shaped on $\left(\dfrac{\sqrt{2}}{2}, +\infty\right)$
+    ([[concavidad|concavity]]).'

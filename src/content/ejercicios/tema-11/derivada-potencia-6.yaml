@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = 3\sqrt{x}$.
+  en: Differentiate $f(x) = 3\sqrt{x}$.
+respuesta:
+  valor: 3/(2raiz(x))
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Usa $(x^n)' = n x^{n-1}$, también con exponentes negativos o fraccionarios, y deriva cada sumando
+    por separado.
+  en: Use $(x^n)' = n x^{n-1}$, also with negative or fractional exponents, and differentiate each term
+    separately.
+explicacion:
+  es: 'Un número por una función: $3 \cdot \dfrac{1}{2\sqrt{x}}$. Por tanto, $f''(x) = \dfrac{3}{2\sqrt{x}}$
+    ([[reglas-de-derivacion|reglas de derivación]]).'
+  en: 'A number times a function: $3 \cdot \dfrac{1}{2\sqrt{x}}$. Therefore $f''(x) = \dfrac{3}{2\sqrt{x}}$
+    ([[reglas-de-derivacion|differentiation rules]]).'

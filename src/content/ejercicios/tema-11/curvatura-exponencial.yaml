@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- concavidad
+- reglas-de-derivacion
+enunciado:
+  es: ¿En qué intervalo tiene forma de $\cap$ la gráfica de $f(x) = (x - 1)e^x$?
+  en: On which interval is the graph of $f(x) = (x - 1)e^x$ $\cap$-shaped?
+respuesta:
+  intervalo: (-inf; -1)
+pistas:
+- es: Calcula $f''$ con la regla del producto y saca $e^x$ factor común.
+  en: Find $f''$ with the product rule and take out $e^x$ as a common factor.
+explicacion:
+  es: '$f''(x) = e^x + (x - 1)e^x = x e^x$ y $f''''(x) = (x + 1)e^x$, negativa para $x < -1$: forma $\cap$
+    en $(-\infty, -1)$ ([[concavidad|curvatura]]).'
+  en: '$f''(x) = e^x + (x - 1)e^x = x e^x$ and $f''''(x) = (x + 1)e^x$, negative for $x < -1$: $\cap$-shaped
+    on $(-\infty, -1)$ ([[concavidad|concavity]]).'

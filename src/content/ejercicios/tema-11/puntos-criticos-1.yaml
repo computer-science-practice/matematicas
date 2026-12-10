@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: Halla los puntos críticos de $f(x) = x^3 - 3x^2$ (los $x$ con $f'(x) = 0$).
+  en: Find the critical points of $f(x) = x^3 - 3x^2$ (the $x$ with $f'(x) = 0$).
+respuesta:
+  soluciones:
+  - '0'
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Deriva, iguala a $0$ y resuelve; factorizar ayuda.
+  en: Differentiate, set equal to $0$ and solve; factorising helps.
+explicacion:
+  es: $f'(x) = 3x^2 - 6x = 3x(x - 2)$, que se anula en $x = 0$ y $x = 2$ ([[monotonia-y-extremos|crecimiento
+    y extremos]]).
+  en: $f'(x) = 3x^2 - 6x = 3x(x - 2)$, which is zero at $x = 0$ and $x = 2$ ([[monotonia-y-extremos|monotonicity
+    and extrema]]).

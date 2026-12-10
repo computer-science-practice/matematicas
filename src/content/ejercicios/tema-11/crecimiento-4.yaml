@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: ¿En qué intervalo es decreciente $f(x) = 2x^3 + 3x^2$?
+  en: On which interval is $f(x) = 2x^3 + 3x^2$ decreasing?
+respuesta:
+  intervalo: (-1; 0)
+pistas:
+- es: $f$ es decreciente donde $f'(x) < 0$.
+  en: $f$ is decreasing where $f'(x) < 0$.
+explicacion:
+  es: $f'(x) = 6x^2 + 6x = 6x(x + 1)$, y $6x(x + 1) < 0$ cuando $-1 < x < 0$. Es decreciente en $(-1,
+    0)$ ([[monotonia-y-extremos|crecimiento y extremos]]).
+  en: $f'(x) = 6x^2 + 6x = 6x(x + 1)$, and $6x(x + 1) < 0$ when $-1 < x < 0$. It is decreasing on $(-1,
+    0)$ ([[monotonia-y-extremos|monotonicity and extrema]]).

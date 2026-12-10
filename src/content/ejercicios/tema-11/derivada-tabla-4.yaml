@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = \log_2 x$.
+  en: Differentiate $f(x) = \log_2 x$.
+respuesta:
+  valor: 1/(x ln(2))
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Busca cada función en la tabla de derivadas y deriva sumando a sumando.
+  en: Look up each function in the table of derivatives and differentiate term by term.
+explicacion:
+  es: $(\log_a x)' = \dfrac{1}{x \ln a}$, con $a = 2$. Por tanto, $f'(x) = \dfrac{1}{x \ln 2}$ ([[tabla-de-derivadas|tabla
+    de derivadas]]).
+  en: $(\log_a x)' = \dfrac{1}{x \ln a}$, with $a = 2$. Therefore $f'(x) = \dfrac{1}{x \ln 2}$ ([[tabla-de-derivadas|table
+    of derivatives]]).

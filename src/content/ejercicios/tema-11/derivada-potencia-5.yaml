@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = 2x^5 - \dfrac{x}{3} + 7$.
+  en: Differentiate $f(x) = 2x^5 - \dfrac{x}{3} + 7$.
+respuesta:
+  valor: 10x^4 - 1/3
+variables:
+- x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+pistas:
+- es: Usa $(x^n)' = n x^{n-1}$, también con exponentes negativos o fraccionarios, y deriva cada sumando
+    por separado.
+  en: Use $(x^n)' = n x^{n-1}$, also with negative or fractional exponents, and differentiate each term
+    separately.
+explicacion:
+  es: $(2x^5)' = 10x^4$, $\left(\dfrac{x}{3}\right)' = \dfrac{1}{3}$ y la constante da $0$. Por tanto,
+    $f'(x) = 10x^4 - \dfrac{1}{3}$ ([[reglas-de-derivacion|reglas de derivación]]).
+  en: $(2x^5)' = 10x^4$, $\left(\dfrac{x}{3}\right)' = \dfrac{1}{3}$ and the constant gives $0$. Therefore
+    $f'(x) = 10x^4 - \dfrac{1}{3}$ ([[reglas-de-derivacion|differentiation rules]]).

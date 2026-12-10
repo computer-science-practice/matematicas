@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: El beneficio de una empresa al producir $x$ toneladas es $B(x) = -x^3 + 6x^2 + 15x - 10$ (en miles
+    de euros), con $0 \le x \le 10$. ¿Qué producción da el beneficio máximo?
+  en: The profit of a company producing $x$ tonnes is $B(x) = -x^3 + 6x^2 + 15x - 10$ (in thousands of
+    euros), with $0 \le x \le 10$. Which output gives the largest profit?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $x$ =
+  en: $x$ =
+pistas:
+- es: Escribe la magnitud como función de una sola variable (usa el dato para eliminar la otra), deriva
+    e iguala a $0$.
+  en: Write the quantity as a function of a single variable (use the given condition to eliminate the
+    other), differentiate and set equal to $0$.
+explicacion:
+  es: '$B''(x) = -3x^2 + 12x + 15 = -3(x - 5)(x + 1)$, que en $[0, 10]$ solo se anula en $x = 5$, y pasa
+    de positiva a negativa: máximo. Como $B(5) = 90$, $B(0) = -10$ y $B(10) = -360$, también es el máximo
+    absoluto en el intervalo ([[optimizacion|optimización]]).'
+  en: '$B''(x) = -3x^2 + 12x + 15 = -3(x - 5)(x + 1)$, which on $[0, 10]$ is zero only at $x = 5$, and
+    goes from positive to negative: a maximum. Since $B(5) = 90$, $B(0) = -10$ and $B(10) = -360$, it
+    is also the absolute maximum on the interval ([[optimizacion|optimisation]]).'

@@ -20,5 +20,6 @@ the value of the answer and not by how it is written.
 ## Functions
 
 6. [Functions](tema-6/) · [exam](tema-6/examen/)
+7. [Polynomial functions](tema-7/) · [exam](tema-7/examen/)
 
 The exercises for the other topics are coming soon.

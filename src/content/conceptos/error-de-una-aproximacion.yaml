@@ -1,0 +1,13 @@
+nombre: { es: "Error de una aproximación", en: "Error of an approximation" }
+tipo: definicion
+definicion:
+  es: 'Lo que se pierde al aproximar. El error absoluto es la distancia entre el valor real y la aproximación, $|x - a|$. El error relativo divide el error absoluto entre el valor real, $\dfrac{|x - a|}{|x|}$, y se suele dar en porcentaje: mide si el error es grande comparado con lo que se mide.'
+  en: 'What is lost when approximating. The absolute error is the distance between the true value and the approximation, $|x - a|$. The relative error divides the absolute error by the true value, $\dfrac{|x - a|}{|x|}$, and is often given as a percentage: it measures whether the error is large compared with what is measured.'
+ejemplo:
+  es: 'Si $3{,}4762$ se aproxima por $3{,}48$, el error absoluto es $|3{,}4762 - 3{,}48| = 0{,}0038$. Equivocarse en $2$ unidades al medir $250$ es un error relativo de $\frac{2}{250} = 0{,}008$, un $0{,}8\ \%$.'
+  en: 'If $3{,}4762$ is approximated by $3{,}48$, the absolute error is $|3{,}4762 - 3{,}48| = 0{,}0038$. Being $2$ units off when measuring $250$ is a relative error of $\frac{2}{250} = 0{,}008$, that is $0{,}8\ \%$.'
+alias: { es: ["error absoluto", "error relativo", "errores", "cota de error", "error de aproximación"], en: ["absolute error", "relative error", "errors", "error bound", "approximation error"] }
+relacionados: [redondeo, truncamiento, valor-absoluto]
+errores:
+  - es: 'Calcular el error relativo dividiendo entre la aproximación en lugar de entre el valor real.'
+    en: 'Computing the relative error by dividing by the approximation instead of by the true value.'

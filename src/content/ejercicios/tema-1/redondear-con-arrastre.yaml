@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- redondeo
+enunciado:
+  es: Redondea $4{,}996$ a las centésimas.
+  en: Round $4{,}996$ to hundredths.
+respuesta:
+  valor: 5,00
+forma: decimal
+pistas:
+- es: 'Mira la primera cifra que se quita: si es $5$ o más, la anterior sube.'
+  en: 'Look at the first digit removed: if it is $5$ or more, the one before goes up.'
+explicacion:
+  es: Al [[redondeo|redondear]] a las centésimas, la cifra que se quita es un $6$, así que el segundo
+    $9$ sube; al ser un $9$, pasa a $0$ y se lleva una, que convierte el otro $9$ en $0$ y el $4$ en $5$.
+    Queda $5{,}00$. Se puede escribir $5{,}00$ para dejar claro que se ha aproximado a las centésimas.
+  en: When [[redondeo|rounding]] to hundredths, the digit removed is a $6$, so the second $9$ goes up;
+    being a $9$, it becomes $0$ and carries one, which turns the other $9$ into $0$ and the $4$ into $5$.
+    The result is $5{,}00$. It can be written $5{,}00$ to make clear that it was approximated to hundredths.

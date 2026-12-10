@@ -72,6 +72,10 @@ $$
 
 - [[intervalo|Interval]]: square bracket, endpoint included; round bracket, excluded. $\infty$
   always with a round bracket. It contains infinitely many numbers, not only integers.
+- [[truncamiento|Truncate]]: cut and remove the following digits. [[redondeo|Round]]: if the first
+  digit removed is $5$ or more, the last one goes up; error at most half a unit of the last place.
+  $\frac{2}{3} \approx 0{,}66$ truncated and $0{,}67$ rounded.
+- [[error-de-una-aproximacion|Error]]: absolute $|x - a|$; relative $\frac{|x - a|}{|x|}$, as a %.
 - [[notacion-cientifica|Scientific notation]]: $a \cdot 10^n$ with $1 \le \lvert a \rvert < 10$.
   $0{,}00072 = 7{,}2 \cdot 10^{-4}$.
 - [[identidades-notables|Special products]]:

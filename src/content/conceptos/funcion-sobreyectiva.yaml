@@ -1,0 +1,13 @@
+nombre: { es: "Función sobreyectiva", en: "Surjective function" }
+tipo: definicion
+definicion:
+  es: 'Una función $f\colon A \to B$ en la que todo valor del conjunto de llegada $B$ es imagen de alguno de $A$: cada valor de $B$ tiene al menos una antiimagen. Equivale a que el recorrido sea todo $B$.'
+  en: 'A function $f\colon A \to B$ in which every value of the codomain $B$ is the image of some value of $A$: each value of $B$ has at least one preimage. It is the same as the range being all of $B$.'
+ejemplo:
+  es: '$g(x) = x^2$ no es sobreyectiva de $\mathbb{R}$ en $\mathbb{R}$, porque ningún $x$ da $-4$; de $\mathbb{R}$ en $[0, +\infty)$, sí, porque ese es su recorrido.'
+  en: '$g(x) = x^2$ is not surjective from $\mathbb{R}$ to $\mathbb{R}$, because no $x$ gives $-4$; from $\mathbb{R}$ to $[0, +\infty)$, it is, because that is its range.'
+alias: { es: ["sobreyectiva", "exhaustiva", "función exhaustiva", "suprayectiva", "función suprayectiva", "funciones sobreyectivas", "aplicación sobreyectiva", "conjunto de llegada", "codominio"], en: ["surjective", "onto function", "onto", "surjectivity", "codomain"] }
+relacionados: [funcion-inyectiva, funcion-biyectiva, recorrido]
+errores:
+  - es: 'Decir si una función es sobreyectiva sin mirar el conjunto de llegada: la misma fórmula puede serlo o no según cuál sea $B$.'
+    en: 'Saying whether a function is surjective without looking at the codomain: the same formula can be surjective or not depending on $B$.'

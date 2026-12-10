@@ -6,8 +6,7 @@ sidebar:
 tableOfContents: false
 ---
 
-A condensed version of each topic, meant for review. Each summary will be published with its
-topic.
+A condensed version of each topic, meant for review.
 
 ## Numbers and algebra
 

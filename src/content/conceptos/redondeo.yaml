@@ -1,0 +1,15 @@
+nombre: { es: "Redondeo", en: "Rounding" }
+tipo: metodo
+definicion:
+  es: 'Aproximar un número quedándose con las cifras hasta un orden (décimas, centésimas…) y mirando la primera cifra que se quita: si es $5$ o más, la última cifra que se queda sube una unidad; si es menor que $5$, se deja igual. El error es como mucho media unidad del último orden.'
+  en: 'Approximating a number by keeping the digits up to a place (tenths, hundredths…) and looking at the first digit removed: if it is $5$ or more, the last digit kept goes up by one; if it is less than $5$, it stays the same. The error is at most half a unit of the last place.'
+ejemplo:
+  es: '$3{,}4762$ redondeado a las centésimas es $3{,}48$, porque la cifra siguiente, $6$, es $5$ o más. A las décimas es $3{,}5$.'
+  en: '$3{,}4762$ rounded to hundredths is $3{,}48$, because the next digit, $6$, is $5$ or more. To tenths it is $3{,}5$.'
+alias: { es: ["redondear", "redondeado", "redondeos", "aproximación por redondeo", "aproximación", "aproximar", "cifras decimales"], en: ["round", "rounded", "approximation by rounding", "approximation", "approximate", "decimal places"] }
+relacionados: [truncamiento, error-de-una-aproximacion]
+errores:
+  - es: 'Redondear en cadena: $2{,}347$ a las décimas es $2{,}3$, no $2{,}4$ (que saldría de redondear primero a $2{,}35$ y luego otra vez).'
+    en: 'Rounding in a chain: $2{,}347$ to tenths is $2{,}3$, not $2{,}4$ (which would come from rounding first to $2{,}35$ and then again).'
+  - es: 'Olvidar el arrastre: $4{,}996$ a las centésimas es $5{,}00$, porque el $9$ que sube se convierte en $10$.'
+    en: 'Forgetting the carry: $4{,}996$ to hundredths is $5{,}00$, because the $9$ that goes up turns into $10$.'

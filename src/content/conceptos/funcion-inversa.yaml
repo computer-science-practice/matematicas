@@ -6,8 +6,8 @@ definicion:
 ejemplo:
   es: '$y = 2x + 3 \Rightarrow x = \dfrac{y - 3}{2}$, así que $f^{-1}(x) = \dfrac{x - 3}{2}$. Su gráfica es la simétrica de la de $f$ respecto de la recta $y = x$.'
   en: '$y = 2x + 3 \Rightarrow x = \dfrac{y - 3}{2}$, so $f^{-1}(x) = \dfrac{x - 3}{2}$. Its graph is the mirror image of that of $f$ in the line $y = x$.'
-alias: { es: ["inversa", "función recíproca", "función inyectiva", "inyectiva"], en: ["inverse", "one-to-one function", "injective function", "injective"] }
-relacionados: [composicion-de-funciones, funcion]
+alias: { es: ["inversa", "función recíproca"], en: ["inverse"] }
+relacionados: [composicion-de-funciones, funcion, funcion-inyectiva, funcion-biyectiva]
 errores:
   - es: 'Confundir $f^{-1}(x)$ con $\dfrac{1}{f(x)}$: el $-1$ no es un exponente.'
     en: 'Confusing $f^{-1}(x)$ with $\dfrac{1}{f(x)}$: the $-1$ is not an exponent.'

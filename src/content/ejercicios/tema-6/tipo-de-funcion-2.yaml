@@ -1,0 +1,53 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-inyectiva
+- funcion-sobreyectiva
+- funcion-biyectiva
+enunciado:
+  es: ¿Cómo es la función $f\colon \mathbb{R} \to \mathbb{R}$, $f(x) = x^2$?
+  en: What kind of function is $f\colon \mathbb{R} \to \mathbb{R}$, $f(x) = x^2$?
+opciones:
+- texto:
+    es: Biyectiva
+    en: Bijective
+  porque:
+    es: 'No. No es [[funcion-inyectiva|inyectiva]]: $f(3) = f(-3) = 9$. No es [[funcion-sobreyectiva|sobreyectiva]]:
+      ningún $x$ da $-1$, porque $x^2 \ge 0$.'
+    en: 'No. It is not [[funcion-inyectiva|injective]]: $f(3) = f(-3) = 9$. It is not [[funcion-sobreyectiva|surjective]]:
+      no $x$ gives $-1$, because $x^2 \ge 0$.'
+- texto:
+    es: Inyectiva, pero no sobreyectiva
+    en: Injective, but not surjective
+  porque:
+    es: 'No. No es [[funcion-inyectiva|inyectiva]]: $f(3) = f(-3) = 9$. No es [[funcion-sobreyectiva|sobreyectiva]]:
+      ningún $x$ da $-1$, porque $x^2 \ge 0$.'
+    en: 'No. It is not [[funcion-inyectiva|injective]]: $f(3) = f(-3) = 9$. It is not [[funcion-sobreyectiva|surjective]]:
+      no $x$ gives $-1$, because $x^2 \ge 0$.'
+- texto:
+    es: Sobreyectiva, pero no inyectiva
+    en: Surjective, but not injective
+  porque:
+    es: 'No. No es [[funcion-inyectiva|inyectiva]]: $f(3) = f(-3) = 9$. No es [[funcion-sobreyectiva|sobreyectiva]]:
+      ningún $x$ da $-1$, porque $x^2 \ge 0$.'
+    en: 'No. It is not [[funcion-inyectiva|injective]]: $f(3) = f(-3) = 9$. It is not [[funcion-sobreyectiva|surjective]]:
+      no $x$ gives $-1$, because $x^2 \ge 0$.'
+- texto:
+    es: Ni inyectiva ni sobreyectiva
+    en: Neither injective nor surjective
+  correcta: true
+  porque:
+    es: 'Sí. No es [[funcion-inyectiva|inyectiva]]: $f(3) = f(-3) = 9$. No es [[funcion-sobreyectiva|sobreyectiva]]:
+      ningún $x$ da $-1$, porque $x^2 \ge 0$.'
+    en: 'Yes. It is not [[funcion-inyectiva|injective]]: $f(3) = f(-3) = 9$. It is not [[funcion-sobreyectiva|surjective]]:
+      no $x$ gives $-1$, because $x^2 \ge 0$.'
+pistas:
+- es: Busca dos valores con la misma imagen y un valor de llegada sin antiimagen.
+  en: Look for two values with the same image and a codomain value with no preimage.
+- es: Para ser sobreyectiva, el recorrido tiene que ser todo el conjunto de llegada.
+  en: To be surjective, the range must be the whole codomain.
+explicacion:
+  es: 'No es [[funcion-inyectiva|inyectiva]]: $f(3) = f(-3) = 9$. No es [[funcion-sobreyectiva|sobreyectiva]]:
+    ningún $x$ da $-1$, porque $x^2 \ge 0$. Por tanto no es [[funcion-biyectiva|biyectiva]].'
+  en: 'It is not [[funcion-inyectiva|injective]]: $f(3) = f(-3) = 9$. It is not [[funcion-sobreyectiva|surjective]]:
+    no $x$ gives $-1$, because $x^2 \ge 0$. Therefore it is not [[funcion-biyectiva|bijective]].'

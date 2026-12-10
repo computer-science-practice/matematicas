@@ -6,8 +6,7 @@ sidebar:
 tableOfContents: false
 ---
 
-Versión condensada de cada tema, pensada para repasar. Los resúmenes se irán publicando con cada
-tema.
+Versión condensada de cada tema, pensada para repasar.
 
 ## Números y álgebra
 

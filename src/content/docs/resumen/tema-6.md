@@ -38,6 +38,9 @@ sidebar:
   ceros del denominador).
 - [[composicion-de-funciones|Composición]]: $(g \circ f)(x) = g(f(x))$, primero $f$. No es
   conmutativa.
+- [[funcion-inyectiva|Inyectiva]]: valores distintos, imágenes distintas (ninguna recta horizontal
+  la corta dos veces). [[funcion-sobreyectiva|Sobreyectiva]] o exhaustiva: el recorrido es todo el
+  conjunto de llegada. [[funcion-biyectiva|Biyectiva]]: las dos cosas; dependen de $f\colon A \to B$.
 - [[funcion-inversa|Inversa]]: despejar $x$ en $y = f(x)$ e intercambiar. Solo si $f$ es inyectiva.
   Gráfica simétrica respecto de $y = x$. $f^{-1}(x) \ne \frac{1}{f(x)}$.
 

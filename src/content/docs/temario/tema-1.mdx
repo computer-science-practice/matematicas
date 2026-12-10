@@ -515,6 +515,74 @@ lo está.
 
 </Explica>
 
+## Aproximaciones
+
+Los irracionales tienen infinitas cifras decimales, y muchos racionales también ($\frac{2}{3} =
+0{,}666\dots$). Para hacer cuentas con ellos, o para dar una medida, se usa una **aproximación**:
+un número con menos cifras que se le parece mucho. Hay dos formas habituales de conseguirla.
+
+<Explica concepto="truncamiento">
+
+**Truncar** a un orden (las décimas, las centésimas, las milésimas…) es cortar el número ahí y
+quitar todas las cifras que siguen, sin mirarlas:
+
+$$
+3{,}4762 \;\to\; 3{,}47 \quad \text{(truncado a las centésimas)}
+$$
+
+En un número positivo, truncar da siempre una aproximación **por defecto** (algo menor que el
+número), y lo que se pierde es menos de una unidad del último orden: aquí, menos de $0{,}01$.
+
+</Explica>
+
+<Explica concepto="redondeo">
+
+**Redondear** a un orden es quedarse con el valor de ese orden **más cercano** al número. En la
+práctica se mira la primera cifra que se quita:
+
+- si es $5$ o más, la última cifra que se queda **sube** una unidad;
+- si es menor que $5$, se deja **igual**.
+
+$$
+3{,}4762 \;\to\; 3{,}48 \quad \text{(redondeado a las centésimas, porque sigue un } 6\text{)}
+$$
+
+Redondear puede dar una aproximación por defecto o **por exceso** (algo mayor que el número), y el
+error es como mucho **media** unidad del último orden: aquí, como mucho $0{,}005$. Por eso suele
+ser mejor que truncar.
+
+Dos detalles:
+
+- Se mira **solo** la primera cifra que se quita. $2{,}347$ a las décimas es $2{,}3$, porque sigue un
+  $4$; no vale redondear antes a $2{,}35$ y luego otra vez a $2{,}4$.
+- Al subir un $9$ hay **arrastre**: $4{,}996$ a las centésimas es $5{,}00$.
+
+| Número | Truncado a las centésimas | Redondeado a las centésimas |
+|---|---|---|
+| $\pi = 3{,}14159\dots$ | $3{,}14$ | $3{,}14$ |
+| $\frac{2}{3} = 0{,}666\dots$ | $0{,}66$ | $0{,}67$ |
+| $\sqrt{2} = 1{,}41421\dots$ | $1{,}41$ | $1{,}41$ |
+| $4{,}996$ | $4{,}99$ | $5{,}00$ |
+
+</Explica>
+
+<Explica concepto="error-de-una-aproximacion">
+
+Al aproximar se comete un **error**. Si $x$ es el valor real y $a$ su aproximación:
+
+- El **error absoluto** es la distancia entre los dos, $E_a = |x - a|$.
+- El **error relativo** compara ese error con el tamaño del valor real, $E_r = \dfrac{|x - a|}{|x|}$,
+  y se suele dar en porcentaje.
+
+El error absoluto solo no dice si una aproximación es buena: equivocarse en $1$ metro es mucho al
+medir una habitación y nada al medir una carretera. El relativo sí lo dice.
+
+**Ejemplo.** Al redondear $3{,}4762$ a $3{,}48$, el error absoluto es $|3{,}4762 - 3{,}48| =
+0{,}0038$. Si una pieza mide $250$ mm y se anota $248$ mm, el error absoluto es $2$ mm y el
+relativo, $\frac{2}{250} = 0{,}008$, es decir, un $0{,}8\ \%$.
+
+</Explica>
+
 ## Notación científica
 
 <Explica concepto="notacion-cientifica">

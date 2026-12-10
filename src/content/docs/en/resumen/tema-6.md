@@ -38,7 +38,10 @@ sidebar:
   the zeros of the denominator).
 - [[composicion-de-funciones|Composition]]: $(g \circ f)(x) = g(f(x))$, $f$ first. Not
   commutative.
-- [[funcion-inversa|Inverse]]: solve $y = f(x)$ for $x$ and swap. Only if $f$ is one-to-one. Graph
+- [[funcion-inyectiva|Injective]]: different values, different images (no horizontal line cuts it
+  twice). [[funcion-sobreyectiva|Surjective]] or onto: the range is the whole codomain.
+  [[funcion-biyectiva|Bijective]]: both; they depend on $f\colon A \to B$.
+- [[funcion-inversa|Inverse]]: solve $y = f(x)$ for $x$ and swap. Only if $f$ is injective. Graph
   symmetric about $y = x$. $f^{-1}(x) \ne \frac{1}{f(x)}$.
 
 ## Piecewise

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- redondeo
+enunciado:
+  es: Redondea $12{,}85$ a las décimas.
+  en: Round $12{,}85$ to tenths.
+respuesta:
+  valor: 12,9
+forma: decimal
+pistas:
+- es: 'Mira la primera cifra que se quita: si es $5$ o más, la anterior sube.'
+  en: 'Look at the first digit removed: if it is $5$ or more, the one before goes up.'
+explicacion:
+  es: Al [[redondeo|redondear]] a las décimas, la cifra que se quita es un $5$, así que el $8$ sube a
+    $9$. Queda $12{,}9$.
+  en: When [[redondeo|rounding]] to tenths, the digit removed is a $5$, so the $8$ goes up to $9$. The
+    result is $12{,}9$.

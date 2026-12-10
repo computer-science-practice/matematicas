@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- error-de-una-aproximacion
+enunciado:
+  es: Una pieza mide $250$ mm y se anota $248$ mm. ¿Cuál es el error relativo? Escríbelo como número,
+    no en porcentaje.
+  en: A part measures $250$ mm and $248$ mm is written down. What is the relative error? Write it as a
+    number, not as a percentage.
+respuesta:
+  valor: 0,008
+pistas:
+- es: 'Primero el error absoluto: $|250 - 248|$.'
+  en: 'First the absolute error: $|250 - 248|$.'
+- es: El error relativo divide el error absoluto entre el valor real.
+  en: The relative error divides the absolute error by the true value.
+explicacion:
+  es: El error absoluto es $|250 - 248| = 2$ mm, y el [[error-de-una-aproximacion|error relativo]], $\frac{2}{250}
+    = 0{,}008$, es decir, un $0{,}8\ \%$. Si se dividiera entre $248$ (la aproximación) saldría algo distinto.
+  en: The absolute error is $|250 - 248| = 2$ mm, and the [[error-de-una-aproximacion|relative error]]
+    is $\frac{2}{250} = 0{,}008$, that is, $0{,}8\ \%$. Dividing by $248$ (the approximation) would give
+    something different.

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- redondeo
+enunciado:
+  es: Redondea $0{,}0349$ a las milésimas.
+  en: Round $0{,}0349$ to thousandths.
+respuesta:
+  valor: 0,035
+forma: decimal
+pistas:
+- es: 'Mira la primera cifra que se quita: si es $5$ o más, la anterior sube.'
+  en: 'Look at the first digit removed: if it is $5$ or more, the one before goes up.'
+explicacion:
+  es: Al [[redondeo|redondear]] a las milésimas, la cifra que se quita es un $9$, así que el $4$ sube
+    a $5$. Queda $0{,}035$.
+  en: When [[redondeo|rounding]] to thousandths, the digit removed is a $9$, so the $4$ goes up to $5$.
+    The result is $0{,}035$.

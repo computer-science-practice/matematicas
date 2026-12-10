@@ -285,6 +285,83 @@ very useful for differentiating, in topic 11.
 
 </Explica>
 
+## Injective, surjective and bijective
+
+<Explica concepto="funcion-inyectiva">
+
+For these three properties the formula is not enough: you also have to say between which sets the
+function goes. It is written $f\colon A \to B$, where $A$ is the **starting** set (the domain) and
+$B$ is the **codomain**, where the images land. With the same formula, changing $A$ or $B$ can
+change the answer.
+
+A function is **injective** (or **one-to-one**) if different values of $x$ always have different
+images:
+
+$$
+x_1 \ne x_2 \;\Rightarrow\; f(x_1) \ne f(x_2).
+$$
+
+In other words: each value of $B$ has **at most one** preimage. To show that a function is not
+injective, one pair with the same image is enough; to show that it is, you have to reason in
+general, usually starting from $f(x_1) = f(x_2)$ and reaching $x_1 = x_2$.
+
+On the graph it is seen with horizontal lines: it is injective if none of them cuts it more than
+once.
+
+**Example.** $f(x) = 2x + 1$ is injective on $\mathbb{R}$: if $2x_1 + 1 = 2x_2 + 1$, then
+$x_1 = x_2$. On the other hand, $g(x) = x^2$ is not, because $g(2) = g(-2) = 4$: the line $y = 4$
+cuts its graph twice.
+
+<Grafica
+	descripcion="The parabola y = x² and the horizontal line y = 4, drawn dashed, which cuts it at two points: x = −2 and x = 2."
+	x={[-4, 4]} y={[-1, 7]}
+	curvas={[
+		{ f: (x) => x * x, etiqueta: '$g(x) = x^2$' },
+		{ f: () => 4, etiqueta: '$y = 4$', discontinua: true, color: 2 },
+	]}
+	puntos={[{ x: -2, y: 4 }, { x: 2, y: 4 }]}
+/>
+
+</Explica>
+
+<Explica concepto="funcion-sobreyectiva">
+
+A function $f\colon A \to B$ is **surjective** (or **onto**) if every value of $B$ is the image of
+some value of $A$: each value of the codomain has **at least one** preimage. It is the same as
+saying that its range is all of $B$.
+
+To check it, take any $y$ in $B$ and look for an $x$ in $A$ with $f(x) = y$. On the graph: every
+horizontal line at a height in $B$ cuts it at least once.
+
+**Example.** $f\colon \mathbb{R} \to \mathbb{R}$, $f(x) = 2x + 1$, is surjective: given $y$, the
+value $x = \frac{y - 1}{2}$ satisfies $f(x) = y$. On the other hand, $g\colon \mathbb{R} \to
+\mathbb{R}$, $g(x) = x^2$, is not: no $x$ gives $-4$. But if the codomain is its range,
+$g\colon \mathbb{R} \to [0, +\infty)$ is surjective.
+
+</Explica>
+
+<Explica concepto="funcion-biyectiva">
+
+A function is **bijective** if it is both injective and surjective: each value of $B$ has
+**exactly one** preimage. It is the ideal situation for undoing the function, and that is why the
+bijective functions are exactly the ones that have an inverse $f^{-1}\colon B \to A$, covered in
+the next section.
+
+With $g(x) = x^2$ and different sets, every case appears:
+
+| Function | Injective | Surjective | Bijective |
+|---|---|---|---|
+| $g\colon \mathbb{R} \to \mathbb{R}$ | No | No | No |
+| $g\colon [0, +\infty) \to \mathbb{R}$ | Yes | No | No |
+| $g\colon \mathbb{R} \to [0, +\infty)$ | No | Yes | No |
+| $g\colon [0, +\infty) \to [0, +\infty)$ | Yes | Yes | Yes |
+
+The table shows how to fix each failure: if it is not injective, **restrict the starting set** to a
+stretch where it does not repeat values; if it is not surjective, **shrink the codomain** to its
+range.
+
+</Explica>
+
 ## Inverse function
 
 <Explica concepto="funcion-inversa">
@@ -296,10 +373,10 @@ $$
 (f^{-1} \circ f)(x) = x, \qquad (f \circ f^{-1})(x) = x.
 $$
 
-Not every function has an inverse. It must be **one-to-one**: different values of $x$ must have
-different images; otherwise the inverse would not know which one to go back to. $x^2$ is not
-one-to-one, because $2$ and $-2$ have the same image; restricted to $[0, +\infty)$ it is, and its
-inverse is $\sqrt{x}$.
+Not every function has an inverse. It must be **injective**: if two values of $x$ had the same
+image, the inverse would not know which one to go back to. Then $f^{-1}$ goes from the range of $f$
+to its domain; seen between those two sets, $f$ is bijective. $x^2$ is not injective, because $2$
+and $-2$ have the same image; restricted to $[0, +\infty)$ it is, and its inverse is $\sqrt{x}$.
 
 **How to find it.** Write $y = f(x)$, solve for $x$ and swap the names of the variables:
 

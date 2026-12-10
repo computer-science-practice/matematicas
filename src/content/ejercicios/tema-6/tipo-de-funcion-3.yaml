@@ -1,0 +1,53 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-inyectiva
+- funcion-sobreyectiva
+- funcion-biyectiva
+enunciado:
+  es: ¿Cómo es la función $f\colon \{1, 2, 3\} \to \{2, 3, 4, 5\}$, $f(n) = n + 1$?
+  en: What kind of function is $f\colon \{1, 2, 3\} \to \{2, 3, 4, 5\}$, $f(n) = n + 1$?
+opciones:
+- texto:
+    es: Biyectiva
+    en: Bijective
+  porque:
+    es: 'No. Es [[funcion-inyectiva|inyectiva]]: las imágenes $2$, $3$ y $4$ son distintas. No es [[funcion-sobreyectiva|sobreyectiva]]:
+      el $5$ no es imagen de ningún valor.'
+    en: 'No. It is [[funcion-inyectiva|injective]]: the images $2$, $3$ and $4$ are all different. It
+      is not [[funcion-sobreyectiva|surjective]]: $5$ is not the image of any value.'
+- texto:
+    es: Inyectiva, pero no sobreyectiva
+    en: Injective, but not surjective
+  correcta: true
+  porque:
+    es: 'Sí. Es [[funcion-inyectiva|inyectiva]]: las imágenes $2$, $3$ y $4$ son distintas. No es [[funcion-sobreyectiva|sobreyectiva]]:
+      el $5$ no es imagen de ningún valor.'
+    en: 'Yes. It is [[funcion-inyectiva|injective]]: the images $2$, $3$ and $4$ are all different. It
+      is not [[funcion-sobreyectiva|surjective]]: $5$ is not the image of any value.'
+- texto:
+    es: Sobreyectiva, pero no inyectiva
+    en: Surjective, but not injective
+  porque:
+    es: 'No. Es [[funcion-inyectiva|inyectiva]]: las imágenes $2$, $3$ y $4$ son distintas. No es [[funcion-sobreyectiva|sobreyectiva]]:
+      el $5$ no es imagen de ningún valor.'
+    en: 'No. It is [[funcion-inyectiva|injective]]: the images $2$, $3$ and $4$ are all different. It
+      is not [[funcion-sobreyectiva|surjective]]: $5$ is not the image of any value.'
+- texto:
+    es: Ni inyectiva ni sobreyectiva
+    en: Neither injective nor surjective
+  porque:
+    es: 'No. Es [[funcion-inyectiva|inyectiva]]: las imágenes $2$, $3$ y $4$ son distintas. No es [[funcion-sobreyectiva|sobreyectiva]]:
+      el $5$ no es imagen de ningún valor.'
+    en: 'No. It is [[funcion-inyectiva|injective]]: the images $2$, $3$ and $4$ are all different. It
+      is not [[funcion-sobreyectiva|surjective]]: $5$ is not the image of any value.'
+pistas:
+- es: Calcula las tres imágenes y compáralas con el conjunto de llegada.
+  en: Compute the three images and compare them with the codomain.
+- es: Para ser sobreyectiva, el recorrido tiene que ser todo el conjunto de llegada.
+  en: To be surjective, the range must be the whole codomain.
+explicacion:
+  es: 'Es [[funcion-inyectiva|inyectiva]]: las imágenes $2$, $3$ y $4$ son distintas. No es [[funcion-sobreyectiva|sobreyectiva]]:
+    el $5$ no es imagen de ningún valor. Por tanto no es [[funcion-biyectiva|biyectiva]].'
+  en: 'It is [[funcion-inyectiva|injective]]: the images $2$, $3$ and $4$ are all different. It is not
+    [[funcion-sobreyectiva|surjective]]: $5$ is not the image of any value. Therefore it is not [[funcion-biyectiva|bijective]].'

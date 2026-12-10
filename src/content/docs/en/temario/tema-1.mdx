@@ -523,6 +523,75 @@ not.
 
 </Explica>
 
+## Approximations
+
+Irrational numbers have infinitely many decimal digits, and so do many rational ones ($\frac{2}{3} =
+0{,}666\dots$). To compute with them, or to give a measurement, an **approximation** is used: a
+number with fewer digits that is very close to it. There are two usual ways to get one.
+
+<Explica concepto="truncamiento">
+
+**Truncating** to a place (tenths, hundredths, thousandths…) means cutting the number there and
+removing all the following digits, without looking at them:
+
+$$
+3{,}4762 \;\to\; 3{,}47 \quad \text{(truncated to hundredths)}
+$$
+
+For a positive number, truncating always gives an approximation **from below** (slightly smaller
+than the number), and what is lost is less than one unit of the last place: here, less than
+$0{,}01$.
+
+</Explica>
+
+<Explica concepto="redondeo">
+
+**Rounding** to a place means keeping the value at that place **closest** to the number. In
+practice, look at the first digit removed:
+
+- if it is $5$ or more, the last digit kept **goes up** by one;
+- if it is less than $5$, it **stays the same**.
+
+$$
+3{,}4762 \;\to\; 3{,}48 \quad \text{(rounded to hundredths, because a } 6 \text{ follows)}
+$$
+
+Rounding can give an approximation from below or **from above** (slightly larger than the number),
+and the error is at most **half** a unit of the last place: here, at most $0{,}005$. That is why it
+is usually better than truncating.
+
+Two details:
+
+- Look **only** at the first digit removed. $2{,}347$ to tenths is $2{,}3$, because a $4$ follows;
+  you cannot first round to $2{,}35$ and then again to $2{,}4$.
+- When a $9$ goes up there is a **carry**: $4{,}996$ to hundredths is $5{,}00$.
+
+| Number | Truncated to hundredths | Rounded to hundredths |
+|---|---|---|
+| $\pi = 3{,}14159\dots$ | $3{,}14$ | $3{,}14$ |
+| $\frac{2}{3} = 0{,}666\dots$ | $0{,}66$ | $0{,}67$ |
+| $\sqrt{2} = 1{,}41421\dots$ | $1{,}41$ | $1{,}41$ |
+| $4{,}996$ | $4{,}99$ | $5{,}00$ |
+
+</Explica>
+
+<Explica concepto="error-de-una-aproximacion">
+
+Approximating introduces an **error**. If $x$ is the true value and $a$ its approximation:
+
+- The **absolute error** is the distance between them, $E_a = |x - a|$.
+- The **relative error** compares that error with the size of the true value,
+  $E_r = \dfrac{|x - a|}{|x|}$, and is often given as a percentage.
+
+The absolute error alone does not say whether an approximation is good: being $1$ metre off is a lot
+when measuring a room and nothing when measuring a road. The relative error does say it.
+
+**Example.** When rounding $3{,}4762$ to $3{,}48$, the absolute error is $|3{,}4762 - 3{,}48| =
+0{,}0038$. If a part measures $250$ mm and $248$ mm is written down, the absolute error is $2$ mm
+and the relative error is $\frac{2}{250} = 0{,}008$, that is, $0{,}8\ \%$.
+
+</Explica>
+
 ## Scientific notation
 
 <Explica concepto="notacion-cientifica">

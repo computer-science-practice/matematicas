@@ -8,6 +8,7 @@
 //     soluciones: ["2", "-3"]          # [] si no tiene solución
 //     punto: ["1", "-2"]
 //     intervalo: "(-inf; 2] U (3; inf)"
+//     matriz: [["1", "2"], ["3", "4"]]
 //   variables: [x]        # si la respuesta es una expresión con variables
 //   forma: fraccion       # si se pide una forma (ver src/math/forms.js)
 //   etiqueta: { es: "$x =$", en: "$x =$" }   # lo que va delante del campo (opcional)
@@ -31,6 +32,7 @@ export const mathExercise = z
 				soluciones: z.array(expression).optional(),
 				punto: z.array(expression).min(2).optional(),
 				intervalo: z.string().min(1).optional(),
+				matriz: z.array(z.array(expression).min(1)).min(1).optional(),
 			})
 			.strict(),
 		variables: z.array(z.string().regex(/^[a-z]$/)).default([]),

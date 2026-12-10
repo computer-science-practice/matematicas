@@ -4,7 +4,7 @@
 // calculadora (toolkit), así que lo que se ve es exactamente lo que se ha leído: los paréntesis
 // que sobran no salen y los que hacen falta se ponen.
 
-import { read, readSet, splitList, unwrap } from './answer.js';
+import { read, readMatrix, readSet, splitList, unwrap } from './answer.js';
 
 /** @typedef {import('@computer-science-practice/toolkit/calculator').Node} Node */
 
@@ -149,7 +149,7 @@ function endpointLatex(/** @type {string} */ text) {
 /**
  * Vista previa de una respuesta según su variante. Lanza `AnswerError` si no se lee.
  * @param {string} text
- * @param {'valor' | 'soluciones' | 'punto' | 'intervalo'} variant
+ * @param {'valor' | 'soluciones' | 'punto' | 'intervalo' | 'matriz'} variant
  * @param {string[]} [variables]
  */
 export function previewLatex(text, variant, variables = []) {
@@ -178,5 +178,9 @@ export function previewLatex(text, variant, variables = []) {
 				})
 				.join(' \\cup ');
 		}
+		case 'matriz':
+			return `\\begin{pmatrix} ${readMatrix(text, variables)
+				.map((row) => row.map(toLatex).join(' & '))
+				.join(' \\\\ ')} \\end{pmatrix}`;
 	}
 }

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import katex from 'katex';
 import { parse } from '@computer-science-practice/toolkit/calculator';
-import { toLatex } from '../src/math/latex.js';
+import { previewLatex, toLatex } from '../src/math/latex.js';
 
 const tex = (text, variables = ['x', 'y']) => toLatex(parse(text, { variables, memory: false, autoClose: false }));
 
@@ -29,6 +29,11 @@ test('vista previa: lo leído, en LaTeX', () => {
 	assert.equal(tex('3,2E5'), '3{,}2 \\cdot 10^{5}');
 	assert.equal(tex('abs(x)'), '\\left|x\\right|');
 	assert.equal(tex('x²'), 'x^{2}');
+});
+
+test('vista previa de una matriz', () => {
+	assert.equal(previewLatex('1, 2; 3/4, x', 'matriz', ['x']), '\\begin{pmatrix} 1 & 2 \\\\ \\dfrac{3}{4} & x \\end{pmatrix}');
+	assert.doesNotThrow(() => katex.renderToString(previewLatex('(1, 0; 0, 1)', 'matriz'), { throwOnError: true }));
 });
 
 test('todo lo que sale se puede dibujar con KaTeX', () => {

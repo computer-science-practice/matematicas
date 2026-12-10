@@ -13,6 +13,8 @@
 //   sin soluciones, la casilla «No tiene solución».
 // - `punto`: coordenadas en orden, con o sin paréntesis: `(1; -2)`.
 // - `intervalo`: intervalos unidos con `U` o `∪`: `(-inf; 2] U [3; +inf)`, `R`, `∅`.
+// - `matriz`: por filas; los elementos, separados por una coma y un espacio, y las filas, por `;`:
+//   `1, 2; 3, 4`. Puede ir entre paréntesis o corchetes.
 
 import { CalculatorError, evaluateTree, parse } from '@computer-science-practice/toolkit/calculator';
 import { FORMS, matchesForm } from './forms.js';
@@ -22,14 +24,14 @@ import { FORMS, matchesForm } from './forms.js';
 export { FORMS };
 
 /** Variantes de respuesta. */
-export const VARIANTS = /** @type {const} */ (['valor', 'soluciones', 'punto', 'intervalo']);
+export const VARIANTS = /** @type {const} */ (['valor', 'soluciones', 'punto', 'intervalo', 'matriz']);
 
 /** Error al leer lo que ha escrito el alumno; `code` elige el mensaje. */
 export class AnswerError extends Error {
 	/**
 	 * @param {string} code `empty`, `syntax`, `parenthesis`, `unknown`, `arguments`, `math`,
 	 *   `overflow` (del motor) o `separator`, `bracket`, `infinity`, `order`, `size` (de las listas
-	 *   e intervalos).
+	 *   e intervalos) o `rows`, `dimension` (de las matrices).
 	 * @param {string} [detail]
 	 */
 	constructor(code, detail) {
@@ -37,6 +39,8 @@ export class AnswerError extends Error {
 		this.name = 'AnswerError';
 		this.code = code;
 		this.detail = detail;
+		/** @type {number | string | undefined} Elemento de la lista (desde 1) o casilla de la matriz. */
+		this.item = undefined;
 	}
 }
 
@@ -144,13 +148,13 @@ function topLevel(/** @type {string} */ text) {
  * @typedef {{ result: 'correct' }
  *   | { result: 'incorrect'; reason?: 'missing' | 'extra' | 'none' | 'some' }
  *   | { result: 'form'; form: string }
- *   | { result: 'error'; code: string; detail?: string; item?: number }} Check
+ *   | { result: 'error'; code: string; detail?: string; item?: number | string }} Check
  */
 
 /**
  * Ejercicio, tal como está en su YAML.
  * @typedef {object} MathExercise
- * @property {{ valor?: string; soluciones?: string[]; punto?: string[]; intervalo?: string }} respuesta
+ * @property {{ valor?: string; soluciones?: string[]; punto?: string[]; intervalo?: string; matriz?: string[][] }} respuesta
  * @property {string[]} [variables]
  * @property {string} [forma]
  */
@@ -178,9 +182,11 @@ export function checkAnswer(exercise, { text, none = false }) {
 				return checkPoint(exercise, text);
 			case 'intervalo':
 				return sameSet(readSet(exercise.respuesta.intervalo ?? ''), readSet(text)) ? { result: 'correct' } : { result: 'incorrect' };
+			case 'matriz':
+				return checkMatrix(exercise, text);
 		}
 	} catch (error) {
-		if (error instanceof AnswerError) return { result: 'error', code: error.code, detail: error.detail, item: /** @type {any} */ (error).item };
+		if (error instanceof AnswerError) return { result: 'error', code: error.code, detail: error.detail, item: error.item };
 		throw error;
 	}
 }
@@ -270,6 +276,81 @@ function checkPoint(exercise, text) {
 	return { result: 'correct' };
 }
 
+/** Quita unos corchetes que envuelvan todo: `[1, 2; 3, 4]` → `1, 2; 3, 4`. */
+function unwrapBrackets(/** @type {string} */ text) {
+	const trimmed = unwrap(text);
+	if (!trimmed.startsWith('[') || !trimmed.endsWith(']')) return trimmed;
+	let depth = 0;
+	for (let index = 0; index < trimmed.length; index++) {
+		if ('([{'.includes(trimmed[index])) depth++;
+		else if (')]}'.includes(trimmed[index])) depth--;
+		if (depth === 0 && index < trimmed.length - 1) return trimmed;
+	}
+	return trimmed.slice(1, -1);
+}
+
+/**
+ * Lee una matriz escrita por filas: `1, 2; 3, 4`. Todas las filas tienen que tener los mismos
+ * elementos; un error dice en qué casilla está («(fila, columna)»).
+ * @param {string} text
+ * @param {string[]} [variables]
+ * @returns {Node[][]}
+ */
+export function readMatrix(text, variables = []) {
+	if (!text.trim()) throw new AnswerError('empty');
+	const inner = unwrapBrackets(text);
+	const rows = rowTexts(inner).map((row, r) =>
+		splitList(row).map((cell, c) => {
+			try {
+				return read(cell, variables);
+			} catch (error) {
+				if (error instanceof AnswerError) error.item = `(${r + 1}, ${c + 1})`;
+				throw error;
+			}
+		}),
+	);
+	if (rows.some((row) => row.length !== rows[0].length)) throw new AnswerError('rows');
+	return rows;
+}
+
+/** Las filas: el texto partido por los `;` de primer nivel. */
+function rowTexts(/** @type {string} */ text) {
+	const rows = [];
+	let start = 0;
+	let depth = 0;
+	for (let index = 0; index < text.length; index++) {
+		const character = text[index];
+		if ('([{'.includes(character)) depth++;
+		else if (')]}'.includes(character)) depth--;
+		else if (depth === 0 && character === ';') {
+			rows.push(text.slice(start, index));
+			start = index + 1;
+		}
+	}
+	rows.push(text.slice(start));
+	return rows;
+}
+
+/**
+ * @param {MathExercise} exercise
+ * @param {string} text
+ * @returns {Check}
+ */
+function checkMatrix(exercise, text) {
+	const variables = exercise.variables ?? [];
+	const expected = (exercise.respuesta.matriz ?? []).map((row) => row.map((cell) => read(cell, variables)));
+	const given = readMatrix(text, variables);
+	if (given.length !== expected.length || given[0].length !== expected[0].length) {
+		throw new AnswerError('dimension', `${expected.length} × ${expected[0].length}`);
+	}
+	const same = expected.every((row, r) => row.every((cell, c) => equivalent(cell, given[r][c], variables)));
+	if (!same) return { result: 'incorrect' };
+	if (exercise.forma && given.flat().some((item) => !matchesForm(item, /** @type {string} */ (exercise.forma)))) {
+		return { result: 'form', form: /** @type {string} */ (exercise.forma) };
+	}
+	return { result: 'correct' };
+}
+
 /** @typedef {{ low: number; high: number; lowClosed: boolean; highClosed: boolean }} Interval */
 
 /** Un extremo: un número o ±infinito. */
@@ -353,7 +434,13 @@ export function exerciseProblem(exercise) {
 	try {
 		/** @type {string[]} */
 		const texts =
-			variant === 'valor' ? [exercise.respuesta.valor ?? ''] : variant === 'intervalo' ? [] : (exercise.respuesta[variant] ?? []);
+			variant === 'valor'
+				? [exercise.respuesta.valor ?? '']
+				: variant === 'intervalo'
+					? []
+					: variant === 'matriz'
+						? (exercise.respuesta.matriz ?? []).flat()
+						: (exercise.respuesta[variant] ?? []);
 		for (const text of texts) {
 			const node = read(text, variables);
 			if (variables.length === 0 && value(node) === null) return `«${text}» no se puede calcular.`;
@@ -361,6 +448,12 @@ export function exerciseProblem(exercise) {
 		}
 		if (variant === 'intervalo') readSet(exercise.respuesta.intervalo ?? '');
 		if (variant === 'punto' && texts.length < 2) return 'Un punto tiene al menos dos coordenadas.';
+		if (variant === 'matriz') {
+			const rows = exercise.respuesta.matriz ?? [];
+			if (rows.length === 0 || rows.some((row) => row.length === 0 || row.length !== rows[0].length)) {
+				return 'Una matriz tiene al menos una fila, y todas con los mismos elementos.';
+			}
+		}
 		return null;
 	} catch (error) {
 		if (error instanceof AnswerError) return `La respuesta no se lee: ${error.message}`;

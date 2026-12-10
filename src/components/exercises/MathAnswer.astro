@@ -2,7 +2,8 @@
 // Respuesta de un ejercicio de Matemáticas (`tipo: matematica`): un campo de texto que se
 // escribe con el teclado normal (`3/4`, `raiz(2)`, `x^2`), una vista previa con la fórmula tal
 // como se ha leído y una fila de botones para el móvil. Según la variante, una lista de
-// soluciones (con la casilla «No tiene solución»), un punto o un conjunto de intervalos. Se
+// soluciones (con la casilla «No tiene solución»), un punto, un conjunto de intervalos o una
+// matriz (por filas: `1, 2; 3, 4`). Se
 // corrige por lo que vale (src/math/answer.js). La tarjeta común (toolkit) pone el resto.
 import { variantOf } from '../../math/answer.js';
 
@@ -25,7 +26,9 @@ const solution: string =
 			? exercise.respuesta.soluciones.join('; ')
 			: variant === 'punto'
 				? `(${exercise.respuesta.punto.join('; ')})`
-				: exercise.respuesta.intervalo;
+				: variant === 'matriz'
+					? exercise.respuesta.matriz.map((row: string[]) => row.join(', ')).join('; ')
+					: exercise.respuesta.intervalo;
 
 const symbols = [
 	{ insert: '/', label: 'fraction', show: 'a/b' },
@@ -43,16 +46,18 @@ const symbols = [
 				{ insert: ' U ', label: 'union', show: '∪' },
 			]
 		: []),
-	...(variant !== 'valor' ? [{ insert: '; ', label: 'separator', show: ';' }] : []),
+	...(variant === 'matriz' ? [{ insert: ', ', label: 'nextElement', show: ',' }] : []),
+	...(variant !== 'valor' ? [{ insert: '; ', label: variant === 'matriz' ? 'nextRow' : 'separator', show: ';' }] : []),
 	...exercise.variables.map((name: string) => ({ insert: name, label: null, show: name })),
 ];
 
 const messageKeys = [
 	'preview',
 	'item',
+	'cell',
 	...['missing', 'extra', 'none', 'some'].map((reason) => `reason.${reason}`),
 	...(exercise.forma ? [`form.${exercise.forma}`] : []),
-	...['empty', 'syntax', 'parenthesis', 'unknown', 'arguments', 'math', 'overflow', 'separator', 'bracket', 'infinity', 'order', 'size'].map(
+	...['empty', 'syntax', 'parenthesis', 'unknown', 'arguments', 'math', 'overflow', 'separator', 'bracket', 'infinity', 'order', 'size', 'rows', 'dimension'].map(
 		(code) => `error.${code}`,
 	),
 ];
@@ -129,7 +134,7 @@ const data = { respuesta: exercise.respuesta, variables: exercise.variables, for
 
 	class MathAnswer extends HTMLElement {
 		exercise: MathExercise = JSON.parse(this.dataset.exercise ?? '{}');
-		variant = this.dataset.variant as 'valor' | 'soluciones' | 'punto' | 'intervalo';
+		variant = this.dataset.variant as 'valor' | 'soluciones' | 'punto' | 'intervalo' | 'matriz';
 		messages: Record<string, string> = JSON.parse(this.dataset.messages ?? '{}');
 		input = this.querySelector('.matematicas-answer-input') as HTMLInputElement;
 		none = this.querySelector<HTMLInputElement>('.matematicas-answer-none input');
@@ -183,9 +188,10 @@ const data = { respuesta: exercise.respuesta, variables: exercise.variables, for
 		}
 
 		/** Mensaje de un error de lectura, con el elemento de la lista donde está. */
-		errorMessage(error: { code: string; detail?: string; item?: number }) {
+		errorMessage(error: { code: string; detail?: string; item?: number | string }) {
 			const message = (this.messages[`error.${error.code}`] ?? this.messages['error.syntax']).replace('{detail}', error.detail ?? '');
-			return error.item && this.variant !== 'valor' ? this.messages.item.replace('{item}', String(error.item)) + message : message;
+			if (!error.item || this.variant === 'valor') return message;
+			return this.messages[this.variant === 'matriz' ? 'cell' : 'item'].replace('{item}', String(error.item)) + message;
 		}
 
 		/** Vista previa al escribir; los errores de lectura se dicen al comprobar o al pararse. */

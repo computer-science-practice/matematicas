@@ -111,6 +111,17 @@ test('punto: coordenadas en orden', () => {
 	assert.equal(checkAnswer(exercise, { text: '(1; -2; 3)' }).code, 'size');
 });
 
+test('matriz: por filas, elemento a elemento', () => {
+	const exercise = { respuesta: { matriz: [['1', '-2'], ['1/2', '0']] } };
+	for (const text of ['1, -2; 1/2, 0', '(1, -2; 0,5, 0)', '[1, -2; 2/4, 0]', '1 , -2 ;0.5 , 0']) assert.equal(result(exercise, text), 'correct', text);
+	assert.equal(result(exercise, '1, -2; 0, 1/2'), 'incorrect');
+	assert.equal(checkAnswer(exercise, { text: '1, -2, 1/2, 0' }).code, 'dimension');
+	assert.equal(checkAnswer(exercise, { text: '1, -2; 1/2' }).code, 'rows');
+	assert.deepEqual(checkAnswer(exercise, { text: '1, -2; 1/, 0' }), { result: 'error', code: 'syntax', detail: undefined, item: '(2, 1)' });
+	assert.equal(exerciseProblem({ respuesta: { matriz: [['1', '2'], ['3']] } }) !== null, true, 'filas desiguales');
+	assert.equal(exerciseProblem({ respuesta: { matriz: [['1', '2'], ['3', '4']] } }), null);
+});
+
 test('intervalos y uniones', () => {
 	assert.deepEqual(splitList('1,5; 3'), ['1,5', '3']);
 	assert.deepEqual(splitList('1, 5'), ['1', '5']);

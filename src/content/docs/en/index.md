@@ -17,6 +17,8 @@ memory at your own pace.
 - **Summary**: each topic on one page, for review.
 - **Exercises**: about 140 per topic, easy, intermediate and hard, with hints and instant
   marking by the value of the answer. Each topic also has an exam.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
 - **Resources**: coming soon.
 
 ## The topics
@@ -43,3 +45,6 @@ Each topic builds on the previous ones: if this is your first time, start with t
 10. [Limits and continuity](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. [Derivatives](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
 12. [Integrals](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
+
+Once you have finished the topics in your exam, take the [final exam](examen-final/): tick those
+topics and check whether you can recognise what each question asks for.

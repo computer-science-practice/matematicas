@@ -17,6 +17,8 @@ refresques la memoria a tu ritmo.
 - **Resumen**: cada tema en una página, para repasar.
 - **Ejercicios**: unos 140 por tema, de nivel fácil, medio y difícil, con pistas y corrección al
   momento por lo que vale la respuesta. Cada tema tiene además un examen.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
 - **Recursos**: en preparación.
 
 ## Los temas
@@ -43,3 +45,6 @@ Los temas se apoyan en los anteriores: si es la primera vez, empieza por el 1.
 10. [Límites y continuidad](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 11. [Derivadas](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. [Integrales](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
+
+Cuando hayas terminado los temas que entran en tu examen, haz el [examen final](examen-final/):
+marca esos temas y comprueba si sabes reconocer qué pide cada pregunta.

@@ -20,7 +20,7 @@ memory at your own pace.
   choosing the one that matches a function. Each topic also has an exam.
 - **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
   choose, without knowing which topic each one comes from.
-- **Resources**: coming soon.
+- **[Resources](recursos/)**: videos, open books and external tools.
 
 ## The topics
 

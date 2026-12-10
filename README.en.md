@@ -15,7 +15,7 @@ Website: https://computer-science-practice.github.io/matematicas/en/
 | Summary | A condensed version of each topic, for review. |
 | Exercises | About 140 per topic, at three levels, with hints and instant marking, and an exam per topic. From topic 6 on, also with graphs. |
 | Final exam | Ten random questions from the topics you choose. |
-| Resources | Coming soon. |
+| Resources | Videos, open books and external tools. |
 
 Twelve topics in three blocks: numbers and algebra (numbers, equations and inequalities, systems
 of equations, polynomials and matrices), functions (functions, polynomial functions,

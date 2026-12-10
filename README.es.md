@@ -16,7 +16,7 @@ Web: https://computer-science-practice.github.io/matematicas/
 | Resumen | Versión condensada de cada tema, para repasar. |
 | Ejercicios | Unos 140 por tema, de tres niveles, con pistas y corrección al momento, y un examen por tema. Desde el tema 6, también con gráficas. |
 | Examen final | Diez preguntas al azar de los temas que elijas. |
-| Recursos | En preparación. |
+| Recursos | Vídeos, libros abiertos y herramientas externas. |
 
 Doce temas en tres bloques: números y álgebra (números, ecuaciones e inecuaciones, sistemas de
 ecuaciones, polinomios y matrices), funciones (funciones, funciones polinómicas, trigonometría,

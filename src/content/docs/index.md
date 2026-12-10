@@ -20,7 +20,7 @@ refresques la memoria a tu ritmo.
   elegir la que corresponde a una función. Cada tema tiene además un examen.
 - **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
   elijas, sin saber de cuál es cada una.
-- **Recursos**: en preparación.
+- **[Recursos](recursos/)**: vídeos, libros abiertos y herramientas externas.
 
 ## Los temas
 

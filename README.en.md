@@ -16,6 +16,7 @@ Website: https://computer-science-practice.github.io/matematicas/en/
 | Exercises | About 140 per topic, at three levels, with hints and instant marking, and an exam per topic. From topic 6 on, also with graphs. |
 | Final exam | Ten random questions from the topics you choose. |
 | Resources | Videos, open books and external tools. |
+| References | Where the material comes from, with the subject's bibliography. |
 
 Everything is available in Spanish and English. Spanish is the reference version.
 

@@ -15,9 +15,9 @@ memory at your own pace.
 - **Concepts**: one card per definition, property or method. Linked terms in the text open a
   small popup with the definition, without leaving the page.
 - **Summary**: each topic on one page, for review.
-- **Exercises** and **Resources**: coming soon.
-
-The course is in preparation: the topics will be published one by one.
+- **Exercises**: about 140 per topic, easy, intermediate and hard, with hints and instant
+  marking by the value of the answer. Each topic also has an exam.
+- **Resources**: coming soon.
 
 ## The topics
 
@@ -25,21 +25,21 @@ Each topic builds on the previous ones: if this is your first time, start with t
 
 ### Numbers and algebra
 
-1. [Numbers](temario/tema-1/) · [summary](resumen/tema-1/)
-2. [Equations and inequalities](temario/tema-2/) · [summary](resumen/tema-2/)
-3. [Systems of equations](temario/tema-3/) · [summary](resumen/tema-3/)
-4. [Polynomials](temario/tema-4/) · [summary](resumen/tema-4/)
-5. [Matrices](temario/tema-5/) · [summary](resumen/tema-5/)
+1. [Numbers](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
+2. [Equations and inequalities](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
+3. [Systems of equations](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
+4. [Polynomials](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
+5. [Matrices](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
 
 ### Functions
 
-6. [Functions](temario/tema-6/) · [summary](resumen/tema-6/)
-7. [Polynomial functions](temario/tema-7/) · [summary](resumen/tema-7/)
-8. [Trigonometry](temario/tema-8/) · [summary](resumen/tema-8/)
-9. [Exponentials and logarithms](temario/tema-9/) · [summary](resumen/tema-9/)
+6. [Functions](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
+7. [Polynomial functions](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
+8. [Trigonometry](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
+9. [Exponentials and logarithms](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/) · [exam](ejercicios/tema-9/examen/)
 
 ### Calculus
 
-10. [Limits and continuity](temario/tema-10/) · [summary](resumen/tema-10/)
-11. [Derivatives](temario/tema-11/) · [summary](resumen/tema-11/)
-12. [Integrals](temario/tema-12/) · [summary](resumen/tema-12/)
+10. [Limits and continuity](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
+11. [Derivatives](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
+12. [Integrals](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)

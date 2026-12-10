@@ -13,7 +13,7 @@ Website: https://computer-science-practice.github.io/matematicas/en/
 | Lessons | A full explanation of each topic, with worked examples. |
 | Concepts | One card per concept: definitions, properties, methods… |
 | Summary | A condensed version of each topic, for review. |
-| Exercises | Coming soon. |
+| Exercises | About 140 per topic, at three levels, with hints and instant marking, and an exam per topic. |
 | Resources | Coming soon. |
 
 Twelve topics in three blocks: numbers and algebra (numbers, equations and inequalities, systems

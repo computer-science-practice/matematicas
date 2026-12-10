@@ -14,7 +14,7 @@ Web: https://computer-science-practice.github.io/matematicas/
 | Temario | Explicación completa de cada tema, con ejemplos resueltos. |
 | Conceptos | Una ficha por concepto: definiciones, propiedades, métodos… |
 | Resumen | Versión condensada de cada tema, para repasar. |
-| Ejercicios | En preparación. |
+| Ejercicios | Unos 140 por tema, de tres niveles, con pistas y corrección al momento, y un examen por tema. |
 | Recursos | En preparación. |
 
 Doce temas en tres bloques: números y álgebra (números, ecuaciones e inecuaciones, sistemas de

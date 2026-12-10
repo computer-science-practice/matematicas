@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-definida
+enunciado:
+  es: Si $\displaystyle\int_0^5 f(x)\,dx = 7$ y $\displaystyle\int_0^2 f(x)\,dx = 3$, ¿cuánto vale $\displaystyle\int_2^5
+    f(x)\,dx$?
+  en: If $\displaystyle\int_0^5 f(x)\,dx = 7$ and $\displaystyle\int_0^2 f(x)\,dx = 3$, what is $\displaystyle\int_2^5
+    f(x)\,dx$?
+respuesta:
+  valor: '4'
+pistas:
+- es: Parte el intervalo $[0, 5]$ en $[0, 2]$ y $[2, 5]$.
+  en: Split the interval $[0, 5]$ into $[0, 2]$ and $[2, 5]$.
+explicacion:
+  es: $\int_0^5 f = \int_0^2 f + \int_2^5 f$, así que $7 = 3 + \int_2^5 f$ y la integral pedida vale $4$
+    ([[integral-definida|integral definida]]).
+  en: $\int_0^5 f = \int_0^2 f + \int_2^5 f$, so $7 = 3 + \int_2^5 f$ and the requested integral is $4$
+    ([[integral-definida|definite integral]]).

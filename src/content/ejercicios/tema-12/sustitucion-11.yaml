@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{\ln x}{x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{\ln x}{x}\,dx$.
+respuesta:
+  valor: ln(x)^2/2 + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+    $u = $ esa función.
+  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+    $u = $ that function.
+explicacion:
+  es: 'Con $u = \ln x$, $du = \dfrac{dx}{x}$: $\int u\,du = \dfrac{u^2}{2}$. Por tanto, $\displaystyle\int
+    \dfrac{\ln x}{x}\,dx = \dfrac{(\ln x)^2}{2} + C$ ([[integracion-por-sustitucion|integración por sustitución]]).'
+  en: 'With $u = \ln x$, $du = \dfrac{dx}{x}$: $\int u\,du = \dfrac{u^2}{2}$. Therefore $\displaystyle\int
+    \dfrac{\ln x}{x}\,dx = \dfrac{(\ln x)^2}{2} + C$ ([[integracion-por-sustitucion|integration by substitution]]).'

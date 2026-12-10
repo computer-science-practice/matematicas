@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-sustitucion
+- regla-de-barrow
+enunciado:
+  es: A un depósito entra agua con un caudal $q(t) = 20e^{-t/10}$ litros por minuto. ¿Cuántos litros entran
+    en los primeros $10$ minutos?
+  en: Water flows into a tank at a rate of $q(t) = 20e^{-t/10}$ litres per minute. How many litres flow
+    in during the first $10$ minutes?
+respuesta:
+  valor: 200(1 - 1/e)
+pistas:
+- es: La magnitud acumulada es la integral de su ritmo de cambio; para una distancia total, cuenta con
+    valor absoluto los tramos en que la velocidad es negativa.
+  en: The accumulated quantity is the integral of its rate of change; for a total distance, count with
+    absolute value the stretches where the velocity is negative.
+explicacion:
+  es: $\int_0^{10} 20e^{-t/10}\,dt = \left[-200e^{-t/10}\right]_0^{10} = 200 - \dfrac{200}{e} \approx
+    126{,}4$ litros ([[integral-definida|integral definida]]).
+  en: $\int_0^{10} 20e^{-t/10}\,dt = \left[-200e^{-t/10}\right]_0^{10} = 200 - \dfrac{200}{e} \approx
+    126.4$ litres ([[integral-definida|definite integral]]).

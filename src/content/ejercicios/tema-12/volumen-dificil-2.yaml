@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: Halla el volumen del cuerpo que se obtiene al girar alrededor del eje $X$ la gráfica de $y = x^2
+    + 1$ entre $x = 0$ y $x = 1$.
+  en: Find the volume of the solid obtained by rotating the graph of $y = x^2 + 1$ between $x = 0$ and
+    $x = 1$ about the $X$ axis.
+respuesta:
+  valor: 28pi/15
+pistas:
+- es: Usa $V = \pi\int_a^b f(x)^2\,dx$; desarrolla el cuadrado antes de integrar.
+  en: Use $V = \pi\int_a^b f(x)^2\,dx$; expand the square before integrating.
+explicacion:
+  es: $V = \pi\int_0^1 (x^4 + 2x^2 + 1)\,dx = \pi\left(\dfrac{1}{5} + \dfrac{2}{3} + 1\right) = \dfrac{28\pi}{15}$
+    ([[volumen-de-revolucion|volúmenes de revolución]]).
+  en: $V = \pi\int_0^1 (x^4 + 2x^2 + 1)\,dx = \pi\left(\dfrac{1}{5} + \dfrac{2}{3} + 1\right) = \dfrac{28\pi}{15}$
+    ([[volumen-de-revolucion|volumes of revolution]]).

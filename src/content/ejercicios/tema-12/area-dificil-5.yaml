@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por $y = \dfrac{1}{x}$, $y = x$ y la recta $x = 2$.
+  en: Find the area of the region bounded by $y = \dfrac{1}{x}$, $y = x$ and the line $x = 2$.
+respuesta:
+  valor: 3/2 - ln(2)
+pistas:
+- es: Dibuja a grandes rasgos las curvas, busca los cortes y, en cada trozo, integra la de arriba menos
+    la de abajo.
+  en: Roughly sketch the curves, find where they meet and, on each piece, integrate the upper minus the
+    lower one.
+explicacion:
+  es: 'Las curvas se cortan (con $x > 0$) en $x = 1$, y hasta $x = 2$ la recta va por encima: $A = \int_1^2
+    \left(x - \dfrac{1}{x}\right)dx = \left[\dfrac{x^2}{2} - \ln x\right]_1^2 = 2 - \ln 2 - \dfrac{1}{2}.
+    El área es $\dfrac{3}{2} - \ln 2$ ([[area-con-integrales|cálculo de áreas]]).'
+  en: 'The curves meet (with $x > 0$) at $x = 1$, and up to $x = 2$ the line is above: $A = \int_1^2 \left(x
+    - \dfrac{1}{x}\right)dx = \left[\dfrac{x^2}{2} - \ln x\right]_1^2 = 2 - \ln 2 - \dfrac{1}{2}. The
+    area is $\dfrac{3}{2} - \ln 2$ ([[area-con-integrales|areas]]).'

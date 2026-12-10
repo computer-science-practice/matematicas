@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int x^2 \ln x\,dx$.
+  en: Find $\displaystyle\int x^2 \ln x\,dx$.
+respuesta:
+  valor: x^3 ln(x)/3 - x^3/9 + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Por partes: $\int u\,dv = uv - \int v\,du$, con $u$ el factor que se simplifica al derivar.'
+  en: 'By parts: $\int u\,dv = uv - \int v\,du$, with $u$ the factor that simplifies when differentiated.'
+explicacion:
+  es: 'Con $u = \ln x$ y $dv = x^2\,dx$: $du = \dfrac{dx}{x}$, $v = \dfrac{x^3}{3}$, y queda $\dfrac{x^3\ln
+    x}{3} - \int \dfrac{x^2}{3}\,dx$. Por tanto, $\displaystyle\int x^2 \ln x\,dx = \dfrac{x^3 \ln x}{3}
+    - \dfrac{x^3}{9} + C$ ([[integracion-por-partes|integración por partes]]).'
+  en: 'With $u = \ln x$ and $dv = x^2\,dx$: $du = \dfrac{dx}{x}$, $v = \dfrac{x^3}{3}$, giving $\dfrac{x^3\ln
+    x}{3} - \int \dfrac{x^2}{3}\,dx$. Therefore $\displaystyle\int x^2 \ln x\,dx = \dfrac{x^3 \ln x}{3}
+    - \dfrac{x^3}{9} + C$ ([[integracion-por-partes|integration by parts]]).'

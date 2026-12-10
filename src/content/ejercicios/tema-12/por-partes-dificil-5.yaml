@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{\ln x}{x^2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{\ln x}{x^2}\,dx$.
+respuesta:
+  valor: -(ln(x) + 1)/x + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Por partes: $\int u\,dv = uv - \int v\,du$, con $u$ el factor que se simplifica al derivar.'
+  en: 'By parts: $\int u\,dv = uv - \int v\,du$, with $u$ the factor that simplifies when differentiated.'
+explicacion:
+  es: 'Con $u = \ln x$ y $dv = x^{-2}\,dx$: $v = -\dfrac{1}{x}$, y queda $-\dfrac{\ln x}{x} + \int \dfrac{dx}{x^2}
+    = -\dfrac{\ln x}{x} - \dfrac{1}{x}$. Por tanto, $\displaystyle\int \dfrac{\ln x}{x^2}\,dx = -\dfrac{\ln
+    x + 1}{x} + C$ ([[integracion-por-partes|integración por partes]]).'
+  en: 'With $u = \ln x$ and $dv = x^{-2}\,dx$: $v = -\dfrac{1}{x}$, giving $-\dfrac{\ln x}{x} + \int \dfrac{dx}{x^2}
+    = -\dfrac{\ln x}{x} - \dfrac{1}{x}$. Therefore $\displaystyle\int \dfrac{\ln x}{x^2}\,dx = -\dfrac{\ln
+    x + 1}{x} + C$ ([[integracion-por-partes|integration by parts]]).'

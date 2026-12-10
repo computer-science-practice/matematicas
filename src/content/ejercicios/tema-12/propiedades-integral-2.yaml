@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-definida
+enunciado:
+  es: Si $\displaystyle\int_1^4 f(x)\,dx = 6$, ¿cuánto vale $\displaystyle\int_4^1 f(x)\,dx$?
+  en: If $\displaystyle\int_1^4 f(x)\,dx = 6$, what is $\displaystyle\int_4^1 f(x)\,dx$?
+respuesta:
+  valor: '-6'
+pistas:
+- es: ¿Qué pasa al cambiar el orden de los límites?
+  en: What happens when the limits are swapped?
+explicacion:
+  es: 'Al intercambiar los límites, la integral cambia de signo: $-6$ ([[integral-definida|integral definida]]).'
+  en: 'Swapping the limits changes the sign of the integral: $-6$ ([[integral-definida|definite integral]]).'

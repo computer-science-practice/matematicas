@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = 2x + 3$ que cumple $F(0) = 2$.
+  en: Find the antiderivative $F$ of $f(x) = 2x + 3$ such that $F(0) = 2$.
+respuesta:
+  valor: x^2 + 3x + 2
+variables:
+- x
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+pistas:
+- es: Calcula la primitiva con $+C$ y usa el dato para hallar $C$.
+  en: Find the antiderivative with $+C$ and use the condition to find $C$.
+explicacion:
+  es: '$F(x) = x^2 + 3x + C$ y $F(0) = C = 2$: $F(x) = x^2 + 3x + 2$ ([[primitiva]]).'
+  en: '$F(x) = x^2 + 3x + C$ and $F(0) = C = 2$: $F(x) = x^2 + 3x + 2$ ([[primitiva|antiderivative]]).'

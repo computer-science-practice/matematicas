@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{e^{\sqrt{x}}}{\sqrt{x}}\,dx$.
+  en: Find $\displaystyle\int \dfrac{e^{\sqrt{x}}}{\sqrt{x}}\,dx$.
+respuesta:
+  valor: 2e^(raiz(x)) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca qué función, al derivarla, da (salvo un número) el resto del integrando; a veces hay que reescribir
+    primero.
+  en: Look for the function whose derivative gives (up to a number) the rest of the integrand; sometimes
+    it must be rewritten first.
+explicacion:
+  es: 'Con $u = \sqrt{x}$, $du = \dfrac{dx}{2\sqrt{x}}$, así que $\dfrac{dx}{\sqrt{x}} = 2\,du$: $2\int
+    e^u\,du$. Por tanto, $\displaystyle\int \dfrac{e^{\sqrt{x}}}{\sqrt{x}}\,dx = 2e^{\sqrt{x}} + C$ ([[integracion-por-sustitucion|integración
+    por sustitución]]).'
+  en: 'With $u = \sqrt{x}$, $du = \dfrac{dx}{2\sqrt{x}}$, so $\dfrac{dx}{\sqrt{x}} = 2\,du$: $2\int e^u\,du$.
+    Therefore $\displaystyle\int \dfrac{e^{\sqrt{x}}}{\sqrt{x}}\,dx = 2e^{\sqrt{x}} + C$ ([[integracion-por-sustitucion|integration
+    by substitution]]).'

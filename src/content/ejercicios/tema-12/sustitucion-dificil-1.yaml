@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x}{\sqrt{1 - x^2}}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x}{\sqrt{1 - x^2}}\,dx$.
+respuesta:
+  valor: -raiz(1 - x^2) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca qué función, al derivarla, da (salvo un número) el resto del integrando; a veces hay que reescribir
+    primero.
+  en: Look for the function whose derivative gives (up to a number) the rest of the integrand; sometimes
+    it must be rewritten first.
+explicacion:
+  es: 'Con $u = 1 - x^2$, $x\,dx = -\dfrac{du}{2}$: $-\dfrac{1}{2}\int u^{-1/2}\,du = -u^{1/2}$ (no es
+    un arcoseno: el numerador $x$ cambia la integral). Por tanto, $\displaystyle\int \dfrac{x}{\sqrt{1
+    - x^2}}\,dx = -\sqrt{1 - x^2} + C$ ([[integracion-por-sustitucion|integración por sustitución]]).'
+  en: 'With $u = 1 - x^2$, $x\,dx = -\dfrac{du}{2}$: $-\dfrac{1}{2}\int u^{-1/2}\,du = -u^{1/2}$ (it is
+    not an arcsine: the numerator $x$ changes the integral). Therefore $\displaystyle\int \dfrac{x}{\sqrt{1
+    - x^2}}\,dx = -\sqrt{1 - x^2} + C$ ([[integracion-por-sustitucion|integration by substitution]]).'

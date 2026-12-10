@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-barrow
+- integral-definida
+enunciado:
+  es: ¿Para qué valor de $k$ es $\displaystyle\int_0^2 (kx + 1)\,dx = 8$?
+  en: For which value of $k$ is $\displaystyle\int_0^2 (kx + 1)\,dx = 8$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Calcula la integral dejando el parámetro como letra e iguala al valor dado.
+  en: Compute the integral keeping the parameter as a letter and set it equal to the given value.
+explicacion:
+  es: $\left[\dfrac{kx^2}{2} + x\right]_0^2 = 2k + 2 = 8$, así que $k = 3$ ([[regla-de-barrow|regla de
+    Barrow]]).
+  en: $\left[\dfrac{kx^2}{2} + x\right]_0^2 = 2k + 2 = 8$, so $k = 3$ ([[regla-de-barrow|Barrow's rule]]).

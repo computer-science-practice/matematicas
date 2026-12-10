@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+- integracion-por-sustitucion
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = x e^{x^2}$ que cumple $F(0) = 0$.
+  en: Find the antiderivative $F$ of $f(x) = x e^{x^2}$ such that $F(0) = 0$.
+respuesta:
+  valor: (e^(x^2) - 1)/2
+variables:
+- x
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+pistas:
+- es: Calcula la primitiva con $+C$ y usa el dato para hallar $C$.
+  en: Find the antiderivative with $+C$ and use the condition to find $C$.
+explicacion:
+  es: 'Con $u = x^2$, $F(x) = \dfrac{e^{x^2}}{2} + C$, y $F(0) = \dfrac{1}{2} + C = 0$ da $C = -\dfrac{1}{2}$:
+    $F(x) = \dfrac{e^{x^2} - 1}{2}$ ([[primitiva]]).'
+  en: 'With $u = x^2$, $F(x) = \dfrac{e^{x^2}}{2} + C$, and $F(0) = \dfrac{1}{2} + C = 0$ gives $C = -\dfrac{1}{2}$:
+    $F(x) = \dfrac{e^{x^2} - 1}{2}$ ([[primitiva|antiderivative]]).'

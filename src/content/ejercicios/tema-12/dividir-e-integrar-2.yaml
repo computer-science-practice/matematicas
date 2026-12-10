@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-de-integrales
+- division-de-polinomios
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x + 2}{x + 1}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x + 2}{x + 1}\,dx$.
+respuesta:
+  valor: x + ln(abs(x + 1)) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Si el grado del numerador no es menor que el del denominador, divide primero.
+  en: If the degree of the numerator is not less than that of the denominator, divide first.
+explicacion:
+  es: Dividiendo, $\dfrac{x + 2}{x + 1} = 1 + \dfrac{1}{x + 1}$. Por tanto, $\displaystyle\int \dfrac{x
+    + 2}{x + 1}\,dx = x + \ln\lvert x + 1 \rvert + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: Dividing, $\dfrac{x + 2}{x + 1} = 1 + \dfrac{1}{x + 1}$. Therefore $\displaystyle\int \dfrac{x +
+    2}{x + 1}\,dx = x + \ln\lvert x + 1 \rvert + C$ ([[tabla-de-integrales|basic integrals]]).

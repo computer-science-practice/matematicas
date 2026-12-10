@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: Halla el volumen del cuerpo que se obtiene al girar alrededor del eje $X$ la gráfica de $y = x +
+    1$ entre $x = 0$ y $x = 2$.
+  en: Find the volume of the solid obtained by rotating the graph of $y = x + 1$ between $x = 0$ and $x
+    = 2$ about the $X$ axis.
+respuesta:
+  valor: 26pi/3
+pistas:
+- es: Usa $V = \pi\int_a^b f(x)^2\,dx$.
+  en: Use $V = \pi\int_a^b f(x)^2\,dx$.
+explicacion:
+  es: $V = \pi\int_0^2 (x + 1)^2\,dx = \pi\left[\dfrac{(x + 1)^3}{3}\right]_0^2 = \pi \cdot \dfrac{27
+    - 1}{3} = \dfrac{26\pi}{3}$ ([[volumen-de-revolucion|volúmenes de revolución]]).
+  en: $V = \pi\int_0^2 (x + 1)^2\,dx = \pi\left[\dfrac{(x + 1)^3}{3}\right]_0^2 = \pi \cdot \dfrac{27
+    - 1}{3} = \dfrac{26\pi}{3}$ ([[volumen-de-revolucion|volumes of revolution]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integral-definida
+enunciado:
+  es: Sin calcular primitivas, ¿qué signo tiene $\displaystyle\int_{-\pi}^{\pi} \operatorname{sen} x\,dx$?
+  en: Without finding antiderivatives, what is the sign of $\displaystyle\int_{-\pi}^{\pi} \sin x\,dx$?
+opciones:
+- texto:
+    es: Es positiva
+    en: It is positive
+  porque:
+    es: 'No. Las partes por encima y por debajo del eje son iguales y se compensan: $[-\cos x]_{-\pi}^{\pi}
+      = 1 - 1 = 0$.'
+    en: 'No. The parts above and below the axis are equal and cancel: $[-\cos x]_{-\pi}^{\pi} = 1 - 1
+      = 0$.'
+- texto:
+    es: Es negativa
+    en: It is negative
+  porque:
+    es: 'No. Las partes por encima y por debajo del eje son iguales y se compensan: $[-\cos x]_{-\pi}^{\pi}
+      = 1 - 1 = 0$.'
+    en: 'No. The parts above and below the axis are equal and cancel: $[-\cos x]_{-\pi}^{\pi} = 1 - 1
+      = 0$.'
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  correcta: true
+  porque:
+    es: 'Sí. Las partes por encima y por debajo del eje son iguales y se compensan: $[-\cos x]_{-\pi}^{\pi}
+      = 1 - 1 = 0$.'
+    en: 'Yes. The parts above and below the axis are equal and cancel: $[-\cos x]_{-\pi}^{\pi} = 1 - 1
+      = 0$.'
+pistas:
+- es: 'La integral definida es un área con signo: lo que queda por encima del eje suma y lo de debajo
+    resta.'
+  en: 'The definite integral is a signed area: what lies above the axis adds and what lies below subtracts.'
+explicacion:
+  es: 'Las partes por encima y por debajo del eje son iguales y se compensan: $[-\cos x]_{-\pi}^{\pi}
+    = 1 - 1 = 0$. Ver [[integral-definida|integral definida]].'
+  en: 'The parts above and below the axis are equal and cancel: $[-\cos x]_{-\pi}^{\pi} = 1 - 1 = 0$.
+    See [[integral-definida|definite integral]].'

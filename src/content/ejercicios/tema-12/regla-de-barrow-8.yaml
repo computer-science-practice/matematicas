@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-barrow
+- integral-definida
+enunciado:
+  es: Calcula $\displaystyle\int_{1}^{3} \dfrac{1}{x^2}\,dx$.
+  en: Find $\displaystyle\int_{1}^{3} \dfrac{1}{x^2}\,dx$.
+respuesta:
+  valor: 2/3
+pistas:
+- es: Busca una primitiva $F$ y calcula $F(b) - F(a)$.
+  en: Find an antiderivative $F$ and compute $F(b) - F(a)$.
+explicacion:
+  es: 'Con la regla de Barrow: $\left[-\dfrac{1}{x}\right]_1^3 = -\dfrac{1}{3} + 1 = \dfrac{2}{3}$ ([[regla-de-barrow|regla
+    de Barrow]]).'
+  en: 'By Barrow''s rule: $\left[-\dfrac{1}{x}\right]_1^3 = -\dfrac{1}{3} + 1 = \dfrac{2}{3}$ ([[regla-de-barrow|Barrow''s
+    rule]]).'

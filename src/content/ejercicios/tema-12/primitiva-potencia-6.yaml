@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+- primitiva
+enunciado:
+  es: Calcula $\displaystyle\int 5\,dx$.
+  en: Find $\displaystyle\int 5\,dx$.
+respuesta:
+  valor: 5x + C
+variables:
+- x
+constante: true
+pistas:
+- es: Usa $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (con $n \ne -1$) en cada sumando; las raíces y fracciones,
+    como potencias.
+  en: Use $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (with $n \ne -1$) on each term; roots and fractions
+    as powers.
+explicacion:
+  es: La primitiva de una constante $k$ es $kx$. Por tanto, $\displaystyle\int 5\,dx = 5x + C$ ([[tabla-de-integrales|integrales
+    inmediatas]]).
+  en: The antiderivative of a constant $k$ is $kx$. Therefore $\displaystyle\int 5\,dx = 5x + C$ ([[tabla-de-integrales|basic
+    integrals]]).

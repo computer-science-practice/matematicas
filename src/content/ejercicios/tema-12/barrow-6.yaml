@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{\frac{\pi}{4}} \dfrac{1}{\cos^2 x}\,dx$.
+  en: Find $\displaystyle\int_{0}^{\frac{\pi}{4}} \dfrac{1}{\cos^2 x}\,dx$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Halla una primitiva (con un cambio de variable si hace falta) y aplica la regla de Barrow.
+  en: Find an antiderivative (with a substitution if needed) and apply Barrow's rule.
+explicacion:
+  es: 'Con la regla de Barrow: $\left[\operatorname{tg} x\right]_0^{\pi/4} = 1 - 0 = 1$ ([[regla-de-barrow|regla
+    de Barrow]]).'
+  en: 'By Barrow''s rule: $\left[\tan x\right]_0^{\pi/4} = 1 - 0 = 1$ ([[regla-de-barrow|Barrow''s rule]]).'

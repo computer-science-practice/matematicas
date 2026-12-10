@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int (2x + 1)(x^2 + x)^3\,dx$.
+  en: Find $\displaystyle\int (2x + 1)(x^2 + x)^3\,dx$.
+respuesta:
+  valor: (x^2 + x)^4/4 + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+    $u = $ esa función.
+  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+    $u = $ that function.
+explicacion:
+  es: Con $u = x^2 + x$, $du = (2x + 1)\,dx$ y queda $\int u^3\,du = \dfrac{u^4}{4}$. Por tanto, $\displaystyle\int
+    (2x + 1)(x^2 + x)^3\,dx = \dfrac{(x^2 + x)^4}{4} + C$ ([[integracion-por-sustitucion|integración por
+    sustitución]]).
+  en: With $u = x^2 + x$, $du = (2x + 1)\,dx$ and we get $\int u^3\,du = \dfrac{u^4}{4}$. Therefore $\displaystyle\int
+    (2x + 1)(x^2 + x)^3\,dx = \dfrac{(x^2 + x)^4}{4} + C$ ([[integracion-por-sustitucion|integration by
+    substitution]]).

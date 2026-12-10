@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por la curva $y = x^2 - 3x$ y el eje $X$.
+  en: Find the area of the region bounded by the curve $y = x^2 - 3x$ and the $X$ axis.
+respuesta:
+  valor: 9/2
+pistas:
+- es: Busca dónde corta la curva al eje, integra en cada trozo y suma los valores absolutos.
+  en: Find where the curve cuts the axis, integrate on each piece and add the absolute values.
+explicacion:
+  es: La parábola corta al eje en $0$ y $3$ y entre ellos es negativa. Integrando, $\displaystyle\int_0^3
+    (x^2 - 3x)\,dx = \left[\dfrac{x^3}{3} - \dfrac{3x^2}{2}\right]_0^3 = -\dfrac{9}{2}$, así que el área
+    es $\dfrac{9}{2}$ ([[area-con-integrales|cálculo de áreas]]).
+  en: The parabola cuts the axis at $0$ and $3$ and is negative between them. Integrating, $\displaystyle\int_0^3
+    (x^2 - 3x)\,dx = \left[\dfrac{x^3}{3} - \dfrac{3x^2}{2}\right]_0^3 = -\dfrac{9}{2}$, so the area is
+    $\dfrac{9}{2}$ ([[area-con-integrales|areas]]).

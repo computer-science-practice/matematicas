@@ -1,0 +1,38 @@
+tipo: test
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+- integracion-por-partes
+enunciado:
+  es: ¿Qué método es el adecuado para $\int (x^4 - 3x + 2)\,dx$?
+  en: Which method suits $\int (x^4 - 3x + 2)\,dx$?
+opciones:
+- texto:
+    es: Por sustitución
+    en: By substitution
+  porque:
+    es: 'No. Es una suma de potencias: se integra directamente sumando a sumando.'
+    en: 'No. It is a sum of powers: it is integrated directly, term by term.'
+- texto:
+    es: Por partes
+    en: By parts
+  porque:
+    es: 'No. Es una suma de potencias: se integra directamente sumando a sumando.'
+    en: 'No. It is a sum of powers: it is integrated directly, term by term.'
+- texto:
+    es: Es inmediata
+    en: It is a basic integral
+  correcta: true
+  porque:
+    es: 'Sí. Es una suma de potencias: se integra directamente sumando a sumando.'
+    en: 'Yes. It is a sum of powers: it is integrated directly, term by term.'
+pistas:
+- es: Si aparece una función y su derivada, sustitución; si es un producto de dos tipos de funciones,
+    partes.
+  en: If a function and its derivative appear, substitution; if it is a product of two kinds of functions,
+    by parts.
+explicacion:
+  es: 'Es una suma de potencias: se integra directamente sumando a sumando. Ver [[tabla-de-integrales|integrales
+    inmediatas]].'
+  en: 'It is a sum of powers: it is integrated directly, term by term. See [[tabla-de-integrales|basic
+    integrals]].'

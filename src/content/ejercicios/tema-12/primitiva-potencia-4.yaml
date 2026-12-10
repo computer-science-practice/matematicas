@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+- primitiva
+enunciado:
+  es: Calcula $\displaystyle\int \sqrt[3]{x}\,dx$.
+  en: Find $\displaystyle\int \sqrt[3]{x}\,dx$.
+respuesta:
+  valor: 3/4 x^(4/3) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Usa $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (con $n \ne -1$) en cada sumando; las raíces y fracciones,
+    como potencias.
+  en: Use $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (with $n \ne -1$) on each term; roots and fractions
+    as powers.
+explicacion:
+  es: Como potencia, $x^{1/3}$, cuya primitiva es $\dfrac{x^{4/3}}{4/3}$. Por tanto, $\displaystyle\int
+    \sqrt[3]{x}\,dx = \dfrac{3}{4}\sqrt[3]{x^4} + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: As a power, $x^{1/3}$, whose antiderivative is $\dfrac{x^{4/3}}{4/3}$. Therefore $\displaystyle\int
+    \sqrt[3]{x}\,dx = \dfrac{3}{4}\sqrt[3]{x^4} + C$ ([[tabla-de-integrales|basic integrals]]).

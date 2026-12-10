@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-con-integrales
+- regla-de-barrow
+enunciado:
+  es: Halla el área del recinto limitado por $y = e^x$, el eje $X$ y las rectas $x = 0$ y $x = \ln 2$.
+  en: Find the area of the region bounded by $y = e^x$, the $X$ axis and the lines $x = 0$ and $x = \ln
+    2$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Si la función es positiva en el intervalo, el área es su integral definida.
+  en: If the function is positive on the interval, the area is its definite integral.
+explicacion:
+  es: La función es positiva en $[0, \ln 2]$, así que el área es $\left[e^x\right]_0^{\ln 2} = 2 - 1 =
+    1$ ([[area-con-integrales|cálculo de áreas]]).
+  en: The function is positive on $[0, \ln 2]$, so the area is $\left[e^x\right]_0^{\ln 2} = 2 - 1 = 1$
+    ([[area-con-integrales|areas]]).

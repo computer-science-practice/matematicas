@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: ¿Cuál de estas funciones es una primitiva de $f(x) = \dfrac{1}{x + 3}$?
+  en: Which of these functions is an antiderivative of $f(x) = \dfrac{1}{x + 3}$?
+opciones:
+- texto:
+    es: La función $F(x) = \ln\lvert x + 3 \rvert$
+    en: The function $F(x) = \ln\lvert x + 3 \rvert$
+  correcta: true
+  porque:
+    es: Sí. Su derivada es $\dfrac{1}{x + 3}$.
+    en: Yes. Its derivative is $\dfrac{1}{x + 3}$.
+- texto:
+    es: La función $F(x) = -\dfrac{1}{(x + 3)^2}$
+    en: The function $F(x) = -\dfrac{1}{(x + 3)^2}$
+  porque:
+    es: No. Esa es la derivada del integrando, no su primitiva.
+    en: No. That is the derivative of the integrand, not its antiderivative.
+- texto:
+    es: La función $F(x) = \ln\lvert x \rvert + \ln 3$
+    en: The function $F(x) = \ln\lvert x \rvert + \ln 3$
+  porque:
+    es: 'No. Su derivada es $\dfrac{1}{x}$: el logaritmo no reparte sobre la suma.'
+    en: 'No. Its derivative is $\dfrac{1}{x}$: the logarithm does not split over a sum.'
+pistas:
+- es: 'Deriva cada opción: la buena es la que da $f$.'
+  en: 'Differentiate each option: the right one gives $f$.'
+explicacion:
+  es: 'Una integral se comprueba derivando: solo la primera opción tiene derivada $f(x)$ ([[primitiva]]).'
+  en: 'An integral is checked by differentiating: only the first option has derivative $f(x)$ ([[primitiva|antiderivative]]).'

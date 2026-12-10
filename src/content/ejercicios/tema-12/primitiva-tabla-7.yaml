@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{2}{\sqrt{1 - x^2}}\,dx$.
+  en: Find $\displaystyle\int \dfrac{2}{\sqrt{1 - x^2}}\,dx$.
+respuesta:
+  valor: 2arcsen(x) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Lee al revés la tabla de derivadas: busca una función cuya derivada sea el integrando.'
+  en: 'Read the table of derivatives backwards: look for a function whose derivative is the integrand.'
+explicacion:
+  es: Es el doble de la derivada de $\operatorname{arcsen} x$. Por tanto, $\displaystyle\int \dfrac{2}{\sqrt{1
+    - x^2}}\,dx = 2\operatorname{arcsen} x + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: It is twice the derivative of $\arcsin x$. Therefore $\displaystyle\int \dfrac{2}{\sqrt{1 - x^2}}\,dx
+    = 2\arcsin x + C$ ([[tabla-de-integrales|basic integrals]]).

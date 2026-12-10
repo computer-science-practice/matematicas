@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por la curva $y = x^2 - 1$ y el eje $X$.
+  en: Find the area of the region bounded by the curve $y = x^2 - 1$ and the $X$ axis.
+respuesta:
+  valor: 4/3
+pistas:
+- es: Busca dónde corta la curva al eje, integra en cada trozo y suma los valores absolutos.
+  en: Find where the curve cuts the axis, integrate on each piece and add the absolute values.
+explicacion:
+  es: Corta al eje en $\pm 1$ y entre ellos es negativa. Integrando, $\displaystyle\int_{-1}^1 (x^2 -
+    1)\,dx = \left[\dfrac{x^3}{3} - x\right]_{-1}^1 = -\dfrac{4}{3}$, así que el área es $\dfrac{4}{3}$
+    ([[area-con-integrales|cálculo de áreas]]).
+  en: It cuts the axis at $\pm 1$ and is negative between them. Integrating, $\displaystyle\int_{-1}^1
+    (x^2 - 1)\,dx = \left[\dfrac{x^3}{3} - x\right]_{-1}^1 = -\dfrac{4}{3}$, so the area is $\dfrac{4}{3}$
+    ([[area-con-integrales|areas]]).

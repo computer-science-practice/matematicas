@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x \ln x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x \ln x}\,dx$.
+respuesta:
+  valor: ln(abs(ln(x))) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca qué función, al derivarla, da (salvo un número) el resto del integrando; a veces hay que reescribir
+    primero.
+  en: Look for the function whose derivative gives (up to a number) the rest of the integrand; sometimes
+    it must be rewritten first.
+explicacion:
+  es: 'Con $u = \ln x$, $du = \dfrac{dx}{x}$: $\int \dfrac{du}{u} = \ln\lvert u \rvert$. Por tanto, $\displaystyle\int
+    \dfrac{1}{x \ln x}\,dx = \ln\lvert \ln x \rvert + C$ ([[integracion-por-sustitucion|integración por
+    sustitución]]).'
+  en: 'With $u = \ln x$, $du = \dfrac{dx}{x}$: $\int \dfrac{du}{u} = \ln\lvert u \rvert$. Therefore $\displaystyle\int
+    \dfrac{1}{x \ln x}\,dx = \ln\lvert \ln x \rvert + C$ ([[integracion-por-sustitucion|integration by
+    substitution]]).'

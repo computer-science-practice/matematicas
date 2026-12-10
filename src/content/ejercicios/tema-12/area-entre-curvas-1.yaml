@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por $y = x^2$ y $y = 2x$.
+  en: Find the area of the region bounded by $y = x^2$ and $y = 2x$.
+respuesta:
+  valor: 4/3
+pistas:
+- es: Busca los puntos de corte y, entre ellos, integra la curva de arriba menos la de abajo.
+  en: Find the intersection points and, between them, integrate the upper curve minus the lower one.
+explicacion:
+  es: 'Se cortan en $x^2 = 2x$, es decir, $x = 0$ y $x = 2$; entre ellos la recta va por encima: $A =
+    \left[x^2 - \dfrac{x^3}{3}\right]_0^2 = 4 - \dfrac{8}{3} = \dfrac{4}{3}$ ([[area-con-integrales|cálculo
+    de áreas]]).'
+  en: 'They meet where $x^2 = 2x$, that is, $x = 0$ and $x = 2$; between them the line is above: $A =
+    \left[x^2 - \dfrac{x^3}{3}\right]_0^2 = 4 - \dfrac{8}{3} = \dfrac{4}{3}$ ([[area-con-integrales|areas]]).'

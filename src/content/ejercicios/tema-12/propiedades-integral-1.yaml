@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integral-definida
+enunciado:
+  es: ¿Cuánto vale $\displaystyle\int_2^2 (x^3 + e^x)\,dx$?
+  en: What is $\displaystyle\int_2^2 (x^3 + e^x)\,dx$?
+opciones:
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  correcta: true
+  porque:
+    es: 'Sí: el intervalo no tiene anchura.'
+    en: 'Yes: the interval has no width.'
+- texto:
+    es: Vale $8 + e^2$
+    en: It is $8 + e^2$
+  porque:
+    es: 'No: eso es el valor del integrando en $2$, no la integral.'
+    en: 'No: that is the value of the integrand at $2$, not the integral.'
+- texto:
+    es: No se puede calcular sin una primitiva
+    en: It cannot be found without an antiderivative
+  porque:
+    es: 'No: con los dos límites iguales no hace falta.'
+    en: 'No: with both limits equal it is not needed.'
+pistas:
+- es: Mira los límites de integración.
+  en: Look at the limits of integration.
+explicacion:
+  es: Con los dos límites iguales, $\int_a^a f(x)\,dx = 0$ ([[integral-definida|integral definida]]).
+  en: With both limits equal, $\int_a^a f(x)\,dx = 0$ ([[integral-definida|definite integral]]).

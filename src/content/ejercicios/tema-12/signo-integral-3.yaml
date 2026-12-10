@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integral-definida
+enunciado:
+  es: Sin calcular primitivas, ¿qué signo tiene $\displaystyle\int_{-1}^{3} e^{-x}\,dx$?
+  en: Without finding antiderivatives, what is the sign of $\displaystyle\int_{-1}^{3} e^{-x}\,dx$?
+opciones:
+- texto:
+    es: Es positiva
+    en: It is positive
+  correcta: true
+  porque:
+    es: 'Sí. La exponencial es siempre positiva y $-1 < 3$: la integral es positiva.'
+    en: 'Yes. The exponential is always positive and $-1 < 3$: the integral is positive.'
+- texto:
+    es: Es negativa
+    en: It is negative
+  porque:
+    es: 'No. La exponencial es siempre positiva y $-1 < 3$: la integral es positiva.'
+    en: 'No. The exponential is always positive and $-1 < 3$: the integral is positive.'
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  porque:
+    es: 'No. La exponencial es siempre positiva y $-1 < 3$: la integral es positiva.'
+    en: 'No. The exponential is always positive and $-1 < 3$: the integral is positive.'
+pistas:
+- es: 'La integral definida es un área con signo: lo que queda por encima del eje suma y lo de debajo
+    resta.'
+  en: 'The definite integral is a signed area: what lies above the axis adds and what lies below subtracts.'
+explicacion:
+  es: 'La exponencial es siempre positiva y $-1 < 3$: la integral es positiva. Ver [[integral-definida|integral
+    definida]].'
+  en: 'The exponential is always positive and $-1 < 3$: the integral is positive. See [[integral-definida|definite
+    integral]].'

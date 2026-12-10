@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+- regla-de-barrow
+enunciado:
+  es: Un coche frena con velocidad $v(t) = 10 - 2t$ m/s hasta pararse. ¿Qué distancia recorre hasta detenerse?
+  en: A car brakes with velocity $v(t) = 10 - 2t$ m/s until it stops. What distance does it cover before
+    stopping?
+respuesta:
+  valor: '25'
+pistas:
+- es: La magnitud acumulada (distancia, volumen, trabajo) es la integral definida de su ritmo de cambio.
+  en: The accumulated quantity (distance, volume, work) is the definite integral of its rate of change.
+explicacion:
+  es: Se para cuando $10 - 2t = 0$, en $t = 5$ s. La distancia es $\int_0^5 (10 - 2t)\,dt = \left[10t
+    - t^2\right]_0^5 = 25$ m ([[integral-definida|integral definida]]).
+  en: It stops when $10 - 2t = 0$, at $t = 5$ s. The distance is $\int_0^5 (10 - 2t)\,dt = \left[10t -
+    t^2\right]_0^5 = 25$ m ([[integral-definida|definite integral]]).

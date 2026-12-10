@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-de-integrales
+- division-de-polinomios
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^2 + 3}{x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^2 + 3}{x}\,dx$.
+respuesta:
+  valor: x^2/2 + 3ln(abs(x)) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Si el grado del numerador no es menor que el del denominador, divide primero.
+  en: If the degree of the numerator is not less than that of the denominator, divide first.
+explicacion:
+  es: 'Se separa la fracción: $x + \dfrac{3}{x}$. Por tanto, $\displaystyle\int \dfrac{x^2 + 3}{x}\,dx
+    = \dfrac{x^2}{2} + 3\ln\lvert x \rvert + C$ ([[tabla-de-integrales|integrales inmediatas]]).'
+  en: 'Split the fraction: $x + \dfrac{3}{x}$. Therefore $\displaystyle\int \dfrac{x^2 + 3}{x}\,dx = \dfrac{x^2}{2}
+    + 3\ln\lvert x \rvert + C$ ([[tabla-de-integrales|basic integrals]]).'

@@ -1,0 +1,38 @@
+tipo: test
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+- integracion-por-partes
+enunciado:
+  es: ¿Qué método es el adecuado para $\int x^3 e^{x^4}\,dx$?
+  en: Which method suits $\int x^3 e^{x^4}\,dx$?
+opciones:
+- texto:
+    es: Por sustitución
+    en: By substitution
+  correcta: true
+  porque:
+    es: 'Sí. Aparece $x^4$ y, salvo un número, su derivada $x^3$: cambio $u = x^4$.'
+    en: 'Yes. $x^4$ appears together with its derivative $x^3$ (up to a number): substitute $u = x^4$.'
+- texto:
+    es: Por partes
+    en: By parts
+  porque:
+    es: 'No. Aparece $x^4$ y, salvo un número, su derivada $x^3$: cambio $u = x^4$.'
+    en: 'No. $x^4$ appears together with its derivative $x^3$ (up to a number): substitute $u = x^4$.'
+- texto:
+    es: Es inmediata
+    en: It is a basic integral
+  porque:
+    es: 'No. Aparece $x^4$ y, salvo un número, su derivada $x^3$: cambio $u = x^4$.'
+    en: 'No. $x^4$ appears together with its derivative $x^3$ (up to a number): substitute $u = x^4$.'
+pistas:
+- es: Si aparece una función y su derivada, sustitución; si es un producto de dos tipos de funciones,
+    partes.
+  en: If a function and its derivative appear, substitution; if it is a product of two kinds of functions,
+    by parts.
+explicacion:
+  es: 'Aparece $x^4$ y, salvo un número, su derivada $x^3$: cambio $u = x^4$. Ver [[integracion-por-sustitucion|integración
+    por sustitución]].'
+  en: '$x^4$ appears together with its derivative $x^3$ (up to a number): substitute $u = x^4$. See [[integracion-por-sustitucion|integration
+    by substitution]].'

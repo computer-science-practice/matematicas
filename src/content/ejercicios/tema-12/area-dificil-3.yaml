@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-con-integrales
+- integracion-por-partes
+enunciado:
+  es: Halla el área del recinto limitado por $y = \ln x$, el eje $X$ y la recta $x = e$.
+  en: Find the area of the region bounded by $y = \ln x$, the $X$ axis and the line $x = e$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Dibuja a grandes rasgos las curvas, busca los cortes y, en cada trozo, integra la de arriba menos
+    la de abajo.
+  en: Roughly sketch the curves, find where they meet and, on each piece, integrate the upper minus the
+    lower one.
+explicacion:
+  es: 'La curva corta al eje en $x = 1$ y es positiva hasta $e$. Por partes, $\int \ln x\,dx = x\ln x
+    - x$: $A = \left[x\ln x - x\right]_1^e = 0 - (-1)$. El área es $1$ ([[area-con-integrales|cálculo
+    de áreas]]).'
+  en: 'The curve cuts the axis at $x = 1$ and is positive up to $e$. By parts, $\int \ln x\,dx = x\ln
+    x - x$: $A = \left[x\ln x - x\right]_1^e = 0 - (-1)$. The area is $1$ ([[area-con-integrales|areas]]).'

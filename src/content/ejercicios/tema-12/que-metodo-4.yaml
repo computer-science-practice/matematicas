@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+- integracion-por-partes
+enunciado:
+  es: ¿Qué método es el adecuado para $\int x \ln x\,dx$?
+  en: Which method suits $\int x \ln x\,dx$?
+opciones:
+- texto:
+    es: Por sustitución
+    en: By substitution
+  porque:
+    es: 'No. Producto con un logaritmo: por partes, con $u = \ln x$ (que se simplifica al derivar) y $dv
+      = x\,dx$.'
+    en: 'No. A product with a logarithm: by parts, with $u = \ln x$ (which simplifies when differentiated)
+      and $dv = x\,dx$.'
+- texto:
+    es: Por partes
+    en: By parts
+  correcta: true
+  porque:
+    es: 'Sí. Producto con un logaritmo: por partes, con $u = \ln x$ (que se simplifica al derivar) y $dv
+      = x\,dx$.'
+    en: 'Yes. A product with a logarithm: by parts, with $u = \ln x$ (which simplifies when differentiated)
+      and $dv = x\,dx$.'
+- texto:
+    es: Es inmediata
+    en: It is a basic integral
+  porque:
+    es: 'No. Producto con un logaritmo: por partes, con $u = \ln x$ (que se simplifica al derivar) y $dv
+      = x\,dx$.'
+    en: 'No. A product with a logarithm: by parts, with $u = \ln x$ (which simplifies when differentiated)
+      and $dv = x\,dx$.'
+pistas:
+- es: Si aparece una función y su derivada, sustitución; si es un producto de dos tipos de funciones,
+    partes.
+  en: If a function and its derivative appear, substitution; if it is a product of two kinds of functions,
+    by parts.
+explicacion:
+  es: 'Producto con un logaritmo: por partes, con $u = \ln x$ (que se simplifica al derivar) y $dv = x\,dx$.
+    Ver [[integracion-por-partes|integración por partes]].'
+  en: 'A product with a logarithm: by parts, with $u = \ln x$ (which simplifies when differentiated) and
+    $dv = x\,dx$. See [[integracion-por-partes|integration by parts]].'

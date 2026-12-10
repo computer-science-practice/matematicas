@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int x^2 e^x\,dx$.
+  en: Find $\displaystyle\int x^2 e^x\,dx$.
+respuesta:
+  valor: e^x(x^2 - 2x + 2) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Por partes: $\int u\,dv = uv - \int v\,du$, con $u$ el factor que se simplifica al derivar.'
+  en: 'By parts: $\int u\,dv = uv - \int v\,du$, with $u$ the factor that simplifies when differentiated.'
+explicacion:
+  es: 'Por partes dos veces. Con $u = x^2$: $x^2 e^x - \int 2x e^x\,dx$; y $\int 2x e^x\,dx = 2(x e^x
+    - e^x)$, otra vez por partes. Por tanto, $\displaystyle\int x^2 e^x\,dx = e^x(x^2 - 2x + 2) + C$ ([[integracion-por-partes|integración
+    por partes]]).'
+  en: 'By parts twice. With $u = x^2$: $x^2 e^x - \int 2x e^x\,dx$; and $\int 2x e^x\,dx = 2(x e^x - e^x)$,
+    by parts again. Therefore $\displaystyle\int x^2 e^x\,dx = e^x(x^2 - 2x + 2) + C$ ([[integracion-por-partes|integration
+    by parts]]).'

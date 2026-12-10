@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int x\cos(2x)\,dx$.
+  en: Find $\displaystyle\int x\cos(2x)\,dx$.
+respuesta:
+  valor: x sen(2x)/2 + cos(2x)/4 + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Por partes: $\int u\,dv = uv - \int v\,du$, con $u$ el factor que se simplifica al derivar.'
+  en: 'By parts: $\int u\,dv = uv - \int v\,du$, with $u$ the factor that simplifies when differentiated.'
+explicacion:
+  es: 'Con $u = x$ y $dv = \cos(2x)\,dx$: $v = \dfrac{\operatorname{sen}(2x)}{2}$, y queda $\dfrac{x \operatorname{sen}(2x)}{2}
+    - \int \dfrac{\operatorname{sen}(2x)}{2}\,dx$. Por tanto, $\displaystyle\int x\cos(2x)\,dx = \dfrac{x
+    \operatorname{sen}(2x)}{2} + \dfrac{\cos(2x)}{4} + C$ ([[integracion-por-partes|integración por partes]]).'
+  en: 'With $u = x$ and $dv = \cos(2x)\,dx$: $v = \dfrac{\sin(2x)}{2}$, giving $\dfrac{x \sin(2x)}{2}
+    - \int \dfrac{\sin(2x)}{2}\,dx$. Therefore $\displaystyle\int x\cos(2x)\,dx = \dfrac{x \sin(2x)}{2}
+    + \dfrac{\cos(2x)}{4} + C$ ([[integracion-por-partes|integration by parts]]).'

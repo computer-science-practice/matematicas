@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} 2x(x^2 + 1)^2\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} 2x(x^2 + 1)^2\,dx$.
+respuesta:
+  valor: 7/3
+pistas:
+- es: Halla una primitiva (con un cambio de variable si hace falta) y aplica la regla de Barrow.
+  en: Find an antiderivative (with a substitution if needed) and apply Barrow's rule.
+explicacion:
+  es: 'Con la regla de Barrow: $\left[\dfrac{(x^2 + 1)^3}{3}\right]_0^1 = \dfrac{8}{3} - \dfrac{1}{3}
+    = \dfrac{7}{3}$ ([[regla-de-barrow|regla de Barrow]]).'
+  en: 'By Barrow''s rule: $\left[\dfrac{(x^2 + 1)^3}{3}\right]_0^1 = \dfrac{8}{3} - \dfrac{1}{3} = \dfrac{7}{3}$
+    ([[regla-de-barrow|Barrow''s rule]]).'

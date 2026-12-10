@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+enunciado:
+  es: Si $\int_0^3 f(x)\,dx = 2$ e $\int_3^7 f(x)\,dx = 5$, ¿cuánto vale $\int_0^7 \bigl(f(x) + 1\bigr)\,dx$?
+  en: If $\int_0^3 f(x)\,dx = 2$ and $\int_3^7 f(x)\,dx = 5$, what is $\int_0^7 \bigl(f(x) + 1\bigr)\,dx$?
+respuesta:
+  valor: '14'
+pistas:
+- es: Usa que la integral es lineal y que se puede partir el intervalo.
+  en: Use that the integral is linear and that the interval can be split.
+explicacion:
+  es: $\int_0^7 f = 2 + 5 = 7$ e $\int_0^7 1\,dx = 7$, así que el total es $14$ ([[integral-definida|integral
+    definida]]).
+  en: $\int_0^7 f = 2 + 5 = 7$ and $\int_0^7 1\,dx = 7$, so the total is $14$ ([[integral-definida|definite
+    integral]]).

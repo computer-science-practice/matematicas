@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \dfrac{1}{1 + x^2}\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} \dfrac{1}{1 + x^2}\,dx$.
+respuesta:
+  valor: pi/4
+pistas:
+- es: Halla una primitiva (con un cambio de variable si hace falta) y aplica la regla de Barrow.
+  en: Find an antiderivative (with a substitution if needed) and apply Barrow's rule.
+explicacion:
+  es: 'Con la regla de Barrow: $\left[\operatorname{arctg} x\right]_0^1 = \dfrac{\pi}{4} - 0 = \dfrac{\pi}{4}$
+    ([[regla-de-barrow|regla de Barrow]]).'
+  en: 'By Barrow''s rule: $\left[\arctan x\right]_0^1 = \dfrac{\pi}{4} - 0 = \dfrac{\pi}{4}$ ([[regla-de-barrow|Barrow''s
+    rule]]).'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+- primitiva
+enunciado:
+  es: Calcula $\displaystyle\int x^5\,dx$.
+  en: Find $\displaystyle\int x^5\,dx$.
+respuesta:
+  valor: x^6/6 + C
+variables:
+- x
+constante: true
+pistas:
+- es: Usa $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (con $n \ne -1$) en cada sumando; las raíces y fracciones,
+    como potencias.
+  en: Use $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (with $n \ne -1$) on each term; roots and fractions
+    as powers.
+explicacion:
+  es: Se suma $1$ al exponente y se divide entre el nuevo exponente. Por tanto, $\displaystyle\int x^5\,dx
+    = \dfrac{x^6}{6} + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: Add $1$ to the exponent and divide by the new exponent. Therefore $\displaystyle\int x^5\,dx = \dfrac{x^6}{6}
+    + C$ ([[tabla-de-integrales|basic integrals]]).

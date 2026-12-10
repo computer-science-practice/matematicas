@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{1 + x^2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{1 + x^2}\,dx$.
+respuesta:
+  valor: arctg(x) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Lee al revés la tabla de derivadas: busca una función cuya derivada sea el integrando.'
+  en: 'Read the table of derivatives backwards: look for a function whose derivative is the integrand.'
+explicacion:
+  es: Es la derivada de $\operatorname{arctg} x$. Por tanto, $\displaystyle\int \dfrac{1}{1 + x^2}\,dx
+    = \operatorname{arctg} x + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: It is the derivative of $\arctan x$. Therefore $\displaystyle\int \dfrac{1}{1 + x^2}\,dx = \arctan
+    x + C$ ([[tabla-de-integrales|basic integrals]]).

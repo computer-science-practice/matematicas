@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+- tabla-de-integrales
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = 3x^2 - 2$ que cumple $F(1) = 4$.
+  en: Find the antiderivative $F$ of $f(x) = 3x^2 - 2$ such that $F(1) = 4$.
+respuesta:
+  valor: x^3 - 2x + 5
+variables:
+- x
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+pistas:
+- es: Calcula la primitiva con $+C$ y usa el dato para hallar $C$.
+  en: Find the antiderivative with $+C$ and use the condition to find $C$.
+explicacion:
+  es: '$F(x) = x^3 - 2x + C$ y $F(1) = -1 + C = 4$, así que $C = 5$: $F(x) = x^3 - 2x + 5$ ([[primitiva]]).'
+  en: '$F(x) = x^3 - 2x + C$ and $F(1) = -1 + C = 4$, so $C = 5$: $F(x) = x^3 - 2x + 5$ ([[primitiva|antiderivative]]).'

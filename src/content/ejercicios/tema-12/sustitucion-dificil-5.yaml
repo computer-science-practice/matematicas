@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{\cos x}{1 + \operatorname{sen}^2 x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{\cos x}{1 + \sin^2 x}\,dx$.
+respuesta:
+  valor: arctg(sen(x)) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca qué función, al derivarla, da (salvo un número) el resto del integrando; a veces hay que reescribir
+    primero.
+  en: Look for the function whose derivative gives (up to a number) the rest of the integrand; sometimes
+    it must be rewritten first.
+explicacion:
+  es: 'Con $u = \operatorname{sen} x$, $du = \cos x\,dx$: $\int \dfrac{du}{1 + u^2} = \operatorname{arctg}
+    u$. Por tanto, $\displaystyle\int \dfrac{\cos x}{1 + \operatorname{sen}^2 x}\,dx = \operatorname{arctg}(\operatorname{sen}
+    x) + C$ ([[integracion-por-sustitucion|integración por sustitución]]).'
+  en: 'With $u = \sin x$, $du = \cos x\,dx$: $\int \dfrac{du}{1 + u^2} = \arctan u$. Therefore $\displaystyle\int
+    \dfrac{\cos x}{1 + \sin^2 x}\,dx = \arctan(\sin x) + C$ ([[integracion-por-sustitucion|integration
+    by substitution]]).'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por $y = \operatorname{sen} x$, $y = \cos x$ y las rectas $x
+    = 0$ y $x = \pi$.
+  en: Find the area of the region bounded by $y = \sin x$, $y = \cos x$ and the lines $x = 0$ and $x =
+    \pi$.
+respuesta:
+  valor: 2raiz(2)
+pistas:
+- es: Dibuja a grandes rasgos las curvas, busca los cortes y, en cada trozo, integra la de arriba menos
+    la de abajo.
+  en: Roughly sketch the curves, find where they meet and, on each piece, integrate the upper minus the
+    lower one.
+explicacion:
+  es: 'Se cortan en $\dfrac{\pi}{4}$: antes va arriba el coseno y después el seno. $\int_0^{\pi/4} (\cos
+    x - \operatorname{sen} x)\,dx = \sqrt{2} - 1$ e $\int_{\pi/4}^{\pi} (\operatorname{sen} x - \cos x)\,dx
+    = 1 + \sqrt{2}$. El área es $2\sqrt{2}$ ([[area-con-integrales|cálculo de áreas]]).'
+  en: 'They meet at $\dfrac{\pi}{4}$: before it the cosine is on top and after it the sine. $\int_0^{\pi/4}
+    (\cos x - \sin x)\,dx = \sqrt{2} - 1$ and $\int_{\pi/4}^{\pi} (\sin x - \cos x)\,dx = 1 + \sqrt{2}$.
+    The area is $2\sqrt{2}$ ([[area-con-integrales|areas]]).'

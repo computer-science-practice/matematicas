@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por $y = \sqrt{x}$ y $y = \dfrac{x}{2}$.
+  en: Find the area of the region bounded by $y = \sqrt{x}$ and $y = \dfrac{x}{2}$.
+respuesta:
+  valor: 4/3
+pistas:
+- es: Busca los puntos de corte y, entre ellos, integra la curva de arriba menos la de abajo.
+  en: Find the intersection points and, between them, integrate the upper curve minus the lower one.
+explicacion:
+  es: 'Se cortan en $\sqrt{x} = \dfrac{x}{2}$, es decir, $x = 0$ y $x = 4$; entre ellos va por encima
+    la raíz: $A = \left[\dfrac{2}{3}\sqrt{x^3} - \dfrac{x^2}{4}\right]_0^4 = \dfrac{16}{3} - 4 = \dfrac{4}{3}$
+    ([[area-con-integrales|cálculo de áreas]]).'
+  en: 'They meet where $\sqrt{x} = \dfrac{x}{2}$, that is, $x = 0$ and $x = 4$; between them the root
+    is above: $A = \left[\dfrac{2}{3}\sqrt{x^3} - \dfrac{x^2}{4}\right]_0^4 = \dfrac{16}{3} - 4 = \dfrac{4}{3}$
+    ([[area-con-integrales|areas]]).'

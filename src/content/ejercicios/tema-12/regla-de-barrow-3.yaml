@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-barrow
+- integral-definida
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{\frac{\pi}{2}} \cos x\,dx$.
+  en: Find $\displaystyle\int_{0}^{\frac{\pi}{2}} \cos x\,dx$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Busca una primitiva $F$ y calcula $F(b) - F(a)$.
+  en: Find an antiderivative $F$ and compute $F(b) - F(a)$.
+explicacion:
+  es: 'Con la regla de Barrow: $\left[\operatorname{sen} x\right]_0^{\pi/2} = 1 - 0 = 1$ ([[regla-de-barrow|regla
+    de Barrow]]).'
+  en: 'By Barrow''s rule: $\left[\sin x\right]_0^{\pi/2} = 1 - 0 = 1$ ([[regla-de-barrow|Barrow''s rule]]).'

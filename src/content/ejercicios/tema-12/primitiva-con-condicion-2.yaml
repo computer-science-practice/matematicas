@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = 3x^2$ que cumple $F(1) = 5$.
+  en: Find the antiderivative $F$ of $f(x) = 3x^2$ such that $F(1) = 5$.
+respuesta:
+  valor: x^3 + 4
+variables:
+- x
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+pistas:
+- es: Calcula la primitiva con $+C$ y usa el dato para hallar $C$.
+  en: Find the antiderivative with $+C$ and use the condition to find $C$.
+explicacion:
+  es: '$F(x) = x^3 + C$ y $F(1) = 1 + C = 5$, así que $C = 4$: $F(x) = x^3 + 4$ ([[primitiva]]).'
+  en: '$F(x) = x^3 + C$ and $F(1) = 1 + C = 5$, so $C = 4$: $F(x) = x^3 + 4$ ([[primitiva|antiderivative]]).'

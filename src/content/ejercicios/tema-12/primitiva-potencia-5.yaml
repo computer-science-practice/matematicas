@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+- primitiva
+enunciado:
+  es: Calcula $\displaystyle\int 6\sqrt{x}\,dx$.
+  en: Find $\displaystyle\int 6\sqrt{x}\,dx$.
+respuesta:
+  valor: 4x^(3/2) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Usa $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (con $n \ne -1$) en cada sumando; las raíces y fracciones,
+    como potencias.
+  en: Use $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (with $n \ne -1$) on each term; roots and fractions
+    as powers.
+explicacion:
+  es: 'Como potencia, $6x^{1/2}$: $6 \cdot \dfrac{x^{3/2}}{3/2} = 4x^{3/2}$. Por tanto, $\displaystyle\int
+    6\sqrt{x}\,dx = 4\sqrt{x^3} + C$ ([[tabla-de-integrales|integrales inmediatas]]).'
+  en: 'As a power, $6x^{1/2}$: $6 \cdot \dfrac{x^{3/2}}{3/2} = 4x^{3/2}$. Therefore $\displaystyle\int
+    6\sqrt{x}\,dx = 4\sqrt{x^3} + C$ ([[tabla-de-integrales|basic integrals]]).'

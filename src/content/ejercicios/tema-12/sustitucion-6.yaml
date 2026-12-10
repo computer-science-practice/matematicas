@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int x^2 e^{x^3}\,dx$.
+  en: Find $\displaystyle\int x^2 e^{x^3}\,dx$.
+respuesta:
+  valor: e^(x^3)/3 + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+    $u = $ esa función.
+  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+    $u = $ that function.
+explicacion:
+  es: 'Con $u = x^3$, $du = 3x^2\,dx$: $\dfrac{1}{3}\int e^u\,du$. Por tanto, $\displaystyle\int x^2 e^{x^3}\,dx
+    = \dfrac{e^{x^3}}{3} + C$ ([[integracion-por-sustitucion|integración por sustitución]]).'
+  en: 'With $u = x^3$, $du = 3x^2\,dx$: $\dfrac{1}{3}\int e^u\,du$. Therefore $\displaystyle\int x^2 e^{x^3}\,dx
+    = \dfrac{e^{x^3}}{3} + C$ ([[integracion-por-sustitucion|integration by substitution]]).'

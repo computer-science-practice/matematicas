@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: Halla el volumen del cuerpo que se obtiene al girar alrededor del eje $X$ la gráfica de $y = e^x$
+    entre $x = 0$ y $x = 1$.
+  en: Find the volume of the solid obtained by rotating the graph of $y = e^x$ between $x = 0$ and $x
+    = 1$ about the $X$ axis.
+respuesta:
+  valor: pi(e^2 - 1)/2
+pistas:
+- es: Usa $V = \pi\int_a^b f(x)^2\,dx$.
+  en: Use $V = \pi\int_a^b f(x)^2\,dx$.
+explicacion:
+  es: $V = \pi\int_0^1 e^{2x}\,dx = \pi\left[\dfrac{e^{2x}}{2}\right]_0^1 = \dfrac{\pi(e^2 - 1)}{2}$ ([[volumen-de-revolucion|volúmenes
+    de revolución]]).
+  en: $V = \pi\int_0^1 e^{2x}\,dx = \pi\left[\dfrac{e^{2x}}{2}\right]_0^1 = \dfrac{\pi(e^2 - 1)}{2}$ ([[volumen-de-revolucion|volumes
+    of revolution]]).

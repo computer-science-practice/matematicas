@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+enunciado:
+  es: Calcula $\displaystyle\int 3 \operatorname{sen} x\,dx$.
+  en: Find $\displaystyle\int 3 \sin x\,dx$.
+respuesta:
+  valor: -3cos(x) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Lee al revés la tabla de derivadas: busca una función cuya derivada sea el integrando.'
+  en: 'Read the table of derivatives backwards: look for a function whose derivative is the integrand.'
+explicacion:
+  es: La primitiva de $\operatorname{sen} x$ es $-\cos x$ (al derivar $-\cos x$ sale $\operatorname{sen}
+    x$). Por tanto, $\displaystyle\int 3 \operatorname{sen} x\,dx = -3\cos x + C$ ([[tabla-de-integrales|integrales
+    inmediatas]]).
+  en: The antiderivative of $\sin x$ is $-\cos x$ (differentiating $-\cos x$ gives $\sin x$). Therefore
+    $\displaystyle\int 3 \sin x\,dx = -3\cos x + C$ ([[tabla-de-integrales|basic integrals]]).

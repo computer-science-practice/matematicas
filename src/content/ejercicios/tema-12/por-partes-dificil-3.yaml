@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{arctg} x\,dx$.
+  en: Find $\displaystyle\int \arctan x\,dx$.
+respuesta:
+  valor: x arctg(x) - ln(1 + x^2)/2 + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Por partes: $\int u\,dv = uv - \int v\,du$, con $u$ el factor que se simplifica al derivar.'
+  en: 'By parts: $\int u\,dv = uv - \int v\,du$, with $u$ the factor that simplifies when differentiated.'
+explicacion:
+  es: 'Con $u = \operatorname{arctg} x$ y $dv = dx$: $x\operatorname{arctg} x - \int \dfrac{x}{1 + x^2}\,dx$,
+    y la última es $\dfrac{1}{2}\ln(1 + x^2)$. Por tanto, $\displaystyle\int \operatorname{arctg} x\,dx
+    = x\operatorname{arctg} x - \dfrac{\ln(1 + x^2)}{2} + C$ ([[integracion-por-partes|integración por
+    partes]]).'
+  en: 'With $u = \arctan x$ and $dv = dx$: $x\arctan x - \int \dfrac{x}{1 + x^2}\,dx$, and the last one
+    is $\dfrac{1}{2}\ln(1 + x^2)$. Therefore $\displaystyle\int \arctan x\,dx = x\arctan x - \dfrac{\ln(1
+    + x^2)}{2} + C$ ([[integracion-por-partes|integration by parts]]).'

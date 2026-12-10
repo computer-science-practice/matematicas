@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: Halla el volumen del cuerpo que se obtiene al girar alrededor del eje $X$ la gráfica de $y = \sqrt{9
+    - x^2}$ entre $x = 0$ y $x = 3$.
+  en: Find the volume of the solid obtained by rotating the graph of $y = \sqrt{9 - x^2}$ between $x =
+    0$ and $x = 3$ about the $X$ axis.
+respuesta:
+  valor: 18pi
+pistas:
+- es: Usa $V = \pi\int_a^b f(x)^2\,dx$; desarrolla el cuadrado antes de integrar.
+  en: Use $V = \pi\int_a^b f(x)^2\,dx$; expand the square before integrating.
+explicacion:
+  es: $V = \pi\int_0^3 (9 - x^2)\,dx = \pi\left[9x - \dfrac{x^3}{3}\right]_0^3 = \pi(27 - 9) = 18\pi$
+    (media esfera de radio $3$) ([[volumen-de-revolucion|volúmenes de revolución]]).
+  en: $V = \pi\int_0^3 (9 - x^2)\,dx = \pi\left[9x - \dfrac{x^3}{3}\right]_0^3 = \pi(27 - 9) = 18\pi$
+    (half a sphere of radius $3$) ([[volumen-de-revolucion|volumes of revolution]]).

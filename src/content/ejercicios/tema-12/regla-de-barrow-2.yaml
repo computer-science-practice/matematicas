@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-barrow
+- integral-definida
+enunciado:
+  es: Calcula $\displaystyle\int_{1}^{2} (2x + 1)\,dx$.
+  en: Find $\displaystyle\int_{1}^{2} (2x + 1)\,dx$.
+respuesta:
+  valor: '4'
+pistas:
+- es: Busca una primitiva $F$ y calcula $F(b) - F(a)$.
+  en: Find an antiderivative $F$ and compute $F(b) - F(a)$.
+explicacion:
+  es: 'Con la regla de Barrow: $\left[x^2 + x\right]_1^2 = 6 - 2 = 4$ ([[regla-de-barrow|regla de Barrow]]).'
+  en: 'By Barrow''s rule: $\left[x^2 + x\right]_1^2 = 6 - 2 = 4$ ([[regla-de-barrow|Barrow''s rule]]).'

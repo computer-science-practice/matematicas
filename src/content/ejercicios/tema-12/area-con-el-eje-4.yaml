@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por $y = \operatorname{sen} x$, el eje $X$ y las rectas $x =
+    0$ y $x = 2\pi$.
+  en: Find the area of the region bounded by $y = \sin x$, the $X$ axis and the lines $x = 0$ and $x =
+    2\pi$.
+respuesta:
+  valor: '4'
+pistas:
+- es: Busca dónde corta la curva al eje, integra en cada trozo y suma los valores absolutos.
+  en: Find where the curve cuts the axis, integrate on each piece and add the absolute values.
+explicacion:
+  es: En $[0, 2\pi]$ es positiva hasta $\pi$ y negativa después. Integrando, $\displaystyle\int_0^{\pi}
+    \operatorname{sen} x\,dx = 2 \text{ y } \int_{\pi}^{2\pi} \operatorname{sen} x\,dx = -2$, así que
+    el área es $2 + 2 = 4$ ([[area-con-integrales|cálculo de áreas]]).
+  en: On $[0, 2\pi]$ it is positive up to $\pi$ and negative afterwards. Integrating, $\displaystyle\int_0^{\pi}
+    \sin x\,dx = 2 \text{ and } \int_{\pi}^{2\pi} \sin x\,dx = -2$, so the area is $2 + 2 = 4$ ([[area-con-integrales|areas]]).

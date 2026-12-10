@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+- valor-absoluto
+enunciado:
+  es: Calcula $\displaystyle\int_{-1}^{2} \lvert x \rvert\,dx$.
+  en: Find $\displaystyle\int_{-1}^{2} \lvert x \rvert\,dx$.
+respuesta:
+  valor: 5/2
+pistas:
+- es: Parte el intervalo donde cambia la fórmula y suma las integrales de cada trozo.
+  en: Split the interval where the formula changes and add the integrals of each piece.
+explicacion:
+  es: '$\lvert x \rvert = -x$ en $[-1, 0]$ y $x$ en $[0, 2]$: $\int_{-1}^0 (-x)\,dx + \int_0^2 x\,dx =
+    \dfrac{1}{2} + 2$ $= \dfrac{5}{2}$ ([[integral-definida|integral definida]]).'
+  en: '$\lvert x \rvert = -x$ on $[-1, 0]$ and $x$ on $[0, 2]$: $\int_{-1}^0 (-x)\,dx + \int_0^2 x\,dx
+    = \dfrac{1}{2} + 2$ $= \dfrac{5}{2}$ ([[integral-definida|definite integral]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- integral-definida
+- discontinuidad
+enunciado:
+  es: Un alumno escribe $\displaystyle\int_{-1}^{1} \dfrac{dx}{x^2} = \left[-\dfrac{1}{x}\right]_{-1}^{1}
+    = -1 - 1 = -2$. ¿Qué opinas?
+  en: A student writes $\displaystyle\int_{-1}^{1} \dfrac{dx}{x^2} = \left[-\dfrac{1}{x}\right]_{-1}^{1}
+    = -1 - 1 = -2$. What do you think?
+opciones:
+- texto:
+    es: 'Está mal: la función no es continua en el intervalo'
+    en: 'It is wrong: the function is not continuous on the interval'
+  correcta: true
+  porque:
+    es: 'Sí: en $x = 0$ hay una asíntota vertical y no se puede aplicar Barrow. Además, el integrando
+      es positivo, así que el resultado nunca podría ser negativo.'
+    en: 'Yes: at $x = 0$ there is a vertical asymptote and Barrow''s rule cannot be applied. Besides,
+      the integrand is positive, so the result could never be negative.'
+- texto:
+    es: Está bien
+    en: It is right
+  porque:
+    es: 'No: un integrando positivo no puede dar una integral negativa.'
+    en: 'No: a positive integrand cannot give a negative integral.'
+- texto:
+    es: 'Está mal: la primitiva correcta es $\dfrac{1}{x}$'
+    en: 'It is wrong: the right antiderivative is $\dfrac{1}{x}$'
+  porque:
+    es: 'No: la primitiva $-\dfrac{1}{x}$ es correcta; el fallo es otro.'
+    en: 'No: the antiderivative $-\dfrac{1}{x}$ is right; the mistake is elsewhere.'
+pistas:
+- es: Mira dónde existe el integrando y qué signo tiene.
+  en: Look at where the integrand exists and what sign it has.
+explicacion:
+  es: La regla de Barrow exige que $f$ sea continua en todo $[a, b]$, y $\dfrac{1}{x^2}$ no lo es en $0$
+    ([[regla-de-barrow|regla de Barrow]]).
+  en: Barrow's rule requires $f$ to be continuous on the whole of $[a, b]$, and $\dfrac{1}{x^2}$ is not
+    at $0$ ([[regla-de-barrow|Barrow's rule]]).

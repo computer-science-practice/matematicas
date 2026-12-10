@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = e^x$ que cumple $F(0) = 0$.
+  en: Find the antiderivative $F$ of $f(x) = e^x$ such that $F(0) = 0$.
+respuesta:
+  valor: e^x - 1
+variables:
+- x
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+pistas:
+- es: Calcula la primitiva con $+C$ y usa el dato para hallar $C$.
+  en: Find the antiderivative with $+C$ and use the condition to find $C$.
+explicacion:
+  es: '$F(x) = e^x + C$ y $F(0) = 1 + C = 0$, así que $C = -1$: $F(x) = e^x - 1$ ([[primitiva]]).'
+  en: '$F(x) = e^x + C$ and $F(0) = 1 + C = 0$, so $C = -1$: $F(x) = e^x - 1$ ([[primitiva|antiderivative]]).'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{tg} x\,dx$.
+  en: Find $\displaystyle\int \tan x\,dx$.
+respuesta:
+  valor: -ln(abs(cos(x))) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca qué función, al derivarla, da (salvo un número) el resto del integrando; a veces hay que reescribir
+    primero.
+  en: Look for the function whose derivative gives (up to a number) the rest of the integrand; sometimes
+    it must be rewritten first.
+explicacion:
+  es: 'Se escribe $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos x}$; con $u = \cos x$, $du
+    = -\operatorname{sen} x\,dx$: $-\int \dfrac{du}{u}$. Por tanto, $\displaystyle\int \operatorname{tg}
+    x\,dx = -\ln\lvert \cos x \rvert + C$ ([[integracion-por-sustitucion|integración por sustitución]]).'
+  en: 'Write $\tan x = \dfrac{\sin x}{\cos x}$; with $u = \cos x$, $du = -\sin x\,dx$: $-\int \dfrac{du}{u}$.
+    Therefore $\displaystyle\int \tan x\,dx = -\ln\lvert \cos x \rvert + C$ ([[integracion-por-sustitucion|integration
+    by substitution]]).'

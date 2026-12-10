@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{4}{x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{4}{x}\,dx$.
+respuesta:
+  valor: 4ln(abs(x)) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Lee al revés la tabla de derivadas: busca una función cuya derivada sea el integrando.'
+  en: 'Read the table of derivatives backwards: look for a function whose derivative is the integrand.'
+explicacion:
+  es: $\int \dfrac{1}{x}\,dx = \ln\lvert x \rvert$; el $4$ sale fuera. Por tanto, $\displaystyle\int \dfrac{4}{x}\,dx
+    = 4\ln\lvert x \rvert + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: $\int \dfrac{1}{x}\,dx = \ln\lvert x \rvert$; the $4$ comes out. Therefore $\displaystyle\int \dfrac{4}{x}\,dx
+    = 4\ln\lvert x \rvert + C$ ([[tabla-de-integrales|basic integrals]]).

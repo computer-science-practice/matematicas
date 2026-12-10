@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+- regla-de-barrow
+enunciado:
+  es: Un móvil tiene velocidad $v(t) = t e^{-t}$ m/s. ¿Qué distancia recorre entre $t = 0$ y $t = 1$ s?
+  en: A body has velocity $v(t) = t e^{-t}$ m/s. What distance does it cover between $t = 0$ and $t =
+    1$ s?
+respuesta:
+  valor: 1 - 2/e
+pistas:
+- es: La magnitud acumulada es la integral de su ritmo de cambio; para una distancia total, cuenta con
+    valor absoluto los tramos en que la velocidad es negativa.
+  en: The accumulated quantity is the integral of its rate of change; for a total distance, count with
+    absolute value the stretches where the velocity is negative.
+explicacion:
+  es: La velocidad es positiva. Por partes, $\int_0^1 t e^{-t}\,dt = \left[-(t + 1)e^{-t}\right]_0^1 =
+    1 - \dfrac{2}{e} \approx 0{,}26$ m ([[integral-definida|integral definida]]).
+  en: The velocity is positive. By parts, $\int_0^1 t e^{-t}\,dt = \left[-(t + 1)e^{-t}\right]_0^1 = 1
+    - \dfrac{2}{e} \approx 0.26$ m ([[integral-definida|definite integral]]).

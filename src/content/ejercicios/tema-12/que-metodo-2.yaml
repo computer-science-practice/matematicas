@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+- integracion-por-partes
+enunciado:
+  es: ¿Qué método es el adecuado para $\int x e^{3x}\,dx$?
+  en: Which method suits $\int x e^{3x}\,dx$?
+opciones:
+- texto:
+    es: Por sustitución
+    en: By substitution
+  porque:
+    es: 'No. Es un producto de un polinomio y una exponencial, sin que uno sea la derivada del de dentro
+      del otro: por partes, con $u = x$.'
+    en: 'No. It is a product of a polynomial and an exponential, neither being the derivative of the other''s
+      inner part: by parts, with $u = x$.'
+- texto:
+    es: Por partes
+    en: By parts
+  correcta: true
+  porque:
+    es: 'Sí. Es un producto de un polinomio y una exponencial, sin que uno sea la derivada del de dentro
+      del otro: por partes, con $u = x$.'
+    en: 'Yes. It is a product of a polynomial and an exponential, neither being the derivative of the
+      other''s inner part: by parts, with $u = x$.'
+- texto:
+    es: Es inmediata
+    en: It is a basic integral
+  porque:
+    es: 'No. Es un producto de un polinomio y una exponencial, sin que uno sea la derivada del de dentro
+      del otro: por partes, con $u = x$.'
+    en: 'No. It is a product of a polynomial and an exponential, neither being the derivative of the other''s
+      inner part: by parts, with $u = x$.'
+pistas:
+- es: Si aparece una función y su derivada, sustitución; si es un producto de dos tipos de funciones,
+    partes.
+  en: If a function and its derivative appear, substitution; if it is a product of two kinds of functions,
+    by parts.
+explicacion:
+  es: 'Es un producto de un polinomio y una exponencial, sin que uno sea la derivada del de dentro del
+    otro: por partes, con $u = x$. Ver [[integracion-por-partes|integración por partes]].'
+  en: 'It is a product of a polynomial and an exponential, neither being the derivative of the other''s
+    inner part: by parts, with $u = x$. See [[integracion-por-partes|integration by parts]].'

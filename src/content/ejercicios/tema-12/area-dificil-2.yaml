@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por las parábolas $y = x^2$ e $y = 2 - x^2$.
+  en: Find the area of the region bounded by the parabolas $y = x^2$ and $y = 2 - x^2$.
+respuesta:
+  valor: 8/3
+pistas:
+- es: Dibuja a grandes rasgos las curvas, busca los cortes y, en cada trozo, integra la de arriba menos
+    la de abajo.
+  en: Roughly sketch the curves, find where they meet and, on each piece, integrate the upper minus the
+    lower one.
+explicacion:
+  es: 'Se cortan en $x^2 = 2 - x^2$: $x = \pm 1$. Arriba va $2 - x^2$: $A = \int_{-1}^1 (2 - 2x^2)\,dx
+    = \left[2x - \dfrac{2x^3}{3}\right]_{-1}^1 = \dfrac{4}{3} + \dfrac{4}{3}. El área es $\dfrac{8}{3}$
+    ([[area-con-integrales|cálculo de áreas]]).'
+  en: 'They meet where $x^2 = 2 - x^2$: $x = \pm 1$. On top is $2 - x^2$: $A = \int_{-1}^1 (2 - 2x^2)\,dx
+    = \left[2x - \dfrac{2x^3}{3}\right]_{-1}^1 = \dfrac{4}{3} + \dfrac{4}{3}. The area is $\dfrac{8}{3}$
+    ([[area-con-integrales|areas]]).'

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por $y = 6 - x^2$ y $y = x^2 - 2$.
+  en: Find the area of the region bounded by $y = 6 - x^2$ and $y = x^2 - 2$.
+respuesta:
+  valor: 64/3
+pistas:
+- es: Busca los puntos de corte y, entre ellos, integra la curva de arriba menos la de abajo.
+  en: Find the intersection points and, between them, integrate the upper curve minus the lower one.
+explicacion:
+  es: 'Se cortan en $6 - x^2 = x^2 - 2$, es decir, $x = \pm 2$; entre ellos va por encima $y = 6 - x^2$:
+    $A = \left[8x - \dfrac{2x^3}{3}\right]_{-2}^2 = \dfrac{32}{3} + \dfrac{32}{3} = \dfrac{64}{3}$ ([[area-con-integrales|cálculo
+    de áreas]]).'
+  en: 'They meet where $6 - x^2 = x^2 - 2$, that is, $x = \pm 2$; between them $y = 6 - x^2$ is above:
+    $A = \left[8x - \dfrac{2x^3}{3}\right]_{-2}^2 = \dfrac{32}{3} + \dfrac{32}{3} = \dfrac{64}{3}$ ([[area-con-integrales|areas]]).'

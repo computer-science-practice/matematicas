@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-definida
+- regla-de-barrow
+enunciado:
+  es: Una fuerza $F(x) = 6\sqrt{x}$ newtons mueve un objeto desde $x = 0$ hasta $x = 4$ metros. ¿Cuánto
+    trabajo, $W = \int_0^4 F(x)\,dx$, hace, en julios?
+  en: A force $F(x) = 6\sqrt{x}$ newtons moves an object from $x = 0$ to $x = 4$ metres. How much work,
+    $W = \int_0^4 F(x)\,dx$, does it do, in joules?
+respuesta:
+  valor: '32'
+pistas:
+- es: La magnitud acumulada es la integral de su ritmo de cambio; para una distancia total, cuenta con
+    valor absoluto los tramos en que la velocidad es negativa.
+  en: The accumulated quantity is the integral of its rate of change; for a total distance, count with
+    absolute value the stretches where the velocity is negative.
+explicacion:
+  es: $W = \left[4\sqrt{x^3}\right]_0^4 = 4 \cdot 8 = 32$ J ([[integral-definida|integral definida]]).
+  en: $W = \left[4\sqrt{x^3}\right]_0^4 = 4 \cdot 8 = 32$ J ([[integral-definida|definite integral]]).

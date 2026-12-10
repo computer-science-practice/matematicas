@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: Halla el volumen del cuerpo que se obtiene al girar alrededor del eje $X$ la gráfica de $y = \sqrt{4
+    - x^2}$ entre $x = -2$ y $x = 2$.
+  en: Find the volume of the solid obtained by rotating the graph of $y = \sqrt{4 - x^2}$ between $x =
+    -2$ and $x = 2$ about the $X$ axis.
+respuesta:
+  valor: 32pi/3
+pistas:
+- es: Usa $V = \pi\int_a^b f(x)^2\,dx$.
+  en: Use $V = \pi\int_a^b f(x)^2\,dx$.
+explicacion:
+  es: $V = \pi\int_{-2}^2 (4 - x^2)\,dx = \pi\left[4x - \dfrac{x^3}{3}\right]_{-2}^2 = \pi\left(\dfrac{16}{3}
+    + \dfrac{16}{3}\right) = \dfrac{32\pi}{3}$ (es una esfera de radio $2$) ([[volumen-de-revolucion|volúmenes
+    de revolución]]).
+  en: $V = \pi\int_{-2}^2 (4 - x^2)\,dx = \pi\left[4x - \dfrac{x^3}{3}\right]_{-2}^2 = \pi\left(\dfrac{16}{3}
+    + \dfrac{16}{3}\right) = \dfrac{32\pi}{3}$ (it is a sphere of radius $2$) ([[volumen-de-revolucion|volumes
+    of revolution]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+enunciado:
+  es: Calcula $\displaystyle\int (e^x + \cos x)\,dx$.
+  en: Find $\displaystyle\int (e^x + \cos x)\,dx$.
+respuesta:
+  valor: e^x + sen(x) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Lee al revés la tabla de derivadas: busca una función cuya derivada sea el integrando.'
+  en: 'Read the table of derivatives backwards: look for a function whose derivative is the integrand.'
+explicacion:
+  es: La exponencial se queda igual y la primitiva de $\cos x$ es $\operatorname{sen} x$. Por tanto, $\displaystyle\int
+    (e^x + \cos x)\,dx = e^x + \operatorname{sen} x + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: The exponential stays the same and the antiderivative of $\cos x$ is $\sin x$. Therefore $\displaystyle\int
+    (e^x + \cos x)\,dx = e^x + \sin x + C$ ([[tabla-de-integrales|basic integrals]]).

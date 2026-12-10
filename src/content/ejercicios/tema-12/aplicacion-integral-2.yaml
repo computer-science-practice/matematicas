@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+- regla-de-barrow
+enunciado:
+  es: A un depósito entra agua con un caudal $q(t) = 6 - t$ litros por minuto. ¿Cuántos litros entran
+    en los primeros $4$ minutos?
+  en: Water flows into a tank at a rate of $q(t) = 6 - t$ litres per minute. How many litres flow in during
+    the first $4$ minutes?
+respuesta:
+  valor: '16'
+pistas:
+- es: La magnitud acumulada (distancia, volumen, trabajo) es la integral definida de su ritmo de cambio.
+  en: The accumulated quantity (distance, volume, work) is the definite integral of its rate of change.
+explicacion:
+  es: 'El volumen es la integral del caudal: $\int_0^4 (6 - t)\,dt = \left[6t - \dfrac{t^2}{2}\right]_0^4
+    = 24 - 8 = 16$ litros ([[integral-definida|integral definida]]).'
+  en: 'The volume is the integral of the flow rate: $\int_0^4 (6 - t)\,dt = \left[6t - \dfrac{t^2}{2}\right]_0^4
+    = 24 - 8 = 16$ litres ([[integral-definida|definite integral]]).'

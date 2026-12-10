@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Un alumno calcula $\int x e^x\,dx = \int x\,dx \cdot \int e^x\,dx = \dfrac{x^2}{2} e^x + C$. ¿Qué
+    opinas?
+  en: A student computes $\int x e^x\,dx = \int x\,dx \cdot \int e^x\,dx = \dfrac{x^2}{2} e^x + C$. What
+    do you think?
+opciones:
+- texto:
+    es: 'Está mal: la integral de un producto no es el producto de las integrales'
+    en: 'It is wrong: the integral of a product is not the product of the integrals'
+  correcta: true
+  porque:
+    es: 'Sí: al derivar $\dfrac{x^2}{2} e^x$ sale $x e^x + \dfrac{x^2}{2} e^x$, no $x e^x$. Hay que hacerla
+      por partes.'
+    en: 'Yes: differentiating $\dfrac{x^2}{2} e^x$ gives $x e^x + \dfrac{x^2}{2} e^x$, not $x e^x$. It
+      must be done by parts.'
+- texto:
+    es: Está bien
+    en: It is right
+  porque:
+    es: 'No: compruébalo derivando.'
+    en: 'No: check it by differentiating.'
+- texto:
+    es: Está bien salvo la constante
+    en: It is right except for the constant
+  porque:
+    es: 'No: el fallo no está en la constante.'
+    en: 'No: the mistake is not in the constant.'
+pistas:
+- es: Comprueba el resultado derivando.
+  en: Check the result by differentiating.
+explicacion:
+  es: 'No hay regla para el producto: $\int x e^x\,dx = x e^x - e^x + C$, por partes ([[integracion-por-partes|integración
+    por partes]]).'
+  en: 'There is no product rule for integrals: $\int x e^x\,dx = x e^x - e^x + C$, by parts ([[integracion-por-partes|integration
+    by parts]]).'

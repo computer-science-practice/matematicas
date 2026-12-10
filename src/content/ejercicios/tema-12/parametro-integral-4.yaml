@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-barrow
+- area-con-integrales
+enunciado:
+  es: La recta $y = k$ (con $k > 0$) y la parábola $y = x^2$ encierran un recinto de área $36$. ¿Cuánto
+    vale $k$?
+  en: The line $y = k$ (with $k > 0$) and the parabola $y = x^2$ enclose a region of area $36$. What is
+    $k$?
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Calcula la integral dejando el parámetro como letra e iguala al valor dado.
+  en: Compute the integral keeping the parameter as a letter and set it equal to the given value.
+explicacion:
+  es: Se cortan en $x = \pm\sqrt{k}$, y el área es $\int_{-\sqrt{k}}^{\sqrt{k}} (k - x^2)\,dx = 2\left(k\sqrt{k}
+    - \dfrac{k\sqrt{k}}{3}\right) = \dfrac{4}{3}k^{3/2}$. Igualando a $36$, $k^{3/2} = 27$ y $k = 9$ ([[regla-de-barrow|regla
+    de Barrow]]).
+  en: They meet at $x = \pm\sqrt{k}$, and the area is $\int_{-\sqrt{k}}^{\sqrt{k}} (k - x^2)\,dx = 2\left(k\sqrt{k}
+    - \dfrac{k\sqrt{k}}{3}\right) = \dfrac{4}{3}k^{3/2}$. Setting it equal to $36$, $k^{3/2} = 27$ and
+    $k = 9$ ([[regla-de-barrow|Barrow's rule]]).

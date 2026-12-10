@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{3x - 2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{3x - 2}\,dx$.
+respuesta:
+  valor: 1/3 ln(abs(3x - 2)) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+    $u = $ esa función.
+  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+    $u = $ that function.
+explicacion:
+  es: 'Con $u = 3x - 2$, $du = 3\,dx$: $\dfrac{1}{3}\int \dfrac{du}{u}$. Por tanto, $\displaystyle\int
+    \dfrac{1}{3x - 2}\,dx = \dfrac{1}{3}\ln\lvert 3x - 2 \rvert + C$ ([[integracion-por-sustitucion|integración
+    por sustitución]]).'
+  en: 'With $u = 3x - 2$, $du = 3\,dx$: $\dfrac{1}{3}\int \dfrac{du}{u}$. Therefore $\displaystyle\int
+    \dfrac{1}{3x - 2}\,dx = \dfrac{1}{3}\ln\lvert 3x - 2 \rvert + C$ ([[integracion-por-sustitucion|integration
+    by substitution]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-con-integrales
+enunciado:
+  es: Halla el área del recinto limitado por $y = \operatorname{sen} x$ y $y = \cos x$ y las rectas $x
+    = 0$ y $x = \dfrac{\pi}{4}$.
+  en: Find the area of the region bounded by $y = \sin x$ and $y = \cos x$ and the lines $x = 0$ and $x
+    = \dfrac{\pi}{4}$.
+respuesta:
+  valor: raiz(2) - 1
+pistas:
+- es: Busca los puntos de corte y, entre ellos, integra la curva de arriba menos la de abajo.
+  en: Find the intersection points and, between them, integrate the upper curve minus the lower one.
+explicacion:
+  es: 'En $\left[0, \dfrac{\pi}{4}\right]$ el coseno va por encima del seno (se cortan en $\dfrac{\pi}{4}$):
+    $A = \left[\operatorname{sen} x + \cos x\right]_0^{\pi/4} = \sqrt{2} - 1 = \sqrt{2} - 1$ ([[area-con-integrales|cálculo
+    de áreas]]).'
+  en: 'On $\left[0, \dfrac{\pi}{4}\right]$ the cosine lies above the sine (they meet at $\dfrac{\pi}{4}$):
+    $A = \left[\sin x + \cos x\right]_0^{\pi/4} = \sqrt{2} - 1 = \sqrt{2} - 1$ ([[area-con-integrales|areas]]).'

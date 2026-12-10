@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+enunciado:
+  es: Calcula $\displaystyle\int 2^x\,dx$.
+  en: Find $\displaystyle\int 2^x\,dx$.
+respuesta:
+  valor: 2^x/ln(2) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Lee al revés la tabla de derivadas: busca una función cuya derivada sea el integrando.'
+  en: 'Read the table of derivatives backwards: look for a function whose derivative is the integrand.'
+explicacion:
+  es: $\int a^x\,dx = \dfrac{a^x}{\ln a}$, con $a = 2$. Por tanto, $\displaystyle\int 2^x\,dx = \dfrac{2^x}{\ln
+    2} + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: $\int a^x\,dx = \dfrac{a^x}{\ln a}$, with $a = 2$. Therefore $\displaystyle\int 2^x\,dx = \dfrac{2^x}{\ln
+    2} + C$ ([[tabla-de-integrales|basic integrals]]).

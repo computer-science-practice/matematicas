@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-definida
+- area-con-integrales
+enunciado:
+  es: Un móvil tiene velocidad $v(t) = 4 - t^2$ m/s. ¿Qué distancia total recorre entre $t = 0$ y $t =
+    3$ s (contando ida y vuelta)?
+  en: A body has velocity $v(t) = 4 - t^2$ m/s. What total distance does it cover between $t = 0$ and
+    $t = 3$ s (counting both directions)?
+respuesta:
+  valor: 23/3
+pistas:
+- es: La magnitud acumulada es la integral de su ritmo de cambio; para una distancia total, cuenta con
+    valor absoluto los tramos en que la velocidad es negativa.
+  en: The accumulated quantity is the integral of its rate of change; for a total distance, count with
+    absolute value the stretches where the velocity is negative.
+explicacion:
+  es: 'La velocidad cambia de signo en $t = 2$: hay que sumar $\int_0^2 (4 - t^2)\,dt = \dfrac{16}{3}$
+    y $\left\lvert\int_2^3 (4 - t^2)\,dt\right\rvert = \dfrac{7}{3}$, que dan $\dfrac{23}{3}$ m ([[integral-definida|integral
+    definida]]).'
+  en: 'The velocity changes sign at $t = 2$: add $\int_0^2 (4 - t^2)\,dt = \dfrac{16}{3}$ and $\left\lvert\int_2^3
+    (4 - t^2)\,dt\right\rvert = \dfrac{7}{3}$, giving $\dfrac{23}{3}$ m ([[integral-definida|definite
+    integral]]).'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int e^x \operatorname{sen} x\,dx$.
+  en: Find $\displaystyle\int e^x \sin x\,dx$.
+respuesta:
+  valor: e^x(sen(x) - cos(x))/2 + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Por partes: $\int u\,dv = uv - \int v\,du$, con $u$ el factor que se simplifica al derivar.'
+  en: 'By parts: $\int u\,dv = uv - \int v\,du$, with $u$ the factor that simplifies when differentiated.'
+explicacion:
+  es: 'Llamando $I$ a la integral y aplicando dos veces partes (con $dv = e^x\,dx$): $I = e^x \operatorname{sen}
+    x - \left(e^x\cos x + I\right)$. Despejando, $2I = e^x(\operatorname{sen} x - \cos x)$. Por tanto,
+    $\displaystyle\int e^x \operatorname{sen} x\,dx = \dfrac{e^x(\operatorname{sen} x - \cos x)}{2} +
+    C$ ([[integracion-por-partes|integración por partes]]).'
+  en: 'Calling the integral $I$ and applying parts twice (with $dv = e^x\,dx$): $I = e^x \sin x - \left(e^x\cos
+    x + I\right)$. Solving, $2I = e^x(\sin x - \cos x)$. Therefore $\displaystyle\int e^x \sin x\,dx =
+    \dfrac{e^x(\sin x - \cos x)}{2} + C$ ([[integracion-por-partes|integration by parts]]).'

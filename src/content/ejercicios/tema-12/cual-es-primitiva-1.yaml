@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: ¿Cuál de estas funciones es una primitiva de $f(x) = 2x\cos(x^2)$?
+  en: Which of these functions is an antiderivative of $f(x) = 2x\cos(x^2)$?
+opciones:
+- texto:
+    es: La función $F(x) = \operatorname{sen}(x^2)$
+    en: The function $F(x) = \sin(x^2)$
+  correcta: true
+  porque:
+    es: Sí. Por la regla de la cadena, $(\operatorname{sen}(x^2))' = \cos(x^2) \cdot 2x$.
+    en: Yes. By the chain rule, $(\sin(x^2))' = \cos(x^2) \cdot 2x$.
+- texto:
+    es: La función $F(x) = x^2 \operatorname{sen}(x^2)$
+    en: The function $F(x) = x^2 \sin(x^2)$
+  porque:
+    es: No. Su derivada lleva un producto de más.
+    en: No. Its derivative has an extra product.
+- texto:
+    es: La función $F(x) = -2\operatorname{sen}(x^2)$
+    en: The function $F(x) = -2\sin(x^2)$
+  porque:
+    es: No. Su derivada es $-4x\cos(x^2)$.
+    en: No. Its derivative is $-4x\cos(x^2)$.
+pistas:
+- es: 'Deriva cada opción: la buena es la que da $f$.'
+  en: 'Differentiate each option: the right one gives $f$.'
+explicacion:
+  es: 'Una integral se comprueba derivando: solo la primera opción tiene derivada $f(x)$ ([[primitiva]]).'
+  en: 'An integral is checked by differentiating: only the first option has derivative $f(x)$ ([[primitiva|antiderivative]]).'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int x e^{-x}\,dx$.
+  en: Find $\displaystyle\int x e^{-x}\,dx$.
+respuesta:
+  valor: -(x + 1)e^(-x) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Por partes: $\int u\,dv = uv - \int v\,du$, con $u$ el factor que se simplifica al derivar.'
+  en: 'By parts: $\int u\,dv = uv - \int v\,du$, with $u$ the factor that simplifies when differentiated.'
+explicacion:
+  es: 'Con $u = x$ y $dv = e^{-x}\,dx$: $v = -e^{-x}$, y queda $-x e^{-x} + \int e^{-x}\,dx = -x e^{-x}
+    - e^{-x}$. Por tanto, $\displaystyle\int x e^{-x}\,dx = -(x + 1)e^{-x} + C$ ([[integracion-por-partes|integración
+    por partes]]).'
+  en: 'With $u = x$ and $dv = e^{-x}\,dx$: $v = -e^{-x}$, giving $-x e^{-x} + \int e^{-x}\,dx = -x e^{-x}
+    - e^{-x}$. Therefore $\displaystyle\int x e^{-x}\,dx = -(x + 1)e^{-x} + C$ ([[integracion-por-partes|integration
+    by parts]]).'

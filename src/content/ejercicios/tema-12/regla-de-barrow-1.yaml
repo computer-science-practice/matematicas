@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-barrow
+- integral-definida
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{3} x^2\,dx$.
+  en: Find $\displaystyle\int_{0}^{3} x^2\,dx$.
+respuesta:
+  valor: '9'
+pistas:
+- es: Busca una primitiva $F$ y calcula $F(b) - F(a)$.
+  en: Find an antiderivative $F$ and compute $F(b) - F(a)$.
+explicacion:
+  es: 'Con la regla de Barrow: $\left[\dfrac{x^3}{3}\right]_0^3 = 9 - 0 = 9$ ([[regla-de-barrow|regla
+    de Barrow]]).'
+  en: 'By Barrow''s rule: $\left[\dfrac{x^3}{3}\right]_0^3 = 9 - 0 = 9$ ([[regla-de-barrow|Barrow''s rule]]).'

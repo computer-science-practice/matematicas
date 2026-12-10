@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int (4x - 1)^5\,dx$.
+  en: Find $\displaystyle\int (4x - 1)^5\,dx$.
+respuesta:
+  valor: (4x - 1)^6/24 + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+    $u = $ esa función.
+  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+    $u = $ that function.
+explicacion:
+  es: 'Con $u = 4x - 1$, $du = 4\,dx$: $\dfrac{1}{4}\int u^5\,du = \dfrac{1}{4} \cdot \dfrac{u^6}{6}$.
+    Por tanto, $\displaystyle\int (4x - 1)^5\,dx = \dfrac{(4x - 1)^6}{24} + C$ ([[integracion-por-sustitucion|integración
+    por sustitución]]).'
+  en: 'With $u = 4x - 1$, $du = 4\,dx$: $\dfrac{1}{4}\int u^5\,du = \dfrac{1}{4} \cdot \dfrac{u^6}{6}$.
+    Therefore $\displaystyle\int (4x - 1)^5\,dx = \dfrac{(4x - 1)^6}{24} + C$ ([[integracion-por-sustitucion|integration
+    by substitution]]).'

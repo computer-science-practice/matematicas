@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+- primitiva
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x^2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x^2}\,dx$.
+respuesta:
+  valor: -1/x + C
+variables:
+- x
+constante: true
+pistas:
+- es: Usa $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (con $n \ne -1$) en cada sumando; las raíces y fracciones,
+    como potencias.
+  en: Use $\int x^n\,dx = \dfrac{x^{n+1}}{n + 1}$ (with $n \ne -1$) on each term; roots and fractions
+    as powers.
+explicacion:
+  es: Como potencia, $x^{-2}$, cuya primitiva es $\dfrac{x^{-1}}{-1}$. Por tanto, $\displaystyle\int \dfrac{1}{x^2}\,dx
+    = -\dfrac{1}{x} + C$ ([[tabla-de-integrales|integrales inmediatas]]).
+  en: As a power, $x^{-2}$, whose antiderivative is $\dfrac{x^{-1}}{-1}$. Therefore $\displaystyle\int
+    \dfrac{1}{x^2}\,dx = -\dfrac{1}{x} + C$ ([[tabla-de-integrales|basic integrals]]).

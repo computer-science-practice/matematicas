@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: ¿Cuál de estas integrales no se puede escribir con funciones elementales?
+  en: Which of these integrals cannot be written with elementary functions?
+opciones:
+- texto:
+    es: La integral $\int e^{x^2}\,dx$
+    en: The integral $\int e^{x^2}\,dx$
+  correcta: true
+  porque:
+    es: 'Sí: falta la $x$ que haría falta para el cambio $u = x^2$, y no se puede ajustar.'
+    en: 'Yes: the $x$ needed for the substitution $u = x^2$ is missing, and it cannot be adjusted.'
+- texto:
+    es: La integral $\int x e^{x^2}\,dx$
+    en: The integral $\int x e^{x^2}\,dx$
+  porque:
+    es: 'No: con $u = x^2$ da $\dfrac{e^{x^2}}{2}$.'
+    en: 'No: with $u = x^2$ it gives $\dfrac{e^{x^2}}{2}$.'
+- texto:
+    es: La integral $\int e^{2x}\,dx$
+    en: The integral $\int e^{2x}\,dx$
+  porque:
+    es: 'No: da $\dfrac{e^{2x}}{2}$, porque falta solo un número.'
+    en: 'No: it gives $\dfrac{e^{2x}}{2}$, because only a number is missing.'
+pistas:
+- es: En una sustitución se puede ajustar un número que falte, pero no una $x$.
+  en: In a substitution a missing number can be adjusted, but not an $x$.
+explicacion:
+  es: Para $e^{x^2}$ haría falta el factor $x$ de la derivada de $x^2$; sin él, no tiene primitiva elemental
+    ([[integracion-por-sustitucion|integración por sustitución]]).
+  en: For $e^{x^2}$ the factor $x$ from the derivative of $x^2$ would be needed; without it there is no
+    elementary antiderivative ([[integracion-por-sustitucion|integration by substitution]]).

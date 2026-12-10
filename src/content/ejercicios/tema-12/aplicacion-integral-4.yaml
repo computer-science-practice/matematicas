@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+- regla-de-barrow
+enunciado:
+  es: Una fuerza variable $F(x) = 4x + 1$ newtons mueve un objeto desde $x = 0$ hasta $x = 3$ metros.
+    El trabajo es $W = \int_0^3 F(x)\,dx$. ¿Cuánto vale, en julios?
+  en: A variable force $F(x) = 4x + 1$ newtons moves an object from $x = 0$ to $x = 3$ metres. The work
+    is $W = \int_0^3 F(x)\,dx$. What is it, in joules?
+respuesta:
+  valor: '21'
+pistas:
+- es: La magnitud acumulada (distancia, volumen, trabajo) es la integral definida de su ritmo de cambio.
+  en: The accumulated quantity (distance, volume, work) is the definite integral of its rate of change.
+explicacion:
+  es: $W = \left[2x^2 + x\right]_0^3 = 18 + 3 = 21$ J ([[integral-definida|integral definida]]).
+  en: $W = \left[2x^2 + x\right]_0^3 = 18 + 3 = 21$ J ([[integral-definida|definite integral]]).

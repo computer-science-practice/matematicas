@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+- regla-de-barrow
+enunciado:
+  es: Un móvil se desplaza en línea recta con velocidad $v(t) = 3t^2 + 2$ m/s. ¿Qué distancia recorre
+    entre $t = 0$ y $t = 2$ s?
+  en: A body moves in a straight line with velocity $v(t) = 3t^2 + 2$ m/s. What distance does it cover
+    between $t = 0$ and $t = 2$ s?
+respuesta:
+  valor: '12'
+pistas:
+- es: La magnitud acumulada (distancia, volumen, trabajo) es la integral definida de su ritmo de cambio.
+  en: The accumulated quantity (distance, volume, work) is the definite integral of its rate of change.
+explicacion:
+  es: Como la velocidad es positiva, la distancia es $\int_0^2 (3t^2 + 2)\,dt = \left[t^3 + 2t\right]_0^2
+    = 12$ m ([[integral-definida|integral definida]]).
+  en: Since the velocity is positive, the distance is $\int_0^2 (3t^2 + 2)\,dt = \left[t^3 + 2t\right]_0^2
+    = 12$ m ([[integral-definida|definite integral]]).

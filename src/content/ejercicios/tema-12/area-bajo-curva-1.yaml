@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-con-integrales
+- regla-de-barrow
+enunciado:
+  es: Halla el área del recinto limitado por $y = x^2 + 1$, el eje $X$ y las rectas $x = 0$ y $x = 3$.
+  en: Find the area of the region bounded by $y = x^2 + 1$, the $X$ axis and the lines $x = 0$ and $x
+    = 3$.
+respuesta:
+  valor: '12'
+pistas:
+- es: Si la función es positiva en el intervalo, el área es su integral definida.
+  en: If the function is positive on the interval, the area is its definite integral.
+explicacion:
+  es: La función es positiva en $[0, 3]$, así que el área es $\left[\dfrac{x^3}{3} + x\right]_0^3 = 9
+    + 3 = 12$ ([[area-con-integrales|cálculo de áreas]]).
+  en: The function is positive on $[0, 3]$, so the area is $\left[\dfrac{x^3}{3} + x\right]_0^3 = 9 +
+    3 = 12$ ([[area-con-integrales|areas]]).

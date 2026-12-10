@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-integrales
+enunciado:
+  es: Calcula $\displaystyle\int (e^x - \operatorname{sen} x)\,dx$.
+  en: Find $\displaystyle\int (e^x - \sin x)\,dx$.
+respuesta:
+  valor: e^x + cos(x) + C
+variables:
+- x
+constante: true
+pistas:
+- es: 'Lee al revés la tabla de derivadas: busca una función cuya derivada sea el integrando.'
+  en: 'Read the table of derivatives backwards: look for a function whose derivative is the integrand.'
+explicacion:
+  es: $\int e^x\,dx = e^x$ y $\int \operatorname{sen} x\,dx = -\cos x$; al restar, $-(-\cos x) = +\cos
+    x$. Por tanto, $\displaystyle\int (e^x - \operatorname{sen} x)\,dx = e^x + \cos x + C$ ([[tabla-de-integrales|integrales
+    inmediatas]]).
+  en: $\int e^x\,dx = e^x$ and $\int \sin x\,dx = -\cos x$; subtracting, $-(-\cos x) = +\cos x$. Therefore
+    $\displaystyle\int (e^x - \sin x)\,dx = e^x + \cos x + C$ ([[tabla-de-integrales|basic integrals]]).

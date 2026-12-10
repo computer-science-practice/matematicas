@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+- valor-absoluto
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{4} \lvert x - 1 \rvert\,dx$.
+  en: Find $\displaystyle\int_{0}^{4} \lvert x - 1 \rvert\,dx$.
+respuesta:
+  valor: '5'
+pistas:
+- es: Parte el intervalo donde cambia la fórmula y suma las integrales de cada trozo.
+  en: Split the interval where the formula changes and add the integrals of each piece.
+explicacion:
+  es: 'Se parte en $x = 1$: $\int_0^1 (1 - x)\,dx + \int_1^4 (x - 1)\,dx = \dfrac{1}{2} + \dfrac{9}{2}
+    $= 5$ ([[integral-definida|integral definida]]).'
+  en: 'Split at $x = 1$: $\int_0^1 (1 - x)\,dx + \int_1^4 (x - 1)\,dx = \dfrac{1}{2} + \dfrac{9}{2} $=
+    5$ ([[integral-definida|definite integral]]).'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-sustitucion
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{3x}{x^2 + 4}\,dx$.
+  en: Find $\displaystyle\int \dfrac{3x}{x^2 + 4}\,dx$.
+respuesta:
+  valor: 3/2 ln(x^2 + 4) + C
+variables:
+- x
+constante: true
+pistas:
+- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+    $u = $ esa función.
+  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+    $u = $ that function.
+explicacion:
+  es: 'Con $u = x^2 + 4$, $du = 2x\,dx$, así que $3x\,dx = \dfrac{3}{2}\,du$: $\dfrac{3}{2}\int \dfrac{du}{u}$
+    (sin valor absoluto, porque $x^2 + 4 > 0$). Por tanto, $\displaystyle\int \dfrac{3x}{x^2 + 4}\,dx
+    = \dfrac{3}{2}\ln(x^2 + 4) + C$ ([[integracion-por-sustitucion|integración por sustitución]]).'
+  en: 'With $u = x^2 + 4$, $du = 2x\,dx$, so $3x\,dx = \dfrac{3}{2}\,du$: $\dfrac{3}{2}\int \dfrac{du}{u}$
+    (no absolute value, because $x^2 + 4 > 0$). Therefore $\displaystyle\int \dfrac{3x}{x^2 + 4}\,dx =
+    \dfrac{3}{2}\ln(x^2 + 4) + C$ ([[integracion-por-sustitucion|integration by substitution]]).'

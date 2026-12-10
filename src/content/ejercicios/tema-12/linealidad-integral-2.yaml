@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+enunciado:
+  es: Si $\int_1^4 f(x)\,dx = 6$, ¿cuánto vale $\int_4^1 2f(x)\,dx$?
+  en: If $\int_1^4 f(x)\,dx = 6$, what is $\int_4^1 2f(x)\,dx$?
+respuesta:
+  valor: '-12'
+pistas:
+- es: Usa que la integral es lineal y que se puede partir el intervalo.
+  en: Use that the integral is linear and that the interval can be split.
+explicacion:
+  es: 'El $2$ sale fuera y, al cambiar el orden de los límites, cambia el signo: $-2 \cdot 6 = -12$ ([[integral-definida|integral
+    definida]]).'
+  en: 'The $2$ comes out and swapping the limits changes the sign: $-2 \cdot 6 = -12$ ([[integral-definida|definite
+    integral]]).'

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: ¿Cuál de estas funciones es una primitiva de $f(x) = 3x^2 + 1$?
+  en: Which of these functions is an antiderivative of $f(x) = 3x^2 + 1$?
+opciones:
+- texto:
+    es: La función $F(x) = x^3 + x - 7$
+    en: The function $F(x) = x^3 + x - 7$
+  correcta: true
+  porque:
+    es: Sí. Su derivada es $3x^2 + 1$; el $-7$ es la constante.
+    en: Yes. Its derivative is $3x^2 + 1$; the $-7$ is the constant.
+- texto:
+    es: La función $F(x) = 6x$
+    en: The function $F(x) = 6x$
+  porque:
+    es: No. Esa es la derivada, no la primitiva.
+    en: No. That is the derivative, not the antiderivative.
+- texto:
+    es: La función $F(x) = x^3$
+    en: The function $F(x) = x^3$
+  porque:
+    es: 'No. Su derivada es $3x^2$: falta el $+x$.'
+    en: 'No. Its derivative is $3x^2$: the following term is missing: $+x$.'
+pistas:
+- es: 'Deriva cada opción: la buena es la que da $f$.'
+  en: 'Differentiate each option: the right one gives $f$.'
+explicacion:
+  es: 'Una integral se comprueba derivando: solo la primera opción tiene derivada $f(x)$ ([[primitiva]]).'
+  en: 'An integral is checked by differentiating: only the first option has derivative $f(x)$ ([[primitiva|antiderivative]]).'

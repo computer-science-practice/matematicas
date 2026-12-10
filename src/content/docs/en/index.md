@@ -21,6 +21,7 @@ memory at your own pace.
 - **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
   choose, without knowing which topic each one comes from.
 - **[Resources](recursos/)**: videos, open books and external tools.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 ## The topics
 

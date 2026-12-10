@@ -17,6 +17,7 @@ Web: https://computer-science-practice.github.io/matematicas/
 | Ejercicios | Unos 140 por tema, de tres niveles, con pistas y corrección al momento, y un examen por tema. Desde el tema 6, también con gráficas. |
 | Examen final | Diez preguntas al azar de los temas que elijas. |
 | Recursos | Vídeos, libros abiertos y herramientas externas. |
+| Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
 
 Todo está en español y en inglés. El español es la versión de referencia.
 

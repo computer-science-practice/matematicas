@@ -21,6 +21,7 @@ refresques la memoria a tu ritmo.
 - **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
   elijas, sin saber de cuál es cada una.
 - **[Recursos](recursos/)**: vídeos, libros abiertos y herramientas externas.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 ## Los temas
 

@@ -6,7 +6,7 @@ sidebar:
 tableOfContents: false
 ---
 
-A full explanation of each topic of the course. The topics will be published one by one.
+A full explanation of each topic of the course.
 
 ## Numbers and algebra
 

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-cuadratica
+enunciado:
+  es: Halla la parábola $y = ax^2 + bx + c$ que pasa por $(0, -1)$, $(2, 3)$ y $(-2, -9)$.
+  en: Find the parabola $y = ax^2 + bx + c$ through $(0, -1)$, $(2, 3)$ and $(-2, -9)$.
+respuesta:
+  valor: -(1/2)x^2 + 3x - 1
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: 'Sustituye cada punto en $y = ax^2 + bx + c$: salen tres ecuaciones con incógnitas $a$, $b$ y $c$.'
+  en: 'Substitute each point into $y = ax^2 + bx + c$: you get three equations in the unknowns $a$, $b$
+    and $c$.'
+explicacion:
+  es: 'Cada punto da una ecuación: $c = -1$, $4a + 2b + c = 3$, $4a - 2b + c = -9$. Resolviendo el [[sistema-de-ecuaciones|sistema]],
+    $a = -\dfrac{1}{2}$, $b = 3$ y $c = -1$, así que $y = -\frac{1}{2}x^2 + 3x - 1$ ([[funcion-cuadratica|función
+    cuadrática]]).'
+  en: 'Each point gives an equation: $c = -1$, $4a + 2b + c = 3$, $4a - 2b + c = -9$. Solving the [[sistema-de-ecuaciones|system]],
+    $a = -\dfrac{1}{2}$, $b = 3$ and $c = -1$, so $y = -\frac{1}{2}x^2 + 3x - 1$ ([[funcion-cuadratica|quadratic
+    function]]).'

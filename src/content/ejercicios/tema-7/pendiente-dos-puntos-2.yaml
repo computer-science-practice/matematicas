@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Calcula la pendiente de la recta que pasa por $(-3, 1)$ y $(1, -7)$.
+  en: Find the slope of the line through $(-3, 1)$ and $(1, -7)$.
+respuesta:
+  valor: '-2'
+pistas:
+- es: '$m = \dfrac{y_2 - y_1}{x_2 - x_1}$: lo que cambia $y$ entre lo que cambia $x$.'
+  en: '$m = \dfrac{y_2 - y_1}{x_2 - x_1}$: the change in $y$ over the change in $x$.'
+explicacion:
+  es: La [[pendiente-de-una-recta|pendiente]] es $m = \dfrac{-7 - 1}{1 - (-3)} = \dfrac{-8}{4} = -2$.
+  en: The [[pendiente-de-una-recta|slope]] is $m = \dfrac{-7 - 1}{1 - (-3)} = \dfrac{-8}{4} = -2$.

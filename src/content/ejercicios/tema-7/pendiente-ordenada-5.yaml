@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+- pendiente-de-una-recta
+enunciado:
+  es: ¿Cuál es la ordenada en el origen de la recta $y = \dfrac{2x - 9}{3}$?
+  en: What is the $y$-intercept of the line $y = \dfrac{2x - 9}{3}$?
+respuesta:
+  valor: '-3'
+pistas:
+- es: 'Escribe la recta como $y = mx + n$: $m$ es la pendiente y $n$, la ordenada en el origen.'
+  en: 'Write the line as $y = mx + n$: $m$ is the slope and $n$ the $y$-intercept.'
+explicacion:
+  es: Al repartir el denominador, $\dfrac{2x - 9}{3} = \dfrac{2}{3}x - 3$. En $y = \frac{2}{3}x - 3$,
+    la [[pendiente-de-una-recta|pendiente]] es $m = \dfrac{2}{3}$ y la ordenada en el origen es $n = -3$
+    ([[funcion-afin|función afín]]).
+  en: Splitting the denominator, $\dfrac{2x - 9}{3} = \dfrac{2}{3}x - 3$. In $y = \frac{2}{3}x - 3$, the
+    [[pendiente-de-una-recta|slope]] is $m = \dfrac{2}{3}$ and the $y$-intercept is $n = -3$ ([[funcion-afin|affine
+    function]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-cuadratica
+- discriminante
+enunciado:
+  es: ¿En cuántos puntos corta al eje $X$ la parábola $y = x^2 - 3x - 10$?
+  en: At how many points does the parabola $y = x^2 - 3x - 10$ cut the $X$ axis?
+opciones:
+- texto:
+    es: Dos puntos
+    en: Two points
+  correcta: true
+  porque:
+    es: $\Delta = 49$.
+    en: $\Delta = 49$.
+- texto:
+    es: Un solo punto
+    en: A single point
+  porque:
+    es: Haría falta $\Delta = 0$.
+    en: It would need $\Delta = 0$.
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: Haría falta $\Delta < 0$.
+    en: It would need $\Delta < 0$.
+pistas:
+- es: Calcula el discriminante $\Delta = b^2 - 4ac$.
+  en: Compute the discriminant $\Delta = b^2 - 4ac$.
+explicacion:
+  es: '$\Delta = (-3)^2 - 4 \cdot 1 \cdot (-10) = 49$, positivo: dos cortes. Lo dice el [[discriminante]]
+    de la [[funcion-cuadratica|función cuadrática]].'
+  en: '$\Delta = (-3)^2 - 4 \cdot 1 \cdot (-10) = 49$, positive: two intercepts. This is what the [[discriminante|discriminant]]
+    of the [[funcion-cuadratica|quadratic function]] says.'

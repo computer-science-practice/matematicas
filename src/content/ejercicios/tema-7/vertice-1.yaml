@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Halla el vértice de la parábola $y = 2x^2 - 8x + 5$.
+  en: Find the vertex of the parabola $y = 2x^2 - 8x + 5$.
+respuesta:
+  punto:
+  - '2'
+  - '-3'
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: $x_V = -\dfrac{b}{2a}$, y la ordenada se obtiene sustituyendo en la fórmula.
+  en: $x_V = -\dfrac{b}{2a}$, and the $y$-coordinate comes from substituting into the formula.
+explicacion:
+  es: $x_V = -\dfrac{-8}{2 \cdot 2} = 2$ y $y_V = f\left(2\right) = -3$. El [[vertice-de-la-parabola|vértice]]
+    es $V = (2, -3)$, un mínimo porque $a > 0$.
+  en: $x_V = -\dfrac{-8}{2 \cdot 2} = 2$ and $y_V = f\left(2\right) = -3$. The [[vertice-de-la-parabola|vertex]]
+    is $V = (2, -3)$, a minimum because $a > 0$.

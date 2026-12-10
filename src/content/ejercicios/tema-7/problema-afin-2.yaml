@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-afin
+enunciado:
+  es: Un móvil está al $80\,\%$ de batería y gasta un $5\,\%$ cada hora. Escribe el porcentaje de batería
+    en función de las horas, $x$.
+  en: A phone is at $80\,\%$ battery and uses $5\,\%$ every hour. Write the battery percentage as a function
+    of the hours, $x$.
+respuesta:
+  valor: -5x + 80
+variables:
+- x
+etiqueta:
+  es: $B(x) =$
+  en: $B(x) =$
+pistas:
+- es: Busca el valor inicial (cuando $x = 0$) y lo que cambia por cada unidad de $x$.
+  en: Find the initial value (when $x = 0$) and the change per unit of $x$.
+explicacion:
+  es: 'Es una [[funcion-afin|función afín]]: empieza en $80$ y pierde $5$ por hora, así que la pendiente
+    es $-5$. Queda $B(x) = -5x + 80$.'
+  en: 'It is an [[funcion-afin|affine function]]: it starts at $80$ and loses $5$ per hour, so the slope
+    is $-5$. It gives $B(x) = -5x + 80$.'

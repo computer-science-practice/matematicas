@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+enunciado:
+  es: Un depósito tiene $500$ L de agua y pierde $12$ L por minuto. ¿Cuántos litros quedan a los $15$
+    minutos?
+  en: A tank holds $500$ L of water and loses $12$ L per minute. How many litres are left after $15$ minutes?
+respuesta:
+  valor: '320'
+pistas:
+- es: 'Es una función afín: la cantidad inicial más (o menos) lo que cambia por minuto.'
+  en: 'It is an affine function: the initial amount plus (or minus) the change per minute.'
+explicacion:
+  es: $V(t) = 500 - 12t$, así que $V(15) = 500 - 180 = 320$ L. La pendiente es lo que cambia por unidad
+    y la ordenada en el origen, el valor inicial ([[funcion-afin|función afín]]).
+  en: $V(t) = 500 - 12t$, so $V(15) = 500 - 180 = 320$ L. The slope is the change per unit and the $y$-intercept,
+    the initial value ([[funcion-afin|affine function]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+- pendiente-de-una-recta
+enunciado:
+  es: ¿Cuál es la ordenada en el origen de la recta $y = -x - 6$?
+  en: What is the $y$-intercept of the line $y = -x - 6$?
+respuesta:
+  valor: '-6'
+pistas:
+- es: 'Escribe la recta como $y = mx + n$: $m$ es la pendiente y $n$, la ordenada en el origen.'
+  en: 'Write the line as $y = mx + n$: $m$ is the slope and $n$ the $y$-intercept.'
+explicacion:
+  es: En $y = -x - 6$, la [[pendiente-de-una-recta|pendiente]] es $m = -1$ y la ordenada en el origen
+    es $n = -6$ ([[funcion-afin|función afín]]).
+  en: In $y = -x - 6$, the [[pendiente-de-una-recta|slope]] is $m = -1$ and the $y$-intercept is $n =
+    -6$ ([[funcion-afin|affine function]]).

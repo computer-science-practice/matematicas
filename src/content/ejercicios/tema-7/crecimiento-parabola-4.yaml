@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- crecimiento-y-decrecimiento
+enunciado:
+  es: ¿En qué intervalo es decreciente $f(x) = -3x^2 - 12x + 4$?
+  en: On which interval is $f(x) = -3x^2 - 12x + 4$ decreasing?
+respuesta:
+  intervalo: (-2; inf)
+pistas:
+- es: El vértice separa la parte en que la parábola baja de la parte en que sube.
+  en: The vertex separates the part where the parabola goes down from the part where it goes up.
+explicacion:
+  es: 'El vértice está en $x_V = -2$ y $a = -3$ es negativo: la parábola sube hasta el vértice y después
+    baja. Es decreciente en $(-2, +\infty)$ ([[crecimiento-y-decrecimiento|crecimiento]]).'
+  en: 'The vertex is at $x_V = -2$ and $a = -3$ is negative: the parabola goes up to the vertex and then
+    down. It is decreasing on $(-2, +\infty)$ ([[crecimiento-y-decrecimiento|monotonicity]]).'

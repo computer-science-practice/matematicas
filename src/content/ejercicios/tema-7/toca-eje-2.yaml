@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- discriminante
+enunciado:
+  es: ¿Para qué valor de $k$ con $k > 0$ la parábola $y = 4x^2 + kx + 9$ toca el eje $X$ en un solo punto?
+  en: For which value of $k$ with $k > 0$ does the parabola $y = 4x^2 + kx + 9$ touch the $X$ axis at
+    a single point?
+respuesta:
+  valor: '12'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Toca el eje en un solo punto cuando el discriminante vale $0$.
+  en: It touches the axis at a single point when the discriminant is $0$.
+explicacion:
+  es: 'Hace falta $\Delta = k^2 - 144 = 0$, es decir, $k = 12$. Comprobación: De $k = \pm 12$ se toma
+    el positivo: $4x^2 + 12x + 9 = (2x + 3)^2$. Ver [[discriminante]].'
+  en: 'You need $\Delta = k^2 - 144 = 0$, that is, $k = 12$. Check: Of $k = \pm 12$ take the positive
+    one: $4x^2 + 12x + 9 = (2x + 3)^2$. See [[discriminante|discriminant]].'

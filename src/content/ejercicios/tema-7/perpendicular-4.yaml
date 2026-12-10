@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Halla la recta perpendicular a $y = -x + 6$ que pasa por $(-1, 4)$.
+  en: Find the line perpendicular to $y = -x + 6$ through $(-1, 4)$.
+respuesta:
+  valor: x + 5
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: El producto de las pendientes de dos rectas perpendiculares es $-1$.
+  en: The product of the slopes of two perpendicular lines is $-1$.
+explicacion:
+  es: 'Si son perpendiculares, el producto de las pendientes es $-1$: $m = -\dfrac{1}{(-1)} = 1$. Con
+    la ecuación punto-pendiente: $y - 4 = x + 1$, es decir, $y = x + 5$ ([[pendiente-de-una-recta|pendiente
+    de una recta]]).'
+  en: 'If they are perpendicular, the product of the slopes is $-1$: $m = -\dfrac{1}{(-1)} = 1$. With
+    the point-slope equation: $y - 4 = x + 1$, that is, $y = x + 5$ ([[pendiente-de-una-recta|slope of
+    a line]]).'

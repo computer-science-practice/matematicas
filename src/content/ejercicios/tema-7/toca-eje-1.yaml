@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- discriminante
+enunciado:
+  es: ¿Para qué valor de $k$ la parábola $y = x^2 - 8x + k$ toca el eje $X$ en un solo punto?
+  en: For which value of $k$ does the parabola $y = x^2 - 8x + k$ touch the $X$ axis at a single point?
+respuesta:
+  valor: '16'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Toca el eje en un solo punto cuando el discriminante vale $0$.
+  en: It touches the axis at a single point when the discriminant is $0$.
+explicacion:
+  es: 'Hace falta $\Delta = 64 - 4k = 0$, es decir, $k = 16$. Comprobación: $x^2 - 8x + 16 = (x - 4)^2$,
+    que toca el eje en $x = 4$. Ver [[discriminante]].'
+  en: 'You need $\Delta = 64 - 4k = 0$, that is, $k = 16$. Check: $x^2 - 8x + 16 = (x - 4)^2$, which touches
+    the axis at $x = 4$. See [[discriminante|discriminant]].'

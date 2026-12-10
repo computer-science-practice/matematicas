@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pendiente-de-una-recta
+- funcion-afin
+enunciado:
+  es: ¿Cómo es la función $f(x) = 4 - 2x$?
+  en: What is the function $f(x) = 4 - 2x$ like?
+opciones:
+- texto:
+    es: Creciente en todo $\mathbb{R}$
+    en: Increasing on all of $\mathbb{R}$
+  porque:
+    es: Sería creciente con pendiente positiva.
+    en: It would be increasing with a positive slope.
+- texto:
+    es: Decreciente en todo $\mathbb{R}$
+    en: Decreasing on all of $\mathbb{R}$
+  correcta: true
+  porque:
+    es: Su pendiente es $-2$.
+    en: Its slope is $-2$.
+- texto:
+    es: Constante
+    en: Constant
+  porque:
+    es: Sería constante con pendiente $0$.
+    en: It would be constant with slope $0$.
+pistas:
+- es: Escribe la función como $mx + n$ y mira el signo de la pendiente $m$.
+  en: Write the function as $mx + n$ and look at the sign of the slope $m$.
+explicacion:
+  es: 'Se reordena como $-2x + 4$: la [[pendiente-de-una-recta|pendiente]] es $-2$, así que es decreciente.'
+  en: 'Reorder it as $-2x + 4$: the [[pendiente-de-una-recta|slope]] is $-2$, so it is decreasing.'

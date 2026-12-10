@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-cuadratica
+- discriminante
+enunciado:
+  es: ¿En cuántos puntos corta al eje $X$ la parábola $y = 2x^2 + x + 3$?
+  en: At how many points does the parabola $y = 2x^2 + x + 3$ cut the $X$ axis?
+opciones:
+- texto:
+    es: Dos puntos
+    en: Two points
+  porque:
+    es: Haría falta $\Delta > 0$.
+    en: It would need $\Delta > 0$.
+- texto:
+    es: Un solo punto
+    en: A single point
+  porque:
+    es: Haría falta $\Delta = 0$.
+    en: It would need $\Delta = 0$.
+- texto:
+    es: Ninguno
+    en: None
+  correcta: true
+  porque:
+    es: $\Delta = -23$.
+    en: $\Delta = -23$.
+pistas:
+- es: Calcula el discriminante $\Delta = b^2 - 4ac$.
+  en: Compute the discriminant $\Delta = b^2 - 4ac$.
+explicacion:
+  es: '$\Delta = (1)^2 - 4 \cdot 2 \cdot 3 = -23$, negativo: no corta al eje. Lo dice el [[discriminante]]
+    de la [[funcion-cuadratica|función cuadrática]].'
+  en: '$\Delta = (1)^2 - 4 \cdot 2 \cdot 3 = -23$, negative: it does not cut the axis. This is what the
+    [[discriminante|discriminant]] of the [[funcion-cuadratica|quadratic function]] says.'

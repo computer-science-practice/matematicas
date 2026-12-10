@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-polinomica
+- raiz-de-un-polinomio
+enunciado:
+  es: Halla el polinomio de grado $3$ con una raíz doble en $x = 1$, una raíz simple en $x = -2$ y coeficiente
+    principal $-1$.
+  en: Find the degree-$3$ polynomial with a double root at $x = 1$, a simple root at $x = -2$ and leading
+    coefficient $-1$.
+respuesta:
+  valor: -x^3 + 3x - 2
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: Cada raíz $r$ aporta un factor $(x - r)$ (dos veces si es doble). Falta un número que multiplica
+    a todo, que se saca de la otra condición.
+  en: Each root $r$ gives a factor $(x - r)$ (twice if it is double). A number multiplying everything
+    is still missing; get it from the other condition.
+explicacion:
+  es: 'La raíz doble aporta $(x - 1)^2$, la simple $(x + 2)$ y el coeficiente principal, el factor $-1$:
+    $f(x) = -(x - 1)^2(x + 2) = -x^3 + 3x - 2$. Ver [[funcion-polinomica|función polinómica]].'
+  en: 'The double root gives $(x - 1)^2$, the simple one $(x + 2)$ and the leading coefficient the factor
+    $-1$: $f(x) = -(x - 1)^2(x + 2) = -x^3 + 3x - 2$. See [[funcion-polinomica|polynomial function]].'

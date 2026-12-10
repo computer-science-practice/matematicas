@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Halla el vértice de la parábola $y = -3x^2 - 6x + 1$.
+  en: Find the vertex of the parabola $y = -3x^2 - 6x + 1$.
+respuesta:
+  punto:
+  - '-1'
+  - '4'
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: $x_V = -\dfrac{b}{2a}$, y la ordenada se obtiene sustituyendo en la fórmula.
+  en: $x_V = -\dfrac{b}{2a}$, and the $y$-coordinate comes from substituting into the formula.
+explicacion:
+  es: $x_V = -\dfrac{-6}{2 \cdot (-3)} = -1$ y $y_V = f\left(-1\right) = 4$. El [[vertice-de-la-parabola|vértice]]
+    es $V = (-1, 4)$, un máximo porque $a < 0$.
+  en: $x_V = -\dfrac{-6}{2 \cdot (-3)} = -1$ and $y_V = f\left(-1\right) = 4$. The [[vertice-de-la-parabola|vertex]]
+    is $V = (-1, 4)$, a maximum because $a < 0$.

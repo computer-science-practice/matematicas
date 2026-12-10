@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-cuadratica
+- funcion-afin
+enunciado:
+  es: ¿En qué valores de $x$ se cortan la parábola $y = 2x^2 + x - 1$ y la recta $y = 3x + 3$?
+  en: At which values of $x$ do the parabola $y = 2x^2 + x - 1$ and the line $y = 3x + 3$ meet?
+respuesta:
+  soluciones:
+  - '-1'
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'En los puntos de corte las dos fórmulas dan el mismo $y$: iguálalas.'
+  en: 'At the intersection points both formulas give the same $y$: set them equal.'
+explicacion:
+  es: 'Se igualan: $2x^2 + x - 1 = 3x + 3$, es decir, $2x^2 - 2x - 4 = 0$. Con la fórmula, $x = \dfrac{2
+    \pm \sqrt{36}}{4} = \dfrac{2 \pm 6}{4}$, así que se cortan en $x = -1$ y $x = 2$ ([[ecuacion-de-segundo-grado|ecuación
+    de segundo grado]]).'
+  en: 'Set them equal: $2x^2 + x - 1 = 3x + 3$, that is, $2x^2 - 2x - 4 = 0$. With the formula, $x = \dfrac{2
+    \pm \sqrt{36}}{4} = \dfrac{2 \pm 6}{4}$, so they meet at $x = -1$ and $x = 2$ ([[ecuacion-de-segundo-grado|quadratic
+    equation]]).'

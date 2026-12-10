@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Halla la recta paralela a $y = 2 - 5x$ que pasa por $(0, 7)$.
+  en: Find the line parallel to $y = 2 - 5x$ through $(0, 7)$.
+respuesta:
+  valor: -5x + 7
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Una recta paralela tiene la misma pendiente.
+  en: A parallel line has the same slope.
+explicacion:
+  es: 'Las rectas paralelas tienen la misma pendiente: $m = -5$. Con la ecuación punto-pendiente: $y -
+    7 = -5x$, es decir, $y = -5x + 7$ ([[pendiente-de-una-recta|pendiente de una recta]]).'
+  en: 'Parallel lines have the same slope: $m = -5$. With the point-slope equation: $y - 7 = -5x$, that
+    is, $y = -5x + 7$ ([[pendiente-de-una-recta|slope of a line]]).'

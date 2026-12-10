@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+- funcion-afin
+enunciado:
+  es: Halla la ecuación de la recta que pasa por $(-4, 0)$ y $(2, 3)$.
+  en: Find the equation of the line through $(-4, 0)$ and $(2, 3)$.
+respuesta:
+  valor: (1/2)x + 2
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Calcula primero la pendiente y luego usa la ecuación punto-pendiente $y - y_1 = m(x - x_1)$.
+  en: First find the slope, then use the point-slope equation $y - y_1 = m(x - x_1)$.
+explicacion:
+  es: 'La pendiente es $m = \dfrac{3 - 0}{2 - (-4)} = \dfrac{1}{2}$. Con el punto $(-4, 0)$, la ecuación
+    punto-pendiente es $y = \frac{1}{2}(x + 4)$, es decir, $y = \frac{1}{2}x + 2$. Se comprueba con el
+    otro punto: sale $y = 3$ para $x = 2$. Ver [[pendiente-de-una-recta|pendiente de una recta]].'
+  en: 'The slope is $m = \dfrac{3 - 0}{2 - (-4)} = \dfrac{1}{2}$. With the point $(-4, 0)$, the point-slope
+    equation is $y = \frac{1}{2}(x + 4)$, that is, $y = \frac{1}{2}x + 2$. Check with the other point:
+    $x = 2$ gives $y = 3$. See [[pendiente-de-una-recta|slope of a line]].'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: Con $f(x) = -(x + 1)^2(x - 4)$, ¿para qué valores de $x$ se cumple $f(x) \ge 0$?
+  en: With $f(x) = -(x + 1)^2(x - 4)$, for which values of $x$ does $f(x) \ge 0$ hold?
+respuesta:
+  intervalo: (-inf; 4]
+pistas:
+- es: 'En una raíz doble la función no cambia de signo: la gráfica toca el eje y vuelve.'
+  en: 'At a double root the function does not change sign: the graph touches the axis and turns back.'
+explicacion:
+  es: $x = -1$ es raíz doble (la gráfica toca el eje sin cruzarlo) y $x = 4$, simple (lo cruza). El signo
+    es $+$ en $(-\infty, -1)$, $+$ en $(-1, 4)$ y $-$ en $(4, +\infty)$. Los ceros cuentan porque la desigualdad
+    no es estricta. Así, $f(x) \ge 0$ en $(-\infty, 4]$ ([[funcion-polinomica|función polinómica]]).
+  en: $x = -1$ is a double root (the graph touches the axis without crossing it) and $x = 4$ a simple
+    one (it crosses). The sign is $+$ on $(-\infty, -1)$, $+$ on $(-1, 4)$ and $-$ on $(4, +\infty)$.
+    The zeros count because the inequality is not strict. So $f(x) \ge 0$ on $(-\infty, 4]$ ([[funcion-polinomica|polynomial
+    function]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- crecimiento-y-decrecimiento
+enunciado:
+  es: ¿En qué intervalo es creciente $f(x) = x^2 + 2x - 3$?
+  en: On which interval is $f(x) = x^2 + 2x - 3$ increasing?
+respuesta:
+  intervalo: (-1; inf)
+pistas:
+- es: El vértice separa la parte en que la parábola baja de la parte en que sube.
+  en: The vertex separates the part where the parabola goes down from the part where it goes up.
+explicacion:
+  es: 'El vértice está en $x_V = -1$ y $a = 1$ es positivo: la parábola baja hasta el vértice y después
+    sube. Es creciente en $(-1, +\infty)$ ([[crecimiento-y-decrecimiento|crecimiento]]).'
+  en: 'The vertex is at $x_V = -1$ and $a = 1$ is positive: the parabola goes down to the vertex and then
+    up. It is increasing on $(-1, +\infty)$ ([[crecimiento-y-decrecimiento|monotonicity]]).'

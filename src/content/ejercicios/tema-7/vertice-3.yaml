@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Halla el vértice de la parábola $y = x^2 + 5x + 4$.
+  en: Find the vertex of the parabola $y = x^2 + 5x + 4$.
+respuesta:
+  punto:
+  - -5/2
+  - -9/4
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: $x_V = -\dfrac{b}{2a}$, y la ordenada se obtiene sustituyendo en la fórmula.
+  en: $x_V = -\dfrac{b}{2a}$, and the $y$-coordinate comes from substituting into the formula.
+explicacion:
+  es: $x_V = -\dfrac{5}{2 \cdot 1} = -\dfrac{5}{2}$ y $y_V = f\left(-\dfrac{5}{2}\right) = -\dfrac{9}{4}$.
+    El [[vertice-de-la-parabola|vértice]] es $V = (-\dfrac{5}{2}, -\dfrac{9}{4})$, un mínimo porque $a
+    > 0$.
+  en: $x_V = -\dfrac{5}{2 \cdot 1} = -\dfrac{5}{2}$ and $y_V = f\left(-\dfrac{5}{2}\right) = -\dfrac{9}{4}$.
+    The [[vertice-de-la-parabola|vertex]] is $V = (-\dfrac{5}{2}, -\dfrac{9}{4})$, a minimum because $a
+    > 0$.

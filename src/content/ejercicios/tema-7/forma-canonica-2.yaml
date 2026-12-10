@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Completando el cuadrado, escribe $f(x) = x^2 - 3x + 1$ como $f(x) = (x - h)^2 + k$. Da el punto
+    $(h, k)$.
+  en: By completing the square, write $f(x) = x^2 - 3x + 1$ as $f(x) = (x - h)^2 + k$. Give the point
+    $(h, k)$.
+respuesta:
+  punto:
+  - 3/2
+  - -5/4
+etiqueta:
+  es: $(h, k) =$
+  en: $(h, k) =$
+pistas:
+- es: Busca el cuadrado $(x + \square)^2$ cuyos dos primeros términos coincidan con los de $f$, y compensa
+    lo que sobra.
+  en: Find the square $(x + \square)^2$ whose first two terms match those of $f$, and make up for the
+    extra.
+explicacion:
+  es: '$x^2 - 3x$ son los dos primeros términos de $(x - \frac{3}{2})^2 = x^2 - 3x + \frac{9}{4}$, así
+    que $x^2 - 3x + 1 = (x - \frac{3}{2})^2 - \frac{9}{4} + 1 = (x - \frac{3}{2})^2 - \frac{5}{4}$. Así,
+    $(h, k) = (\dfrac{3}{2}, -\dfrac{5}{4})$: es el [[vertice-de-la-parabola|vértice]].'
+  en: '$x^2 - 3x$ are the first two terms of $(x - \frac{3}{2})^2 = x^2 - 3x + \frac{9}{4}$, so $x^2 -
+    3x + 1 = (x - \frac{3}{2})^2 - \frac{9}{4} + 1 = (x - \frac{3}{2})^2 - \frac{5}{4}$. So $(h, k) =
+    (\dfrac{3}{2}, -\dfrac{5}{4})$: it is the [[vertice-de-la-parabola|vertex]].'

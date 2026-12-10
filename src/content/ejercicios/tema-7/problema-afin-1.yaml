@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-afin
+enunciado:
+  es: Un gimnasio cobra $30$ € de matrícula y $22$ € al mes. Escribe el coste total en euros en función
+    del número de meses, $x$.
+  en: A gym charges a €$30$ joining fee and €$22$ a month. Write the total cost in euros as a function
+    of the number of months, $x$.
+respuesta:
+  valor: 22x + 30
+variables:
+- x
+etiqueta:
+  es: $C(x) =$
+  en: $C(x) =$
+pistas:
+- es: Busca el valor inicial (cuando $x = 0$) y lo que cambia por cada unidad de $x$.
+  en: Find the initial value (when $x = 0$) and the change per unit of $x$.
+explicacion:
+  es: 'Es una [[funcion-afin|función afín]]: $22$ € por mes (la pendiente) más los $30$ € fijos (la ordenada
+    en el origen). Queda $C(x) = 22x + 30$.'
+  en: 'It is an [[funcion-afin|affine function]]: €$22$ per month (the slope) plus the fixed €$30$ (the
+    $y$-intercept). It gives $C(x) = 22x + 30$.'

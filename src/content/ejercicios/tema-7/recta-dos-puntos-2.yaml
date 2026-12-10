@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+- funcion-afin
+enunciado:
+  es: Halla la ecuación de la recta que pasa por $(-2, 5)$ y $(2, -3)$.
+  en: Find the equation of the line through $(-2, 5)$ and $(2, -3)$.
+respuesta:
+  valor: -2x + 1
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Calcula primero la pendiente y luego usa la ecuación punto-pendiente $y - y_1 = m(x - x_1)$.
+  en: First find the slope, then use the point-slope equation $y - y_1 = m(x - x_1)$.
+explicacion:
+  es: 'La pendiente es $m = \dfrac{-3 - 5}{2 - (-2)} = -2$. Con el punto $(-2, 5)$, la ecuación punto-pendiente
+    es $y - 5 = -2(x + 2)$, es decir, $y = -2x + 1$. Se comprueba con el otro punto: sale $y = -3$ para
+    $x = 2$. Ver [[pendiente-de-una-recta|pendiente de una recta]].'
+  en: 'The slope is $m = \dfrac{-3 - 5}{2 - (-2)} = -2$. With the point $(-2, 5)$, the point-slope equation
+    is $y - 5 = -2(x + 2)$, that is, $y = -2x + 1$. Check with the other point: $x = 2$ gives $y = -3$.
+    See [[pendiente-de-una-recta|slope of a line]].'

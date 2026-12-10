@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-afin
+- pendiente-de-una-recta
+enunciado:
+  es: Un coche cuesta $18\,000$ € y pierde $1500$ € de valor cada año. ¿Al cabo de cuántos años valdrá
+    $6000$ €?
+  en: A car costs €$18\,000$ and loses €$1500$ of value every year. After how many years will it be worth
+    €$6000$?
+respuesta:
+  valor: '8'
+pistas:
+- es: 'Escribe la función afín: la pendiente es lo que cambia por unidad y la ordenada en el origen, el
+    valor inicial.'
+  en: 'Write the affine function: the slope is the change per unit and the $y$-intercept, the initial
+    value.'
+explicacion:
+  es: El valor es $V(t) = 18\,000 - 1500t$, y $18\,000 - 1500t = 6000$ da $t = \dfrac{12\,000}{1500} =
+    8$ años. Ver [[funcion-afin|función afín]].
+  en: The value is $V(t) = 18\,000 - 1500t$, and $18\,000 - 1500t = 6000$ gives $t = \dfrac{12\,000}{1500}
+    = 8$ years. See [[funcion-afin|affine function]].

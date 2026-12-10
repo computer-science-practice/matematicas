@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-polinomica
+- raiz-de-un-polinomio
+enunciado:
+  es: Halla el polinomio de grado $2$ con raíces $3$ y $-5$ cuya gráfica pasa por $(1, -24)$.
+  en: Find the degree-$2$ polynomial with roots $3$ and $-5$ whose graph passes through $(1, -24)$.
+respuesta:
+  valor: 2x^2 + 4x - 30
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: Cada raíz $r$ aporta un factor $(x - r)$ (dos veces si es doble). Falta un número que multiplica
+    a todo, que se saca de la otra condición.
+  en: Each root $r$ gives a factor $(x - r)$ (twice if it is double). A number multiplying everything
+    is still missing; get it from the other condition.
+explicacion:
+  es: Con esas raíces, $f(x) = k(x - 3)(x + 5)$ para algún número $k$. La condición da $f(1) = k \cdot
+    (-2) \cdot 6 = -12k = -24$, así que $k = 2$ y $f(x) = 2x^2 + 4x - 30$. Ver [[funcion-polinomica|función
+    polinómica]].
+  en: With those roots, $f(x) = k(x - 3)(x + 5)$ for some number $k$. The condition gives $f(1) = k \cdot
+    (-2) \cdot 6 = -12k = -24$, so $k = 2$ and $f(x) = 2x^2 + 4x - 30$. See [[funcion-polinomica|polynomial
+    function]].

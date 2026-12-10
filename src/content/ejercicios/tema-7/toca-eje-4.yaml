@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- discriminante
+enunciado:
+  es: ¿Para qué valor de $k$ la parábola $y = 2x^2 - 12x + k$ toca el eje $X$ en un solo punto?
+  en: For which value of $k$ does the parabola $y = 2x^2 - 12x + k$ touch the $X$ axis at a single point?
+respuesta:
+  valor: '18'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Toca el eje en un solo punto cuando el discriminante vale $0$.
+  en: It touches the axis at a single point when the discriminant is $0$.
+explicacion:
+  es: 'Hace falta $\Delta = 144 - 8k = 0$, es decir, $k = 18$. Comprobación: $2x^2 - 12x + 18 = 2(x -
+    3)^2$, que toca el eje en $x = 3$. Ver [[discriminante]].'
+  en: 'You need $\Delta = 144 - 8k = 0$, that is, $k = 18$. Check: $2x^2 - 12x + 18 = 2(x - 3)^2$, which
+    touches the axis at $x = 3$. See [[discriminante|discriminant]].'

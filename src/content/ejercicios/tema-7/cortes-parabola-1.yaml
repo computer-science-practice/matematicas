@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué valores de $x$ corta al eje $X$ la parábola $y = 2x^2 - x - 6$?
+  en: At which values of $x$ does the parabola $y = 2x^2 - x - 6$ cut the $X$ axis?
+respuesta:
+  soluciones:
+  - -3/2
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Los cortes con el eje $X$ son las soluciones de la ecuación de segundo grado $f(x) = 0$.
+  en: The $X$-intercepts are the solutions of the quadratic equation $f(x) = 0$.
+explicacion:
+  es: 'Se resuelve $2x^2 - x - 6 = 0$: $x = \dfrac{1 \pm \sqrt{49}}{4} = \dfrac{1 \pm 7}{4}$, así que
+    corta en $x = -\dfrac{3}{2}$ y $x = 2$. Ver [[cortes-con-los-ejes|cortes con los ejes]].'
+  en: 'Solve $2x^2 - x - 6 = 0$: $x = \dfrac{1 \pm \sqrt{49}}{4} = \dfrac{1 \pm 7}{4}$, so it cuts at
+    $x = -\dfrac{3}{2}$ and $x = 2$. See [[cortes-con-los-ejes|axis intercepts]].'

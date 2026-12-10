@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: Con $f(x) = (x - 1)(x + 2)^2$, ¿para qué valores de $x$ se cumple $f(x) \le 0$?
+  en: With $f(x) = (x - 1)(x + 2)^2$, for which values of $x$ does $f(x) \le 0$ hold?
+respuesta:
+  intervalo: (-inf; 1]
+pistas:
+- es: 'En una raíz doble la función no cambia de signo: la gráfica toca el eje y vuelve.'
+  en: 'At a double root the function does not change sign: the graph touches the axis and turns back.'
+explicacion:
+  es: $x = -2$ es raíz doble (la gráfica toca el eje sin cruzarlo) y $x = 1$, simple (lo cruza). El signo
+    es $-$ en $(-\infty, -2)$, $-$ en $(-2, 1)$ y $+$ en $(1, +\infty)$. Los ceros cuentan porque la desigualdad
+    no es estricta. Así, $f(x) \le 0$ en $(-\infty, 1]$ ([[funcion-polinomica|función polinómica]]).
+  en: $x = -2$ is a double root (the graph touches the axis without crossing it) and $x = 1$ a simple
+    one (it crosses). The sign is $-$ on $(-\infty, -2)$, $-$ on $(-2, 1)$ and $+$ on $(1, +\infty)$.
+    The zeros count because the inequality is not strict. So $f(x) \le 0$ on $(-\infty, 1]$ ([[funcion-polinomica|polynomial
+    function]]).

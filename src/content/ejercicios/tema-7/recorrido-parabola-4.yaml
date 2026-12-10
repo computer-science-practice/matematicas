@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+- vertice-de-la-parabola
+enunciado:
+  es: Halla el recorrido de $f(x) = -\frac{1}{2}x^2 + x + 4$.
+  en: Find the range of $f(x) = -\frac{1}{2}x^2 + x + 4$.
+respuesta:
+  intervalo: (-inf; 9/2]
+etiqueta:
+  es: $\operatorname{Rec} f =$
+  en: $\operatorname{Ran} f =$
+pistas:
+- es: 'Calcula el vértice: su ordenada es el valor mínimo (si $a > 0$) o máximo (si $a < 0$) de la función.'
+  en: 'Find the vertex: its $y$-coordinate is the minimum value (if $a > 0$) or the maximum (if $a < 0$)
+    of the function.'
+explicacion:
+  es: 'El vértice es $(1, \dfrac{9}{2})$ y $a = -\dfrac{1}{2}$ es negativo: la parábola se abre hacia
+    abajo y toma todos los valores hasta $\dfrac{9}{2}$. El [[recorrido]] es $(-\infty, \frac{9}{2}]$.'
+  en: 'The vertex is $(1, \dfrac{9}{2})$ and $a = -\dfrac{1}{2}$ is negative: the parabola opens downwards
+    and takes every value up to $\dfrac{9}{2}$. The [[recorrido|range]] is $(-\infty, \frac{9}{2}]$.'

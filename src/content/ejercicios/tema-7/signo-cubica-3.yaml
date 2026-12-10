@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: Con $f(x) = -2(x + 1)(x - 2)(x - 5)$, ¿para qué valores de $x$ se cumple $f(x) \ge 0$?
+  en: With $f(x) = -2(x + 1)(x - 2)(x - 5)$, for which values of $x$ does $f(x) \ge 0$ hold?
+respuesta:
+  intervalo: (-inf; -1] U [2; 5]
+pistas:
+- es: Las raíces parten la recta en intervalos; en cada uno el signo no cambia. Pruébalo con un punto
+    de cada intervalo o fíjate en las ramas.
+  en: The roots split the line into intervals; the sign does not change inside each one. Test one point
+    in each interval or look at the branches.
+explicacion:
+  es: Las raíces son $-1$, $2$ y $5$. El signo es $+$ en $(-\infty, -1)$, $-$ en $(-1, 2)$, $+$ en $(2,
+    5)$ y $-$ en $(5, +\infty)$. Los ceros se incluyen porque la desigualdad no es estricta. Así, $f(x)
+    \ge 0$ en $(-\infty, -1] \cup [2, 5]$ ([[funcion-polinomica|función polinómica]]).
+  en: The roots are $-1$, $2$ and $5$. The sign is $+$ on $(-\infty, -1)$, $-$ on $(-1, 2)$, $+$ on $(2,
+    5)$ and $-$ on $(5, +\infty)$. The zeros are included because the inequality is not strict. So $f(x)
+    \ge 0$ on $(-\infty, -1] \cup [2, 5]$ ([[funcion-polinomica|polynomial function]]).

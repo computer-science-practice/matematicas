@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: ¿Cómo son las ramas de la gráfica de $f(x) = x^5 - 3x^2 + 1$?
+  en: What are the branches of the graph of $f(x) = x^5 - 3x^2 + 1$ like?
+opciones:
+- texto:
+    es: Las dos ramas hacia arriba
+    en: Both branches upwards
+  porque:
+    es: Sería con grado par y coeficiente principal positivo.
+    en: That would be an even degree with a positive leading coefficient.
+- texto:
+    es: Las dos ramas hacia abajo
+    en: Both branches downwards
+  porque:
+    es: Sería con grado par y coeficiente principal negativo.
+    en: That would be an even degree with a negative leading coefficient.
+- texto:
+    es: Izquierda hacia abajo y derecha hacia arriba
+    en: Left branch down, right branch up
+  correcta: true
+  porque:
+    es: Grado 5 (impar) y coeficiente principal positivo.
+    en: Degree 5 (odd) and positive leading coefficient.
+- texto:
+    es: Izquierda hacia arriba y derecha hacia abajo
+    en: Left branch up, right branch down
+  porque:
+    es: Sería con grado impar y coeficiente principal negativo.
+    en: That would be an odd degree with a negative leading coefficient.
+pistas:
+- es: 'Lejos del origen manda el término de mayor grado: mira su grado y su signo.'
+  en: 'Far from the origin the highest-degree term rules: look at its degree and sign.'
+explicacion:
+  es: 'El término de mayor grado es $x^5$: grado 5 (impar) y coeficiente positivo. Por eso, la rama izquierda
+    va hacia abajo y la derecha hacia arriba ([[funcion-polinomica|función polinómica]]).'
+  en: 'The highest-degree term is $x^5$: degree 5 (odd) and positive coefficient. So the left branch goes
+    down and the right one up ([[funcion-polinomica|polynomial function]]).'

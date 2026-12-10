@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: Con $f(x) = x^2(x - 5)$, ¿para qué valores de $x$ se cumple $f(x) < 0$?
+  en: With $f(x) = x^2(x - 5)$, for which values of $x$ does $f(x) < 0$ hold?
+respuesta:
+  intervalo: (-inf; 0) U (0; 5)
+pistas:
+- es: 'En una raíz doble la función no cambia de signo: la gráfica toca el eje y vuelve.'
+  en: 'At a double root the function does not change sign: the graph touches the axis and turns back.'
+explicacion:
+  es: $x = 0$ es raíz doble (la gráfica toca el eje sin cruzarlo) y $x = 5$, simple (lo cruza). El signo
+    es $-$ en $(-\infty, 0)$, $-$ en $(0, 5)$ y $+$ en $(5, +\infty)$. Así, $f(x) < 0$ en $(-\infty, 0)
+    \cup (0, 5)$ ([[funcion-polinomica|función polinómica]]).
+  en: $x = 0$ is a double root (the graph touches the axis without crossing it) and $x = 5$ a simple one
+    (it crosses). The sign is $-$ on $(-\infty, 0)$, $-$ on $(0, 5)$ and $+$ on $(5, +\infty)$. So $f(x)
+    < 0$ on $(-\infty, 0) \cup (0, 5)$ ([[funcion-polinomica|polynomial function]]).

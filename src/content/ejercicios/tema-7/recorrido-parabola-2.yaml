@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+- vertice-de-la-parabola
+enunciado:
+  es: Halla el recorrido de $f(x) = -2x^2 + 4x + 1$.
+  en: Find the range of $f(x) = -2x^2 + 4x + 1$.
+respuesta:
+  intervalo: (-inf; 3]
+etiqueta:
+  es: $\operatorname{Rec} f =$
+  en: $\operatorname{Ran} f =$
+pistas:
+- es: 'Calcula el vértice: su ordenada es el valor mínimo (si $a > 0$) o máximo (si $a < 0$) de la función.'
+  en: 'Find the vertex: its $y$-coordinate is the minimum value (if $a > 0$) or the maximum (if $a < 0$)
+    of the function.'
+explicacion:
+  es: 'El vértice es $(1, 3)$ y $a = -2$ es negativo: la parábola se abre hacia abajo y toma todos los
+    valores hasta $3$. El [[recorrido]] es $(-\infty, 3]$.'
+  en: 'The vertex is $(1, 3)$ and $a = -2$ is negative: the parabola opens downwards and takes every value
+    up to $3$. The [[recorrido|range]] is $(-\infty, 3]$.'

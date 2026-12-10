@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué valores de $x$ corta al eje $X$ la parábola $y = x^2 - 2x - 1$?
+  en: At which values of $x$ does the parabola $y = x^2 - 2x - 1$ cut the $X$ axis?
+respuesta:
+  soluciones:
+  - 1 - raiz(2)
+  - 1 + raiz(2)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Los cortes con el eje $X$ son las soluciones de la ecuación de segundo grado $f(x) = 0$.
+  en: The $X$-intercepts are the solutions of the quadratic equation $f(x) = 0$.
+explicacion:
+  es: 'Se resuelve $x^2 - 2x - 1 = 0$: $x = \dfrac{2 \pm \sqrt{8}}{2} = \dfrac{2 \pm 2\sqrt{2}}{2}$, así
+    que corta en $x = 1 - \sqrt{2}$ y $x = 1 + \sqrt{2}$. Ver [[cortes-con-los-ejes|cortes con los ejes]].'
+  en: 'Solve $x^2 - 2x - 1 = 0$: $x = \dfrac{2 \pm \sqrt{8}}{2} = \dfrac{2 \pm 2\sqrt{2}}{2}$, so it cuts
+    at $x = 1 - \sqrt{2}$ and $x = 1 + \sqrt{2}$. See [[cortes-con-los-ejes|axis intercepts]].'

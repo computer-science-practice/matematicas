@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Calcula la pendiente de la recta que pasa por $(0, -2)$ y $(6, 1)$.
+  en: Find the slope of the line through $(0, -2)$ and $(6, 1)$.
+respuesta:
+  valor: 1/2
+pistas:
+- es: '$m = \dfrac{y_2 - y_1}{x_2 - x_1}$: lo que cambia $y$ entre lo que cambia $x$.'
+  en: '$m = \dfrac{y_2 - y_1}{x_2 - x_1}$: the change in $y$ over the change in $x$.'
+explicacion:
+  es: La [[pendiente-de-una-recta|pendiente]] es $m = \dfrac{1 - (-2)}{6 - 0} = \dfrac{3}{6} = \dfrac{1}{2}$.
+  en: The [[pendiente-de-una-recta|slope]] is $m = \dfrac{1 - (-2)}{6 - 0} = \dfrac{3}{6} = \dfrac{1}{2}$.

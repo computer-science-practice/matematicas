@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Con $60$ m de valla se quiere cercar un terreno rectangular junto a un río; el lado del río no necesita
+    valla. ¿Cuál es el área máxima en m²?
+  en: With $60$ m of fencing you want to enclose a rectangular plot next to a river; the side along the
+    river needs no fence. What is the maximum area in m²?
+respuesta:
+  valor: '450'
+pistas:
+- es: Escribe la cantidad que hay que optimizar como una función cuadrática de una sola variable y busca
+    su vértice.
+  en: Write the quantity to optimise as a quadratic function of a single variable and find its vertex.
+explicacion:
+  es: Si los dos lados perpendiculares al río miden $x$, el lado paralelo mide $60 - 2x$ y el área es
+    $A(x) = x(60 - 2x) = -2x^2 + 60x$. El vértice está en $x = -\dfrac{60}{-4} = 15$, y $A(15) = 15 \cdot
+    30 = 450$ m². Ver [[vertice-de-la-parabola|vértice de la parábola]].
+  en: If the two sides perpendicular to the river measure $x$, the parallel side measures $60 - 2x$ and
+    the area is $A(x) = x(60 - 2x) = -2x^2 + 60x$. The vertex is at $x = -\dfrac{60}{-4} = 15$, and $A(15)
+    = 15 \cdot 30 = 450$ m². See [[vertice-de-la-parabola|vertex of the parabola]].

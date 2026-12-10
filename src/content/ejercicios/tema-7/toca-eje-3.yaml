@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- discriminante
+enunciado:
+  es: ¿Para qué valor de $k$ la parábola $y = kx^2 - 6x + 3$ toca el eje $X$ en un solo punto?
+  en: For which value of $k$ does the parabola $y = kx^2 - 6x + 3$ touch the $X$ axis at a single point?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Toca el eje en un solo punto cuando el discriminante vale $0$.
+  en: It touches the axis at a single point when the discriminant is $0$.
+explicacion:
+  es: 'Hace falta $\Delta = 36 - 12k = 0$, es decir, $k = 3$. Comprobación: $3x^2 - 6x + 3 = 3(x - 1)^2$,
+    que toca el eje en $x = 1$. Ver [[discriminante]].'
+  en: 'You need $\Delta = 36 - 12k = 0$, that is, $k = 3$. Check: $3x^2 - 6x + 3 = 3(x - 1)^2$, which
+    touches the axis at $x = 1$. See [[discriminante|discriminant]].'

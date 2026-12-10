@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: ¿Cómo son las ramas de la gráfica de $f(x) = 7 + 2x - x^3$?
+  en: What are the branches of the graph of $f(x) = 7 + 2x - x^3$ like?
+opciones:
+- texto:
+    es: Las dos ramas hacia arriba
+    en: Both branches upwards
+  porque:
+    es: Sería con grado par y coeficiente principal positivo.
+    en: That would be an even degree with a positive leading coefficient.
+- texto:
+    es: Las dos ramas hacia abajo
+    en: Both branches downwards
+  porque:
+    es: Sería con grado par y coeficiente principal negativo.
+    en: That would be an even degree with a negative leading coefficient.
+- texto:
+    es: Izquierda hacia abajo y derecha hacia arriba
+    en: Left branch down, right branch up
+  porque:
+    es: Sería con grado impar y coeficiente principal positivo.
+    en: That would be an odd degree with a positive leading coefficient.
+- texto:
+    es: Izquierda hacia arriba y derecha hacia abajo
+    en: Left branch up, right branch down
+  correcta: true
+  porque:
+    es: Grado 3 (impar) y coeficiente principal negativo.
+    en: Degree 3 (odd) and negative leading coefficient.
+pistas:
+- es: 'Lejos del origen manda el término de mayor grado: mira su grado y su signo.'
+  en: 'Far from the origin the highest-degree term rules: look at its degree and sign.'
+explicacion:
+  es: 'El término de mayor grado es $-x^3$: grado 3 (impar) y coeficiente negativo. Por eso, la rama izquierda
+    va hacia arriba y la derecha hacia abajo ([[funcion-polinomica|función polinómica]]).'
+  en: 'The highest-degree term is $-x^3$: degree 3 (odd) and negative coefficient. So the left branch
+    goes up and the right one down ([[funcion-polinomica|polynomial function]]).'

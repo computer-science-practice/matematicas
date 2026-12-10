@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Halla la recta de pendiente $-\dfrac{1}{2}$ que pasa por $(4, 3)$.
+  en: Find the line with slope $-\dfrac{1}{2}$ through $(4, 3)$.
+respuesta:
+  valor: -(1/2)x + 5
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Usa $y - y_1 = m(x - x_1)$ y despeja $y$.
+  en: Use $y - y_1 = m(x - x_1)$ and solve for $y$.
+explicacion:
+  es: 'Con la ecuación punto-pendiente: $y - 3 = -\frac{1}{2}(x - 4)$, es decir, $y = -\frac{1}{2}x +
+    5$ ([[pendiente-de-una-recta|pendiente de una recta]]).'
+  en: 'With the point-slope equation: $y - 3 = -\frac{1}{2}(x - 4)$, that is, $y = -\frac{1}{2}x + 5$
+    ([[pendiente-de-una-recta|slope of a line]]).'

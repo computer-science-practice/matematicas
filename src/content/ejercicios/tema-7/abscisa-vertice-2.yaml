@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vertice-de-la-parabola
+enunciado:
+  es: ¿Cuál es la abscisa del vértice de la parábola $y = -2x^2 + 8x - 3$?
+  en: What is the $x$-coordinate of the vertex of the parabola $y = -2x^2 + 8x - 3$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x_V =$
+  en: $x_V =$
+pistas:
+- es: $x_V = -\dfrac{b}{2a}$.
+  en: $x_V = -\dfrac{b}{2a}$.
+explicacion:
+  es: 'Con $a = -2$ y $b = 8$: $x_V = -\dfrac{8}{2 \cdot (-2)} = 2$ ([[vertice-de-la-parabola|vértice
+    de la parábola]]).'
+  en: 'With $a = -2$ and $b = 8$: $x_V = -\dfrac{8}{2 \cdot (-2)} = 2$ ([[vertice-de-la-parabola|vertex
+    of the parabola]]).'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-afin
+- pendiente-de-una-recta
+enunciado:
+  es: La tarifa A cuesta $12$ € al mes más $0{,}05$ € por minuto y la tarifa B, $0{,}20$ € por minuto
+    sin cuota. ¿A partir de cuántos minutos al mes sale más barata la A?
+  en: Plan A costs €$12$ a month plus €$0.05$ per minute and plan B, €$0.20$ per minute with no fee. From
+    how many minutes a month is plan A cheaper?
+respuesta:
+  valor: '80'
+pistas:
+- es: 'Escribe la función afín: la pendiente es lo que cambia por unidad y la ordenada en el origen, el
+    valor inicial.'
+  en: 'Write the affine function: the slope is the change per unit and the $y$-intercept, the initial
+    value.'
+explicacion:
+  es: Las dos cuestan lo mismo cuando $12 + 0{,}05x = 0{,}20x$, es decir, $x = \dfrac{12}{0{,}15} = 80$
+    minutos. A partir de ahí, B crece más deprisa (tiene más pendiente) y A sale más barata. Ver [[funcion-afin|función
+    afín]].
+  en: Both cost the same when $12 + 0.05x = 0.20x$, that is, $x = \dfrac{12}{0.15} = 80$ minutes. After
+    that, B grows faster (it has a larger slope) and A is cheaper. See [[funcion-afin|affine function]].

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vertice-de-la-parabola
+enunciado:
+  es: ¿Cuál es la abscisa del vértice de la parábola $y = 3x^2 + 9x$?
+  en: What is the $x$-coordinate of the vertex of the parabola $y = 3x^2 + 9x$?
+respuesta:
+  valor: -3/2
+etiqueta:
+  es: $x_V =$
+  en: $x_V =$
+pistas:
+- es: $x_V = -\dfrac{b}{2a}$.
+  en: $x_V = -\dfrac{b}{2a}$.
+explicacion:
+  es: 'Con $a = 3$ y $b = 9$: $x_V = -\dfrac{9}{2 \cdot 3} = -\dfrac{3}{2}$ ([[vertice-de-la-parabola|vértice
+    de la parábola]]).'
+  en: 'With $a = 3$ and $b = 9$: $x_V = -\dfrac{9}{2 \cdot 3} = -\dfrac{3}{2}$ ([[vertice-de-la-parabola|vertex
+    of the parabola]]).'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: Con $f(x) = (x + 2)(x - 1)(x - 4)$, ¿para qué valores de $x$ se cumple $f(x) > 0$?
+  en: With $f(x) = (x + 2)(x - 1)(x - 4)$, for which values of $x$ does $f(x) > 0$ hold?
+respuesta:
+  intervalo: (-2; 1) U (4; inf)
+pistas:
+- es: Las raíces parten la recta en intervalos; en cada uno el signo no cambia. Pruébalo con un punto
+    de cada intervalo o fíjate en las ramas.
+  en: The roots split the line into intervals; the sign does not change inside each one. Test one point
+    in each interval or look at the branches.
+explicacion:
+  es: Las raíces son $-2$, $1$ y $4$. El signo es $-$ en $(-\infty, -2)$, $+$ en $(-2, 1)$, $-$ en $(1,
+    4)$ y $+$ en $(4, +\infty)$. Así, $f(x) > 0$ en $(-2, 1) \cup (4, +\infty)$ ([[funcion-polinomica|función
+    polinómica]]).
+  en: The roots are $-2$, $1$ and $4$. The sign is $-$ on $(-\infty, -2)$, $+$ on $(-2, 1)$, $-$ on $(1,
+    4)$ and $+$ on $(4, +\infty)$. So $f(x) > 0$ on $(-2, 1) \cup (4, +\infty)$ ([[funcion-polinomica|polynomial
+    function]]).

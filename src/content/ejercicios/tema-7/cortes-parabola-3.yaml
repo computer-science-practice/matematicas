@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-cuadratica
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué valores de $x$ corta al eje $X$ la parábola $y = x^2 - 7x$?
+  en: At which values of $x$ does the parabola $y = x^2 - 7x$ cut the $X$ axis?
+respuesta:
+  soluciones:
+  - '0'
+  - '7'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Los cortes con el eje $X$ son las soluciones de la ecuación de segundo grado $f(x) = 0$.
+  en: The $X$-intercepts are the solutions of the quadratic equation $f(x) = 0$.
+explicacion:
+  es: Sacando factor común, $x^2 - 7x = x(x - 7) = 0$, así que corta en $x = 0$ y $x = 7$. Ver [[cortes-con-los-ejes|cortes
+    con los ejes]].
+  en: Taking out the common factor, $x^2 - 7x = x(x - 7) = 0$, so it cuts at $x = 0$ and $x = 7$. See
+    [[cortes-con-los-ejes|axis intercepts]].

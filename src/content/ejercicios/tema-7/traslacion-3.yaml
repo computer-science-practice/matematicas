@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Cómo se obtiene la gráfica de $y = f(x + 3)$ a partir de la de $y = f(x)$? Se mueve…
+  en: How is the graph of $y = f(x + 3)$ obtained from that of $y = f(x)$? It moves…
+opciones:
+- texto:
+    es: $3$ unidades a la derecha
+    en: $3$ units to the right
+  porque:
+    es: Eso sería $f(x - 3)$.
+    en: That would be $f(x - 3)$.
+- texto:
+    es: $3$ unidades a la izquierda
+    en: $3$ units to the left
+  correcta: true
+  porque:
+    es: '$f(x + 3) = f(x - (-3))$: $h = -3$, la gráfica va a la izquierda.'
+    en: '$f(x + 3) = f(x - (-3))$: $h = -3$, the graph moves left.'
+- texto:
+    es: $3$ unidades hacia arriba
+    en: $3$ units up
+  porque:
+    es: Eso sería $f(x) + 3$.
+    en: That would be $f(x) + 3$.
+- texto:
+    es: $3$ unidades hacia abajo
+    en: $3$ units down
+  porque:
+    es: Eso sería $f(x) - 3$.
+    en: That would be $f(x) - 3$.
+pistas:
+- es: Si el número se suma o resta fuera, el movimiento es vertical; si va dentro, con la $x$, es horizontal
+    y «al revés».
+  en: If the number is added or subtracted outside, the shift is vertical; if it is inside, with $x$,
+    it is horizontal and goes "the other way".
+explicacion:
+  es: '$f(x + 3) = f(x - (-3))$: $h = -3$, la gráfica va a la izquierda. Es una de las [[transformaciones-de-funciones|transformaciones
+    de funciones]].'
+  en: '$f(x + 3) = f(x - (-3))$: $h = -3$, the graph moves left. It is one of the [[transformaciones-de-funciones|transformations
+    of functions]].'

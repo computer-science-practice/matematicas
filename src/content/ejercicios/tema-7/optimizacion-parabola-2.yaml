@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Dos números suman $18$. ¿Cuál es el mayor valor posible de su producto?
+  en: Two numbers add up to $18$. What is the largest possible value of their product?
+respuesta:
+  valor: '81'
+pistas:
+- es: Escribe la cantidad que hay que optimizar como una función cuadrática de una sola variable y busca
+    su vértice.
+  en: Write the quantity to optimise as a quadratic function of a single variable and find its vertex.
+explicacion:
+  es: Si uno es $x$, el otro es $18 - x$ y el producto es $P(x) = x(18 - x) = -x^2 + 18x$, una parábola
+    hacia abajo. Su vértice está en $x = -\dfrac{18}{-2} = 9$, y $P(9) = 9 \cdot 9 = 81$. Ver [[vertice-de-la-parabola|vértice
+    de la parábola]].
+  en: If one is $x$, the other is $18 - x$ and the product is $P(x) = x(18 - x) = -x^2 + 18x$, a downward
+    parabola. Its vertex is at $x = -\dfrac{18}{-2} = 9$, and $P(9) = 9 \cdot 9 = 81$. See [[vertice-de-la-parabola|vertex
+    of the parabola]].

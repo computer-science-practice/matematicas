@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Dos números se diferencian en $10$. ¿Cuál es el menor valor posible de su producto?
+  en: Two numbers differ by $10$. What is the smallest possible value of their product?
+respuesta:
+  valor: '-25'
+pistas:
+- es: Escribe la cantidad que hay que optimizar como una función cuadrática de una sola variable y busca
+    su vértice.
+  en: Write the quantity to optimise as a quadratic function of a single variable and find its vertex.
+explicacion:
+  es: 'Si el mayor es $x$, el otro es $x - 10$ y el producto es $P(x) = x^2 - 10x$, una parábola hacia
+    arriba. Su vértice está en $x = 5$, y $P(5) = 5 \cdot (-5) = -25$: los números son $5$ y $-5$. Ver
+    [[vertice-de-la-parabola|vértice de la parábola]].'
+  en: 'If the larger one is $x$, the other is $x - 10$ and the product is $P(x) = x^2 - 10x$, an upward
+    parabola. Its vertex is at $x = 5$, and $P(5) = 5 \cdot (-5) = -25$: the numbers are $5$ and $-5$.
+    See [[vertice-de-la-parabola|vertex of the parabola]].'

@@ -1,0 +1,38 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-polinomica
+- factorizacion-de-polinomios
+enunciado:
+  es: ¿Cómo corta al eje $X$ la gráfica de $f(x) = x^3 - 5x^2 + 3x + 9$?
+  en: How does the graph of $f(x) = x^3 - 5x^2 + 3x + 9$ meet the $X$ axis?
+opciones:
+- texto:
+    es: Lo toca en $x = 3$ y lo cruza en $x = -1$
+    en: It touches it at $x = 3$ and crosses it at $x = -1$
+  correcta: true
+  porque:
+    es: $x = 3$ es raíz doble y $x = -1$, simple.
+    en: $x = 3$ is a double root and $x = -1$ a simple one.
+- texto:
+    es: Lo cruza en $x = 3$ y lo toca en $x = -1$
+    en: It crosses it at $x = 3$ and touches it at $x = -1$
+  porque:
+    es: 'Al revés: la raíz doble es $x = 3$.'
+    en: 'The other way round: the double root is $x = 3$.'
+- texto:
+    es: Lo cruza en $x = 3$ y en $x = -1$
+    en: It crosses it at $x = 3$ and at $x = -1$
+  porque:
+    es: 'En $x = 3$ la raíz es doble: no cambia de signo.'
+    en: 'At $x = 3$ the root is double: the sign does not change.'
+pistas:
+- es: Factoriza con Ruffini y mira la multiplicidad de cada raíz.
+  en: Factorise with Ruffini and look at the multiplicity of each root.
+explicacion:
+  es: Factorizando, $f(x) = (x - 3)^2(x + 1)$ ([[factorizacion-de-polinomios|factorización]]). En la raíz
+    doble $x = 3$ la gráfica toca el eje sin cruzarlo; en la simple $x = -1$, lo cruza ([[funcion-polinomica|función
+    polinómica]]).
+  en: Factorising, $f(x) = (x - 3)^2(x + 1)$ ([[factorizacion-de-polinomios|factorisation]]). At the double
+    root $x = 3$ the graph touches the axis without crossing it; at the simple root $x = -1$, it crosses
+    ([[funcion-polinomica|polynomial function]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Halla la recta de pendiente $3$ que pasa por $(2, -1)$.
+  en: Find the line with slope $3$ through $(2, -1)$.
+respuesta:
+  valor: 3x - 7
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Usa $y - y_1 = m(x - x_1)$ y despeja $y$.
+  en: Use $y - y_1 = m(x - x_1)$ and solve for $y$.
+explicacion:
+  es: 'Con la ecuación punto-pendiente: $y + 1 = 3(x - 2)$, es decir, $y = 3x - 7$ ([[pendiente-de-una-recta|pendiente
+    de una recta]]).'
+  en: 'With the point-slope equation: $y + 1 = 3(x - 2)$, that is, $y = 3x - 7$ ([[pendiente-de-una-recta|slope
+    of a line]]).'

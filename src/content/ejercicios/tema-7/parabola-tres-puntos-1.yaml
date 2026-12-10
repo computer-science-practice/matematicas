@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-cuadratica
+enunciado:
+  es: Halla la parábola $y = ax^2 + bx + c$ que pasa por $(0, 3)$, $(1, 2)$ y $(2, 5)$.
+  en: Find the parabola $y = ax^2 + bx + c$ through $(0, 3)$, $(1, 2)$ and $(2, 5)$.
+respuesta:
+  valor: 2x^2 - 3x + 3
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: 'Sustituye cada punto en $y = ax^2 + bx + c$: salen tres ecuaciones con incógnitas $a$, $b$ y $c$.'
+  en: 'Substitute each point into $y = ax^2 + bx + c$: you get three equations in the unknowns $a$, $b$
+    and $c$.'
+explicacion:
+  es: 'Cada punto da una ecuación: $c = 3$, $a + b + c = 2$, $4a + 2b + c = 5$. Resolviendo el [[sistema-de-ecuaciones|sistema]],
+    $a = 2$, $b = -3$ y $c = 3$, así que $y = 2x^2 - 3x + 3$ ([[funcion-cuadratica|función cuadrática]]).'
+  en: 'Each point gives an equation: $c = 3$, $a + b + c = 2$, $4a + 2b + c = 5$. Solving the [[sistema-de-ecuaciones|system]],
+    $a = 2$, $b = -3$ and $c = 3$, so $y = 2x^2 - 3x + 3$ ([[funcion-cuadratica|quadratic function]]).'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Halla la parábola con vértice en $(3, 0)$ que pasa por $(1, 2)$.
+  en: Find the parabola with vertex at $(3, 0)$ through $(1, 2)$.
+respuesta:
+  valor: (1/2)x^2 - 3x + 9/2
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Usa la forma canónica $y = a(x - x_V)^2 + y_V$ y saca $a$ con el punto.
+  en: Use the canonical form $y = a(x - x_V)^2 + y_V$ and get $a$ from the point.
+explicacion:
+  es: 'Con la forma canónica, $y = a(x - 3)^2$. Con el punto $(1, 2)$: $a \cdot (-2)^2 = 2$, así que $a
+    = \dfrac{1}{2}$. La parábola es $y = \frac{1}{2}(x - 3)^2$, es decir, $y = \frac{1}{2}x^2 - 3x + \frac{9}{2}$.
+    Por simetría, también pasa por $(5, 2)$ ([[vertice-de-la-parabola|vértice de la parábola]]).'
+  en: 'With the canonical form, $y = a(x - 3)^2$. With the point $(1, 2)$: $a \cdot (-2)^2 = 2$, so $a
+    = \dfrac{1}{2}$. The parabola is $y = \frac{1}{2}(x - 3)^2$, that is, $y = \frac{1}{2}x^2 - 3x + \frac{9}{2}$.
+    By symmetry, it also passes through $(5, 2)$ ([[vertice-de-la-parabola|vertex of the parabola]]).'

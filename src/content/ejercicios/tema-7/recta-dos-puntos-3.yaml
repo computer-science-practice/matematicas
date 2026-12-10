@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+- funcion-afin
+enunciado:
+  es: Halla la ecuación de la recta que pasa por $(0, 4)$ y $(6, 1)$.
+  en: Find the equation of the line through $(0, 4)$ and $(6, 1)$.
+respuesta:
+  valor: -(1/2)x + 4
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Calcula primero la pendiente y luego usa la ecuación punto-pendiente $y - y_1 = m(x - x_1)$.
+  en: First find the slope, then use the point-slope equation $y - y_1 = m(x - x_1)$.
+explicacion:
+  es: 'La pendiente es $m = \dfrac{1 - 4}{6 - 0} = -\dfrac{1}{2}$. Con el punto $(0, 4)$, la ecuación
+    punto-pendiente es $y - 4 = -\frac{1}{2}x$, es decir, $y = -\frac{1}{2}x + 4$. Se comprueba con el
+    otro punto: sale $y = 1$ para $x = 6$. Ver [[pendiente-de-una-recta|pendiente de una recta]].'
+  en: 'The slope is $m = \dfrac{1 - 4}{6 - 0} = -\dfrac{1}{2}$. With the point $(0, 4)$, the point-slope
+    equation is $y - 4 = -\frac{1}{2}x$, that is, $y = -\frac{1}{2}x + 4$. Check with the other point:
+    $x = 6$ gives $y = 1$. See [[pendiente-de-una-recta|slope of a line]].'

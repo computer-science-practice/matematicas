@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+enunciado:
+  es: Una parábola corta al eje $X$ en $x = -6$ y en $x = 2$. ¿Cuál es su eje de simetría?
+  en: A parabola cuts the $X$ axis at $x = -6$ and at $x = 2$. What is its axis of symmetry?
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'La parábola es simétrica respecto de la recta vertical que pasa por su vértice: dos puntos a la
+    misma altura están a la misma distancia de ella.'
+  en: 'The parabola is symmetric about the vertical line through its vertex: two points at the same height
+    are the same distance from it.'
+explicacion:
+  es: 'Los dos cortes son simétricos respecto del eje, que pasa por su punto medio: $x = \dfrac{-6 + 2}{2}
+    = -2$. Ver [[vertice-de-la-parabola|vértice de la parábola]].'
+  en: 'The two intercepts are symmetric about the axis, which goes through their midpoint: $x = \dfrac{-6
+    + 2}{2} = -2$. See [[vertice-de-la-parabola|vertex of the parabola]].'

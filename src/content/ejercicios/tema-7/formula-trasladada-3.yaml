@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformaciones-de-funciones
+enunciado:
+  es: Con $f(x) = 2x^2 - x + 4$, escribe la fórmula de la gráfica de $f$ reflejada respecto del eje $X$.
+  en: With $f(x) = 2x^2 - x + 4$, write the formula of the graph of $f$ reflected in the $X$ axis.
+respuesta:
+  valor: -2x^2 + x - 4
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: $f(x) + k$ mueve en vertical, $f(x - h)$ en horizontal (a la derecha si $h > 0$) y $-f(x)$ refleja
+    en el eje $X$.
+  en: $f(x) + k$ shifts vertically, $f(x - h)$ horizontally (to the right if $h > 0$) and $-f(x)$ reflects
+    in the $X$ axis.
+explicacion:
+  es: 'Reflejar en el eje $X$ es cambiar el signo de todos los valores: $-f(x) = -2x^2 + x - 4$. Ver [[transformaciones-de-funciones|transformaciones
+    de funciones]].'
+  en: 'Reflecting in the $X$ axis means changing the sign of every value: $-f(x) = -2x^2 + x - 4$. See
+    [[transformaciones-de-funciones|transformations of functions]].'

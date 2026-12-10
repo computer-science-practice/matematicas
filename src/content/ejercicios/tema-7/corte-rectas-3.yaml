@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-afin
+- sistema-de-ecuaciones
+enunciado:
+  es: ¿En qué punto se cortan la recta $y = -2x + 7$ y la recta $y = 4x - 2$?
+  en: At which point do the line $y = -2x + 7$ and the line $y = 4x - 2$ meet?
+respuesta:
+  punto:
+  - 3/2
+  - '4'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: Iguala las dos fórmulas para hallar $x$ y sustituye para hallar $y$.
+  en: Set the two formulas equal to find $x$, then substitute to find $y$.
+explicacion:
+  es: Igualando, $-2x + 7 = 4x - 2$, de donde $x = \dfrac{3}{2}$, y $y = 4$. Se cortan en $(\dfrac{3}{2},
+    4)$ ([[sistema-de-ecuaciones|sistema de ecuaciones]]).
+  en: Setting them equal, $-2x + 7 = 4x - 2$, which gives $x = \dfrac{3}{2}$, and $y = 4$. They meet at
+    $(\dfrac{3}{2}, 4)$ ([[sistema-de-ecuaciones|system of equations]]).

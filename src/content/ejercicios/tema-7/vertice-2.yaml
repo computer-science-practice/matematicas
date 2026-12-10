@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Halla el vértice de la parábola $y = -x^2 + 6x - 4$.
+  en: Find the vertex of the parabola $y = -x^2 + 6x - 4$.
+respuesta:
+  punto:
+  - '3'
+  - '5'
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: $x_V = -\dfrac{b}{2a}$, y la ordenada se obtiene sustituyendo en la fórmula.
+  en: $x_V = -\dfrac{b}{2a}$, and the $y$-coordinate comes from substituting into the formula.
+explicacion:
+  es: $x_V = -\dfrac{6}{2 \cdot (-1)} = 3$ y $y_V = f\left(3\right) = 5$. El [[vertice-de-la-parabola|vértice]]
+    es $V = (3, 5)$, un máximo porque $a < 0$.
+  en: $x_V = -\dfrac{6}{2 \cdot (-1)} = 3$ and $y_V = f\left(3\right) = 5$. The [[vertice-de-la-parabola|vertex]]
+    is $V = (3, 5)$, a maximum because $a < 0$.

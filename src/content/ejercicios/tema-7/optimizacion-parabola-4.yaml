@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Un cine vende $300$ entradas a $8$ € cada una, y calcula que por cada euro que baje el precio venderá
+    $50$ entradas más. ¿A qué precio en euros obtiene el mayor ingreso?
+  en: A cinema sells $300$ tickets at €$8$ each, and reckons that for every euro it lowers the price it
+    will sell $50$ more tickets. At what price in euros does it get the largest income?
+respuesta:
+  valor: '7'
+pistas:
+- es: Escribe la cantidad que hay que optimizar como una función cuadrática de una sola variable y busca
+    su vértice.
+  en: Write the quantity to optimise as a quadratic function of a single variable and find its vertex.
+explicacion:
+  es: Con precio $p$, se venden $300 + 50(8 - p) = 700 - 50p$ entradas y el ingreso es $I(p) = p(700 -
+    50p) = -50p^2 + 700p$. Es una parábola hacia abajo con vértice en $p = -\dfrac{700}{-100} = 7$ €.
+    Ver [[vertice-de-la-parabola|vértice de la parábola]].
+  en: At price $p$, it sells $300 + 50(8 - p) = 700 - 50p$ tickets and the income is $I(p) = p(700 - 50p)
+    = -50p^2 + 700p$. It is a downward parabola with vertex at $p = -\dfrac{700}{-100} = €7$. See [[vertice-de-la-parabola|vertex
+    of the parabola]].

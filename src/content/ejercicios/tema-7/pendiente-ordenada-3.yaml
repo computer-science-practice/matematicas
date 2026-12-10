@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+- pendiente-de-una-recta
+enunciado:
+  es: ¿Cuál es la pendiente de la recta $y = -6x + 1$?
+  en: What is the slope of the line $y = -6x + 1$?
+respuesta:
+  valor: '-6'
+pistas:
+- es: 'Escribe la recta como $y = mx + n$: $m$ es la pendiente y $n$, la ordenada en el origen.'
+  en: 'Write the line as $y = mx + n$: $m$ is the slope and $n$ the $y$-intercept.'
+explicacion:
+  es: En $y = -6x + 1$, la [[pendiente-de-una-recta|pendiente]] es $m = -6$ y la ordenada en el origen
+    es $n = 1$ ([[funcion-afin|función afín]]).
+  en: In $y = -6x + 1$, the [[pendiente-de-una-recta|slope]] is $m = -6$ and the $y$-intercept is $n =
+    1$ ([[funcion-afin|affine function]]).

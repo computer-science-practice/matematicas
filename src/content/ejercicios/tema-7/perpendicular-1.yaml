@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Halla la recta perpendicular a $y = 2x + 3$ que pasa por $(4, 1)$.
+  en: Find the line perpendicular to $y = 2x + 3$ through $(4, 1)$.
+respuesta:
+  valor: -(1/2)x + 3
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: El producto de las pendientes de dos rectas perpendiculares es $-1$.
+  en: The product of the slopes of two perpendicular lines is $-1$.
+explicacion:
+  es: 'Si son perpendiculares, el producto de las pendientes es $-1$: $m = -\dfrac{1}{2}$. Con la ecuación
+    punto-pendiente: $y - 1 = -\frac{1}{2}(x - 4)$, es decir, $y = -\frac{1}{2}x + 3$ ([[pendiente-de-una-recta|pendiente
+    de una recta]]).'
+  en: 'If they are perpendicular, the product of the slopes is $-1$: $m = -\dfrac{1}{2}$. With the point-slope
+    equation: $y - 1 = -\frac{1}{2}(x - 4)$, that is, $y = -\frac{1}{2}x + 3$ ([[pendiente-de-una-recta|slope
+    of a line]]).'

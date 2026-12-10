@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-afin
+- pendiente-de-una-recta
+enunciado:
+  es: Un muelle mide $12$ cm sin peso y $15$ cm con $200$ g colgados. Si su longitud es función afín del
+    peso, ¿cuántos centímetros medirá con $500$ g?
+  en: A spring is $12$ cm long with no weight and $15$ cm with $200$ g hanging from it. If its length
+    is an affine function of the weight, how many centimetres long will it be with $500$ g?
+respuesta:
+  valor: 39/2
+pistas:
+- es: 'Escribe la función afín: la pendiente es lo que cambia por unidad y la ordenada en el origen, el
+    valor inicial.'
+  en: 'Write the affine function: the slope is the change per unit and the $y$-intercept, the initial
+    value.'
+explicacion:
+  es: La pendiente es $\dfrac{15 - 12}{200} = 0{,}015$ cm por gramo, así que $L(g) = 12 + 0{,}015g$ y
+    $L(500) = 12 + 7{,}5 = 19{,}5$ cm. Ver [[funcion-afin|función afín]].
+  en: The slope is $\dfrac{15 - 12}{200} = 0.015$ cm per gram, so $L(g) = 12 + 0.015g$ and $L(500) = 12
+    + 7.5 = 19.5$ cm. See [[funcion-afin|affine function]].

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-afin
+enunciado:
+  es: Al nivel del mar el aire está a $15$ °C y la temperatura baja $6{,}5$ °C por cada kilómetro de altura.
+    Escribe la temperatura en función de la altura en kilómetros, $x$.
+  en: At sea level the air is at $15$ °C and the temperature drops $6.5$ °C per kilometre of height. Write
+    the temperature as a function of the height in kilometres, $x$.
+respuesta:
+  valor: -(13/2)x + 15
+variables:
+- x
+etiqueta:
+  es: $T(x) =$
+  en: $T(x) =$
+pistas:
+- es: Busca el valor inicial (cuando $x = 0$) y lo que cambia por cada unidad de $x$.
+  en: Find the initial value (when $x = 0$) and the change per unit of $x$.
+explicacion:
+  es: 'Es una [[funcion-afin|función afín]]: la ordenada en el origen es $15$ y la pendiente, $-6{,}5$.
+    Queda $T(x) = -\frac{13}{2}x + 15$.'
+  en: 'It is an [[funcion-afin|affine function]]: the $y$-intercept is $15$ and the slope, $-6.5$. It
+    gives $T(x) = -\frac{13}{2}x + 15$.'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué punto corta al eje $X$ la recta $y = 3x - 12$?
+  en: At which point does the line $y = 3x - 12$ cut the $X$ axis?
+respuesta:
+  punto:
+  - '4'
+  - '0'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: 'En el eje $X$, $y = 0$: resuelve la ecuación de primer grado.'
+  en: 'On the $X$ axis, $y = 0$: solve the linear equation.'
+explicacion:
+  es: 'Con $y = 0$: $3x - 12 = 0$ da $x = 4$, así que el corte es $(4, 0)$ ([[cortes-con-los-ejes|cortes
+    con los ejes]]).'
+  en: 'With $y = 0$: $3x - 12 = 0$ gives $x = 4$, so the intercept is $(4, 0)$ ([[cortes-con-los-ejes|axis
+    intercepts]]).'

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-cuadratica
+- discriminante
+enunciado:
+  es: ¿En cuántos puntos corta al eje $X$ la parábola $y = 4x^2 - 12x + 9$?
+  en: At how many points does the parabola $y = 4x^2 - 12x + 9$ cut the $X$ axis?
+opciones:
+- texto:
+    es: Dos puntos
+    en: Two points
+  porque:
+    es: Haría falta $\Delta > 0$.
+    en: It would need $\Delta > 0$.
+- texto:
+    es: Un solo punto
+    en: A single point
+  correcta: true
+  porque:
+    es: $\Delta = 0$.
+    en: $\Delta = 0$.
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: Haría falta $\Delta < 0$.
+    en: It would need $\Delta < 0$.
+pistas:
+- es: Calcula el discriminante $\Delta = b^2 - 4ac$.
+  en: Compute the discriminant $\Delta = b^2 - 4ac$.
+explicacion:
+  es: '$\Delta = (-12)^2 - 4 \cdot 4 \cdot 9 = 0$, cero: la parábola toca el eje en un solo punto, su
+    vértice. Lo dice el [[discriminante]] de la [[funcion-cuadratica|función cuadrática]].'
+  en: '$\Delta = (-12)^2 - 4 \cdot 4 \cdot 9 = 0$, zero: the parabola touches the axis at a single point,
+    its vertex. This is what the [[discriminante|discriminant]] of the [[funcion-cuadratica|quadratic
+    function]] says.'

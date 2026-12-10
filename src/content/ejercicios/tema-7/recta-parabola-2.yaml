@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-cuadratica
+- funcion-afin
+enunciado:
+  es: ¿En qué valores de $x$ se cortan la parábola $y = -x^2 + 2x + 8$ y la recta $y = 2x + 4$?
+  en: At which values of $x$ do the parabola $y = -x^2 + 2x + 8$ and the line $y = 2x + 4$ meet?
+respuesta:
+  soluciones:
+  - '-2'
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'En los puntos de corte las dos fórmulas dan el mismo $y$: iguálalas.'
+  en: 'At the intersection points both formulas give the same $y$: set them equal.'
+explicacion:
+  es: 'Se igualan: $-x^2 + 2x + 8 = 2x + 4$, es decir, $-x^2 + 4 = 0$. Despejando, $x^2 = 4$, así que
+    se cortan en $x = -2$ y $x = 2$ ([[ecuacion-de-segundo-grado|ecuación de segundo grado]]).'
+  en: 'Set them equal: $-x^2 + 2x + 8 = 2x + 4$, that is, $-x^2 + 4 = 0$. Solving, $x^2 = 4$, so they
+    meet at $x = -2$ and $x = 2$ ([[ecuacion-de-segundo-grado|quadratic equation]]).'

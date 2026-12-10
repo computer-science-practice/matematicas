@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pendiente-de-una-recta
+- funcion-afin
+enunciado:
+  es: ¿Cómo es la función $f(x) = \dfrac{3x - 1}{2}$?
+  en: What is the function $f(x) = \dfrac{3x - 1}{2}$ like?
+opciones:
+- texto:
+    es: Creciente en todo $\mathbb{R}$
+    en: Increasing on all of $\mathbb{R}$
+  correcta: true
+  porque:
+    es: Su pendiente es $\dfrac{3}{2}$.
+    en: Its slope is $\dfrac{3}{2}$.
+- texto:
+    es: Decreciente en todo $\mathbb{R}$
+    en: Decreasing on all of $\mathbb{R}$
+  porque:
+    es: Sería decreciente con pendiente negativa.
+    en: It would be decreasing with a negative slope.
+- texto:
+    es: Constante
+    en: Constant
+  porque:
+    es: Sería constante con pendiente $0$.
+    en: It would be constant with slope $0$.
+pistas:
+- es: Escribe la función como $mx + n$ y mira el signo de la pendiente $m$.
+  en: Write the function as $mx + n$ and look at the sign of the slope $m$.
+explicacion:
+  es: 'Es $\dfrac{3}{2}x - \dfrac{1}{2}$: la [[pendiente-de-una-recta|pendiente]] es $\dfrac{3}{2}$, así
+    que es creciente.'
+  en: 'It is $\dfrac{3}{2}x - \dfrac{1}{2}$: the [[pendiente-de-una-recta|slope]] is $\dfrac{3}{2}$, so
+    it is increasing.'

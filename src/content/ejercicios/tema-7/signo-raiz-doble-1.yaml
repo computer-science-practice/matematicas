@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: Con $f(x) = (x - 2)^2(x + 3)$, ¿para qué valores de $x$ se cumple $f(x) > 0$?
+  en: With $f(x) = (x - 2)^2(x + 3)$, for which values of $x$ does $f(x) > 0$ hold?
+respuesta:
+  intervalo: (-3; 2) U (2; inf)
+pistas:
+- es: 'En una raíz doble la función no cambia de signo: la gráfica toca el eje y vuelve.'
+  en: 'At a double root the function does not change sign: the graph touches the axis and turns back.'
+explicacion:
+  es: $x = 2$ es raíz doble (la gráfica toca el eje sin cruzarlo) y $x = -3$, simple (lo cruza). El signo
+    es $-$ en $(-\infty, -3)$, $+$ en $(-3, 2)$ y $+$ en $(2, +\infty)$. Así, $f(x) > 0$ en $(-3, 2) \cup
+    (2, +\infty)$ ([[funcion-polinomica|función polinómica]]).
+  en: $x = 2$ is a double root (the graph touches the axis without crossing it) and $x = -3$ a simple
+    one (it crosses). The sign is $-$ on $(-\infty, -3)$, $+$ on $(-3, 2)$ and $+$ on $(2, +\infty)$.
+    So $f(x) > 0$ on $(-3, 2) \cup (2, +\infty)$ ([[funcion-polinomica|polynomial function]]).

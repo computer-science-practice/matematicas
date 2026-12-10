@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Completando el cuadrado, escribe $f(x) = -x^2 + 8x - 10$ como $f(x) = -(x - h)^2 + k$. Da el punto
+    $(h, k)$.
+  en: By completing the square, write $f(x) = -x^2 + 8x - 10$ as $f(x) = -(x - h)^2 + k$. Give the point
+    $(h, k)$.
+respuesta:
+  punto:
+  - '4'
+  - '6'
+etiqueta:
+  es: $(h, k) =$
+  en: $(h, k) =$
+pistas:
+- es: Saca factor común el coeficiente de $x^2$ en los dos primeros términos y completa el cuadrado dentro
+    del paréntesis.
+  en: Take the coefficient of $x^2$ out of the first two terms and complete the square inside the bracket.
+explicacion:
+  es: 'Se saca factor común $-1$ de los dos primeros términos: $-x^2 + 8x - 10 = -(x^2 - 8x) - 10$. Como
+    $x^2 - 8x = (x - 4)^2 - 16$, queda $-(x - 4)^2 + 16 - 10 = -(x - 4)^2 + 6$. Así, $(h, k) = (4, 6)$:
+    es el [[vertice-de-la-parabola|vértice]].'
+  en: 'Take the common factor $-1$ out of the first two terms: $-x^2 + 8x - 10 = -(x^2 - 8x) - 10$. Since
+    $x^2 - 8x = (x - 4)^2 - 16$, this gives $-(x - 4)^2 + 16 - 10 = -(x - 4)^2 + 6$. So $(h, k) = (4,
+    6)$: it is the [[vertice-de-la-parabola|vertex]].'

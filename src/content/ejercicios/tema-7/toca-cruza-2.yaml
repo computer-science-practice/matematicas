@@ -1,0 +1,38 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-polinomica
+- factorizacion-de-polinomios
+enunciado:
+  es: ¿Cómo corta al eje $X$ la gráfica de $f(x) = x^3 + x^2 - 8x - 12$?
+  en: How does the graph of $f(x) = x^3 + x^2 - 8x - 12$ meet the $X$ axis?
+opciones:
+- texto:
+    es: Lo toca en $x = -2$ y lo cruza en $x = 3$
+    en: It touches it at $x = -2$ and crosses it at $x = 3$
+  correcta: true
+  porque:
+    es: $x = -2$ es raíz doble y $x = 3$, simple.
+    en: $x = -2$ is a double root and $x = 3$ a simple one.
+- texto:
+    es: Lo cruza en $x = -2$ y lo toca en $x = 3$
+    en: It crosses it at $x = -2$ and touches it at $x = 3$
+  porque:
+    es: 'Al revés: la raíz doble es $x = -2$.'
+    en: 'The other way round: the double root is $x = -2$.'
+- texto:
+    es: Lo cruza en $x = -2$ y en $x = 3$
+    en: It crosses it at $x = -2$ and at $x = 3$
+  porque:
+    es: 'En $x = -2$ la raíz es doble: no cambia de signo.'
+    en: 'At $x = -2$ the root is double: the sign does not change.'
+pistas:
+- es: Factoriza con Ruffini y mira la multiplicidad de cada raíz.
+  en: Factorise with Ruffini and look at the multiplicity of each root.
+explicacion:
+  es: Factorizando, $f(x) = (x + 2)^2(x - 3)$ ([[factorizacion-de-polinomios|factorización]]). En la raíz
+    doble $x = -2$ la gráfica toca el eje sin cruzarlo; en la simple $x = 3$, lo cruza ([[funcion-polinomica|función
+    polinómica]]).
+  en: Factorising, $f(x) = (x + 2)^2(x - 3)$ ([[factorizacion-de-polinomios|factorisation]]). At the double
+    root $x = -2$ the graph touches the axis without crossing it; at the simple root $x = 3$, it crosses
+    ([[funcion-polinomica|polynomial function]]).

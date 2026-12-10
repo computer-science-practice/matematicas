@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-afin
+- sistema-de-ecuaciones
+enunciado:
+  es: ¿En qué punto se cortan la recta que pasa por $(0, 1)$ y $(2, 5)$ y la recta $y = -x + 10$?
+  en: At which point do the line that passes through $(0, 1)$ and $(2, 5)$ and the line $y = -x + 10$
+    meet?
+respuesta:
+  punto:
+  - '3'
+  - '7'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: Iguala las dos fórmulas para hallar $x$ y sustituye para hallar $y$.
+  en: Set the two formulas equal to find $x$, then substitute to find $y$.
+explicacion:
+  es: 'La primera recta tiene pendiente $\dfrac{5 - 1}{2 - 0} = 2$ y ordenada en el origen $1$: $y = 2x
+    + 1$. Igualando, $2x + 1 = -x + 10$, de donde $x = 3$, y $y = 7$. Se cortan en $(3, 7)$ ([[sistema-de-ecuaciones|sistema
+    de ecuaciones]]).'
+  en: 'The first line has slope $\dfrac{5 - 1}{2 - 0} = 2$ and $y$-intercept $1$: $y = 2x + 1$. Setting
+    them equal, $2x + 1 = -x + 10$, which gives $x = 3$, and $y = 7$. They meet at $(3, 7)$ ([[sistema-de-ecuaciones|system
+    of equations]]).'

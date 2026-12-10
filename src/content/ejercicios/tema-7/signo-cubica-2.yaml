@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-polinomica
+enunciado:
+  es: Con $f(x) = x(x - 3)(x + 5)$, ¿para qué valores de $x$ se cumple $f(x) < 0$?
+  en: With $f(x) = x(x - 3)(x + 5)$, for which values of $x$ does $f(x) < 0$ hold?
+respuesta:
+  intervalo: (-inf; -5) U (0; 3)
+pistas:
+- es: Las raíces parten la recta en intervalos; en cada uno el signo no cambia. Pruébalo con un punto
+    de cada intervalo o fíjate en las ramas.
+  en: The roots split the line into intervals; the sign does not change inside each one. Test one point
+    in each interval or look at the branches.
+explicacion:
+  es: Las raíces son $-5$, $0$ y $3$. El signo es $-$ en $(-\infty, -5)$, $+$ en $(-5, 0)$, $-$ en $(0,
+    3)$ y $+$ en $(3, +\infty)$. Así, $f(x) < 0$ en $(-\infty, -5) \cup (0, 3)$ ([[funcion-polinomica|función
+    polinómica]]).
+  en: The roots are $-5$, $0$ and $3$. The sign is $-$ on $(-\infty, -5)$, $+$ on $(-5, 0)$, $-$ on $(0,
+    3)$ and $+$ on $(3, +\infty)$. So $f(x) < 0$ on $(-\infty, -5) \cup (0, 3)$ ([[funcion-polinomica|polynomial
+    function]]).

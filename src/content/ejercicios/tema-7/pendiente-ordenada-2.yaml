@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+- pendiente-de-una-recta
+enunciado:
+  es: ¿Cuál es la pendiente de la recta $y = \dfrac{x}{4} + 2$?
+  en: What is the slope of the line $y = \dfrac{x}{4} + 2$?
+respuesta:
+  valor: 1/4
+pistas:
+- es: 'Escribe la recta como $y = mx + n$: $m$ es la pendiente y $n$, la ordenada en el origen.'
+  en: 'Write the line as $y = mx + n$: $m$ is the slope and $n$ the $y$-intercept.'
+explicacion:
+  es: $\dfrac{x}{4} = \dfrac{1}{4}x$. En $y = \frac{1}{4}x + 2$, la [[pendiente-de-una-recta|pendiente]]
+    es $m = \dfrac{1}{4}$ y la ordenada en el origen es $n = 2$ ([[funcion-afin|función afín]]).
+  en: $\dfrac{x}{4} = \dfrac{1}{4}x$. In $y = \frac{1}{4}x + 2$, the [[pendiente-de-una-recta|slope]]
+    is $m = \dfrac{1}{4}$ and the $y$-intercept is $n = 2$ ([[funcion-afin|affine function]]).

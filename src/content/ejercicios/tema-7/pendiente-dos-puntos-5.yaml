@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Calcula la pendiente de la recta que pasa por $(-1, -6)$ y $(3, 4)$.
+  en: Find the slope of the line through $(-1, -6)$ and $(3, 4)$.
+respuesta:
+  valor: 5/2
+pistas:
+- es: '$m = \dfrac{y_2 - y_1}{x_2 - x_1}$: lo que cambia $y$ entre lo que cambia $x$.'
+  en: '$m = \dfrac{y_2 - y_1}{x_2 - x_1}$: the change in $y$ over the change in $x$.'
+explicacion:
+  es: La [[pendiente-de-una-recta|pendiente]] es $m = \dfrac{4 - (-6)}{3 - (-1)} = \dfrac{10}{4} = \dfrac{5}{2}$.
+  en: The [[pendiente-de-una-recta|slope]] is $m = \dfrac{4 - (-6)}{3 - (-1)} = \dfrac{10}{4} = \dfrac{5}{2}$.

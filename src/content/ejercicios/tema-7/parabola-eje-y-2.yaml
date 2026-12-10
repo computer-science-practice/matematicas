@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-cuadratica
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué punto corta al eje $Y$ la parábola $y = 2(x - 1)^2 - 5$?
+  en: At which point does the parabola $y = 2(x - 1)^2 - 5$ cut the $Y$ axis?
+respuesta:
+  punto:
+  - '0'
+  - '-3'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: En el eje $Y$, $x = 0$.
+  en: On the $Y$ axis, $x = 0$.
+explicacion:
+  es: 'Con $x = 0$: $y = 2 \cdot (-1)^2 - 5 = -3$. El corte es $(0, -3)$ ([[cortes-con-los-ejes|cortes
+    con los ejes]]).'
+  en: 'With $x = 0$: $y = 2 \cdot (-1)^2 - 5 = -3$. The intercept is $(0, -3)$ ([[cortes-con-los-ejes|axis
+    intercepts]]).'

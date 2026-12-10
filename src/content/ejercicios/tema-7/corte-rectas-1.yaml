@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-afin
+- sistema-de-ecuaciones
+enunciado:
+  es: ¿En qué punto se cortan la recta $y = 2x - 1$ y la recta $y = -x + 8$?
+  en: At which point do the line $y = 2x - 1$ and the line $y = -x + 8$ meet?
+respuesta:
+  punto:
+  - '3'
+  - '5'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: Iguala las dos fórmulas para hallar $x$ y sustituye para hallar $y$.
+  en: Set the two formulas equal to find $x$, then substitute to find $y$.
+explicacion:
+  es: Igualando, $2x - 1 = -x + 8$, de donde $x = 3$, y $y = 5$. Se cortan en $(3, 5)$ ([[sistema-de-ecuaciones|sistema
+    de ecuaciones]]).
+  en: Setting them equal, $2x - 1 = -x + 8$, which gives $x = 3$, and $y = 5$. They meet at $(3, 5)$ ([[sistema-de-ecuaciones|system
+    of equations]]).

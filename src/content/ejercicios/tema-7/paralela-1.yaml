@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Halla la recta paralela a $y = 3x - 1$ que pasa por $(2, 1)$.
+  en: Find the line parallel to $y = 3x - 1$ through $(2, 1)$.
+respuesta:
+  valor: 3x - 5
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Una recta paralela tiene la misma pendiente.
+  en: A parallel line has the same slope.
+explicacion:
+  es: 'Las rectas paralelas tienen la misma pendiente: $m = 3$. Con la ecuación punto-pendiente: $y -
+    1 = 3(x - 2)$, es decir, $y = 3x - 5$ ([[pendiente-de-una-recta|pendiente de una recta]]).'
+  en: 'Parallel lines have the same slope: $m = 3$. With the point-slope equation: $y - 1 = 3(x - 2)$,
+    that is, $y = 3x - 5$ ([[pendiente-de-una-recta|slope of a line]]).'

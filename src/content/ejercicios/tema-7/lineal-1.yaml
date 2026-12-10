@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-lineal
+- funcion-afin
+enunciado:
+  es: ¿Cuál de estas funciones es lineal (proporcionalidad directa)?
+  en: Which of these functions is linear (direct proportionality)?
+opciones:
+- texto:
+    es: La función $f(x) = -4x$
+    en: The function $f(x) = -4x$
+  correcta: true
+  porque:
+    es: 'Es lineal: es de la forma $mx$, con $m = -4$.'
+    en: 'It is linear: it has the form $mx$, with $m = -4$.'
+- texto:
+    es: La función $f(x) = 2x + 1$
+    en: The function $f(x) = 2x + 1$
+  porque:
+    es: 'No: es afín, pero no lineal: no pasa por el origen ($f(0) = 1$).'
+    en: 'No: it is affine but not linear: it does not pass through the origin ($f(0) = 1$).'
+- texto:
+    es: La función $f(x) = x^2$
+    en: The function $f(x) = x^2$
+  porque:
+    es: 'No: no es una recta: tiene $x^2$.'
+    en: 'No: it is not a line: it has $x^2$.'
+- texto:
+    es: La función $f(x) = 3$
+    en: The function $f(x) = 3$
+  porque:
+    es: 'No: es constante y no pasa por el origen.'
+    en: 'No: it is constant and does not pass through the origin.'
+pistas:
+- es: 'Una función lineal es de la forma $f(x) = mx$: su gráfica es una recta que pasa por el origen.'
+  en: 'A linear function has the form $f(x) = mx$: its graph is a line through the origin.'
+explicacion:
+  es: 'Las [[funcion-lineal|funciones lineales]] son las afines con ordenada en el origen $0$. $-4x$ lo
+    es. $2x + 1$ no lo es: es afín, pero no lineal: no pasa por el origen ($f(0) = 1$). $x^2$ no lo es:
+    no es una recta: tiene $x^2$. $3$ no lo es: es constante y no pasa por el origen.'
+  en: '[[funcion-lineal|Linear functions]] are the affine ones with $y$-intercept $0$. $-4x$ is one. $2x
+    + 1$ is not: it is affine but not linear: it does not pass through the origin ($f(0) = 1$). $x^2$
+    is not: it is not a line: it has $x^2$. $3$ is not: it is constant and does not pass through the origin.'

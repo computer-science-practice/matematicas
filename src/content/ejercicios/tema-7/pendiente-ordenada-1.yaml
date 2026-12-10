@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+- pendiente-de-una-recta
+enunciado:
+  es: ¿Cuál es la pendiente de la recta $y = 5 - 3x$?
+  en: What is the slope of the line $y = 5 - 3x$?
+respuesta:
+  valor: '-3'
+pistas:
+- es: 'Escribe la recta como $y = mx + n$: $m$ es la pendiente y $n$, la ordenada en el origen.'
+  en: 'Write the line as $y = mx + n$: $m$ is the slope and $n$ the $y$-intercept.'
+explicacion:
+  es: Se reordena como $-3x + 5$. En $y = -3x + 5$, la [[pendiente-de-una-recta|pendiente]] es $m = -3$
+    y la ordenada en el origen es $n = 5$ ([[funcion-afin|función afín]]).
+  en: Reorder it as $-3x + 5$. In $y = -3x + 5$, the [[pendiente-de-una-recta|slope]] is $m = -3$ and
+    the $y$-intercept is $n = 5$ ([[funcion-afin|affine function]]).

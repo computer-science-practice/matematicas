@@ -1,0 +1,38 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-polinomica
+- factorizacion-de-polinomios
+enunciado:
+  es: ¿Cómo corta al eje $X$ la gráfica de $f(x) = x^4 - 9x^2$?
+  en: How does the graph of $f(x) = x^4 - 9x^2$ meet the $X$ axis?
+opciones:
+- texto:
+    es: Lo toca en $x = 0$ y lo cruza en $x = -3$ y en $x = 3$
+    en: It touches it at $x = 0$ and crosses it at $x = -3$ and $x = 3$
+  correcta: true
+  porque:
+    es: $0$ es raíz doble y $\pm 3$, simples.
+    en: $0$ is a double root and $\pm 3$ are simple.
+- texto:
+    es: Lo cruza en $x = 0$, en $x = -3$ y en $x = 3$
+    en: It crosses it at $x = 0$, $x = -3$ and $x = 3$
+  porque:
+    es: 'En $x = 0$ la raíz es doble: no cambia de signo.'
+    en: 'At $x = 0$ the root is double: the sign does not change.'
+- texto:
+    es: Lo toca en $x = -3$ y en $x = 3$ y lo cruza en $x = 0$
+    en: It touches it at $x = -3$ and $x = 3$ and crosses it at $x = 0$
+  porque:
+    es: 'Al revés: la raíz doble es $x = 0$.'
+    en: 'The other way round: the double root is $x = 0$.'
+pistas:
+- es: Saca factor común $x^2$.
+  en: Take out the common factor $x^2$.
+explicacion:
+  es: $f(x) = x^2(x^2 - 9) = x^2(x + 3)(x - 3)$ ([[factorizacion-de-polinomios|factorización]]). En la
+    raíz doble $x = 0$ la gráfica toca el eje; en las simples $x = \pm 3$, lo cruza ([[funcion-polinomica|función
+    polinómica]]).
+  en: $f(x) = x^2(x^2 - 9) = x^2(x + 3)(x - 3)$ ([[factorizacion-de-polinomios|factorisation]]). At the
+    double root $x = 0$ the graph touches the axis; at the simple roots $x = \pm 3$, it crosses ([[funcion-polinomica|polynomial
+    function]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+- funcion-afin
+enunciado:
+  es: Halla la ecuación de la recta que pasa por $(2, -4)$ y $(5, -4)$.
+  en: Find the equation of the line through $(2, -4)$ and $(5, -4)$.
+respuesta:
+  valor: '-4'
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Calcula primero la pendiente y luego usa la ecuación punto-pendiente $y - y_1 = m(x - x_1)$.
+  en: First find the slope, then use the point-slope equation $y - y_1 = m(x - x_1)$.
+explicacion:
+  es: 'La pendiente es $m = \dfrac{-4 - (-4)}{5 - 2} = 0$: la recta es horizontal, $y = -4$. Ver [[pendiente-de-una-recta|pendiente
+    de una recta]].'
+  en: 'The slope is $m = \dfrac{-4 - (-4)}{5 - 2} = 0$: the line is horizontal, $y = -4$. See [[pendiente-de-una-recta|slope
+    of a line]].'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-cuadratica
+- funcion-afin
+enunciado:
+  es: ¿En qué valores de $x$ se cortan la parábola $y = x^2 - 3x$ y la recta $y = x + 5$?
+  en: At which values of $x$ do the parabola $y = x^2 - 3x$ and the line $y = x + 5$ meet?
+respuesta:
+  soluciones:
+  - '-1'
+  - '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'En los puntos de corte las dos fórmulas dan el mismo $y$: iguálalas.'
+  en: 'At the intersection points both formulas give the same $y$: set them equal.'
+explicacion:
+  es: 'Se igualan: $x^2 - 3x = x + 5$, es decir, $x^2 - 4x - 5 = 0$. Con la fórmula, $x = \dfrac{4 \pm
+    \sqrt{36}}{2} = \dfrac{4 \pm 6}{2}$, así que se cortan en $x = -1$ y $x = 5$ ([[ecuacion-de-segundo-grado|ecuación
+    de segundo grado]]).'
+  en: 'Set them equal: $x^2 - 3x = x + 5$, that is, $x^2 - 4x - 5 = 0$. With the formula, $x = \dfrac{4
+    \pm \sqrt{36}}{2} = \dfrac{4 \pm 6}{2}$, so they meet at $x = -1$ and $x = 5$ ([[ecuacion-de-segundo-grado|quadratic
+    equation]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+enunciado:
+  es: Un técnico cobra $25$ € por desplazamiento más $18$ € por hora de trabajo. ¿Cuántos euros cobra
+    por $3{,}5$ horas?
+  en: A technician charges €$25$ for the call-out plus €$18$ per hour of work. How many euros do they
+    charge for $3.5$ hours?
+respuesta:
+  valor: '88'
+pistas:
+- es: 'Precio fijo más precio por hora: una función afín.'
+  en: 'Fixed price plus price per hour: an affine function.'
+explicacion:
+  es: $P(h) = 25 + 18h$, así que $P(3{,}5) = 25 + 63 = 88$ €. La pendiente es lo que cambia por unidad
+    y la ordenada en el origen, el valor inicial ([[funcion-afin|función afín]]).
+  en: $P(h) = 25 + 18h$, so $P(3.5) = 25 + 63 = €88$. The slope is the change per unit and the $y$-intercept,
+    the initial value ([[funcion-afin|affine function]]).

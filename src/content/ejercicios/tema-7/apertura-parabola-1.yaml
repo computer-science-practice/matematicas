@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-cuadratica
+- vertice-de-la-parabola
+enunciado:
+  es: ¿Cómo es la parábola $y = -3x^2 + x + 5$?
+  en: What is the parabola $y = -3x^2 + x + 5$ like?
+opciones:
+- texto:
+    es: Ramas hacia arriba, con un mínimo en el vértice
+    en: Branches upwards, with a minimum at the vertex
+  porque:
+    es: Eso pasa cuando $a > 0$.
+    en: That happens when $a > 0$.
+- texto:
+    es: Ramas hacia abajo, con un máximo en el vértice
+    en: Branches downwards, with a maximum at the vertex
+  correcta: true
+  porque:
+    es: Es lo que ocurre con $a = -3$.
+    en: That is what happens with $a = -3$.
+- texto:
+    es: Ramas hacia arriba, con un máximo en el vértice
+    en: Branches upwards, with a maximum at the vertex
+  porque:
+    es: 'Si las ramas van hacia arriba, el vértice es el punto más bajo: un mínimo.'
+    en: 'If the branches go up, the vertex is the lowest point: a minimum.'
+pistas:
+- es: Mira el signo del coeficiente $a$ de $x^2$.
+  en: Look at the sign of the coefficient $a$ of $x^2$.
+explicacion:
+  es: 'El coeficiente de $x^2$ es $a = -3$, negativo: la [[funcion-cuadratica|parábola]] se abre hacia
+    abajo y el [[vertice-de-la-parabola|vértice]] es un máximo.'
+  en: 'The coefficient of $x^2$ is $a = -3$, negative: the [[funcion-cuadratica|parabola]] opens downwards
+    and the [[vertice-de-la-parabola|vertex]] is a maximum.'

@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+- funcion-cuadratica
+enunciado:
+  es: Completando el cuadrado, escribe $f(x) = 2x^2 - 12x + 11$ como $f(x) = 2(x - h)^2 + k$. Da el punto
+    $(h, k)$.
+  en: By completing the square, write $f(x) = 2x^2 - 12x + 11$ as $f(x) = 2(x - h)^2 + k$. Give the point
+    $(h, k)$.
+respuesta:
+  punto:
+  - '3'
+  - '-7'
+etiqueta:
+  es: $(h, k) =$
+  en: $(h, k) =$
+pistas:
+- es: Saca factor común el coeficiente de $x^2$ en los dos primeros términos y completa el cuadrado dentro
+    del paréntesis.
+  en: Take the coefficient of $x^2$ out of the first two terms and complete the square inside the bracket.
+explicacion:
+  es: 'Se saca factor común $2$ de los dos primeros términos: $2x^2 - 12x + 11 = 2(x^2 - 6x) + 11$. Como
+    $x^2 - 6x = (x - 3)^2 - 9$, queda $2(x - 3)^2 - 18 + 11 = 2(x - 3)^2 - 7$. Así, $(h, k) = (3, -7)$:
+    es el [[vertice-de-la-parabola|vértice]].'
+  en: 'Take the common factor $2$ out of the first two terms: $2x^2 - 12x + 11 = 2(x^2 - 6x) + 11$. Since
+    $x^2 - 6x = (x - 3)^2 - 9$, this gives $2(x - 3)^2 - 18 + 11 = 2(x - 3)^2 - 7$. So $(h, k) = (3, -7)$:
+    it is the [[vertice-de-la-parabola|vertex]].'

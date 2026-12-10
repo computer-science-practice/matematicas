@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Calcula la pendiente de la recta que pasa por $(4, 5)$ y $(-2, 5)$.
+  en: Find the slope of the line through $(4, 5)$ and $(-2, 5)$.
+respuesta:
+  valor: '0'
+pistas:
+- es: '$m = \dfrac{y_2 - y_1}{x_2 - x_1}$: lo que cambia $y$ entre lo que cambia $x$.'
+  en: '$m = \dfrac{y_2 - y_1}{x_2 - x_1}$: the change in $y$ over the change in $x$.'
+explicacion:
+  es: La [[pendiente-de-una-recta|pendiente]] es $m = \dfrac{5 - 5}{-2 - 4} = \dfrac{0}{-6} = 0$. La recta
+    es horizontal.
+  en: The [[pendiente-de-una-recta|slope]] is $m = \dfrac{5 - 5}{-2 - 4} = \dfrac{0}{-6} = 0$. The line
+    is horizontal.

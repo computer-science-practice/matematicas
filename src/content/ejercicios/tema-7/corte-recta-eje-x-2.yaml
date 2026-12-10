@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué punto corta al eje $X$ la recta $y = -2x - 5$?
+  en: At which point does the line $y = -2x - 5$ cut the $X$ axis?
+respuesta:
+  punto:
+  - -5/2
+  - '0'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: 'En el eje $X$, $y = 0$: resuelve la ecuación de primer grado.'
+  en: 'On the $X$ axis, $y = 0$: solve the linear equation.'
+explicacion:
+  es: 'Con $y = 0$: $-2x - 5 = 0$ da $x = -\dfrac{5}{2}$, así que el corte es $(-\dfrac{5}{2}, 0)$ ([[cortes-con-los-ejes|cortes
+    con los ejes]]).'
+  en: 'With $y = 0$: $-2x - 5 = 0$ gives $x = -\dfrac{5}{2}$, so the intercept is $(-\dfrac{5}{2}, 0)$
+    ([[cortes-con-los-ejes|axis intercepts]]).'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-cuadratica
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué punto corta al eje $Y$ la parábola $y = -x^2 + 5x - 4$?
+  en: At which point does the parabola $y = -x^2 + 5x - 4$ cut the $Y$ axis?
+respuesta:
+  punto:
+  - '0'
+  - '-4'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: En el eje $Y$, $x = 0$.
+  en: On the $Y$ axis, $x = 0$.
+explicacion:
+  es: 'Con $x = 0$: $y = -0^2 + 5 \cdot 0 - 4 = -4$. El corte es $(0, -4)$ ([[cortes-con-los-ejes|cortes
+    con los ejes]]).'
+  en: 'With $x = 0$: $y = -0^2 + 5 \cdot 0 - 4 = -4$. The intercept is $(0, -4)$ ([[cortes-con-los-ejes|axis
+    intercepts]]).'

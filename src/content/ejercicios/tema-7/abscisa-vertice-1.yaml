@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vertice-de-la-parabola
+enunciado:
+  es: ¿Cuál es la abscisa del vértice de la parábola $y = x^2 - 6x + 1$?
+  en: What is the $x$-coordinate of the vertex of the parabola $y = x^2 - 6x + 1$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $x_V =$
+  en: $x_V =$
+pistas:
+- es: $x_V = -\dfrac{b}{2a}$.
+  en: $x_V = -\dfrac{b}{2a}$.
+explicacion:
+  es: 'Con $a = 1$ y $b = -6$: $x_V = -\dfrac{-6}{2 \cdot 1} = 3$ ([[vertice-de-la-parabola|vértice de
+    la parábola]]).'
+  en: 'With $a = 1$ and $b = -6$: $x_V = -\dfrac{-6}{2 \cdot 1} = 3$ ([[vertice-de-la-parabola|vertex
+    of the parabola]]).'

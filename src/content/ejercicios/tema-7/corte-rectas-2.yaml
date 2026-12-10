@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-afin
+- sistema-de-ecuaciones
+enunciado:
+  es: ¿En qué punto se cortan la recta $y = 3x + 4$ y la recta $y = \frac{1}{2}x - 1$?
+  en: At which point do the line $y = 3x + 4$ and the line $y = \frac{1}{2}x - 1$ meet?
+respuesta:
+  punto:
+  - '-2'
+  - '-2'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: Iguala las dos fórmulas para hallar $x$ y sustituye para hallar $y$.
+  en: Set the two formulas equal to find $x$, then substitute to find $y$.
+explicacion:
+  es: Igualando, $3x + 4 = \frac{1}{2}x - 1$, de donde $x = -2$, y $y = -2$. Se cortan en $(-2, -2)$ ([[sistema-de-ecuaciones|sistema
+    de ecuaciones]]).
+  en: Setting them equal, $3x + 4 = \frac{1}{2}x - 1$, which gives $x = -2$, and $y = -2$. They meet at
+    $(-2, -2)$ ([[sistema-de-ecuaciones|system of equations]]).

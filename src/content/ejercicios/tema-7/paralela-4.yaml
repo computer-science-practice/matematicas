@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- pendiente-de-una-recta
+enunciado:
+  es: Halla la recta paralela a $y = x$ que pasa por $(4, -1)$.
+  en: Find the line parallel to $y = x$ through $(4, -1)$.
+respuesta:
+  valor: x - 5
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Una recta paralela tiene la misma pendiente.
+  en: A parallel line has the same slope.
+explicacion:
+  es: 'Las rectas paralelas tienen la misma pendiente: $m = 1$. Con la ecuación punto-pendiente: $y +
+    1 = x - 4$, es decir, $y = x - 5$ ([[pendiente-de-una-recta|pendiente de una recta]]).'
+  en: 'Parallel lines have the same slope: $m = 1$. With the point-slope equation: $y + 1 = x - 4$, that
+    is, $y = x - 5$ ([[pendiente-de-una-recta|slope of a line]]).'

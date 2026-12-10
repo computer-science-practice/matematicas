@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué punto corta al eje $X$ la recta $y = \dfrac{x}{3} + 2$?
+  en: At which point does the line $y = \dfrac{x}{3} + 2$ cut the $X$ axis?
+respuesta:
+  punto:
+  - '-6'
+  - '0'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: 'En el eje $X$, $y = 0$: resuelve la ecuación de primer grado.'
+  en: 'On the $X$ axis, $y = 0$: solve the linear equation.'
+explicacion:
+  es: 'Con $y = 0$: $\dfrac{x}{3} + 2 = 0$ da $x = -6$, así que el corte es $(-6, 0)$ ([[cortes-con-los-ejes|cortes
+    con los ejes]]).'
+  en: 'With $y = 0$: $\dfrac{x}{3} + 2 = 0$ gives $x = -6$, so the intercept is $(-6, 0)$ ([[cortes-con-los-ejes|axis
+    intercepts]]).'

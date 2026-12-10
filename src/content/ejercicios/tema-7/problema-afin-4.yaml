@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-afin
+enunciado:
+  es: 'El agua se congela a $0$ °C, que son $32$ °F, y hierve a $100$ °C, que son $212$ °F. La relación
+    es afín: escribe los grados Fahrenheit en función de los Celsius, $x$.'
+  en: 'Water freezes at $0$ °C, which is $32$ °F, and boils at $100$ °C, which is $212$ °F. The relation
+    is affine: write degrees Fahrenheit as a function of degrees Celsius, $x$.'
+respuesta:
+  valor: (9/5)x + 32
+variables:
+- x
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+pistas:
+- es: Busca el valor inicial (cuando $x = 0$) y lo que cambia por cada unidad de $x$.
+  en: Find the initial value (when $x = 0$) and the change per unit of $x$.
+explicacion:
+  es: 'Es una [[funcion-afin|función afín]]: la pendiente es $\dfrac{212 - 32}{100 - 0} = \dfrac{9}{5}$
+    y la ordenada en el origen, $32$. Queda $F(x) = \frac{9}{5}x + 32$.'
+  en: 'It is an [[funcion-afin|affine function]]: the slope is $\dfrac{212 - 32}{100 - 0} = \dfrac{9}{5}$
+    and the $y$-intercept, $32$. It gives $F(x) = \frac{9}{5}x + 32$.'

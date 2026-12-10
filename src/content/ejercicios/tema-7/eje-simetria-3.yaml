@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vertice-de-la-parabola
+enunciado:
+  es: La parábola $y = 2x^2 - 14x + 3$ pasa por $(0, 3)$. ¿En qué otro valor de $x$ vale también $3$?
+  en: The parabola $y = 2x^2 - 14x + 3$ passes through $(0, 3)$. At which other value of $x$ is it also
+    $3$?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'La parábola es simétrica respecto de la recta vertical que pasa por su vértice: dos puntos a la
+    misma altura están a la misma distancia de ella.'
+  en: 'The parabola is symmetric about the vertical line through its vertex: two points at the same height
+    are the same distance from it.'
+explicacion:
+  es: 'El eje de simetría es $x_V = -\dfrac{-14}{4} = \dfrac{7}{2}$. El punto simétrico de $x = 0$ respecto
+    de él está a la misma distancia al otro lado: $x = 2 \cdot \dfrac{7}{2} - 0 = 7$. Ver [[vertice-de-la-parabola|vértice
+    de la parábola]].'
+  en: 'The axis of symmetry is $x_V = -\dfrac{-14}{4} = \dfrac{7}{2}$. The point symmetric to $x = 0$
+    about it is the same distance on the other side: $x = 2 \cdot \dfrac{7}{2} - 0 = 7$. See [[vertice-de-la-parabola|vertex
+    of the parabola]].'

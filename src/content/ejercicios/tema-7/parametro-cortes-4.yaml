@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-cuadratica
+- discriminante
+enunciado:
+  es: ¿Para qué valores de $c$ la parábola $y = x^2 - 10x + c$ corta al eje $X$ en dos puntos?
+  en: For which values of $c$ does the parabola $y = x^2 - 10x + c$ cut the $X$ axis at two points?
+respuesta:
+  intervalo: (-inf; 25)
+etiqueta:
+  es: $c \in$
+  en: $c \in$
+pistas:
+- es: El número de cortes con el eje $X$ lo da el signo del discriminante.
+  en: The number of $X$-intercepts is given by the sign of the discriminant.
+explicacion:
+  es: 'Hace falta $\Delta > 0$: $\Delta = 100 - 4c > 0$, es decir, $c \in (-\infty, 25)$ (al dividir entre
+    un negativo, la desigualdad cambia de sentido). Ver [[discriminante]].'
+  en: 'You need $\Delta > 0$: $\Delta = 100 - 4c > 0$, that is, $c \in (-\infty, 25)$ (dividing by a negative
+    number reverses the inequality). See [[discriminante|discriminant]].'

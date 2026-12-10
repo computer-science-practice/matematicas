@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-afin
+enunciado:
+  es: Una vela de $24$ cm se acorta $1{,}5$ cm cada hora. ¿Cuántos centímetros mide a las $6$ horas de
+    encenderla?
+  en: A $24$ cm candle gets $1.5$ cm shorter every hour. How many centimetres long is it $6$ hours after
+    lighting it?
+respuesta:
+  valor: '15'
+pistas:
+- es: Longitud inicial menos lo que se consume por hora.
+  en: Initial length minus what burns each hour.
+explicacion:
+  es: $L(t) = 24 - 1{,}5t$, así que $L(6) = 24 - 9 = 15$ cm. La pendiente es lo que cambia por unidad
+    y la ordenada en el origen, el valor inicial ([[funcion-afin|función afín]]).
+  en: $L(t) = 24 - 1.5t$, so $L(6) = 24 - 9 = 15$ cm. The slope is the change per unit and the $y$-intercept,
+    the initial value ([[funcion-afin|affine function]]).

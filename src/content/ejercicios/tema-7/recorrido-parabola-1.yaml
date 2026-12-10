@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+- vertice-de-la-parabola
+enunciado:
+  es: Halla el recorrido de $f(x) = x^2 + 6x + 2$.
+  en: Find the range of $f(x) = x^2 + 6x + 2$.
+respuesta:
+  intervalo: '[-7; inf)'
+etiqueta:
+  es: $\operatorname{Rec} f =$
+  en: $\operatorname{Ran} f =$
+pistas:
+- es: 'Calcula el vértice: su ordenada es el valor mínimo (si $a > 0$) o máximo (si $a < 0$) de la función.'
+  en: 'Find the vertex: its $y$-coordinate is the minimum value (if $a > 0$) or the maximum (if $a < 0$)
+    of the function.'
+explicacion:
+  es: 'El vértice es $(-3, -7)$ y $a = 1$ es positivo: la parábola se abre hacia arriba y toma todos los
+    valores desde $-7$. El [[recorrido]] es $[-7, +\infty)$.'
+  en: 'The vertex is $(-3, -7)$ and $a = 1$ is positive: the parabola opens upwards and takes every value
+    from $-7$. The [[recorrido|range]] is $[-7, +\infty)$.'

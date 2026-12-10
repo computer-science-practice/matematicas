@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: ¿Cómo se llama una matriz como $A = \begin{pmatrix} 2 & -1 & 4 \\ -1 & 0 & 3 \\ 4 & 3 & 5 \end{pmatrix}$?
+  en: What do you call a matrix like $A = \begin{pmatrix} 2 & -1 & 4 \\ -1 & 0 & 3 \\ 4 & 3 & 5 \end{pmatrix}$?
+opciones:
+- texto:
+    es: Es simétrica
+    en: It is symmetric
+  correcta: true
+  porque:
+    es: 'Es simétrica: $a_{ij} = a_{ji}$, es decir, $A^T = A$.'
+    en: 'It is symmetric: $a_{ij} = a_{ji}$, that is, $A^T = A$.'
+- texto:
+    es: Es triangular
+    en: It is triangular
+  porque:
+    es: Tiene elementos distintos de $0$ por encima y por debajo de la diagonal.
+    en: It has non-zero entries both above and below the diagonal.
+- texto:
+    es: Es diagonal
+    en: It is diagonal
+  porque:
+    es: Fuera de la diagonal no todo es $0$.
+    en: Not everything off the diagonal is $0$.
+pistas:
+- es: Mira dónde están los ceros y compara $a_{ij}$ con $a_{ji}$.
+  en: Look at where the zeros are and compare $a_{ij}$ with $a_{ji}$.
+explicacion:
+  es: 'Es simétrica: $a_{ij} = a_{ji}$, es decir, $A^T = A$. Repasa los tipos de [[matriz]] si dudas.'
+  en: 'It is symmetric: $a_{ij} = a_{ji}$, that is, $A^T = A$. Review the types of [[matriz|matrix]] if
+    in doubt.'

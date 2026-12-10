@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: Si $A = \begin{pmatrix} 4 & -1 & 0 \\ 2 & 7 & -3 \end{pmatrix}$, ¿cuánto vale $a_{23}$?
+  en: If $A = \begin{pmatrix} 4 & -1 & 0 \\ 2 & 7 & -3 \end{pmatrix}$, what is $a_{23}$?
+respuesta:
+  valor: '-3'
+pistas:
+- es: El primer subíndice es la fila y el segundo, la columna.
+  en: The first subscript is the row and the second, the column.
+explicacion:
+  es: '$a_{23}$ es el elemento de la fila $2$ y la columna $3$: $-3$. El orden importa: $a_{32}$ sería
+    otro elemento ([[matriz]]).'
+  en: '$a_{23}$ is the entry in row $2$ and column $3$: $-3$. The order matters: $a_{32}$ would be a different
+    entry ([[matriz|matrix]]).'

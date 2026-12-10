@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: 'Calcula el producto $\begin{pmatrix} 1 & 0 & -2 & 5 \end{pmatrix} \begin{pmatrix} 3 \\ 7 \\ 1 \\
+    -1 \end{pmatrix}$ (es una matriz $1 \times 1$: escribe su único elemento).'
+  en: 'Find the product $\begin{pmatrix} 1 & 0 & -2 & 5 \end{pmatrix} \begin{pmatrix} 3 \\ 7 \\ 1 \\ -1
+    \end{pmatrix}$ (it is a $1 \times 1$ matrix: write its only entry).'
+respuesta:
+  valor: '-4'
+pistas:
+- es: Multiplica los elementos uno a uno y suma.
+  en: Multiply the entries one by one and add.
+explicacion:
+  es: 'Fila por columna ([[producto-de-matrices|producto de matrices]]): $1 \cdot 3 + 0 \cdot 7 + (-2)
+    \cdot 1 + 5 \cdot (-1)$ $= -4$.'
+  en: 'Row times column ([[producto-de-matrices|matrix product]]): $1 \cdot 3 + 0 \cdot 7 + (-2) \cdot
+    1 + 5 \cdot (-1)$ $= -4$.'

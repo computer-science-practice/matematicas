@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+- operaciones-con-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ y $B = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$,
+    calcula $AB - BA$.
+  en: With $A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ and $B = \begin{pmatrix} 0 & 1 \\ 1 & 0
+    \end{pmatrix}$, find $AB - BA$.
+respuesta:
+  matriz:
+  - - '2'
+    - '0'
+  - - '0'
+    - '-2'
+pistas:
+- es: 'El producto no es conmutativo: $AB$ y $BA$ suelen ser distintas.'
+  en: 'The product is not commutative: $AB$ and $BA$ are usually different.'
+explicacion:
+  es: 'Con el [[producto-de-matrices|producto de matrices]]: $AB = \begin{pmatrix} 2 & 1 \\ 1 & 0 \end{pmatrix}$
+    y $BA = \begin{pmatrix} 0 & 1 \\ 1 & 2 \end{pmatrix}$, así que $AB - BA = \begin{pmatrix} 2 & 0 \\
+    0 & -2 \end{pmatrix}$.'
+  en: 'With the [[producto-de-matrices|matrix product]]: $AB = \begin{pmatrix} 2 & 1 \\ 1 & 0 \end{pmatrix}$
+    and $BA = \begin{pmatrix} 0 & 1 \\ 1 & 2 \end{pmatrix}$, so $AB - BA = \begin{pmatrix} 2 & 0 \\ 0
+    & -2 \end{pmatrix}$.'

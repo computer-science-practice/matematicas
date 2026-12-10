@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: Resuelve $XA = B$ con $A = \begin{pmatrix} 3 & 1 \\ 5 & 2 \end{pmatrix}$ y $B = \begin{pmatrix}
+    8 & 3 \\ -5 & -2 \end{pmatrix}$.
+  en: Solve $XA = B$ with $A = \begin{pmatrix} 3 & 1 \\ 5 & 2 \end{pmatrix}$ and $B = \begin{pmatrix}
+    8 & 3 \\ -5 & -2 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '1'
+  - - '0'
+    - '-1'
+pistas:
+- es: Multiplica los dos miembros por $A^{-1}$ por la derecha.
+  en: Multiply both sides by $A^{-1}$ on the right.
+- es: $|A| = 1$ y $A^{-1} = \begin{pmatrix} 2 & -1 \\ -5 & 3 \end{pmatrix}$.
+  en: $|A| = 1$ and $A^{-1} = \begin{pmatrix} 2 & -1 \\ -5 & 3 \end{pmatrix}$.
+explicacion:
+  es: 'Al multiplicar por $A^{-1}$ por la derecha queda $X = BA^{-1}$ ([[ecuacion-matricial|ecuación matricial]]).
+    Con $A^{-1} = \begin{pmatrix} 2 & -1 \\ -5 & 3 \end{pmatrix}$: $X = \begin{pmatrix} 8 & 3 \\ -5 &
+    -2 \end{pmatrix} \begin{pmatrix} 2 & -1 \\ -5 & 3 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 0 & -1
+    \end{pmatrix}$.'
+  en: 'Multiplying by $A^{-1}$ on the right gives $X = BA^{-1}$ ([[ecuacion-matricial|matrix equation]]).
+    With $A^{-1} = \begin{pmatrix} 2 & -1 \\ -5 & 3 \end{pmatrix}$: $X = \begin{pmatrix} 8 & 3 \\ -5 &
+    -2 \end{pmatrix} \begin{pmatrix} 2 & -1 \\ -5 & 3 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 0 & -1
+    \end{pmatrix}$.'

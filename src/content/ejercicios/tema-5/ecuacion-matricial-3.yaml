@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: Resuelve $AX = B$ con $A = \begin{pmatrix} 1 & -1 \\ 2 & -1 \end{pmatrix}$ y $B = \begin{pmatrix}
+    1 & 3 \\ 3 & 6 \end{pmatrix}$.
+  en: Solve $AX = B$ with $A = \begin{pmatrix} 1 & -1 \\ 2 & -1 \end{pmatrix}$ and $B = \begin{pmatrix}
+    1 & 3 \\ 3 & 6 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '2'
+    - '3'
+  - - '1'
+    - '0'
+pistas:
+- es: Multiplica los dos miembros por $A^{-1}$ por la izquierda.
+  en: Multiply both sides by $A^{-1}$ on the left.
+- es: $|A| = 1$ y $A^{-1} = \begin{pmatrix} -1 & 1 \\ -2 & 1 \end{pmatrix}$.
+  en: $|A| = 1$ and $A^{-1} = \begin{pmatrix} -1 & 1 \\ -2 & 1 \end{pmatrix}$.
+explicacion:
+  es: 'Al multiplicar por $A^{-1}$ por la izquierda queda $X = A^{-1}B$ ([[ecuacion-matricial|ecuación
+    matricial]]). Con $A^{-1} = \begin{pmatrix} -1 & 1 \\ -2 & 1 \end{pmatrix}$: $X = \begin{pmatrix}
+    -1 & 1 \\ -2 & 1 \end{pmatrix} \begin{pmatrix} 1 & 3 \\ 3 & 6 \end{pmatrix} = \begin{pmatrix} 2 &
+    3 \\ 1 & 0 \end{pmatrix}$.'
+  en: 'Multiplying by $A^{-1}$ on the left gives $X = A^{-1}B$ ([[ecuacion-matricial|matrix equation]]).
+    With $A^{-1} = \begin{pmatrix} -1 & 1 \\ -2 & 1 \end{pmatrix}$: $X = \begin{pmatrix} -1 & 1 \\ -2
+    & 1 \end{pmatrix} \begin{pmatrix} 1 & 3 \\ 3 & 6 \end{pmatrix} = \begin{pmatrix} 2 & 3 \\ 1 & 0 \end{pmatrix}$.'

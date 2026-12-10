@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- determinante
+enunciado:
+  es: $A$ es una matriz cuadrada de orden $3$ con $|A| = 4$. ¿Cuánto vale $|A^{-1}|$?
+  en: $A$ is a square matrix of order $3$ with $|A| = 4$. What is $|A^{-1}|$?
+respuesta:
+  valor: 1/4
+pistas:
+- es: 'No hace falta conocer la matriz: usa las propiedades del determinante.'
+  en: 'You do not need the matrix: use the properties of determinants.'
+explicacion:
+  es: 'Como $A A^{-1} = I$, $|A| \cdot |A^{-1}| = 1$: $|A^{-1}| = \dfrac{1}{4}$. Es una propiedad del
+    [[determinante]].'
+  en: 'Since $A A^{-1} = I$, $|A| \cdot |A^{-1}| = 1$: $|A^{-1}| = \dfrac{1}{4}$. It is a property of
+    the [[determinante|determinant]].'

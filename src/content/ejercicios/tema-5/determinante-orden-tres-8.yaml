@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 4 & 0 & 1 \\ 1 & 2 & -3 \\ 0 & 5 & 2 \end{vmatrix}$.
+  en: Find $\begin{vmatrix} 4 & 0 & 1 \\ 1 & 2 & -3 \\ 0 & 5 & 2 \end{vmatrix}$.
+respuesta:
+  valor: '81'
+pistas:
+- es: 'Regla de Sarrus: suma los tres productos en la dirección de la diagonal principal y resta los tres
+    de la otra dirección.'
+  en: 'Rule of Sarrus: add the three products along the main diagonal direction and subtract the three
+    in the other direction.'
+explicacion:
+  es: 'Por la regla de Sarrus ([[determinante]]): $\begin{vmatrix} 4 & 0 & 1 \\ 1 & 2 & -3 \\ 0 & 5 &
+    2 \end{vmatrix} = (16 + 0 + 5) - (0 + (-60) + 0) = 21 - (-60) = 81$.'
+  en: 'By the rule of Sarrus ([[determinante|determinant]]): $\begin{vmatrix} 4 & 0 & 1 \\ 1 & 2 & -3
+    \\ 0 & 5 & 2 \end{vmatrix} = (16 + 0 + 5) - (0 + (-60) + 0) = 21 - (-60) = 81$.'

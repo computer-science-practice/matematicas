@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: ¿Cómo se llama una matriz como $A = \begin{pmatrix} -2 & 0 & 0 \\ 0 & 5 & 0 \\ 0 & 0 & 1 \end{pmatrix}$?
+  en: What do you call a matrix like $A = \begin{pmatrix} -2 & 0 & 0 \\ 0 & 5 & 0 \\ 0 & 0 & 1 \end{pmatrix}$?
+opciones:
+- texto:
+    es: Es diagonal
+    en: It is diagonal
+  correcta: true
+  porque:
+    es: 'Es diagonal: los únicos elementos distintos de $0$ están en la diagonal principal. (También es
+      triangular y simétrica.)'
+    en: 'It is diagonal: the only non-zero entries are on the main diagonal. (It is also triangular and
+      symmetric.)'
+- texto:
+    es: Es identidad
+    en: It is identity
+  porque:
+    es: En la identidad los elementos de la diagonal son todos $1$.
+    en: In the identity all the diagonal entries are $1$.
+- texto:
+    es: Es nula
+    en: It is zero
+  porque:
+    es: La matriz nula tiene todos los elementos $0$.
+    en: The zero matrix has all entries $0$.
+pistas:
+- es: Mira dónde están los ceros y compara $a_{ij}$ con $a_{ji}$.
+  en: Look at where the zeros are and compare $a_{ij}$ with $a_{ji}$.
+explicacion:
+  es: 'Es diagonal: los únicos elementos distintos de $0$ están en la diagonal principal. (También es
+    triangular y simétrica.) Repasa los tipos de [[matriz]] si dudas.'
+  en: 'It is diagonal: the only non-zero entries are on the main diagonal. (It is also triangular and
+    symmetric.) Review the types of [[matriz|matrix]] if in doubt.'

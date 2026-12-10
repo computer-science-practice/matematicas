@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- determinante
+enunciado:
+  es: Calcula la inversa de $A = \begin{pmatrix} 4 & 2 \\ 1 & 1 \end{pmatrix}$.
+  en: Find the inverse of $A = \begin{pmatrix} 4 & 2 \\ 1 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - 1/2
+    - '-1'
+  - - -1/2
+    - '2'
+pistas:
+- es: 'Primero, el determinante: $|A| = 2$.'
+  en: 'First, the determinant: $|A| = 2$.'
+- es: Intercambia los elementos de la diagonal principal, cambia el signo de los de la otra y divide entre
+    el determinante.
+  en: Swap the entries of the main diagonal, change the sign of the other two and divide by the determinant.
+explicacion:
+  es: 'Como $|A| = 2 \ne 0$, existe la [[matriz-inversa|inversa]]: $A^{-1} = \dfrac{1}{2} \begin{pmatrix}
+    1 & -2 \\ -1 & 4 \end{pmatrix} = \begin{pmatrix} \frac{1}{2} & -1 \\ -\frac{1}{2} & 2 \end{pmatrix}$.
+    Comprobación: $A \, A^{-1} = I$.'
+  en: 'Since $|A| = 2 \ne 0$, the [[matriz-inversa|inverse]] exists: $A^{-1} = \dfrac{1}{2} \begin{pmatrix}
+    1 & -2 \\ -1 & 4 \end{pmatrix} = \begin{pmatrix} \frac{1}{2} & -1 \\ -\frac{1}{2} & 2 \end{pmatrix}$.
+    Check: $A \, A^{-1} = I$.'

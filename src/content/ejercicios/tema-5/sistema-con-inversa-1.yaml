@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-inversa
+- ecuacion-matricial
+enunciado:
+  es: Escribe el sistema $\begin{cases} x + z = 0 \\ x + y = 3 \\ y + z = 1 \end{cases}$ en forma matricial
+    y resuélvelo con la matriz inversa.
+  en: Write the system $\begin{cases} x + z = 0 \\ x + y = 3 \\ y + z = 1 \end{cases}$ in matrix form
+    and solve it with the inverse matrix.
+respuesta:
+  punto:
+  - '1'
+  - '2'
+  - '-1'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: En forma matricial es $AX = B$, así que $X = A^{-1}B$.
+  en: In matrix form it is $AX = B$, so $X = A^{-1}B$.
+- es: $|A| = 2$ y $A^{-1} = \begin{pmatrix} \frac{1}{2} & \frac{1}{2} & -\frac{1}{2} \\ -\frac{1}{2} &
+    \frac{1}{2} & \frac{1}{2} \\ \frac{1}{2} & -\frac{1}{2} & \frac{1}{2} \end{pmatrix}$.
+  en: $|A| = 2$ and $A^{-1} = \begin{pmatrix} \frac{1}{2} & \frac{1}{2} & -\frac{1}{2} \\ -\frac{1}{2}
+    & \frac{1}{2} & \frac{1}{2} \\ \frac{1}{2} & -\frac{1}{2} & \frac{1}{2} \end{pmatrix}$.
+explicacion:
+  es: Con $A = \begin{pmatrix} 1 & 0 & 1 \\ 1 & 1 & 0 \\ 0 & 1 & 1 \end{pmatrix}$ y $B = \begin{pmatrix}
+    0 \\ 3 \\ 1 \end{pmatrix}$, la [[matriz-inversa|inversa]] da $X = A^{-1}B = \begin{pmatrix} \frac{1}{2}
+    & \frac{1}{2} & -\frac{1}{2} \\ -\frac{1}{2} & \frac{1}{2} & \frac{1}{2} \\ \frac{1}{2} & -\frac{1}{2}
+    & \frac{1}{2} \end{pmatrix} \begin{pmatrix} 0 \\ 3 \\ 1 \end{pmatrix} = \begin{pmatrix} 1 \\ 2 \\
+    -1 \end{pmatrix}$ ([[ecuacion-matricial|ecuación matricial]]).
+  en: With $A = \begin{pmatrix} 1 & 0 & 1 \\ 1 & 1 & 0 \\ 0 & 1 & 1 \end{pmatrix}$ and $B = \begin{pmatrix}
+    0 \\ 3 \\ 1 \end{pmatrix}$, the [[matriz-inversa|inverse]] gives $X = A^{-1}B = \begin{pmatrix} \frac{1}{2}
+    & \frac{1}{2} & -\frac{1}{2} \\ -\frac{1}{2} & \frac{1}{2} & \frac{1}{2} \\ \frac{1}{2} & -\frac{1}{2}
+    & \frac{1}{2} \end{pmatrix} \begin{pmatrix} 0 \\ 3 \\ 1 \end{pmatrix} = \begin{pmatrix} 1 \\ 2 \\
+    -1 \end{pmatrix}$ ([[ecuacion-matricial|matrix equation]]).

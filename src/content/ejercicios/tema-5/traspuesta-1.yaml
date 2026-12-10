@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: Calcula la traspuesta de $A = \begin{pmatrix} 3 & -1 & 0 \\ 2 & 4 & 5 \end{pmatrix}$.
+  en: Find the transpose of $A = \begin{pmatrix} 3 & -1 & 0 \\ 2 & 4 & 5 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '3'
+    - '2'
+  - - '-1'
+    - '4'
+  - - '0'
+    - '5'
+pistas:
+- es: La primera fila de $A$ pasa a ser la primera columna de $A^T$, y así con todas.
+  en: The first row of $A$ becomes the first column of $A^T$, and so on.
+explicacion:
+  es: 'Se cambian filas por columnas: $A^T = \begin{pmatrix} 3 & 2 \\ -1 & 4 \\ 0 & 5 \end{pmatrix}$,
+    de dimensión $3 \times 2$ ([[matriz|traspuesta]]).'
+  en: 'Swap rows and columns: $A^T = \begin{pmatrix} 3 & 2 \\ -1 & 4 \\ 0 & 5 \end{pmatrix}$, of size
+    $3 \times 2$ ([[matriz|transpose]]).'

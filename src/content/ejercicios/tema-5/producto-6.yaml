@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Calcula $AB$ con $A = \begin{pmatrix} 2 & 0 & -1 & 1 \end{pmatrix}$ y $B = \begin{pmatrix} 1 & 2
+    \\ 3 & 0 \\ 0 & -1 \\ 2 & 1 \end{pmatrix}$.
+  en: Find $AB$ with $A = \begin{pmatrix} 2 & 0 & -1 & 1 \end{pmatrix}$ and $B = \begin{pmatrix} 1 & 2
+    \\ 3 & 0 \\ 0 & -1 \\ 2 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '4'
+    - '6'
+pistas:
+- es: 'Comprueba primero que se puede: $1 \times 4 \cdot 4 \times 2$ da una matriz $1 \times 2$.'
+  en: 'First check that it is possible: $1 \times 4 \cdot 4 \times 2$ gives a $1 \times 2$ matrix.'
+- es: Cada elemento es una fila de $A$ por una columna de $B$.
+  en: Each entry is a row of $A$ times a column of $B$.
+explicacion:
+  es: 'Con el [[producto-de-matrices|producto de matrices]], fila por columna. El elemento $(1, 1)$ es
+    $2 \cdot 1 + 0 \cdot 3 + (-1) \cdot 0 + 1 \cdot 2 = 4$, y así todos: $AB = \begin{pmatrix} 4 & 6 \end{pmatrix}$.'
+  en: 'With the [[producto-de-matrices|matrix product]], row times column. Entry $(1, 1)$ is $2 \cdot
+    1 + 0 \cdot 3 + (-1) \cdot 0 + 1 \cdot 2 = 4$, and likewise for all: $AB = \begin{pmatrix} 4 & 6 \end{pmatrix}$.'

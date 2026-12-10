@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 1 & 3 \\ 0 & 1 \end{pmatrix}$, calcula $A^3$.
+  en: With $A = \begin{pmatrix} 1 & 3 \\ 0 & 1 \end{pmatrix}$, find $A^3$.
+respuesta:
+  matriz:
+  - - '1'
+    - '9'
+  - - '0'
+    - '1'
+pistas:
+- es: Calcula $A^2$ y mira si aparece alguna regularidad.
+  en: Find $A^2$ and look for a pattern.
+explicacion:
+  es: 'Al multiplicar, el $3$ de arriba se va sumando: $A^2 = \begin{pmatrix} 1 & 6 \\ 0 & 1 \end{pmatrix}$
+    y $A^3 = A^2 A = \begin{pmatrix} 1 & 9 \\ 0 & 1 \end{pmatrix}$ ([[producto-de-matrices|producto de
+    matrices]]).'
+  en: 'When multiplying, the $3$ at the top adds up: $A^2 = \begin{pmatrix} 1 & 6 \\ 0 & 1 \end{pmatrix}$
+    and $A^3 = A^2 A = \begin{pmatrix} 1 & 9 \\ 0 & 1 \end{pmatrix}$ ([[producto-de-matrices|matrix product]]).'

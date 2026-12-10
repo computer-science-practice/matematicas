@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- determinante
+enunciado:
+  es: Calcula, sin desarrollarlo, $\begin{vmatrix} 2 & 7 & -3 \\ 0 & -1 & 5 \\ 0 & 0 & 4 \end{vmatrix}$.
+  en: Without expanding it, find $\begin{vmatrix} 2 & 7 & -3 \\ 0 & -1 & 5 \\ 0 & 0 & 4 \end{vmatrix}$.
+respuesta:
+  valor: '-8'
+pistas:
+- es: Antes de calcular, mira si hay filas de ceros, filas proporcionales o ceros bajo la diagonal.
+  en: Before computing, check for rows of zeros, proportional rows or zeros below the diagonal.
+explicacion:
+  es: 'Es triangular, así que el [[determinante]] es el producto de la diagonal: $2 \cdot (-1) \cdot 4
+    = -8$.'
+  en: 'It is triangular, so the [[determinante|determinant]] is the product of the diagonal: $2 \cdot
+    (-1) \cdot 4 = -8$.'

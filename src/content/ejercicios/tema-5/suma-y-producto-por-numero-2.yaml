@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 2 & -1 \\ 0 & 3 \end{pmatrix}$ y $B = \begin{pmatrix} 1 & 4 \\ -2 & 5 \end{pmatrix}$,
+    calcula $A - B$.
+  en: With $A = \begin{pmatrix} 2 & -1 \\ 0 & 3 \end{pmatrix}$ and $B = \begin{pmatrix} 1 & 4 \\ -2 &
+    5 \end{pmatrix}$, find $A - B$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-5'
+  - - '2'
+    - '-2'
+pistas:
+- es: Se opera elemento a elemento, cada uno con el de la misma posición.
+  en: Work entry by entry, each with the one in the same position.
+explicacion:
+  es: 'Con las [[operaciones-con-matrices|operaciones con matrices]], cada elemento se calcula por separado:
+    $A - B = \begin{pmatrix} 1 & -5 \\ 2 & -2 \end{pmatrix}$.'
+  en: 'With [[operaciones-con-matrices|matrix operations]], each entry is worked out separately: $A -
+    B = \begin{pmatrix} 1 & -5 \\ 2 & -2 \end{pmatrix}$.'

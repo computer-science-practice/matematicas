@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-cramer
+- determinante
+enunciado:
+  es: 'Resuelve por la regla de Cramer: $\begin{cases} x - y = 1 \\ y + 2z = 5 \\ 3x + z = 4 \end{cases}$'
+  en: 'Solve using Cramer’s rule: $\begin{cases} x - y = 1 \\ y + 2z = 5 \\ 3x + z = 4 \end{cases}$'
+respuesta:
+  punto:
+  - 2/5
+  - -3/5
+  - 14/5
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Primero, $|A| = -5$: como no es $0$, es un sistema de Cramer.'
+  en: 'First, $|A| = -5$: since it is not $0$, it is a Cramer system.'
+- es: 'Cada incógnita es un cociente: en el numerador, $|A|$ con su columna cambiada por los términos
+    independientes.'
+  en: 'Each unknown is a quotient: in the numerator, $|A|$ with its column replaced by the constant terms.'
+explicacion:
+  es: 'Con la [[regla-de-cramer|regla de Cramer]] y $|A| = -5$: $x = \dfrac{\begin{vmatrix} 1 & -1 & 0
+    \\ 5 & 1 & 2 \\ 4 & 0 & 1 \end{vmatrix}}{-5} = \dfrac{2}{5}$, $y = \dfrac{\begin{vmatrix} 1 & 1 &
+    0 \\ 0 & 5 & 2 \\ 3 & 4 & 1 \end{vmatrix}}{-5} = -\dfrac{3}{5}$, $z = \dfrac{\begin{vmatrix} 1 & -1
+    & 1 \\ 0 & 1 & 5 \\ 3 & 0 & 4 \end{vmatrix}}{-5} = \dfrac{14}{5}$.'
+  en: 'With [[regla-de-cramer|Cramer’s rule]] and $|A| = -5$: $x = \dfrac{\begin{vmatrix} 1 & -1 & 0 \\
+    5 & 1 & 2 \\ 4 & 0 & 1 \end{vmatrix}}{-5} = \dfrac{2}{5}$, $y = \dfrac{\begin{vmatrix} 1 & 1 & 0 \\
+    0 & 5 & 2 \\ 3 & 4 & 1 \end{vmatrix}}{-5} = -\dfrac{3}{5}$, $z = \dfrac{\begin{vmatrix} 1 & -1 & 1
+    \\ 0 & 1 & 5 \\ 3 & 0 & 4 \end{vmatrix}}{-5} = \dfrac{14}{5}$.'

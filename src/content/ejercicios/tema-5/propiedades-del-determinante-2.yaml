@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- determinante
+enunciado:
+  es: $A$ es una matriz cuadrada de orden $3$ con $|A| = 4$. ¿Cuánto vale $|A^T|$?
+  en: $A$ is a square matrix of order $3$ with $|A| = 4$. What is $|A^T|$?
+respuesta:
+  valor: '4'
+pistas:
+- es: 'No hace falta conocer la matriz: usa las propiedades del determinante.'
+  en: 'You do not need the matrix: use the properties of determinants.'
+explicacion:
+  es: 'La traspuesta tiene el mismo determinante: $|A^T| = |A| = 4$. Es una propiedad del [[determinante]].'
+  en: 'The transpose has the same determinant: $|A^T| = |A| = 4$. It is a property of the [[determinante|determinant]].'

@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rango-de-una-matriz
+- determinante
+enunciado:
+  es: ¿Para qué valores de $k$ el rango de $A = \begin{pmatrix} k & 1 & 1 \\ 1 & k & 1 \\ 1 & 1 & k \end{pmatrix}$
+    es menor que $3$?
+  en: For which values of $k$ is the rank of $A = \begin{pmatrix} k & 1 & 1 \\ 1 & k & 1 \\ 1 & 1 & k
+    \end{pmatrix}$ less than $3$?
+respuesta:
+  soluciones:
+  - '-2'
+  - '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Una matriz cuadrada de orden $3$ tiene rango $3$ si y solo si su determinante no es $0$.
+  en: A square matrix of order $3$ has rank $3$ if and only if its determinant is not $0$.
+- es: $|A| = k^3 - 3k + 2$.
+  en: $|A| = k^3 - 3k + 2$.
+explicacion:
+  es: El [[rango-de-una-matriz|rango]] es menor que $3$ justo cuando $|A| = 0$. Por Sarrus, $|A| = k^3
+    - 3k + 2 = (k - 1)^2(k + 2)$, que se anula en $k = -2$ y $k = 1$. Para cualquier otro valor, $\operatorname{rg}
+    A = 3$.
+  en: The [[rango-de-una-matriz|rank]] is less than $3$ exactly when $|A| = 0$. By Sarrus, $|A| = k^3
+    - 3k + 2 = (k - 1)^2(k + 2)$, which vanishes at $k = -2$ and $k = 1$. For any other value, $\operatorname{rg}
+    A = 3$.

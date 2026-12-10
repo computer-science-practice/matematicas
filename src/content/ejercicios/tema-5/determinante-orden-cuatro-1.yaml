@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- desarrollo-por-adjuntos
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 1 & 0 & 2 & 3 \\ 0 & 0 & 1 & 0 \\ 2 & 1 & 0 & 1 \\ 1 & 0 & -1 & 2 \end{vmatrix}$.
+  en: Find $\begin{vmatrix} 1 & 0 & 2 & 3 \\ 0 & 0 & 1 & 0 \\ 2 & 1 & 0 & 1 \\ 1 & 0 & -1 & 2 \end{vmatrix}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'En la fila 2 solo hay un elemento distinto de $0$: desarrolla por ahí.'
+  en: 'Row 2 has only one non-zero entry: expand along it.'
+- es: Queda un solo determinante de orden $3$, con signo $(-1)^{2+3}$.
+  en: Only one order-$3$ determinant is left, with sign $(-1)^{2+3}$.
+explicacion:
+  es: 'Con el [[desarrollo-por-adjuntos|desarrollo por adjuntos]] por la fila 2: $|A| = 1 \cdot (-1) \cdot
+    \begin{vmatrix} 1 & 0 & 3 \\ 2 & 1 & 1 \\ 1 & 0 & 2 \end{vmatrix}$. Por Sarrus, ese determinante vale
+    $-1$, así que $|A| = 1$.'
+  en: 'With [[desarrollo-por-adjuntos|cofactor expansion]] along row 2: $|A| = 1 \cdot (-1) \cdot \begin{vmatrix}
+    1 & 0 & 3 \\ 2 & 1 & 1 \\ 1 & 0 & 2 \end{vmatrix}$. By Sarrus, that determinant is $-1$, so $|A| =
+    1$.'

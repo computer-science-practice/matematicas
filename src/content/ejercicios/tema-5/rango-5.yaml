@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-de-una-matriz
+enunciado:
+  es: Calcula el rango de $A = \begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ -1 & -2 & -3 \end{pmatrix}$.
+  en: Find the rank of $A = \begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ -1 & -2 & -3 \end{pmatrix}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'Escalona la matriz por Gauss: el rango es el número de filas que no quedan a cero.'
+  en: 'Reduce the matrix to echelon form with Gauss: the rank is the number of rows that are not all zero.'
+explicacion:
+  es: 'Por Gauss: $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ -1 & -2 & -3 \end{pmatrix} \xrightarrow[F_3
+    + F_1]{F_2 - 2F_1} \begin{pmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$. Quedan $1$
+    filas no nulas, así que $\operatorname{rg} A = 1$ ([[rango-de-una-matriz|rango]]).'
+  en: 'By Gauss: $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ -1 & -2 & -3 \end{pmatrix} \xrightarrow[F_3
+    + F_1]{F_2 - 2F_1} \begin{pmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$. There are $1$
+    non-zero rows, so $\operatorname{rg} A = 1$ ([[rango-de-una-matriz|rank]]).'

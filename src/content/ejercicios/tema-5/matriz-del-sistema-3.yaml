@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: Escribe la matriz ampliada (sin la raya) del sistema $\begin{cases} x - 2y = 0 \\ 4x + y = 7 \end{cases}$.
+  en: Write the augmented matrix (without the bar) of the system $\begin{cases} x - 2y = 0 \\ 4x + y =
+    7 \end{cases}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-2'
+    - '0'
+  - - '4'
+    - '1'
+    - '7'
+pistas:
+- es: Cada fila es una ecuación y cada columna, una incógnita (en el mismo orden). Si falta una incógnita,
+    su coeficiente es $0$.
+  en: Each row is an equation and each column, an unknown (in the same order). If an unknown is missing,
+    its coefficient is $0$.
+explicacion:
+  es: 'En forma matricial, los coeficientes van por filas: $\begin{pmatrix} 1 & -2 & 0 \\ 4 & 1 & 7 \end{pmatrix}$,
+    y la última columna son los términos independientes. Es la [[matriz]] del sistema.'
+  en: 'In matrix form, the coefficients go by rows: $\begin{pmatrix} 1 & -2 & 0 \\ 4 & 1 & 7 \end{pmatrix}$,
+    and the last column holds the constant terms. It is the [[matriz|matrix]] of the system.'

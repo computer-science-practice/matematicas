@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- determinante
+enunciado:
+  es: Calcula $\left|A\right|$ para $A = \begin{pmatrix} 6 & 4 \\ 3 & 2 \end{pmatrix}$.
+  en: Find $\left|A\right|$ for $A = \begin{pmatrix} 6 & 4 \\ 3 & 2 \end{pmatrix}$.
+respuesta:
+  valor: '0'
+pistas:
+- es: Producto de la diagonal principal menos producto de la otra diagonal.
+  en: Product of the main diagonal minus product of the other diagonal.
+explicacion:
+  es: '[[determinante|Determinante]] de orden $2$: $\begin{vmatrix} 6 & 4 \\ 3 & 2 \end{vmatrix} = 6 \cdot
+    2 - 4 \cdot 3 = 0$. Vale $0$ porque las filas son proporcionales.'
+  en: 'Order-$2$ [[determinante|determinant]]: $\begin{vmatrix} 6 & 4 \\ 3 & 2 \end{vmatrix} = 6 \cdot
+    2 - 4 \cdot 3 = 0$. It is $0$ because the rows are proportional.'

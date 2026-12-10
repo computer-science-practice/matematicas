@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+- operaciones-con-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, calcula $A^2 + I$.
+  en: With $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, find $A^2 + I$.
+respuesta:
+  matriz:
+  - - '0'
+    - '0'
+  - - '0'
+    - '0'
+pistas:
+- es: $A^2$ es $A \cdot A$, no elevar cada elemento al cuadrado.
+  en: $A^2$ is $A \cdot A$, not squaring each entry.
+explicacion:
+  es: 'Con el [[producto-de-matrices|producto de matrices]]: $A^2 = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}
+    = -I$, así que $A^2 + I = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix}$.'
+  en: 'With the [[producto-de-matrices|matrix product]]: $A^2 = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}
+    = -I$, so $A^2 + I = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix}$.'

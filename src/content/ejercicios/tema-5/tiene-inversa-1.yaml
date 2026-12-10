@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-inversa
+- determinante
+enunciado:
+  es: ¿Cuáles de estas matrices tienen inversa?
+  en: Which of these matrices have an inverse?
+opciones:
+- texto:
+    es: La matriz $\begin{pmatrix} 2 & 4 \\ 1 & 2 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 2 & 4 \\ 1 & 2 \end{pmatrix}$
+  porque:
+    es: Su determinante es $0$.
+    en: Its determinant is $0$.
+- texto:
+    es: La matriz $\begin{pmatrix} 3 & 1 \\ 2 & 1 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 3 & 1 \\ 2 & 1 \end{pmatrix}$
+  correcta: true
+  porque:
+    es: Su determinante es $1$.
+    en: Its determinant is $1$.
+- texto:
+    es: La matriz $\begin{pmatrix} 0 & 5 \\ 0 & -1 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 0 & 5 \\ 0 & -1 \end{pmatrix}$
+  porque:
+    es: Su determinante es $0$.
+    en: Its determinant is $0$.
+pistas:
+- es: Una matriz cuadrada tiene inversa si y solo si su determinante no es $0$.
+  en: A square matrix has an inverse if and only if its determinant is not $0$.
+explicacion:
+  es: 'Se calcula cada [[determinante]]: la [[matriz-inversa|inversa]] existe justo cuando no es $0$.
+    Su determinante es $0$. Su determinante es $1$. Su determinante es $0$.'
+  en: 'Compute each [[determinante|determinant]]: the [[matriz-inversa|inverse]] exists exactly when it
+    is not $0$. Its determinant is $0$. Its determinant is $1$. Its determinant is $0$.'

@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: 'Despeja $X$ y calcúlala: $XA - B = 2X$, con $A = \begin{pmatrix} 3 & 1 \\ 2 & 3 \end{pmatrix}$
+    y $B = \begin{pmatrix} 0 & 1 \\ 2 & 1 \end{pmatrix}$.'
+  en: 'Solve for $X$ and compute it: $XA - B = 2X$, with $A = \begin{pmatrix} 3 & 1 \\ 2 & 3 \end{pmatrix}$
+    and $B = \begin{pmatrix} 0 & 1 \\ 2 & 1 \end{pmatrix}$.'
+respuesta:
+  matriz:
+  - - '2'
+    - '-1'
+  - - '0'
+    - '1'
+pistas:
+- es: 'Primero despeja sin números: junta los términos con $X$ y saca factor común $X$ por la izquierda.'
+  en: 'First solve without numbers: collect the terms with $X$ and factor $X$ out on the left.'
+- es: $XA - 2X = B \Rightarrow X(A - 2I) = B \Rightarrow X = B(A - 2I)^{-1}$.
+  en: $XA - 2X = B \Rightarrow X(A - 2I) = B \Rightarrow X = B(A - 2I)^{-1}$.
+explicacion:
+  es: 'Se despeja como en las [[ecuacion-matricial|ecuaciones matriciales]], multiplicando siempre por
+    el mismo lado: $XA - 2X = B \Rightarrow X(A - 2I) = B \Rightarrow X = B(A - 2I)^{-1}$. Con $A - 2I
+    = \begin{pmatrix} 1 & 1 \\ 2 & 1 \end{pmatrix}, \quad (A - 2I)^{-1} = \begin{pmatrix} -1 & 1 \\ 2
+    & -1 \end{pmatrix}$, sale $X = \begin{pmatrix} 2 & -1 \\ 0 & 1 \end{pmatrix}$.'
+  en: 'Solve as with [[ecuacion-matricial|matrix equations]], always multiplying on the same side: $XA
+    - 2X = B \Rightarrow X(A - 2I) = B \Rightarrow X = B(A - 2I)^{-1}$. With $A - 2I = \begin{pmatrix}
+    1 & 1 \\ 2 & 1 \end{pmatrix}, \quad (A - 2I)^{-1} = \begin{pmatrix} -1 & 1 \\ 2 & -1 \end{pmatrix}$,
+    you get $X = \begin{pmatrix} 2 & -1 \\ 0 & 1 \end{pmatrix}$.'

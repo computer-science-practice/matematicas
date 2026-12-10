@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-cramer
+- determinante
+enunciado:
+  es: 'Resuelve por la regla de Cramer: $\begin{cases} x + y = 2 \\ 2y + z = 1 \\ x + 3z = 4 \end{cases}$'
+  en: 'Solve using Cramer’s rule: $\begin{cases} x + y = 2 \\ 2y + z = 1 \\ x + 3z = 4 \end{cases}$'
+respuesta:
+  punto:
+  - 13/7
+  - 1/7
+  - 5/7
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: $|A| = 7$.
+  en: $|A| = 7$.
+- es: Para cada incógnita, cambia su columna por la de términos independientes y calcula ese determinante.
+  en: For each unknown, replace its column by the constant terms and find that determinant.
+explicacion:
+  es: 'Es un sistema de Cramer porque $|A| = 7 \ne 0$. Con la [[regla-de-cramer|regla de Cramer]] (cada
+    determinante por Sarrus): $x = \dfrac{13}{7} = \dfrac{13}{7}$, $y = \dfrac{1}{7} = \dfrac{1}{7}$,
+    $z = \dfrac{5}{7} = \dfrac{5}{7}$.'
+  en: 'It is a Cramer system because $|A| = 7 \ne 0$. With [[regla-de-cramer|Cramer’s rule]] (each determinant
+    by Sarrus): $x = \dfrac{13}{7} = \dfrac{13}{7}$, $y = \dfrac{1}{7} = \dfrac{1}{7}$, $z = \dfrac{5}{7}
+    = \dfrac{5}{7}$.'

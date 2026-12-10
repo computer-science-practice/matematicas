@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- desarrollo-por-adjuntos
+enunciado:
+  es: Calcula el adjunto $A_{21}$ de $A = \begin{pmatrix} 1 & 3 & 0 \\ -2 & 1 & 4 \\ 3 & 0 & 2 \end{pmatrix}$.
+  en: Find the cofactor $A_{21}$ of $A = \begin{pmatrix} 1 & 3 & 0 \\ -2 & 1 & 4 \\ 3 & 0 & 2 \end{pmatrix}$.
+respuesta:
+  valor: '-6'
+pistas:
+- es: Tacha la fila $2$ y la columna $1$ y calcula el determinante que queda.
+  en: Cross out row $2$ and column $1$ and find the determinant that is left.
+- es: El signo es $(-1)^{2+1}$, es decir, $-$.
+  en: The sign is $(-1)^{2+1}$, that is, $-$.
+explicacion:
+  es: 'El menor es $M_{21} = \begin{vmatrix} 3 & 0 \\ 0 & 2 \end{vmatrix} = 6$, y el [[desarrollo-por-adjuntos|adjunto]]
+    le pone el signo $(-1)^{2+1}$: $A_{21} = -6$.'
+  en: 'The minor is $M_{21} = \begin{vmatrix} 3 & 0 \\ 0 & 2 \end{vmatrix} = 6$, and the [[desarrollo-por-adjuntos|cofactor]]
+    adds the sign $(-1)^{2+1}$: $A_{21} = -6$.'

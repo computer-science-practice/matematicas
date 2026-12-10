@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 3 & 1 & 0 \\ -1 & 2 & 4 \\ 2 & 0 & 1 \end{vmatrix}$.
+  en: Find $\begin{vmatrix} 3 & 1 & 0 \\ -1 & 2 & 4 \\ 2 & 0 & 1 \end{vmatrix}$.
+respuesta:
+  valor: '15'
+pistas:
+- es: 'Regla de Sarrus: suma los tres productos en la dirección de la diagonal principal y resta los tres
+    de la otra dirección.'
+  en: 'Rule of Sarrus: add the three products along the main diagonal direction and subtract the three
+    in the other direction.'
+explicacion:
+  es: 'Por la regla de Sarrus ([[determinante]]): $\begin{vmatrix} 3 & 1 & 0 \\ -1 & 2 & 4 \\ 2 & 0 &
+    1 \end{vmatrix} = (6 + 8 + 0) - (0 + 0 + (-1)) = 14 - (-1) = 15$.'
+  en: 'By the rule of Sarrus ([[determinante|determinant]]): $\begin{vmatrix} 3 & 1 & 0 \\ -1 & 2 & 4
+    \\ 2 & 0 & 1 \end{vmatrix} = (6 + 8 + 0) - (0 + 0 + (-1)) = 14 - (-1) = 15$.'

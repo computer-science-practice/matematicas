@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 1 & -2 \\ 3 & 0 \\ 2 & 5 \end{pmatrix}$ y $B = \begin{pmatrix} 0 & 1 \\
+    -1 & 2 \\ 4 & -3 \end{pmatrix}$, calcula $-A + 2B$.
+  en: With $A = \begin{pmatrix} 1 & -2 \\ 3 & 0 \\ 2 & 5 \end{pmatrix}$ and $B = \begin{pmatrix} 0 & 1
+    \\ -1 & 2 \\ 4 & -3 \end{pmatrix}$, find $-A + 2B$.
+respuesta:
+  matriz:
+  - - '-1'
+    - '4'
+  - - '-5'
+    - '4'
+  - - '6'
+    - '-11'
+pistas:
+- es: Se opera elemento a elemento, cada uno con el de la misma posición.
+  en: Work entry by entry, each with the one in the same position.
+explicacion:
+  es: 'Con las [[operaciones-con-matrices|operaciones con matrices]], cada elemento se calcula por separado:
+    $-A + 2B = \begin{pmatrix} -1 & 4 \\ -5 & 4 \\ 6 & -11 \end{pmatrix}$.'
+  en: 'With [[operaciones-con-matrices|matrix operations]], each entry is worked out separately: $-A +
+    2B = \begin{pmatrix} -1 & 4 \\ -5 & 4 \\ 6 & -11 \end{pmatrix}$.'

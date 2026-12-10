@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: 'Despeja $X$ y calcúlala: $2X - AX = B$, con $A = \begin{pmatrix} 3 & 1 \\ -1 & 0 \end{pmatrix}$
+    y $B = \begin{pmatrix} -1 & -2 \\ 2 & 3 \end{pmatrix}$.'
+  en: 'Solve for $X$ and compute it: $2X - AX = B$, with $A = \begin{pmatrix} 3 & 1 \\ -1 & 0 \end{pmatrix}$
+    and $B = \begin{pmatrix} -1 & -2 \\ 2 & 3 \end{pmatrix}$.'
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+  - - '1'
+    - '1'
+pistas:
+- es: 'Primero despeja sin números: saca factor común $X$ por la derecha: $(2I - A)X$.'
+  en: 'First solve without numbers: factor $X$ out on the right: $(2I - A)X$.'
+- es: $(2I - A)X = B \Rightarrow X = (2I - A)^{-1}B$.
+  en: $(2I - A)X = B \Rightarrow X = (2I - A)^{-1}B$.
+explicacion:
+  es: 'Se despeja como en las [[ecuacion-matricial|ecuaciones matriciales]], multiplicando siempre por
+    el mismo lado: $(2I - A)X = B \Rightarrow X = (2I - A)^{-1}B$. Con $2I - A = \begin{pmatrix} -1 &
+    -1 \\ 1 & 2 \end{pmatrix}, \quad (2I - A)^{-1} = \begin{pmatrix} -2 & -1 \\ 1 & 1 \end{pmatrix}$,
+    sale $X = \begin{pmatrix} 0 & 1 \\ 1 & 1 \end{pmatrix}$.'
+  en: 'Solve as with [[ecuacion-matricial|matrix equations]], always multiplying on the same side: $(2I
+    - A)X = B \Rightarrow X = (2I - A)^{-1}B$. With $2I - A = \begin{pmatrix} -1 & -1 \\ 1 & 2 \end{pmatrix},
+    \quad (2I - A)^{-1} = \begin{pmatrix} -2 & -1 \\ 1 & 1 \end{pmatrix}$, you get $X = \begin{pmatrix}
+    0 & 1 \\ 1 & 1 \end{pmatrix}$.'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 2 & 3 & 1 \\ 4 & 6 & 2 \\ 1 & 0 & 5 \end{vmatrix}$.
+  en: Find $\begin{vmatrix} 2 & 3 & 1 \\ 4 & 6 & 2 \\ 1 & 0 & 5 \end{vmatrix}$.
+respuesta:
+  valor: '0'
+pistas:
+- es: 'Regla de Sarrus: suma los tres productos en la dirección de la diagonal principal y resta los tres
+    de la otra dirección.'
+  en: 'Rule of Sarrus: add the three products along the main diagonal direction and subtract the three
+    in the other direction.'
+explicacion:
+  es: 'Por la regla de Sarrus ([[determinante]]): $\begin{vmatrix} 2 & 3 & 1 \\ 4 & 6 & 2 \\ 1 & 0 & 5
+    \end{vmatrix} = (60 + 6 + 0) - (6 + 0 + 60) = 66 - 66 = 0$ (vale $0$: la segunda fila es el doble
+    de la primera).'
+  en: 'By the rule of Sarrus ([[determinante|determinant]]): $\begin{vmatrix} 2 & 3 & 1 \\ 4 & 6 & 2 \\
+    1 & 0 & 5 \end{vmatrix} = (60 + 6 + 0) - (6 + 0 + 60) = 66 - 66 = 0$ (it is $0$: the second row is
+    twice the first).'

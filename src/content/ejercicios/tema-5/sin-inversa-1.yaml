@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- determinante
+enunciado:
+  es: ¿Para qué valores de $k$ la matriz $A = \begin{pmatrix} k & 2 \\ 3 & k - 1 \end{pmatrix}$ no tiene
+    inversa?
+  en: For which values of $k$ does $A = \begin{pmatrix} k & 2 \\ 3 & k - 1 \end{pmatrix}$ have no inverse?
+respuesta:
+  soluciones:
+  - '-2'
+  - '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: No tiene inversa justo cuando su determinante es $0$.
+  en: It has no inverse exactly when its determinant is $0$.
+- es: $|A| = k^2 - k - 6$.
+  en: $|A| = k^2 - k - 6$.
+explicacion:
+  es: La [[matriz-inversa|inversa]] no existe cuando $|A| = 0$. Aquí $|A| = k^2 - k - 6$, y $k^2 - k -
+    6 = 0$ da $k = -2$ y $k = 3$.
+  en: The [[matriz-inversa|inverse]] does not exist when $|A| = 0$. Here $|A| = k^2 - k - 6$, and $k^2
+    - k - 6 = 0$ gives $k = -2$ and $k = 3$.

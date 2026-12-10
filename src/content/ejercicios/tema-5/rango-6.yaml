@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-de-una-matriz
+enunciado:
+  es: Calcula el rango de $A = \begin{pmatrix} 1 & 0 & 2 & -1 \\ 0 & 1 & 1 & 2 \\ 1 & 1 & 4 & 1 \end{pmatrix}$.
+  en: Find the rank of $A = \begin{pmatrix} 1 & 0 & 2 & -1 \\ 0 & 1 & 1 & 2 \\ 1 & 1 & 4 & 1 \end{pmatrix}$.
+respuesta:
+  valor: '3'
+pistas:
+- es: 'Escalona la matriz por Gauss: el rango es el número de filas que no quedan a cero.'
+  en: 'Reduce the matrix to echelon form with Gauss: the rank is the number of rows that are not all zero.'
+explicacion:
+  es: 'Por Gauss: $\begin{pmatrix} 1 & 0 & 2 & -1 \\ 0 & 1 & 1 & 2 \\ 1 & 1 & 4 & 1 \end{pmatrix} \xrightarrow{F_3
+    - F_1} \begin{pmatrix} 1 & 0 & 2 & -1 \\ 0 & 1 & 1 & 2 \\ 0 & 1 & 2 & 2 \end{pmatrix} \xrightarrow{F_3
+    - F_2} \begin{pmatrix} 1 & 0 & 2 & -1 \\ 0 & 1 & 1 & 2 \\ 0 & 0 & 1 & 0 \end{pmatrix}$. Quedan $3$
+    filas no nulas, así que $\operatorname{rg} A = 3$ ([[rango-de-una-matriz|rango]]).'
+  en: 'By Gauss: $\begin{pmatrix} 1 & 0 & 2 & -1 \\ 0 & 1 & 1 & 2 \\ 1 & 1 & 4 & 1 \end{pmatrix} \xrightarrow{F_3
+    - F_1} \begin{pmatrix} 1 & 0 & 2 & -1 \\ 0 & 1 & 1 & 2 \\ 0 & 1 & 2 & 2 \end{pmatrix} \xrightarrow{F_3
+    - F_2} \begin{pmatrix} 1 & 0 & 2 & -1 \\ 0 & 1 & 1 & 2 \\ 0 & 0 & 1 & 0 \end{pmatrix}$. There are
+    $3$ non-zero rows, so $\operatorname{rg} A = 3$ ([[rango-de-una-matriz|rank]]).'

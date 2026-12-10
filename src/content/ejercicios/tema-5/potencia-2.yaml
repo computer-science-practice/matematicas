@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, calcula $A^5$.
+  en: With $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, find $A^5$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+  - - '1'
+    - '0'
+pistas:
+- es: Calcula $A^2$ y mira si aparece alguna regularidad.
+  en: Find $A^2$ and look for a pattern.
+explicacion:
+  es: $A^2 = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = I$, así que $A^4 = I$ y $A^5 = A^4 A = A =
+    \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ ([[producto-de-matrices|producto de matrices]]).
+  en: $A^2 = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = I$, so $A^4 = I$ and $A^5 = A^4 A = A = \begin{pmatrix}
+    0 & 1 \\ 1 & 0 \end{pmatrix}$ ([[producto-de-matrices|matrix product]]).

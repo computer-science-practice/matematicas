@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: ¿Cómo se llama una matriz como $A = \begin{pmatrix} 3 & 1 & -2 \\ 0 & 4 & 5 \\ 0 & 0 & -1 \end{pmatrix}$?
+  en: What do you call a matrix like $A = \begin{pmatrix} 3 & 1 & -2 \\ 0 & 4 & 5 \\ 0 & 0 & -1 \end{pmatrix}$?
+opciones:
+- texto:
+    es: Es triangular
+    en: It is triangular
+  correcta: true
+  porque:
+    es: 'Es triangular: todo lo que queda por debajo de la diagonal principal es $0$.'
+    en: 'It is triangular: everything below the main diagonal is $0$.'
+- texto:
+    es: Es simétrica
+    en: It is symmetric
+  porque:
+    es: $a_{12} = 1$ pero $a_{21} = 0$.
+    en: $a_{12} = 1$ but $a_{21} = 0$.
+- texto:
+    es: Es identidad
+    en: It is identity
+  porque:
+    es: La identidad tiene unos en la diagonal y ceros en el resto.
+    en: The identity has ones on the diagonal and zeros elsewhere.
+pistas:
+- es: Mira dónde están los ceros y compara $a_{ij}$ con $a_{ji}$.
+  en: Look at where the zeros are and compare $a_{ij}$ with $a_{ji}$.
+explicacion:
+  es: 'Es triangular: todo lo que queda por debajo de la diagonal principal es $0$. Repasa los tipos de
+    [[matriz]] si dudas.'
+  en: 'It is triangular: everything below the main diagonal is $0$. Review the types of [[matriz|matrix]]
+    if in doubt.'

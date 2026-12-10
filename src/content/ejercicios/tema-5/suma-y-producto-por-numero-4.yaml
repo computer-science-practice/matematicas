@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 4 & 1 \\ -1 & 2 \end{pmatrix}$ y $B = \begin{pmatrix} 0 & 3 \\ 2 & -1 \end{pmatrix}$,
+    calcula $3A - 2B$.
+  en: With $A = \begin{pmatrix} 4 & 1 \\ -1 & 2 \end{pmatrix}$ and $B = \begin{pmatrix} 0 & 3 \\ 2 & -1
+    \end{pmatrix}$, find $3A - 2B$.
+respuesta:
+  matriz:
+  - - '12'
+    - '-3'
+  - - '-7'
+    - '8'
+pistas:
+- es: Se opera elemento a elemento, cada uno con el de la misma posición.
+  en: Work entry by entry, each with the one in the same position.
+explicacion:
+  es: 'Con las [[operaciones-con-matrices|operaciones con matrices]], cada elemento se calcula por separado:
+    $3A - 2B = \begin{pmatrix} 12 & -3 \\ -7 & 8 \end{pmatrix}$.'
+  en: 'With [[operaciones-con-matrices|matrix operations]], each entry is worked out separately: $3A -
+    2B = \begin{pmatrix} 12 & -3 \\ -7 & 8 \end{pmatrix}$.'

@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-cramer
+- determinante
+enunciado:
+  es: 'Resuelve por la regla de Cramer: $\begin{cases} 2x + z = 5 \\ x + y - z = 0 \\ 2y + 3z = 4 \end{cases}$'
+  en: 'Solve using Cramer’s rule: $\begin{cases} 2x + z = 5 \\ x + y - z = 0 \\ 2y + 3z = 4 \end{cases}$'
+respuesta:
+  punto:
+  - 7/4
+  - -1/4
+  - 3/2
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Primero, $|A| = 12$: como no es $0$, es un sistema de Cramer.'
+  en: 'First, $|A| = 12$: since it is not $0$, it is a Cramer system.'
+- es: 'Cada incógnita es un cociente: en el numerador, $|A|$ con su columna cambiada por los términos
+    independientes.'
+  en: 'Each unknown is a quotient: in the numerator, $|A|$ with its column replaced by the constant terms.'
+explicacion:
+  es: 'Con la [[regla-de-cramer|regla de Cramer]] y $|A| = 12$: $x = \dfrac{\begin{vmatrix} 5 & 0 & 1
+    \\ 0 & 1 & -1 \\ 4 & 2 & 3 \end{vmatrix}}{12} = \dfrac{7}{4}$, $y = \dfrac{\begin{vmatrix} 2 & 5 &
+    1 \\ 1 & 0 & -1 \\ 0 & 4 & 3 \end{vmatrix}}{12} = -\dfrac{1}{4}$, $z = \dfrac{\begin{vmatrix} 2 &
+    0 & 5 \\ 1 & 1 & 0 \\ 0 & 2 & 4 \end{vmatrix}}{12} = \dfrac{3}{2}$.'
+  en: 'With [[regla-de-cramer|Cramer’s rule]] and $|A| = 12$: $x = \dfrac{\begin{vmatrix} 5 & 0 & 1 \\
+    0 & 1 & -1 \\ 4 & 2 & 3 \end{vmatrix}}{12} = \dfrac{7}{4}$, $y = \dfrac{\begin{vmatrix} 2 & 5 & 1
+    \\ 1 & 0 & -1 \\ 0 & 4 & 3 \end{vmatrix}}{12} = -\dfrac{1}{4}$, $z = \dfrac{\begin{vmatrix} 2 & 0
+    & 5 \\ 1 & 1 & 0 \\ 0 & 2 & 4 \end{vmatrix}}{12} = \dfrac{3}{2}$.'

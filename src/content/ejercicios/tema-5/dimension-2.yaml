@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: ¿Qué dimensión tiene $A = \begin{pmatrix} 2 \\ 0 \\ -1 \end{pmatrix}$?
+  en: What is the size of $A = \begin{pmatrix} 2 \\ 0 \\ -1 \end{pmatrix}$?
+opciones:
+- texto:
+    es: Es de dimensión $3 \times 1$
+    en: It is $3 \times 1$
+  correcta: true
+  porque:
+    es: Tiene $3$ filas y $1$ columnas, en ese orden.
+    en: It has $3$ rows and $1$ columns, in that order.
+- texto:
+    es: Es de dimensión $1 \times 3$
+    en: It is $1 \times 3$
+  porque:
+    es: Primero van las filas y después las columnas.
+    en: Rows come first, then columns.
+- texto:
+    es: Es de dimensión $3 \times 3$
+    en: It is $3 \times 3$
+  porque:
+    es: 'La dimensión no es el número de elementos: son filas por columnas.'
+    en: 'The size is not the number of entries: it is rows by columns.'
+pistas:
+- es: Cuenta las filas (horizontales) y las columnas (verticales).
+  en: Count the rows (horizontal) and the columns (vertical).
+explicacion:
+  es: 'Una [[matriz]] con $m$ filas y $n$ columnas es $m \times n$: aquí, $3 \times 1$.'
+  en: 'A [[matriz|matrix]] with $m$ rows and $n$ columns is $m \times n$: here, $3 \times 1$.'

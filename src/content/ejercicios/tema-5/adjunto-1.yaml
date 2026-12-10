@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- desarrollo-por-adjuntos
+enunciado:
+  es: Calcula el adjunto $A_{12}$ de $A = \begin{pmatrix} 2 & -1 & 3 \\ 0 & 4 & 1 \\ 5 & 2 & -2 \end{pmatrix}$.
+  en: Find the cofactor $A_{12}$ of $A = \begin{pmatrix} 2 & -1 & 3 \\ 0 & 4 & 1 \\ 5 & 2 & -2 \end{pmatrix}$.
+respuesta:
+  valor: '5'
+pistas:
+- es: Tacha la fila $1$ y la columna $2$ y calcula el determinante que queda.
+  en: Cross out row $1$ and column $2$ and find the determinant that is left.
+- es: El signo es $(-1)^{1+2}$, es decir, $-$.
+  en: The sign is $(-1)^{1+2}$, that is, $-$.
+explicacion:
+  es: 'El menor es $M_{12} = \begin{vmatrix} 0 & 1 \\ 5 & -2 \end{vmatrix} = -5$, y el [[desarrollo-por-adjuntos|adjunto]]
+    le pone el signo $(-1)^{1+2}$: $A_{12} = 5$.'
+  en: 'The minor is $M_{12} = \begin{vmatrix} 0 & 1 \\ 5 & -2 \end{vmatrix} = -5$, and the [[desarrollo-por-adjuntos|cofactor]]
+    adds the sign $(-1)^{1+2}$: $A_{12} = 5$.'

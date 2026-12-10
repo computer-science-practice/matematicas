@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-rouche-frobenius
+- rango-de-una-matriz
+enunciado:
+  es: ¿Para qué valor de $a$ tiene solución el sistema $\begin{cases} 3x + y - z = 4 \\ x + 2y + z = 0
+    \\ x - 3y - 3z = a \end{cases}$?
+  en: For which value of $a$ does the system $\begin{cases} 3x + y - z = 4 \\ x + 2y + z = 0 \\ x - 3y
+    - 3z = a \end{cases}$ have a solution?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: 'Mira las filas de la matriz de coeficientes: la tercera es combinación de las otras dos.'
+  en: 'Look at the rows of the coefficient matrix: the third is a combination of the other two.'
+- es: En los coeficientes, $F_3 = F_1 - 2F_2$. Para que no aparezca $0 = $ algo distinto de $0$, el término
+    independiente tiene que cumplir lo mismo.
+  en: In the coefficients, $F_3 = F_1 - 2F_2$. To avoid getting $0 = $ something non-zero, the constant
+    term must satisfy the same.
+explicacion:
+  es: En $A$, la tercera fila es $F_3 = F_1 - 2F_2$, así que $\operatorname{rg} A = 2$. Por el [[teorema-de-rouche-frobenius|teorema
+    de Rouché-Frobenius]], hay solución si $\operatorname{rg} A^* = 2$, es decir, si $a = 1 \cdot 4 +
+    (-2) \cdot 0 = 4$. Entonces es compatible indeterminado; con otro valor, incompatible.
+  en: In $A$, the third row is $F_3 = F_1 - 2F_2$, so $\operatorname{rg} A = 2$. By the [[teorema-de-rouche-frobenius|Rouché-Frobenius
+    theorem]], there is a solution if $\operatorname{rg} A^* = 2$, that is, if $a = 1 \cdot 4 + (-2) \cdot
+    0 = 4$. Then it is consistent with infinitely many solutions; for any other value, inconsistent.

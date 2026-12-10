@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Si $A$ es $2 \times 3$ y $B$ es $3 \times 4$, ¿existe $AB$?
+  en: If $A$ is $2 \times 3$ and $B$ is $3 \times 4$, does $AB$ exist?
+opciones:
+- texto:
+    es: Sí, y el resultado es $2 \times 4$
+    en: Yes, and the result is $2 \times 4$
+  correcta: true
+  porque:
+    es: Las columnas de $A$ coinciden con las filas de $B$.
+    en: The columns of $A$ match the rows of $B$.
+- texto:
+    es: Sí, y el resultado es $3 \times 3$
+    en: Yes, and the result is $3 \times 3$
+  porque:
+    es: La dimensión del resultado la dan los números de fuera, no los de dentro.
+    en: The size of the result is given by the outer numbers, not the inner ones.
+- texto:
+    es: No se puede multiplicar
+    en: They cannot be multiplied
+  porque:
+    es: Hace falta que las columnas de la primera coincidan con las filas de la segunda.
+    en: The columns of the first must match the rows of the second.
+pistas:
+- es: 'Escribe las dimensiones una al lado de otra: los números de dentro tienen que ser iguales.'
+  en: 'Write the sizes side by side: the inner numbers must be equal.'
+explicacion:
+  es: '$(2 \times \underline{3}) \cdot (\underline{3} \times 4)$: los de dentro coinciden y los de fuera
+    dan $2 \times 4$. Es la condición del [[producto-de-matrices|producto de matrices]].'
+  en: '$(2 \times \underline{3}) \cdot (\underline{3} \times 4)$: the inner ones match and the outer ones
+    give $2 \times 4$. That is the condition for the [[producto-de-matrices|matrix product]].'

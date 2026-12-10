@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- determinante
+enunciado:
+  es: Calcula, sin desarrollarlo, $\begin{vmatrix} 1 & 3 & -2 \\ 2 & 6 & -4 \\ 0 & 5 & 7 \end{vmatrix}$.
+  en: Without expanding it, find $\begin{vmatrix} 1 & 3 & -2 \\ 2 & 6 & -4 \\ 0 & 5 & 7 \end{vmatrix}$.
+respuesta:
+  valor: '0'
+pistas:
+- es: Antes de calcular, mira si hay filas de ceros, filas proporcionales o ceros bajo la diagonal.
+  en: Before computing, check for rows of zeros, proportional rows or zeros below the diagonal.
+explicacion:
+  es: 'Sin hacer cuentas: la segunda fila es el doble de la primera, así que el [[determinante]] es $0$.'
+  en: 'With no computation: the second row is twice the first, so the [[determinante|determinant]] is
+    $0$.'

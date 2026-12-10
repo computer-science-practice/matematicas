@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Calcula $AB$ con $A = \begin{pmatrix} 1 & 2 & -1 \end{pmatrix}$ y $B = \begin{pmatrix} 3 \\ 0 \\
+    2 \end{pmatrix}$.
+  en: Find $AB$ with $A = \begin{pmatrix} 1 & 2 & -1 \end{pmatrix}$ and $B = \begin{pmatrix} 3 \\ 0 \\
+    2 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+pistas:
+- es: 'El elemento $(i, j)$ es la fila $i$ de $A$ por la columna $j$ de $B$: se multiplican uno a uno
+    y se suman.'
+  en: 'Entry $(i, j)$ is row $i$ of $A$ times column $j$ of $B$: multiply term by term and add.'
+- es: El producto es $1 \times 3 \cdot 3 \times 1$, así que el resultado es $1 \times 1$.
+  en: The product is $1 \times 3 \cdot 3 \times 1$, so the result is $1 \times 1$.
+explicacion:
+  es: Por el [[producto-de-matrices|producto de matrices]], fila por columna. Por ejemplo, el primer elemento
+    es $1 \cdot 3 + 2 \cdot 0 + (-1) \cdot 2 = 1$. En total, $AB = \begin{pmatrix} 1 \end{pmatrix}$.
+  en: By the [[producto-de-matrices|matrix product]], row times column. For example, the first entry is
+    $1 \cdot 3 + 2 \cdot 0 + (-1) \cdot 2 = 1$. Altogether, $AB = \begin{pmatrix} 1 \end{pmatrix}$.

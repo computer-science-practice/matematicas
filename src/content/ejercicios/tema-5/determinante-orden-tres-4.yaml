@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 1 & 1 & 1 \\ 2 & -1 & 3 \\ 1 & 2 & -2 \end{vmatrix}$.
+  en: Find $\begin{vmatrix} 1 & 1 & 1 \\ 2 & -1 & 3 \\ 1 & 2 & -2 \end{vmatrix}$.
+respuesta:
+  valor: '8'
+pistas:
+- es: 'Regla de Sarrus: suma los tres productos en la dirección de la diagonal principal y resta los tres
+    de la otra dirección.'
+  en: 'Rule of Sarrus: add the three products along the main diagonal direction and subtract the three
+    in the other direction.'
+explicacion:
+  es: 'Por la regla de Sarrus ([[determinante]]): $\begin{vmatrix} 1 & 1 & 1 \\ 2 & -1 & 3 \\ 1 & 2 &
+    -2 \end{vmatrix} = (2 + 3 + 4) - ((-1) + 6 + (-4)) = 9 - 1 = 8$.'
+  en: 'By the rule of Sarrus ([[determinante|determinant]]): $\begin{vmatrix} 1 & 1 & 1 \\ 2 & -1 & 3
+    \\ 1 & 2 & -2 \end{vmatrix} = (2 + 3 + 4) - ((-1) + 6 + (-4)) = 9 - 1 = 8$.'

@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- determinante
+enunciado:
+  es: ¿Para qué valores de $k$ la matriz $A = \begin{pmatrix} k & 1 & 0 \\ 1 & k & 0 \\ 0 & 0 & 2 \end{pmatrix}$
+    no tiene inversa?
+  en: For which values of $k$ does $A = \begin{pmatrix} k & 1 & 0 \\ 1 & k & 0 \\ 0 & 0 & 2 \end{pmatrix}$
+    have no inverse?
+respuesta:
+  soluciones:
+  - '-1'
+  - '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: No tiene inversa justo cuando su determinante es $0$.
+  en: It has no inverse exactly when its determinant is $0$.
+- es: $|A| = 2k^2 - 2$.
+  en: $|A| = 2k^2 - 2$.
+explicacion:
+  es: La [[matriz-inversa|inversa]] no existe cuando $|A| = 0$. Aquí $|A| = 2k^2 - 2$, y $2k^2 - 2 = 0$
+    da $k = -1$ y $k = 1$.
+  en: The [[matriz-inversa|inverse]] does not exist when $|A| = 0$. Here $|A| = 2k^2 - 2$, and $2k^2 -
+    2 = 0$ gives $k = -1$ and $k = 1$.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+- operaciones-con-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 2 & 1 \\ -1 & 3 \end{pmatrix}$, calcula $A^2$.
+  en: With $A = \begin{pmatrix} 2 & 1 \\ -1 & 3 \end{pmatrix}$, find $A^2$.
+respuesta:
+  matriz:
+  - - '3'
+    - '5'
+  - - '-5'
+    - '8'
+pistas:
+- es: $A^2$ es $A \cdot A$, no elevar cada elemento al cuadrado.
+  en: $A^2$ is $A \cdot A$, not squaring each entry.
+explicacion:
+  es: 'Con el [[producto-de-matrices|producto de matrices]]: $A^2 = A \cdot A = \begin{pmatrix} 3 & 5
+    \\ -5 & 8 \end{pmatrix}$.'
+  en: 'With the [[producto-de-matrices|matrix product]]: $A^2 = A \cdot A = \begin{pmatrix} 3 & 5 \\ -5
+    & 8 \end{pmatrix}$.'

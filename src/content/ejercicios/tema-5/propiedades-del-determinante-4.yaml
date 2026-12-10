@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- determinante
+enunciado:
+  es: $A$ y $B$ son matrices cuadradas de orden $3$ con $|A| = 4$ y $|B| = -1$. ¿Cuánto vale $|AB|$?
+  en: $A$ and $B$ are square matrices of order $3$ with $|A| = 4$ and $|B| = -1$. What is $|AB|$?
+respuesta:
+  valor: '-4'
+pistas:
+- es: 'No hace falta conocer la matriz: usa las propiedades del determinante.'
+  en: 'You do not need the matrix: use the properties of determinants.'
+explicacion:
+  es: 'El determinante del producto es el producto de los determinantes: $|AB| = 4 \cdot (-1) = -4$. Es
+    una propiedad del [[determinante]].'
+  en: 'The determinant of the product is the product of the determinants: $|AB| = 4 \cdot (-1) = -4$.
+    It is a property of the [[determinante|determinant]].'

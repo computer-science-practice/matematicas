@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- determinante
+enunciado:
+  es: Calcula $\left|A\right|$ para $A = \begin{pmatrix} 0 & -3 \\ 5 & 7 \end{pmatrix}$.
+  en: Find $\left|A\right|$ for $A = \begin{pmatrix} 0 & -3 \\ 5 & 7 \end{pmatrix}$.
+respuesta:
+  valor: '15'
+pistas:
+- es: Producto de la diagonal principal menos producto de la otra diagonal.
+  en: Product of the main diagonal minus product of the other diagonal.
+explicacion:
+  es: '[[determinante|Determinante]] de orden $2$: $\begin{vmatrix} 0 & -3 \\ 5 & 7 \end{vmatrix} = 0
+    \cdot 7 - (-3) \cdot 5 = 15$.'
+  en: 'Order-$2$ [[determinante|determinant]]: $\begin{vmatrix} 0 & -3 \\ 5 & 7 \end{vmatrix} = 0 \cdot
+    7 - (-3) \cdot 5 = 15$.'

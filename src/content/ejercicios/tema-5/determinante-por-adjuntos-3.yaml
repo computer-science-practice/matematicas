@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- desarrollo-por-adjuntos
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 1 & 0 & 2 \\ -3 & 4 & 1 \\ 0 & 0 & 5 \end{vmatrix}$ desarrollando por la
+    fila o columna con más ceros.
+  en: Find $\begin{vmatrix} 1 & 0 & 2 \\ -3 & 4 & 1 \\ 0 & 0 & 5 \end{vmatrix}$ by expanding along the
+    row or column with the most zeros.
+respuesta:
+  valor: '20'
+pistas:
+- es: 'Desarrolla por la fila 3: solo hace falta el adjunto de los elementos distintos de $0$.'
+  en: 'Expand along row 3: you only need the cofactors of the non-zero entries.'
+- es: 'El signo del adjunto $A_{ij}$ es $(-1)^{i+j}$: tablero de ajedrez empezando por $+$.'
+  en: 'The sign of the cofactor $A_{ij}$ is $(-1)^{i+j}$: a chessboard starting with $+$.'
+explicacion:
+  es: 'Con el [[desarrollo-por-adjuntos|desarrollo por adjuntos]] por la fila 3: $|A| = 5 \cdot (+1) \begin{vmatrix}
+    1 & 0 \\ -3 & 4 \end{vmatrix} = 20$.'
+  en: 'With [[desarrollo-por-adjuntos|cofactor expansion]] along row 3: $|A| = 5 \cdot (+1) \begin{vmatrix}
+    1 & 0 \\ -3 & 4 \end{vmatrix} = 20$.'

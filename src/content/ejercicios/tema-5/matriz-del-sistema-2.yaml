@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: Escribe la matriz de coeficientes del sistema $\begin{cases} x + y - z = 5 \\ 3x + 2z = 1 \\ 2y
+    + z = -3 \end{cases}$.
+  en: Write the coefficient matrix of the system $\begin{cases} x + y - z = 5 \\ 3x + 2z = 1 \\ 2y + z
+    = -3 \end{cases}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '1'
+    - '-1'
+  - - '3'
+    - '0'
+    - '2'
+  - - '0'
+    - '2'
+    - '1'
+pistas:
+- es: Cada fila es una ecuación y cada columna, una incógnita (en el mismo orden). Si falta una incógnita,
+    su coeficiente es $0$.
+  en: Each row is an equation and each column, an unknown (in the same order). If an unknown is missing,
+    its coefficient is $0$.
+explicacion:
+  es: 'En forma matricial, los coeficientes van por filas: $\begin{pmatrix} 1 & 1 & -1 \\ 3 & 0 & 2 \\
+    0 & 2 & 1 \end{pmatrix}$. Es la [[matriz]] del sistema.'
+  en: 'In matrix form, the coefficients go by rows: $\begin{pmatrix} 1 & 1 & -1 \\ 3 & 0 & 2 \\ 0 & 2
+    & 1 \end{pmatrix}$. It is the [[matriz|matrix]] of the system.'

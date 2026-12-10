@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-inversa
+- desarrollo-por-adjuntos
+enunciado:
+  es: Calcula la inversa de $A = \begin{pmatrix} 1 & -1 & 0 \\ 2 & 0 & 1 \\ 0 & 1 & 1 \end{pmatrix}$.
+  en: Find the inverse of $A = \begin{pmatrix} 1 & -1 & 0 \\ 2 & 0 & 1 \\ 0 & 1 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '-1'
+    - '1'
+    - '-1'
+  - - '-2'
+    - '1'
+    - '-1'
+  - - '2'
+    - '-1'
+    - '2'
+pistas:
+- es: 'Determinante: $|A| = 1$. Como no es $0$, hay inversa.'
+  en: 'Determinant: $|A| = 1$. Since it is not $0$, the inverse exists.'
+- es: Después, la matriz de adjuntos (con los signos del tablero), su traspuesta y la división entre $|A|$.
+  en: Then the matrix of cofactors (with the chessboard signs), its transpose and division by $|A|$.
+explicacion:
+  es: 'Por la fórmula de la [[matriz-inversa|inversa]]: $|A| = 1$, $\operatorname{Adj} A = \begin{pmatrix}
+    -1 & -2 & 2 \\ 1 & 1 & -1 \\ -1 & -1 & 2 \end{pmatrix}$ ([[desarrollo-por-adjuntos|adjuntos]]), y
+    $A^{-1} = \dfrac{1}{1} (\operatorname{Adj} A)^T = \begin{pmatrix} -1 & 1 & -1 \\ -2 & 1 & -1 \\ 2
+    & -1 & 2 \end{pmatrix}$. Se comprueba con $A \, A^{-1} = I$.'
+  en: 'By the [[matriz-inversa|inverse]] formula: $|A| = 1$, $\operatorname{Adj} A = \begin{pmatrix} -1
+    & -2 & 2 \\ 1 & 1 & -1 \\ -1 & -1 & 2 \end{pmatrix}$ ([[desarrollo-por-adjuntos|cofactors]]), and
+    $A^{-1} = \dfrac{1}{1} (\operatorname{Adj} A)^T = \begin{pmatrix} -1 & 1 & -1 \\ -2 & 1 & -1 \\ 2
+    & -1 & 2 \end{pmatrix}$. Check with $A \, A^{-1} = I$.'

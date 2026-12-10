@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-cramer
+- determinante
+enunciado:
+  es: 'Resuelve por la regla de Cramer: $\begin{cases} x + 2y + 3z = 5 \\ 2x + y + z = 3 \\ x - y + 2z
+    = 4 \end{cases}$'
+  en: 'Solve using Cramer’s rule: $\begin{cases} x + 2y + 3z = 5 \\ 2x + y + z = 3 \\ x - y + 2z = 4 \end{cases}$'
+respuesta:
+  punto:
+  - 5/6
+  - -1/6
+  - 3/2
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: $|A| = -12$.
+  en: $|A| = -12$.
+- es: Para cada incógnita, cambia su columna por la de términos independientes y calcula ese determinante.
+  en: For each unknown, replace its column by the constant terms and find that determinant.
+explicacion:
+  es: 'Es un sistema de Cramer porque $|A| = -12 \ne 0$. Con la [[regla-de-cramer|regla de Cramer]] (cada
+    determinante por Sarrus): $x = \dfrac{-10}{-12} = \dfrac{5}{6}$, $y = \dfrac{2}{-12} = -\dfrac{1}{6}$,
+    $z = \dfrac{-18}{-12} = \dfrac{3}{2}$.'
+  en: 'It is a Cramer system because $|A| = -12 \ne 0$. With [[regla-de-cramer|Cramer’s rule]] (each determinant
+    by Sarrus): $x = \dfrac{-10}{-12} = \dfrac{5}{6}$, $y = \dfrac{2}{-12} = -\dfrac{1}{6}$, $z = \dfrac{-18}{-12}
+    = \dfrac{3}{2}$.'

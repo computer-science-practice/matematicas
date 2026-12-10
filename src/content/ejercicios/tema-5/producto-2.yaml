@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Calcula $AB$ con $A = \begin{pmatrix} 2 & 1 \\ 0 & -1 \\ 1 & 4 \end{pmatrix}$ y $B = \begin{pmatrix}
+    1 & 0 & 2 \\ -1 & 3 & 1 \end{pmatrix}$.
+  en: Find $AB$ with $A = \begin{pmatrix} 2 & 1 \\ 0 & -1 \\ 1 & 4 \end{pmatrix}$ and $B = \begin{pmatrix}
+    1 & 0 & 2 \\ -1 & 3 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '3'
+    - '5'
+  - - '1'
+    - '-3'
+    - '-1'
+  - - '-3'
+    - '12'
+    - '6'
+pistas:
+- es: 'Comprueba primero que se puede: $3 \times 2 \cdot 2 \times 3$ da una matriz $3 \times 3$.'
+  en: 'First check that it is possible: $3 \times 2 \cdot 2 \times 3$ gives a $3 \times 3$ matrix.'
+- es: Cada elemento es una fila de $A$ por una columna de $B$.
+  en: Each entry is a row of $A$ times a column of $B$.
+explicacion:
+  es: 'Con el [[producto-de-matrices|producto de matrices]], fila por columna. El elemento $(1, 1)$ es
+    $2 \cdot 1 + 1 \cdot (-1) = 1$, y así todos: $AB = \begin{pmatrix} 1 & 3 & 5 \\ 1 & -3 & -1 \\ -3
+    & 12 & 6 \end{pmatrix}$.'
+  en: 'With the [[producto-de-matrices|matrix product]], row times column. Entry $(1, 1)$ is $2 \cdot
+    1 + 1 \cdot (-1) = 1$, and likewise for all: $AB = \begin{pmatrix} 1 & 3 & 5 \\ 1 & -3 & -1 \\ -3
+    & 12 & 6 \end{pmatrix}$.'

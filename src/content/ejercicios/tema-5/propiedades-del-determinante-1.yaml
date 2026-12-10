@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- determinante
+enunciado:
+  es: $A$ es una matriz cuadrada de orden $3$ con $|A| = 4$. ¿Cuánto vale $|2A|$?
+  en: $A$ is a square matrix of order $3$ with $|A| = 4$. What is $|2A|$?
+respuesta:
+  valor: '32'
+pistas:
+- es: 'No hace falta conocer la matriz: usa las propiedades del determinante.'
+  en: 'You do not need the matrix: use the properties of determinants.'
+explicacion:
+  es: 'Al multiplicar por $2$ cada una de las $3$ filas, el determinante queda multiplicado por $2^3$:
+    $|2A| = 2^3 \cdot 4 = 32$. Es una propiedad del [[determinante]].'
+  en: 'Multiplying each of the $3$ rows by $2$ multiplies the determinant by $2^3$: $|2A| = 2^3 \cdot
+    4 = 32$. It is a property of the [[determinante|determinant]].'

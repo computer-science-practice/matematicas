@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: 'Despeja $X$ y calcúlala: $AX = X + B$, con $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$ y
+    $B = \begin{pmatrix} 2 & 1 \\ 1 & 0 \end{pmatrix}$.'
+  en: 'Solve for $X$ and compute it: $AX = X + B$, with $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$
+    and $B = \begin{pmatrix} 2 & 1 \\ 1 & 0 \end{pmatrix}$.'
+respuesta:
+  matriz:
+  - - '1'
+    - '1'
+  - - '0'
+    - '-1'
+pistas:
+- es: 'Primero despeja sin números: pasa $X$ a la izquierda y saca factor común: $(A - I)X$, no $(A -
+    1)X$.'
+  en: 'First solve without numbers: move $X$ to the left and factor it out: $(A - I)X$, not $(A - 1)X$.'
+- es: $AX - X = B \Rightarrow (A - I)X = B \Rightarrow X = (A - I)^{-1}B$.
+  en: $AX - X = B \Rightarrow (A - I)X = B \Rightarrow X = (A - I)^{-1}B$.
+explicacion:
+  es: 'Se despeja como en las [[ecuacion-matricial|ecuaciones matriciales]], multiplicando siempre por
+    el mismo lado: $AX - X = B \Rightarrow (A - I)X = B \Rightarrow X = (A - I)^{-1}B$. Con $A - I = \begin{pmatrix}
+    2 & 1 \\ 1 & 1 \end{pmatrix}, \quad (A - I)^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$,
+    sale $X = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix}$.'
+  en: 'Solve as with [[ecuacion-matricial|matrix equations]], always multiplying on the same side: $AX
+    - X = B \Rightarrow (A - I)X = B \Rightarrow X = (A - I)^{-1}B$. With $A - I = \begin{pmatrix} 2 &
+    1 \\ 1 & 1 \end{pmatrix}, \quad (A - I)^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$, you
+    get $X = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix}$.'

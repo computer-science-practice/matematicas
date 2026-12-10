@@ -22,5 +22,6 @@ por lo que vale la respuesta, no por cómo se escribe.
 6. [Funciones](tema-6/) · [examen](tema-6/examen/)
 7. [Funciones polinómicas](tema-7/) · [examen](tema-7/examen/)
 8. [Trigonometría](tema-8/) · [examen](tema-8/examen/)
+9. [Exponenciales y logaritmos](tema-9/) · [examen](tema-9/examen/)
 
 Los ejercicios de los demás temas están en preparación.

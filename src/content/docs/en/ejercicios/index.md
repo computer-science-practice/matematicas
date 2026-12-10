@@ -22,5 +22,6 @@ the value of the answer and not by how it is written.
 6. [Functions](tema-6/) · [exam](tema-6/examen/)
 7. [Polynomial functions](tema-7/) · [exam](tema-7/examen/)
 8. [Trigonometry](tema-8/) · [exam](tema-8/examen/)
+9. [Exponentials and logarithms](tema-9/) · [exam](tema-9/examen/)
 
 The exercises for the other topics are coming soon.

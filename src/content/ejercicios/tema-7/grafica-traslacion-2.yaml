@@ -4,10 +4,9 @@ conceptos:
 - transformaciones-de-funciones
 - funcion-cuadratica
 enunciado:
-  es: La curva azul (continua) es $y = x^2$ y la naranja (discontinua), una traslación suya. Escribe la
-    función de la naranja.
-  en: The blue curve (solid) is $y = x^2$ and the orange one (dashed), a translation of it. Write the
-    function of the orange one.
+  es: La curva continua es $y = x^2$ y la discontinua, una traslación suya. Escribe la función de la discontinua.
+  en: The solid curve is $y = x^2$ and the dashed one, a translation of it. Write the function of the
+    dashed one.
 figura:
   grafica:
     descripcion:

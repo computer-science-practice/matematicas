@@ -3,8 +3,8 @@ dificultad: alta
 conceptos:
 - composicion-de-funciones
 enunciado:
-  es: En la gráfica están $f$ (azul, continua) y $g$ (naranja, discontinua). ¿Cuánto vale $(g \circ f)(2)$?
-  en: The graph shows $f$ (blue, solid) and $g$ (orange, dashed). What is $(g \circ f)(2)$?
+  es: En la gráfica están $f$ (línea continua) y $g$ (línea discontinua). ¿Cuánto vale $(g \circ f)(2)$?
+  en: The graph shows $f$ (solid line) and $g$ (dashed line). What is $(g \circ f)(2)$?
 figura:
   grafica:
     descripcion:

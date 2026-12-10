@@ -1,7 +1,7 @@
 /* Gráficas (src/math/grafica.js): en la teoría y en los ejercicios. */
 .grafica {
 	--c0: var(--sl-color-accent);
-	--c1: #d9480f;
+	--c1: #1971c2;
 	--c2: #2b8a3e;
 	--c3: #862e9c;
 	margin-block: 1.5rem;
@@ -9,7 +9,7 @@
 }
 [data-theme='dark'] .grafica {
 	--c0: var(--sl-color-accent-high);
-	--c1: #ff8c5a;
+	--c1: #74c0fc;
 	--c2: #69db7c;
 	--c3: #da77f2;
 }

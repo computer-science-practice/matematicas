@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- factorizacion-de-polinomios
+enunciado:
+  es: Calcula $\lim_{x \to 2} \dfrac{2x^2 - 3x - 2}{x^2 - 4}$.
+  en: Find $\lim_{x \to 2} \dfrac{2x^2 - 3x - 2}{x^2 - 4}$.
+respuesta:
+  valor: 5/4
+pistas:
+- es: 'Sale $\dfrac{0}{0}$: factoriza numerador y denominador, simplifica el factor común y vuelve a sustituir.'
+  en: 'You get $\dfrac{0}{0}$: factorise numerator and denominator, cancel the common factor and substitute
+    again.'
+explicacion:
+  es: Al sustituir sale $\dfrac{0}{0}$. Factorizando, $\dfrac{2x^2 - 3x - 2}{x^2 - 4} = \dfrac{(2x + 1)(x
+    - 2)}{(x + 2)(x - 2)}$, y para $x \ne 2$ es $\dfrac{2x + 1}{x + 2}$. Sustituyendo ahí, el límite es
+    $\dfrac{5}{4}$ ([[indeterminacion|indeterminación]]).
+  en: Substituting gives $\dfrac{0}{0}$. Factorising, $\dfrac{2x^2 - 3x - 2}{x^2 - 4} = \dfrac{(2x + 1)(x
+    - 2)}{(x + 2)(x - 2)}$, and for $x \ne 2$ it is $\dfrac{2x + 1}{x + 2}$. Substituting there, the limit
+    is $\dfrac{5}{4}$ ([[indeterminacion|indeterminate form]]).

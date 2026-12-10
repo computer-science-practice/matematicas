@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad
+- limite
+enunciado:
+  es: La función $f(x) = \dfrac{x^3 + 1}{x + 1}$ no existe en $x = -1$. ¿Qué valor hay que darle en ese
+    punto para que sea continua?
+  en: The function $f(x) = \dfrac{x^3 + 1}{x + 1}$ does not exist at $x = -1$. What value must it be given
+    at that point to make it continuous?
+respuesta:
+  valor: '3'
+pistas:
+- es: Hay que darle el valor del límite en ese punto.
+  en: It must be given the value of the limit at that point.
+explicacion:
+  es: Para $x \ne -1$, $f(x) = x^2 - x + 1$, así que $\lim_{x \to -1} f(x) = 3$. Definiendo $f(-1) = 3$,
+    la discontinuidad evitable desaparece ([[discontinuidad]]).
+  en: For $x \ne -1$, $f(x) = x^2 - x + 1$, so $\lim_{x \to -1} f(x) = 3$. Defining $f(-1) = 3$ removes
+    the removable discontinuity ([[discontinuidad|discontinuity]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \dfrac{5x^2 - 3}{2x^2 + x}$.
+  en: Find $\lim_{x \to +\infty} \dfrac{5x^2 - 3}{2x^2 + x}$.
+respuesta:
+  valor: 5/2
+pistas:
+- es: 'Sale $\dfrac{\infty}{\infty}$: compara los grados del numerador y del denominador.'
+  en: 'You get $\dfrac{\infty}{\infty}$: compare the degrees of the numerator and the denominator.'
+explicacion:
+  es: 'Es $\dfrac{\infty}{\infty}$; mismo grado: cociente de los coeficientes principales, así que el
+    límite es $\dfrac{5}{2}$ ([[indeterminacion|indeterminación]]).'
+  en: 'It is $\dfrac{\infty}{\infty}$; same degree: quotient of the leading coefficients, so the limit
+    is $\dfrac{5}{2}$ ([[indeterminacion|indeterminate form]]).'

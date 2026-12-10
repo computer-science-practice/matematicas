@@ -1,0 +1,49 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-en-el-infinito
+enunciado:
+  es: ¿Cuánto vale $\lim_{x \to 0^+} \ln x$?
+  en: What is $\lim_{x \to 0^+} \ln x$?
+opciones:
+- texto:
+    es: Vale $+\infty$
+    en: It is $+\infty$
+  porque:
+    es: 'No. Al acercarse $x$ a $0$ por la derecha, $\ln x$ baja sin límite: el eje $Y$ es su asíntota
+      vertical. Vale $-\infty$.'
+    en: 'No. As $x$ approaches $0$ from the right, $\ln x$ goes down without bound: the $Y$ axis is its
+      vertical asymptote. It is $-\infty$.'
+- texto:
+    es: Vale $-\infty$
+    en: It is $-\infty$
+  correcta: true
+  porque:
+    es: 'Al acercarse $x$ a $0$ por la derecha, $\ln x$ baja sin límite: el eje $Y$ es su asíntota vertical.
+      Vale $-\infty$.'
+    en: 'As $x$ approaches $0$ from the right, $\ln x$ goes down without bound: the $Y$ axis is its vertical
+      asymptote. It is $-\infty$.'
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  porque:
+    es: 'No. Al acercarse $x$ a $0$ por la derecha, $\ln x$ baja sin límite: el eje $Y$ es su asíntota
+      vertical. Vale $-\infty$.'
+    en: 'No. As $x$ approaches $0$ from the right, $\ln x$ goes down without bound: the $Y$ axis is its
+      vertical asymptote. It is $-\infty$.'
+- texto:
+    es: No existe porque los laterales son distintos
+    en: It does not exist because the one-sided limits differ
+  porque:
+    es: 'No. Al acercarse $x$ a $0$ por la derecha, $\ln x$ baja sin límite: el eje $Y$ es su asíntota
+      vertical. Vale $-\infty$.'
+    en: 'No. As $x$ approaches $0$ from the right, $\ln x$ goes down without bound: the $Y$ axis is its
+      vertical asymptote. It is $-\infty$.'
+pistas:
+- es: Recuerda la gráfica del logaritmo cerca de $0$.
+  en: Remember the graph of the logarithm near $0$.
+explicacion:
+  es: 'Al acercarse $x$ a $0$ por la derecha, $\ln x$ baja sin límite: el eje $Y$ es su asíntota vertical.
+    Vale $-\infty$. Ver [[limites-en-el-infinito|límites infinitos y en el infinito]].'
+  en: 'As $x$ approaches $0$ from the right, $\ln x$ goes down without bound: the $Y$ axis is its vertical
+    asymptote. It is $-\infty$. See [[limites-en-el-infinito|infinite limits and limits at infinity]].'

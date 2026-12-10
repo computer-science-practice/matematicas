@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \dfrac{6x^3 + x}{2x - 4x^3}$.
+  en: Find $\lim_{x \to +\infty} \dfrac{6x^3 + x}{2x - 4x^3}$.
+respuesta:
+  valor: -3/2
+pistas:
+- es: 'Sale $\dfrac{\infty}{\infty}$: compara los grados del numerador y del denominador.'
+  en: 'You get $\dfrac{\infty}{\infty}$: compare the degrees of the numerator and the denominator.'
+explicacion:
+  es: 'Es $\dfrac{\infty}{\infty}$; mismo grado: $\dfrac{6}{-4}$, así que el límite es $-\dfrac{3}{2}$
+    ([[indeterminacion|indeterminación]]).'
+  en: 'It is $\dfrac{\infty}{\infty}$; same degree: $\dfrac{6}{-4}$, so the limit is $-\dfrac{3}{2}$ ([[indeterminacion|indeterminate
+    form]]).'

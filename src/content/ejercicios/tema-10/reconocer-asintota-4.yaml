@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- asintota
+- discontinuidad
+enunciado:
+  es: ¿Qué asíntotas verticales tiene $f(x) = \ln(2 - x)$?
+  en: What vertical asymptotes does $f(x) = \ln(2 - x)$ have?
+opciones:
+- texto:
+    es: La recta $x = 2$
+    en: The line $x = 2$
+  correcta: true
+  porque:
+    es: 'El argumento $2 - x$ tiende a $0$ cuando $x \to 2^-$, y el logaritmo se va a $-\infty$: la asíntota
+      vertical es $x = 2$.'
+    en: 'The argument $2 - x$ tends to $0$ as $x \to 2^-$, and the logarithm goes to $-\infty$: the vertical
+      asymptote is $x = 2$.'
+- texto:
+    es: La recta $x = 0$
+    en: The line $x = 0$
+  porque:
+    es: 'No. El argumento $2 - x$ tiende a $0$ cuando $x \to 2^-$, y el logaritmo se va a $-\infty$: la
+      asíntota vertical es $x = 2$.'
+    en: 'No. The argument $2 - x$ tends to $0$ as $x \to 2^-$, and the logarithm goes to $-\infty$: the
+      vertical asymptote is $x = 2$.'
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: 'No. El argumento $2 - x$ tiende a $0$ cuando $x \to 2^-$, y el logaritmo se va a $-\infty$: la
+      asíntota vertical es $x = 2$.'
+    en: 'No. The argument $2 - x$ tends to $0$ as $x \to 2^-$, and the logarithm goes to $-\infty$: the
+      vertical asymptote is $x = 2$.'
+pistas:
+- es: Busca los ceros del denominador (o del argumento del logaritmo) y comprueba si el factor se simplifica.
+  en: Find the zeros of the denominator (or of the argument of the logarithm) and check whether the factor
+    cancels.
+explicacion:
+  es: 'El argumento $2 - x$ tiende a $0$ cuando $x \to 2^-$, y el logaritmo se va a $-\infty$: la asíntota
+    vertical es $x = 2$. Ver [[asintota]].'
+  en: 'The argument $2 - x$ tends to $0$ as $x \to 2^-$, and the logarithm goes to $-\infty$: the vertical
+    asymptote is $x = 2$. See [[asintota|asymptote]].'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- asintota
+enunciado:
+  es: ¿En qué recta $x = a$ tiene una asíntota vertical $f(x) = \dfrac{3}{x - 4}$? Da el valor de $a$.
+  en: On which line $x = a$ does $f(x) = \dfrac{3}{x - 4}$ have a vertical asymptote? Give the value of
+    $a$.
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Busca dónde se anula un denominador (sin que se anule también el numerador) o el argumento de un
+    logaritmo.
+  en: Look for where a denominator is zero (without the numerator also being zero) or where the argument
+    of a logarithm is zero.
+explicacion:
+  es: 'El denominador se anula en $x = 4$ y el numerador no: queda $\dfrac{3}{0}$: la asíntota vertical
+    es $x = 4$ ([[asintota]]).'
+  en: 'The denominator is zero at $x = 4$ and the numerator is not: you get $\dfrac{3}{0}$: the vertical
+    asymptote is $x = 4$ ([[asintota|asymptote]]).'

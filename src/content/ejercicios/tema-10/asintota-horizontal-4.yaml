@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- asintota
+- limites-en-el-infinito
+enunciado:
+  es: ¿Qué asíntota horizontal $y = L$ tiene $f(x) = e^x + 4$ cuando $x \to -\infty$? Da el valor de $L$.
+  en: What horizontal asymptote $y = L$ does $f(x) = e^x + 4$ have as $x \to -\infty$? Give the value
+    of $L$.
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Calcula el límite de $f$ en el infinito.
+  en: Find the limit of $f$ at infinity.
+explicacion:
+  es: 'Cuando $x \to -\infty$, $e^x \to 0$, así que $f(x) \to 4$: la asíntota horizontal es $y = 4$ ([[asintota]]).'
+  en: 'As $x \to -\infty$, $e^x \to 0$, so $f(x) \to 4$: the horizontal asymptote is $y = 4$ ([[asintota|asymptote]]).'

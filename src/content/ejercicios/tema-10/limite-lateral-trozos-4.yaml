@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} 2x + 1 & \text{si } x \le -1 \\ x^2 & \text{si } x > -1 \end{cases}$,
+    calcula $\lim_{x \to -1^+} f(x)$.
+  en: With $f(x) = \begin{cases} 2x + 1 & \text{if } x \le -1 \\ x^2 & \text{if } x > -1 \end{cases}$,
+    find $\lim_{x \to -1^+} f(x)$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'Por un lado solo cuentan los valores de $x$ de ese lado: usa la fórmula del trozo que les corresponde.'
+  en: 'From one side only the values of $x$ on that side count: use the formula of the piece they belong
+    to.'
+explicacion:
+  es: 'Por la derecha de $-1$ se usa $x^2$: el límite es $(-1)^2 = 1$ ([[limites-laterales|límites laterales]]).'
+  en: 'To the right of $-1$ use $x^2$: the limit is $(-1)^2 = 1$ ([[limites-laterales|one-sided limits]]).'

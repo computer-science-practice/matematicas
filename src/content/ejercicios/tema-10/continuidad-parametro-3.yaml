@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+- limites-laterales
+enunciado:
+  es: ¿Para qué valor de $k$ es continua en todo $\mathbb{R}$ la función $f(x) = \begin{cases} 2x - k
+    & \text{si } x < 0 \\ e^x & \text{si } x \ge 0 \end{cases}$?
+  en: For which value of $k$ is $f(x) = \begin{cases} 2x - k & \text{if } x < 0 \\ e^x & \text{if } x
+    \ge 0 \end{cases}$ continuous on all of $\mathbb{R}$?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'Cada trozo es continuo; solo hay que mirar el punto donde cambia la fórmula: los dos laterales
+    y el valor tienen que coincidir.'
+  en: 'Each piece is continuous; only the point where the formula changes matters: both one-sided limits
+    and the value must agree.'
+explicacion:
+  es: En $x = 0$, el límite por la izquierda es $-k$ y el de la derecha (que es también $f(0)$) es $1$.
+    Igualando, $k = -1$ ([[continuidad]]).
+  en: At $x = 0$, the left-hand limit is $-k$ and the right-hand one (which is also $f(0)$) is $1$. Setting
+    them equal, $k = -1$ ([[continuidad|continuity]]).

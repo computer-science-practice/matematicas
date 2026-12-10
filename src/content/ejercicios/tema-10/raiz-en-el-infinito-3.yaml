@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-en-el-infinito
+- valor-absoluto
+enunciado:
+  es: Calcula $\lim_{x \to -\infty} \dfrac{2x - 1}{\sqrt{x^2 + 5}}$.
+  en: Find $\lim_{x \to -\infty} \dfrac{2x - 1}{\sqrt{x^2 + 5}}$.
+respuesta:
+  valor: '-2'
+pistas:
+- es: 'Saca el término dominante de la raíz, con cuidado: $\sqrt{x^2} = |x|$.'
+  en: 'Take the dominant term out of the root, carefully: $\sqrt{x^2} = |x|$.'
+explicacion:
+  es: Cuando $x \to -\infty$, para $x < 0$, $\sqrt{x^2 + 5}$ se comporta como $|x| = -x$, y el cociente
+    tiende a $\dfrac{2x}{-x} = -2$ ([[limites-en-el-infinito|límites en el infinito]]).
+  en: As $x \to -\infty$, for $x < 0$, $\sqrt{x^2 + 5}$ behaves like $|x| = -x$, and the quotient tends
+    to $\dfrac{2x}{-x} = -2$ ([[limites-en-el-infinito|limits at infinity]]).

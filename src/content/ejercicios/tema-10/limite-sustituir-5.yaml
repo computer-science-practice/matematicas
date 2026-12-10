@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- calculo-de-limites
+- limite
+enunciado:
+  es: Calcula $\lim_{x \to \pi} \operatorname{sen} \dfrac{x}{2}$.
+  en: Find $\lim_{x \to \pi} \operatorname{sen} \dfrac{x}{2}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Si la función existe y es continua en el punto, basta con sustituir.
+  en: If the function exists and is continuous at the point, just substitute.
+explicacion:
+  es: 'La función es continua en $x = \pi$, así que el límite es su valor: $\operatorname{sen} \dfrac{\pi}{2}
+    = 1$ ([[calculo-de-limites|cálculo de límites]]).'
+  en: 'The function is continuous at $x = \pi$, so the limit is its value: $\operatorname{sen} \dfrac{\pi}{2}
+    = 1$ ([[calculo-de-limites|computing limits]]).'

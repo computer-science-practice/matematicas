@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad
+- limite
+enunciado:
+  es: La función $f(x) = \dfrac{x^2 + 2x - 8}{x - 2}$ no existe en $x = 2$. ¿Qué valor hay que darle en
+    ese punto para que sea continua?
+  en: The function $f(x) = \dfrac{x^2 + 2x - 8}{x - 2}$ does not exist at $x = 2$. What value must it
+    be given at that point to make it continuous?
+respuesta:
+  valor: '6'
+pistas:
+- es: Hay que darle el valor del límite en ese punto.
+  en: It must be given the value of the limit at that point.
+explicacion:
+  es: Para $x \ne 2$, $f(x) = x + 4$, así que $\lim_{x \to 2} f(x) = 6$. Definiendo $f(2) = 6$, la discontinuidad
+    evitable desaparece ([[discontinuidad]]).
+  en: For $x \ne 2$, $f(x) = x + 4$, so $\lim_{x \to 2} f(x) = 6$. Defining $f(2) = 6$ removes the removable
+    discontinuity ([[discontinuidad|discontinuity]]).

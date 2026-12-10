@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: Con $f(x) = \begin{cases} x^2 - 1 & \text{si } x < 2 \\ 3x - 4 & \text{si } x \ge 2 \end{cases}$,
+    ¿existe $\lim_{x \to 2} f(x)$?
+  en: With $f(x) = \begin{cases} x^2 - 1 & \text{if } x < 2 \\ 3x - 4 & \text{if } x \ge 2 \end{cases}$,
+    does $\lim_{x \to 2} f(x)$ exist?
+opciones:
+- texto:
+    es: Sí existe
+    en: Yes, it exists
+  porque:
+    es: Los dos laterales coinciden.
+    en: Both one-sided limits agree.
+- texto:
+    es: No existe
+    en: No, it does not exist
+  correcta: true
+  porque:
+    es: Por la izquierda se acerca a $3$ y por la derecha a $2$.
+    en: From the left it approaches $3$ and from the right $2$.
+pistas:
+- es: Calcula los dos límites laterales y compáralos.
+  en: Find both one-sided limits and compare them.
+explicacion:
+  es: 'Por la izquierda vale $3$ y por la derecha $2$: son distintos, así que el límite no existe (la
+    gráfica da un salto). Ver [[limites-laterales|límites laterales]].'
+  en: 'From the left it is $3$ and from the right $2$: they differ, so the limit does not exist (the graph
+    jumps). See [[limites-laterales|one-sided limits]].'

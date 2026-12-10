@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+- valor-absoluto
+enunciado:
+  es: Calcula $\lim_{x \to 1^-} \dfrac{x^2 - x}{|x - 1|}$.
+  en: Find $\lim_{x \to 1^-} \dfrac{x^2 - x}{|x - 1|}$.
+respuesta:
+  valor: '-1'
+pistas:
+- es: 'Quita el valor absoluto según el lado: $|t| = t$ si $t > 0$ y $|t| = -t$ si $t < 0$.'
+  en: 'Remove the absolute value according to the side: $|t| = t$ if $t > 0$ and $|t| = -t$ if $t < 0$.'
+explicacion:
+  es: Para $x < 1$, $|x - 1| = -(x - 1)$, así que $\dfrac{x(x - 1)}{-(x - 1)} = -x$, que tiende a $-1$
+    ([[limites-laterales|límites laterales]]).
+  en: For $x < 1$, $|x - 1| = -(x - 1)$, so $\dfrac{x(x - 1)}{-(x - 1)} = -x$, which tends to $-1$ ([[limites-laterales|one-sided
+    limits]]).

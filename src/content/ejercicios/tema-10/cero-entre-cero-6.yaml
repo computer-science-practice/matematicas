@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- factorizacion-de-polinomios
+enunciado:
+  es: Calcula $\lim_{x \to 1} \dfrac{x^3 - x}{x^2 - x}$.
+  en: Find $\lim_{x \to 1} \dfrac{x^3 - x}{x^2 - x}$.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Sale $\dfrac{0}{0}$: factoriza numerador y denominador, simplifica el factor común y vuelve a sustituir.'
+  en: 'You get $\dfrac{0}{0}$: factorise numerator and denominator, cancel the common factor and substitute
+    again.'
+explicacion:
+  es: Al sustituir sale $\dfrac{0}{0}$. Factorizando, $\dfrac{x^3 - x}{x^2 - x} = \dfrac{x(x - 1)(x +
+    1)}{x(x - 1)}$, y para $x \ne 1$ es $x + 1$. Sustituyendo ahí, el límite es $2$ ([[indeterminacion|indeterminación]]).
+  en: Substituting gives $\dfrac{0}{0}$. Factorising, $\dfrac{x^3 - x}{x^2 - x} = \dfrac{x(x - 1)(x +
+    1)}{x(x - 1)}$, and for $x \ne 1$ it is $x + 1$. Substituting there, the limit is $2$ ([[indeterminacion|indeterminate
+    form]]).

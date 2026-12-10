@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+- limites-laterales
+enunciado:
+  es: ¿Para qué valor de $k$ es continua en todo $\mathbb{R}$ la función $f(x) = \begin{cases} x - 3 &
+    \text{si } x < 1 \\ \ln x + k & \text{si } x \ge 1 \end{cases}$?
+  en: For which value of $k$ is $f(x) = \begin{cases} x - 3 & \text{if } x < 1 \\ \ln x + k & \text{if
+    } x \ge 1 \end{cases}$ continuous on all of $\mathbb{R}$?
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'Cada trozo es continuo; solo hay que mirar el punto donde cambia la fórmula: los dos laterales
+    y el valor tienen que coincidir.'
+  en: 'Each piece is continuous; only the point where the formula changes matters: both one-sided limits
+    and the value must agree.'
+explicacion:
+  es: En $x = 1$, el límite por la izquierda es $-2$ y el de la derecha (que es también $f(1)$) es $k$.
+    Igualando, $k = -2$ ([[continuidad]]).
+  en: At $x = 1$, the left-hand limit is $-2$ and the right-hand one (which is also $f(1)$) is $k$. Setting
+    them equal, $k = -2$ ([[continuidad|continuity]]).

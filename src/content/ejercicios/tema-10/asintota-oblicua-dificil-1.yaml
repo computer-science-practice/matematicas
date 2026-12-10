@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- asintota
+- division-de-polinomios
+enunciado:
+  es: Halla la asíntota oblicua $y = mx + n$ de $f(x) = \dfrac{x^3 + 2}{x^2 - 1}$.
+  en: Find the oblique asymptote $y = mx + n$ of $f(x) = \dfrac{x^3 + 2}{x^2 - 1}$.
+respuesta:
+  valor: x
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: 'El grado del numerador es uno más que el del denominador: divide y quédate con el cociente.'
+  en: 'The degree of the numerator is one more than that of the denominator: divide and keep the quotient.'
+explicacion:
+  es: Dividiendo, $f(x) = x + \dfrac{x + 2}{x^2 - 1}$; el resto tiene menor grado que el divisor, así
+    que esa fracción tiende a $0$. La asíntota es $y = x$ ([[asintota]]).
+  en: Dividing, $f(x) = x + \dfrac{x + 2}{x^2 - 1}$; the remainder has lower degree than the divisor,
+    so that fraction tends to $0$. The asymptote is $y = x$ ([[asintota|asymptote]]).

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: La ecuación $e^{-x} = x$ tiene una única solución. ¿En qué intervalo está?
+  en: The equation $e^{-x} = x$ has a single solution. In which interval is it?
+opciones:
+- texto:
+    es: En $[0, 1]$
+    en: In $[0, 1]$
+  correcta: true
+  porque:
+    es: '$f(0) > 0$ y $f(1) < 0$: cambia de signo.'
+    en: '$f(0) > 0$ and $f(1) < 0$: the sign changes.'
+- texto:
+    es: En $[1, 2]$
+    en: In $[1, 2]$
+  porque:
+    es: '$f(1) < 0$ y $f(2) < 0$: mismo signo.'
+    en: '$f(1) < 0$ and $f(2) < 0$: same sign.'
+- texto:
+    es: En $[-1, 0]$
+    en: In $[-1, 0]$
+  porque:
+    es: '$f(-1) > 0$ y $f(0) > 0$: mismo signo.'
+    en: '$f(-1) > 0$ and $f(0) > 0$: same sign.'
+pistas:
+- es: Pasa todo a un lado, $f(x) = 0$, y aplica el teorema de Bolzano a cada intervalo.
+  en: Move everything to one side, $f(x) = 0$, and apply Bolzano's theorem to each interval.
+explicacion:
+  es: 'Con $f(x) = e^{-x} - x$, continua donde está definida: $f(0) > 0$ y $f(1) < 0$, así que la solución
+    está en $[0, 1]$ ([[continuidad|teorema de Bolzano]]).'
+  en: 'With $f(x) = e^{-x} - x$, continuous where it is defined: $f(0) > 0$ and $f(1) < 0$, so the solution
+    lies in $[0, 1]$ ([[continuidad|Bolzano''s theorem]]).'

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: La ecuación $\ln x = 2 - x$ tiene una única solución. ¿En qué intervalo está?
+  en: The equation $\ln x = 2 - x$ has a single solution. In which interval is it?
+opciones:
+- texto:
+    es: En $[1, 2]$
+    en: In $[1, 2]$
+  correcta: true
+  porque:
+    es: '$f(1) < 0$ y $f(2) > 0$: cambia de signo.'
+    en: '$f(1) < 0$ and $f(2) > 0$: the sign changes.'
+- texto:
+    es: En $[2, 3]$
+    en: In $[2, 3]$
+  porque:
+    es: '$f(2) > 0$ y $f(3) > 0$: mismo signo.'
+    en: '$f(2) > 0$ and $f(3) > 0$: same sign.'
+- texto:
+    es: En $[3, 4]$
+    en: In $[3, 4]$
+  porque:
+    es: '$f(3) > 0$ y $f(4) > 0$: mismo signo.'
+    en: '$f(3) > 0$ and $f(4) > 0$: same sign.'
+pistas:
+- es: Pasa todo a un lado, $f(x) = 0$, y aplica el teorema de Bolzano a cada intervalo.
+  en: Move everything to one side, $f(x) = 0$, and apply Bolzano's theorem to each interval.
+explicacion:
+  es: 'Con $f(x) = \ln x + x - 2$, continua donde está definida: $f(1) < 0$ y $f(2) > 0$, así que la solución
+    está en $[1, 2]$ ([[continuidad|teorema de Bolzano]]).'
+  en: 'With $f(x) = \ln x + x - 2$, continuous where it is defined: $f(1) < 0$ and $f(2) > 0$, so the
+    solution lies in $[1, 2]$ ([[continuidad|Bolzano''s theorem]]).'

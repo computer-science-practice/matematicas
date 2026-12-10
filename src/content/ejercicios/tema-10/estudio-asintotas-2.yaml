@@ -1,0 +1,51 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asintota
+enunciado:
+  es: ¿Qué asíntotas tiene $f(x) = \dfrac{x^2 - 2x}{x + 1}$?
+  en: What asymptotes does $f(x) = \dfrac{x^2 - 2x}{x + 1}$ have?
+opciones:
+- texto:
+    es: Vertical $x = -1$ y oblicua $y = x - 3$
+    en: Vertical $x = -1$ and oblique $y = x - 3$
+  correcta: true
+  porque:
+    es: 'El denominador se anula en $-1$, donde el numerador vale $3$: vertical $x = -1$. El numerador
+      tiene un grado más: dividiendo, $\dfrac{x^2 - 2x}{x + 1} = x - 3 + \dfrac{3}{x + 1}$, así que la
+      oblicua es $y = x - 3$.'
+    en: 'The denominator is zero at $-1$, where the numerator is $3$: vertical $x = -1$. The numerator
+      has one more degree: dividing, $\dfrac{x^2 - 2x}{x + 1} = x - 3 + \dfrac{3}{x + 1}$, so the oblique
+      one is $y = x - 3$.'
+- texto:
+    es: Vertical $x = -1$ y horizontal $y = 1$
+    en: Vertical $x = -1$ and horizontal $y = 1$
+  porque:
+    es: 'No. El denominador se anula en $-1$, donde el numerador vale $3$: vertical $x = -1$. El numerador
+      tiene un grado más: dividiendo, $\dfrac{x^2 - 2x}{x + 1} = x - 3 + \dfrac{3}{x + 1}$, así que la
+      oblicua es $y = x - 3$.'
+    en: 'No. The denominator is zero at $-1$, where the numerator is $3$: vertical $x = -1$. The numerator
+      has one more degree: dividing, $\dfrac{x^2 - 2x}{x + 1} = x - 3 + \dfrac{3}{x + 1}$, so the oblique
+      one is $y = x - 3$.'
+- texto:
+    es: Verticales $x = 0$ y $x = -1$, y oblicua $y = x - 2$
+    en: Vertical $x = 0$ and $x = -1$, and oblique $y = x - 2$
+  porque:
+    es: 'No. El denominador se anula en $-1$, donde el numerador vale $3$: vertical $x = -1$. El numerador
+      tiene un grado más: dividiendo, $\dfrac{x^2 - 2x}{x + 1} = x - 3 + \dfrac{3}{x + 1}$, así que la
+      oblicua es $y = x - 3$.'
+    en: 'No. The denominator is zero at $-1$, where the numerator is $3$: vertical $x = -1$. The numerator
+      has one more degree: dividing, $\dfrac{x^2 - 2x}{x + 1} = x - 3 + \dfrac{3}{x + 1}$, so the oblique
+      one is $y = x - 3$.'
+pistas:
+- es: Busca verticales en los ceros del denominador; luego calcula el límite en $\pm\infty$ (horizontal)
+    o divide (oblicua).
+  en: Look for vertical ones at the zeros of the denominator; then find the limit at $\pm\infty$ (horizontal)
+    or divide (oblique).
+explicacion:
+  es: 'El denominador se anula en $-1$, donde el numerador vale $3$: vertical $x = -1$. El numerador tiene
+    un grado más: dividiendo, $\dfrac{x^2 - 2x}{x + 1} = x - 3 + \dfrac{3}{x + 1}$, así que la oblicua
+    es $y = x - 3$. Ver [[asintota]].'
+  en: 'The denominator is zero at $-1$, where the numerator is $3$: vertical $x = -1$. The numerator has
+    one more degree: dividing, $\dfrac{x^2 - 2x}{x + 1} = x - 3 + \dfrac{3}{x + 1}$, so the oblique one
+    is $y = x - 3$. See [[asintota|asymptote]].'

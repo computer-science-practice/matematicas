@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- calculo-de-limites
+- limite
+enunciado:
+  es: Calcula $\lim_{x \to 0} (\cos x + e^x)$.
+  en: Find $\lim_{x \to 0} (\cos x + e^x)$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Si la función existe y es continua en el punto, basta con sustituir.
+  en: If the function exists and is continuous at the point, just substitute.
+explicacion:
+  es: 'La función es continua en $x = 0$, así que el límite es su valor: $\cos 0 + e^0 = 1 + 1 = 2$ ([[calculo-de-limites|cálculo
+    de límites]]).'
+  en: 'The function is continuous at $x = 0$, so the limit is its value: $\cos 0 + e^0 = 1 + 1 = 2$ ([[calculo-de-limites|computing
+    limits]]).'

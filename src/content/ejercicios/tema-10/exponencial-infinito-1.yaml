@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-en-el-infinito
+- funcion-exponencial
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \dfrac{e^x + 1}{e^x - 1}$.
+  en: Find $\lim_{x \to +\infty} \dfrac{e^x + 1}{e^x - 1}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: En $+\infty$ divide entre la exponencial que crece; en $-\infty$ las exponenciales de base mayor
+    que $1$ tienden a $0$.
+  en: At $+\infty$ divide by the growing exponential; at $-\infty$ exponentials with base greater than
+    $1$ tend to $0$.
+explicacion:
+  es: 'Cuando $x \to +\infty$, divide arriba y abajo entre $e^x$: $\dfrac{1 + e^{-x}}{1 - e^{-x}} \to
+    \dfrac{1}{1}$: el límite es $1$ ([[limites-en-el-infinito|límites en el infinito]]).'
+  en: 'As $x \to +\infty$, divide top and bottom by $e^x$: $\dfrac{1 + e^{-x}}{1 - e^{-x}} \to \dfrac{1}{1}$:
+    the limit is $1$ ([[limites-en-el-infinito|limits at infinity]]).'

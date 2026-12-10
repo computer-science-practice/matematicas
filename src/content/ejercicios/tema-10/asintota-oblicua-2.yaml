@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota
+- division-de-polinomios
+enunciado:
+  es: Halla la asíntota oblicua $y = mx + n$ de $f(x) = \dfrac{2x^2 - 1}{x}$.
+  en: Find the oblique asymptote $y = mx + n$ of $f(x) = \dfrac{2x^2 - 1}{x}$.
+respuesta:
+  valor: 2x
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: 'El grado del numerador es uno más que el del denominador: la asíntota es el cociente de la división.'
+  en: 'The degree of the numerator is one more than that of the denominator: the asymptote is the quotient
+    of the division.'
+explicacion:
+  es: 'Dividiendo, $f(x) = 2x - \dfrac{1}{x}$, y la fracción tiende a $0$ en el infinito: la asíntota
+    es $y = 2x$ ([[asintota]]).'
+  en: 'Dividing, $f(x) = 2x - \dfrac{1}{x}$, and the fraction tends to $0$ at infinity: the asymptote
+    is $y = 2x$ ([[asintota|asymptote]]).'

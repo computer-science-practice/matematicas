@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- factorizacion-de-polinomios
+enunciado:
+  es: Calcula $\lim_{x \to 4} \dfrac{x^2 - 4x}{x^2 - 16}$.
+  en: Find $\lim_{x \to 4} \dfrac{x^2 - 4x}{x^2 - 16}$.
+respuesta:
+  valor: 1/2
+pistas:
+- es: 'Sale $\dfrac{0}{0}$: factoriza numerador y denominador, simplifica el factor común y vuelve a sustituir.'
+  en: 'You get $\dfrac{0}{0}$: factorise numerator and denominator, cancel the common factor and substitute
+    again.'
+explicacion:
+  es: Al sustituir sale $\dfrac{0}{0}$. Factorizando, $\dfrac{x^2 - 4x}{x^2 - 16} = \dfrac{x(x - 4)}{(x
+    + 4)(x - 4)}$, y para $x \ne 4$ es $\dfrac{x}{x + 4}$. Sustituyendo ahí, el límite es $\dfrac{1}{2}$
+    ([[indeterminacion|indeterminación]]).
+  en: Substituting gives $\dfrac{0}{0}$. Factorising, $\dfrac{x^2 - 4x}{x^2 - 16} = \dfrac{x(x - 4)}{(x
+    + 4)(x - 4)}$, and for $x \ne 4$ it is $\dfrac{x}{x + 4}$. Substituting there, the limit is $\dfrac{1}{2}$
+    ([[indeterminacion|indeterminate form]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿En qué conjunto es continua $f(x) = \ln(x + 1)$?
+  en: On which set is $f(x) = \ln(x + 1)$ continuous?
+respuesta:
+  intervalo: (-1; inf)
+pistas:
+- es: Las funciones elementales son continuas en todo su dominio.
+  en: Elementary functions are continuous on their whole domain.
+explicacion:
+  es: 'Un logaritmo es continuo en su dominio: $x + 1 > 0$. Es continua en $(-1, +\infty)$ ([[continuidad]]).'
+  en: 'A logarithm is continuous on its domain: $x + 1 > 0$. It is continuous on $(-1, +\infty)$ ([[continuidad|continuity]]).'

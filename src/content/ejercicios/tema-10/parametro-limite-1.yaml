@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- calculo-de-limites
+- indeterminacion
+enunciado:
+  es: ¿Qué valor debe tener $a$ para que $\lim_{x \to 2} \dfrac{x^2 + ax - 12}{x - 2}$ sea un número real?
+  en: What value must $a$ take for $\lim_{x \to 2} \dfrac{x^2 + ax - 12}{x - 2}$ to be a real number?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Calcula el límite dejando el parámetro como letra e impón la condición.
+  en: Find the limit keeping the parameter as a letter and impose the condition.
+explicacion:
+  es: 'Para que se cumpla, el numerador debe anularse en $x = 2$ para que no salga $\dfrac{k}{0}$: $4
+    + 2a - 12 = 0$, así que $a = 4$. Entonces el límite es $\lim_{x \to 2} (x + 6) = 8$ ([[calculo-de-limites|cálculo
+    de límites]]).'
+  en: 'For it to hold, the numerator must vanish at $x = 2$ so you do not get $\dfrac{k}{0}$: $4 + 2a
+    - 12 = 0$, so $a = 4$. Then the limit is $\lim_{x \to 2} (x + 6) = 8$ ([[calculo-de-limites|computing
+    limits]]).'

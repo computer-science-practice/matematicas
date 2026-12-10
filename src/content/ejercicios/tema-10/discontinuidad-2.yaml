@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discontinuidad
+enunciado:
+  es: ¿Qué tipo de discontinuidad tiene $f(x) = \begin{cases} x^2 - 1 & \text{si } x < 2 \\ 3x - 4 & \text{si
+    } x \ge 2 \end{cases}$ en $x = 2$?
+  en: What type of discontinuity does $f(x) = \begin{cases} x^2 - 1 & \text{if } x < 2 \\ 3x - 4 & \text{if
+    } x \ge 2 \end{cases}$ have at $x = 2$?
+opciones:
+- texto:
+    es: Discontinuidad evitable
+    en: Removable discontinuity
+  porque:
+    es: 'No: sería así si el límite existe y es finito, pero la función no existe o vale otra cosa.'
+    en: 'No: that would be if the limit exists and is finite, but the function does not exist there or
+      has another value.'
+- texto:
+    es: Discontinuidad de salto
+    en: Jump discontinuity
+  correcta: true
+  porque:
+    es: 'Sí: los laterales son finitos pero distintos.'
+    en: 'Yes: the one-sided limits are finite but different.'
+- texto:
+    es: Discontinuidad asintótica
+    en: Infinite (asymptotic) discontinuity
+  porque:
+    es: 'No: sería así si algún lateral es infinito.'
+    en: 'No: that would be if some one-sided limit is infinite.'
+pistas:
+- es: Calcula los límites laterales en el punto y compáralos con el valor de la función.
+  en: Find the one-sided limits at the point and compare them with the value of the function.
+explicacion:
+  es: 'Por la izquierda el límite es $3$ y por la derecha $2$: finitos y distintos, así que es de salto.
+    Ver [[discontinuidad]].'
+  en: 'From the left the limit is $3$ and from the right $2$: finite and different, so it is a jump. See
+    [[discontinuidad|discontinuity]].'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+- limites-laterales
+enunciado:
+  es: ¿Para qué valor de $k$ es continua en todo $\mathbb{R}$ la función $f(x) = \begin{cases} x^2 + k
+    & \text{si } x < 2 \\ 3x - 1 & \text{si } x \ge 2 \end{cases}$?
+  en: For which value of $k$ is $f(x) = \begin{cases} x^2 + k & \text{if } x < 2 \\ 3x - 1 & \text{if
+    } x \ge 2 \end{cases}$ continuous on all of $\mathbb{R}$?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'Cada trozo es continuo; solo hay que mirar el punto donde cambia la fórmula: los dos laterales
+    y el valor tienen que coincidir.'
+  en: 'Each piece is continuous; only the point where the formula changes matters: both one-sided limits
+    and the value must agree.'
+explicacion:
+  es: En $x = 2$, el límite por la izquierda es $4 + k$ y el de la derecha (que es también $f(2)$) es
+    $5$. Igualando, $k = 1$ ([[continuidad]]).
+  en: At $x = 2$, the left-hand limit is $4 + k$ and the right-hand one (which is also $f(2)$) is $5$.
+    Setting them equal, $k = 1$ ([[continuidad|continuity]]).

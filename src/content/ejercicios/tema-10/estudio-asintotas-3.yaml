@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asintota
+enunciado:
+  es: ¿Qué asíntotas tiene $f(x) = e^{-x} + 2$?
+  en: What asymptotes does $f(x) = e^{-x} + 2$ have?
+opciones:
+- texto:
+    es: Solo la horizontal $y = 2$ cuando $x \to +\infty$
+    en: Only the horizontal $y = 2$ as $x \to +\infty$
+  correcta: true
+  porque:
+    es: Es continua en $\mathbb{R}$, sin verticales. En $+\infty$, $e^{-x} \to 0$ y $f \to 2$; en $-\infty$,
+      $e^{-x}$ crece sin límite y no hay asíntota horizontal por ese lado.
+    en: It is continuous on $\mathbb{R}$, with no vertical ones. At $+\infty$, $e^{-x} \to 0$ and $f \to
+      2$; at $-\infty$, $e^{-x}$ grows without bound and there is no horizontal asymptote on that side.
+- texto:
+    es: La horizontal $y = 2$ por los dos lados
+    en: The horizontal $y = 2$ on both sides
+  porque:
+    es: No. Es continua en $\mathbb{R}$, sin verticales. En $+\infty$, $e^{-x} \to 0$ y $f \to 2$; en
+      $-\infty$, $e^{-x}$ crece sin límite y no hay asíntota horizontal por ese lado.
+    en: No. It is continuous on $\mathbb{R}$, with no vertical ones. At $+\infty$, $e^{-x} \to 0$ and
+      $f \to 2$; at $-\infty$, $e^{-x}$ grows without bound and there is no horizontal asymptote on that
+      side.
+- texto:
+    es: La horizontal $y = 2$ y la vertical $x = 0$
+    en: The horizontal $y = 2$ and the vertical $x = 0$
+  porque:
+    es: No. Es continua en $\mathbb{R}$, sin verticales. En $+\infty$, $e^{-x} \to 0$ y $f \to 2$; en
+      $-\infty$, $e^{-x}$ crece sin límite y no hay asíntota horizontal por ese lado.
+    en: No. It is continuous on $\mathbb{R}$, with no vertical ones. At $+\infty$, $e^{-x} \to 0$ and
+      $f \to 2$; at $-\infty$, $e^{-x}$ grows without bound and there is no horizontal asymptote on that
+      side.
+pistas:
+- es: Busca verticales en los ceros del denominador; luego calcula el límite en $\pm\infty$ (horizontal)
+    o divide (oblicua).
+  en: Look for vertical ones at the zeros of the denominator; then find the limit at $\pm\infty$ (horizontal)
+    or divide (oblique).
+explicacion:
+  es: Es continua en $\mathbb{R}$, sin verticales. En $+\infty$, $e^{-x} \to 0$ y $f \to 2$; en $-\infty$,
+    $e^{-x}$ crece sin límite y no hay asíntota horizontal por ese lado. Ver [[asintota]].
+  en: It is continuous on $\mathbb{R}$, with no vertical ones. At $+\infty$, $e^{-x} \to 0$ and $f \to
+    2$; at $-\infty$, $e^{-x}$ grows without bound and there is no horizontal asymptote on that side.
+    See [[asintota|asymptote]].

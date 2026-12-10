@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asintota
+enunciado:
+  es: ¿Qué asíntotas tiene $f(x) = \dfrac{x^3}{x^2 + 4}$?
+  en: What asymptotes does $f(x) = \dfrac{x^3}{x^2 + 4}$ have?
+opciones:
+- texto:
+    es: Solo la oblicua $y = x$
+    en: Only the oblique $y = x$
+  correcta: true
+  porque:
+    es: '$x^2 + 4$ nunca vale $0$: no hay verticales. Dividiendo, $\dfrac{x^3}{x^2 + 4} = x - \dfrac{4x}{x^2
+      + 4}$, y la fracción tiende a $0$: la oblicua es $y = x$.'
+    en: '$x^2 + 4$ is never $0$: there are no vertical ones. Dividing, $\dfrac{x^3}{x^2 + 4} = x - \dfrac{4x}{x^2
+      + 4}$, and the fraction tends to $0$: the oblique one is $y = x$.'
+- texto:
+    es: Verticales $x = \pm 2$ y oblicua $y = x$
+    en: Vertical $x = \pm 2$ and oblique $y = x$
+  porque:
+    es: 'No. $x^2 + 4$ nunca vale $0$: no hay verticales. Dividiendo, $\dfrac{x^3}{x^2 + 4} = x - \dfrac{4x}{x^2
+      + 4}$, y la fracción tiende a $0$: la oblicua es $y = x$.'
+    en: 'No. $x^2 + 4$ is never $0$: there are no vertical ones. Dividing, $\dfrac{x^3}{x^2 + 4} = x -
+      \dfrac{4x}{x^2 + 4}$, and the fraction tends to $0$: the oblique one is $y = x$.'
+- texto:
+    es: Solo la horizontal $y = 1$
+    en: Only the horizontal $y = 1$
+  porque:
+    es: 'No. $x^2 + 4$ nunca vale $0$: no hay verticales. Dividiendo, $\dfrac{x^3}{x^2 + 4} = x - \dfrac{4x}{x^2
+      + 4}$, y la fracción tiende a $0$: la oblicua es $y = x$.'
+    en: 'No. $x^2 + 4$ is never $0$: there are no vertical ones. Dividing, $\dfrac{x^3}{x^2 + 4} = x -
+      \dfrac{4x}{x^2 + 4}$, and the fraction tends to $0$: the oblique one is $y = x$.'
+pistas:
+- es: Busca verticales en los ceros del denominador; luego calcula el límite en $\pm\infty$ (horizontal)
+    o divide (oblicua).
+  en: Look for vertical ones at the zeros of the denominator; then find the limit at $\pm\infty$ (horizontal)
+    or divide (oblique).
+explicacion:
+  es: '$x^2 + 4$ nunca vale $0$: no hay verticales. Dividiendo, $\dfrac{x^3}{x^2 + 4} = x - \dfrac{4x}{x^2
+    + 4}$, y la fracción tiende a $0$: la oblicua es $y = x$. Ver [[asintota]].'
+  en: '$x^2 + 4$ is never $0$: there are no vertical ones. Dividing, $\dfrac{x^3}{x^2 + 4} = x - \dfrac{4x}{x^2
+    + 4}$, and the fraction tends to $0$: the oblique one is $y = x$. See [[asintota|asymptote]].'

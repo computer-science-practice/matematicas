@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- calculo-de-limites
+- indeterminacion
+enunciado:
+  es: ¿Qué valor debe tener $a$ para que $\lim_{x \to +\infty} \left(\sqrt{x^2 + ax} - x\right) = 5$?
+  en: What value must $a$ take so that $\lim_{x \to +\infty} \left(\sqrt{x^2 + ax} - x\right) = 5$?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Calcula el límite dejando el parámetro como letra e impón la condición.
+  en: Find the limit keeping the parameter as a letter and impose the condition.
+explicacion:
+  es: Para que se cumpla, con el conjugado queda $\dfrac{ax}{\sqrt{x^2 + ax} + x}$, cuyo límite es $\dfrac{a}{2}$;
+    $\dfrac{a}{2} = 5$ da $a = 10$ ([[calculo-de-limites|cálculo de límites]]).
+  en: For it to hold, with the conjugate you get $\dfrac{ax}{\sqrt{x^2 + ax} + x}$, whose limit is $\dfrac{a}{2}$;
+    $\dfrac{a}{2} = 5$ gives $a = 10$ ([[calculo-de-limites|computing limits]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- racionalizar
+enunciado:
+  es: Calcula $\lim_{x \to 1} \dfrac{x - 1}{\sqrt{x} - 1}$.
+  en: Find $\lim_{x \to 1} \dfrac{x - 1}{\sqrt{x} - 1}$.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Sale $\dfrac{0}{0}$ con una raíz: multiplica arriba y abajo por el conjugado.'
+  en: 'You get $\dfrac{0}{0}$ with a root: multiply top and bottom by the conjugate.'
+explicacion:
+  es: 'Sale $\dfrac{0}{0}$. Multiplicando por el conjugado: $\dfrac{(x - 1)\left(\sqrt{x} + 1\right)}{x
+    - 1} = \sqrt{x} + 1$, y al sustituir queda $2$ ([[indeterminacion|indeterminación]]).'
+  en: 'You get $\dfrac{0}{0}$. Multiplying by the conjugate: $\dfrac{(x - 1)\left(\sqrt{x} + 1\right)}{x
+    - 1} = \sqrt{x} + 1$, and substituting gives $2$ ([[indeterminacion|indeterminate form]]).'

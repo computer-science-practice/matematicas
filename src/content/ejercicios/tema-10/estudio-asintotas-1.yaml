@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asintota
+enunciado:
+  es: ¿Qué asíntotas tiene $f(x) = \dfrac{x^2}{x^2 - 1}$?
+  en: What asymptotes does $f(x) = \dfrac{x^2}{x^2 - 1}$ have?
+opciones:
+- texto:
+    es: Verticales $x = \pm 1$ y horizontal $y = 1$
+    en: Vertical $x = \pm 1$ and horizontal $y = 1$
+  correcta: true
+  porque:
+    es: 'El denominador se anula en $\pm 1$ y el numerador no: dos verticales. Los grados son iguales,
+      así que hay horizontal $y = \dfrac{1}{1} = 1$ y no puede haber oblicua.'
+    en: 'The denominator is zero at $\pm 1$ and the numerator is not: two vertical ones. The degrees are
+      equal, so there is a horizontal one $y = \dfrac{1}{1} = 1$ and there cannot be an oblique one.'
+- texto:
+    es: Verticales $x = \pm 1$ y oblicua $y = x$
+    en: Vertical $x = \pm 1$ and oblique $y = x$
+  porque:
+    es: 'No. El denominador se anula en $\pm 1$ y el numerador no: dos verticales. Los grados son iguales,
+      así que hay horizontal $y = \dfrac{1}{1} = 1$ y no puede haber oblicua.'
+    en: 'No. The denominator is zero at $\pm 1$ and the numerator is not: two vertical ones. The degrees
+      are equal, so there is a horizontal one $y = \dfrac{1}{1} = 1$ and there cannot be an oblique one.'
+- texto:
+    es: Vertical $x = 1$ y horizontal $y = 0$
+    en: Vertical $x = 1$ and horizontal $y = 0$
+  porque:
+    es: 'No. El denominador se anula en $\pm 1$ y el numerador no: dos verticales. Los grados son iguales,
+      así que hay horizontal $y = \dfrac{1}{1} = 1$ y no puede haber oblicua.'
+    en: 'No. The denominator is zero at $\pm 1$ and the numerator is not: two vertical ones. The degrees
+      are equal, so there is a horizontal one $y = \dfrac{1}{1} = 1$ and there cannot be an oblique one.'
+pistas:
+- es: Busca verticales en los ceros del denominador; luego calcula el límite en $\pm\infty$ (horizontal)
+    o divide (oblicua).
+  en: Look for vertical ones at the zeros of the denominator; then find the limit at $\pm\infty$ (horizontal)
+    or divide (oblique).
+explicacion:
+  es: 'El denominador se anula en $\pm 1$ y el numerador no: dos verticales. Los grados son iguales, así
+    que hay horizontal $y = \dfrac{1}{1} = 1$ y no puede haber oblicua. Ver [[asintota]].'
+  en: 'The denominator is zero at $\pm 1$ and the numerator is not: two vertical ones. The degrees are
+    equal, so there is a horizontal one $y = \dfrac{1}{1} = 1$ and there cannot be an oblique one. See
+    [[asintota|asymptote]].'

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-en-el-infinito
+- valor-absoluto
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \dfrac{\sqrt{9x^2 + 1}}{x + 4}$.
+  en: Find $\lim_{x \to +\infty} \dfrac{\sqrt{9x^2 + 1}}{x + 4}$.
+respuesta:
+  valor: '3'
+pistas:
+- es: 'Saca el término dominante de la raíz, con cuidado: $\sqrt{x^2} = |x|$.'
+  en: 'Take the dominant term out of the root, carefully: $\sqrt{x^2} = |x|$.'
+explicacion:
+  es: Cuando $x \to +\infty$, $\sqrt{9x^2 + 1}$ se comporta como $\sqrt{9x^2} = 3x$, y el cociente tiende
+    a $\dfrac{3x}{x} = 3$ ([[limites-en-el-infinito|límites en el infinito]]).
+  en: As $x \to +\infty$, $\sqrt{9x^2 + 1}$ behaves like $\sqrt{9x^2} = 3x$, and the quotient tends to
+    $\dfrac{3x}{x} = 3$ ([[limites-en-el-infinito|limits at infinity]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- discontinuidad
+- factorizacion-de-polinomios
+enunciado:
+  es: ¿Qué discontinuidades tiene $f(x) = \dfrac{x^2 - 3x + 2}{x^2 - 1}$?
+  en: What discontinuities does $f(x) = \dfrac{x^2 - 3x + 2}{x^2 - 1}$ have?
+opciones:
+- texto:
+    es: Evitable en $x = 1$ y asintótica en $x = -1$
+    en: Removable at $x = 1$ and infinite at $x = -1$
+  correcta: true
+  porque:
+    es: $\dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \dfrac{x - 2}{x + 1}$ para $x \ne 1$. En $x = 1$ el
+      límite es $-\dfrac{1}{2}$ (evitable); en $x = -1$ queda $\dfrac{-3}{0}$ (asintótica).
+    en: $\dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \dfrac{x - 2}{x + 1}$ for $x \ne 1$. At $x = 1$ the
+      limit is $-\dfrac{1}{2}$ (removable); at $x = -1$ you get $\dfrac{-3}{0}$ (infinite).
+- texto:
+    es: Asintótica en $x = 1$ y en $x = -1$
+    en: Infinite at $x = 1$ and at $x = -1$
+  porque:
+    es: No. $\dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \dfrac{x - 2}{x + 1}$ para $x \ne 1$. En $x = 1$
+      el límite es $-\dfrac{1}{2}$ (evitable); en $x = -1$ queda $\dfrac{-3}{0}$ (asintótica).
+    en: No. $\dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \dfrac{x - 2}{x + 1}$ for $x \ne 1$. At $x = 1$
+      the limit is $-\dfrac{1}{2}$ (removable); at $x = -1$ you get $\dfrac{-3}{0}$ (infinite).
+- texto:
+    es: Evitable en $x = 1$ y en $x = -1$
+    en: Removable at $x = 1$ and at $x = -1$
+  porque:
+    es: No. $\dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \dfrac{x - 2}{x + 1}$ para $x \ne 1$. En $x = 1$
+      el límite es $-\dfrac{1}{2}$ (evitable); en $x = -1$ queda $\dfrac{-3}{0}$ (asintótica).
+    en: No. $\dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \dfrac{x - 2}{x + 1}$ for $x \ne 1$. At $x = 1$
+      the limit is $-\dfrac{1}{2}$ (removable); at $x = -1$ you get $\dfrac{-3}{0}$ (infinite).
+pistas:
+- es: Factoriza, simplifica y calcula el límite en cada cero del denominador.
+  en: Factorise, cancel and find the limit at each zero of the denominator.
+explicacion:
+  es: $\dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \dfrac{x - 2}{x + 1}$ para $x \ne 1$. En $x = 1$ el límite
+    es $-\dfrac{1}{2}$ (evitable); en $x = -1$ queda $\dfrac{-3}{0}$ (asintótica). Ver [[discontinuidad]].
+  en: $\dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \dfrac{x - 2}{x + 1}$ for $x \ne 1$. At $x = 1$ the limit
+    is $-\dfrac{1}{2}$ (removable); at $x = -1$ you get $\dfrac{-3}{0}$ (infinite). See [[discontinuidad|discontinuity]].

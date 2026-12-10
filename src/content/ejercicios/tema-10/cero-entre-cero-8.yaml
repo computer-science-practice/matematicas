@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- factorizacion-de-polinomios
+enunciado:
+  es: Calcula $\lim_{x \to 3} \dfrac{x^3 - 3x^2}{x^2 - 9}$.
+  en: Find $\lim_{x \to 3} \dfrac{x^3 - 3x^2}{x^2 - 9}$.
+respuesta:
+  valor: 3/2
+pistas:
+- es: 'Sale $\dfrac{0}{0}$: factoriza numerador y denominador, simplifica el factor común y vuelve a sustituir.'
+  en: 'You get $\dfrac{0}{0}$: factorise numerator and denominator, cancel the common factor and substitute
+    again.'
+explicacion:
+  es: Al sustituir sale $\dfrac{0}{0}$. Factorizando, $\dfrac{x^3 - 3x^2}{x^2 - 9} = \dfrac{x^2(x - 3)}{(x
+    + 3)(x - 3)}$, y para $x \ne 3$ es $\dfrac{x^2}{x + 3}$. Sustituyendo ahí, el límite es $\dfrac{3}{2}$
+    ([[indeterminacion|indeterminación]]).
+  en: Substituting gives $\dfrac{0}{0}$. Factorising, $\dfrac{x^3 - 3x^2}{x^2 - 9} = \dfrac{x^2(x - 3)}{(x
+    + 3)(x - 3)}$, and for $x \ne 3$ it is $\dfrac{x^2}{x + 3}$. Substituting there, the limit is $\dfrac{3}{2}$
+    ([[indeterminacion|indeterminate form]]).

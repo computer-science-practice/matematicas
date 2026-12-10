@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-laterales
+- funcion-exponencial
+enunciado:
+  es: Calcula $\lim_{x \to 2^+} \dfrac{3}{1 + e^{1/(2 - x)}}$.
+  en: Find $\lim_{x \to 2^+} \dfrac{3}{1 + e^{1/(2 - x)}}$.
+respuesta:
+  valor: '3'
+pistas:
+- es: Mira el signo de $2 - x$ a la derecha de $2$.
+  en: Look at the sign of $2 - x$ to the right of $2$.
+explicacion:
+  es: 'A la derecha de $2$, $2 - x$ es negativo y pequeño: $\dfrac{1}{2 - x} \to -\infty$ y $e^{1/(2 -
+    x)} \to 0$. Queda $\dfrac{3}{1 + 0} = 3$ ([[limites-laterales|límites laterales]]).'
+  en: 'To the right of $2$, $2 - x$ is negative and small: $\dfrac{1}{2 - x} \to -\infty$ and $e^{1/(2
+    - x)} \to 0$. What is left is $\dfrac{3}{1 + 0} = 3$ ([[limites-laterales|one-sided limits]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad
+- limite
+enunciado:
+  es: La función $f(x) = \dfrac{x^2 - 5x}{x}$ no existe en $x = 0$. ¿Qué valor hay que darle en ese punto
+    para que sea continua?
+  en: The function $f(x) = \dfrac{x^2 - 5x}{x}$ does not exist at $x = 0$. What value must it be given
+    at that point to make it continuous?
+respuesta:
+  valor: '-5'
+pistas:
+- es: Hay que darle el valor del límite en ese punto.
+  en: It must be given the value of the limit at that point.
+explicacion:
+  es: Para $x \ne 0$, $f(x) = x - 5$, así que $\lim_{x \to 0} f(x) = -5$. Definiendo $f(0) = -5$, la discontinuidad
+    evitable desaparece ([[discontinuidad]]).
+  en: For $x \ne 0$, $f(x) = x - 5$, so $\lim_{x \to 0} f(x) = -5$. Defining $f(0) = -5$ removes the removable
+    discontinuity ([[discontinuidad|discontinuity]]).

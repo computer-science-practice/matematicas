@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- discontinuidad
+- factorizacion-de-polinomios
+enunciado:
+  es: ¿Qué discontinuidades tiene $f(x) = \dfrac{x - 2}{x^2 - 4x + 4}$?
+  en: What discontinuities does $f(x) = \dfrac{x - 2}{x^2 - 4x + 4}$ have?
+opciones:
+- texto:
+    es: Asintótica en $x = 2$
+    en: Infinite at $x = 2$
+  correcta: true
+  porque:
+    es: '$\dfrac{x - 2}{(x - 2)^2} = \dfrac{1}{x - 2}$ para $x \ne 2$: aunque el factor se simplifica
+      una vez, sigue quedando $\dfrac{1}{0}$. Es asintótica.'
+    en: '$\dfrac{x - 2}{(x - 2)^2} = \dfrac{1}{x - 2}$ for $x \ne 2$: although the factor cancels once,
+      you still get $\dfrac{1}{0}$. It is infinite.'
+- texto:
+    es: Evitable en $x = 2$
+    en: Removable at $x = 2$
+  porque:
+    es: 'No. $\dfrac{x - 2}{(x - 2)^2} = \dfrac{1}{x - 2}$ para $x \ne 2$: aunque el factor se simplifica
+      una vez, sigue quedando $\dfrac{1}{0}$. Es asintótica.'
+    en: 'No. $\dfrac{x - 2}{(x - 2)^2} = \dfrac{1}{x - 2}$ for $x \ne 2$: although the factor cancels
+      once, you still get $\dfrac{1}{0}$. It is infinite.'
+- texto:
+    es: De salto en $x = 2$
+    en: Jump at $x = 2$
+  porque:
+    es: 'No. $\dfrac{x - 2}{(x - 2)^2} = \dfrac{1}{x - 2}$ para $x \ne 2$: aunque el factor se simplifica
+      una vez, sigue quedando $\dfrac{1}{0}$. Es asintótica.'
+    en: 'No. $\dfrac{x - 2}{(x - 2)^2} = \dfrac{1}{x - 2}$ for $x \ne 2$: although the factor cancels
+      once, you still get $\dfrac{1}{0}$. It is infinite.'
+pistas:
+- es: Factoriza, simplifica y calcula el límite en cada cero del denominador.
+  en: Factorise, cancel and find the limit at each zero of the denominator.
+explicacion:
+  es: '$\dfrac{x - 2}{(x - 2)^2} = \dfrac{1}{x - 2}$ para $x \ne 2$: aunque el factor se simplifica una
+    vez, sigue quedando $\dfrac{1}{0}$. Es asintótica. Ver [[discontinuidad]].'
+  en: '$\dfrac{x - 2}{(x - 2)^2} = \dfrac{1}{x - 2}$ for $x \ne 2$: although the factor cancels once,
+    you still get $\dfrac{1}{0}$. It is infinite. See [[discontinuidad|discontinuity]].'

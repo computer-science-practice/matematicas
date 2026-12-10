@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-laterales
+- limites-en-el-infinito
+enunciado:
+  es: ¿Cuánto vale $\lim_{x \to 3^-} \dfrac{2}{x - 3}$?
+  en: What is $\lim_{x \to 3^-} \dfrac{2}{x - 3}$?
+opciones:
+- texto:
+    es: Vale $+\infty$
+    en: It is $+\infty$
+  porque:
+    es: 'No. Por la izquierda de $3$, $x - 3$ es negativo y muy pequeño: $\dfrac{2}{0^-} = -\infty$.'
+    en: 'No. To the left of $3$, $x - 3$ is negative and very small: $\dfrac{2}{0^-} = -\infty$.'
+- texto:
+    es: Vale $-\infty$
+    en: It is $-\infty$
+  correcta: true
+  porque:
+    es: 'Por la izquierda de $3$, $x - 3$ es negativo y muy pequeño: $\dfrac{2}{0^-} = -\infty$.'
+    en: 'To the left of $3$, $x - 3$ is negative and very small: $\dfrac{2}{0^-} = -\infty$.'
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  porque:
+    es: 'No. Por la izquierda de $3$, $x - 3$ es negativo y muy pequeño: $\dfrac{2}{0^-} = -\infty$.'
+    en: 'No. To the left of $3$, $x - 3$ is negative and very small: $\dfrac{2}{0^-} = -\infty$.'
+- texto:
+    es: No existe porque los laterales son distintos
+    en: It does not exist because the one-sided limits differ
+  porque:
+    es: 'No. Por la izquierda de $3$, $x - 3$ es negativo y muy pequeño: $\dfrac{2}{0^-} = -\infty$.'
+    en: 'No. To the left of $3$, $x - 3$ is negative and very small: $\dfrac{2}{0^-} = -\infty$.'
+pistas:
+- es: 'Sale $\dfrac{k}{0}$: el límite es infinito, y el signo depende del signo del denominador a ese
+    lado.'
+  en: 'You get $\dfrac{k}{0}$: the limit is infinite, and the sign depends on the sign of the denominator
+    on that side.'
+explicacion:
+  es: 'Por la izquierda de $3$, $x - 3$ es negativo y muy pequeño: $\dfrac{2}{0^-} = -\infty$. Ver [[limites-en-el-infinito|límites
+    infinitos y en el infinito]].'
+  en: 'To the left of $3$, $x - 3$ is negative and very small: $\dfrac{2}{0^-} = -\infty$. See [[limites-en-el-infinito|infinite
+    limits and limits at infinity]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-en-el-infinito
+enunciado:
+  es: ¿Cuánto vale $\lim_{x \to +\infty} (x^3 - 2x)$?
+  en: What is $\lim_{x \to +\infty} (x^3 - 2x)$?
+opciones:
+- texto:
+    es: Vale $+\infty$
+    en: It is $+\infty$
+  correcta: true
+  porque:
+    es: 'Manda el término de mayor grado, $x^3$, que crece sin límite: $+\infty$.'
+    en: 'The highest-degree term, $x^3$, dominates and grows without bound: $+\infty$.'
+- texto:
+    es: Vale $-\infty$
+    en: It is $-\infty$
+  porque:
+    es: 'No. Manda el término de mayor grado, $x^3$, que crece sin límite: $+\infty$.'
+    en: 'No. The highest-degree term, $x^3$, dominates and grows without bound: $+\infty$.'
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  porque:
+    es: 'No. Manda el término de mayor grado, $x^3$, que crece sin límite: $+\infty$.'
+    en: 'No. The highest-degree term, $x^3$, dominates and grows without bound: $+\infty$.'
+- texto:
+    es: No existe porque los laterales son distintos
+    en: It does not exist because the one-sided limits differ
+  porque:
+    es: 'No. Manda el término de mayor grado, $x^3$, que crece sin límite: $+\infty$.'
+    en: 'No. The highest-degree term, $x^3$, dominates and grows without bound: $+\infty$.'
+pistas:
+- es: Un polinomio en el infinito se comporta como su término de mayor grado.
+  en: At infinity a polynomial behaves like its highest-degree term.
+explicacion:
+  es: 'Manda el término de mayor grado, $x^3$, que crece sin límite: $+\infty$. Ver [[limites-en-el-infinito|límites
+    infinitos y en el infinito]].'
+  en: 'The highest-degree term, $x^3$, dominates and grows without bound: $+\infty$. See [[limites-en-el-infinito|infinite
+    limits and limits at infinity]].'

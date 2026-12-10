@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- asintota
+- discontinuidad
+enunciado:
+  es: ¿Qué asíntotas verticales tiene $f(x) = \dfrac{x^2 - 9}{x - 3}$?
+  en: What vertical asymptotes does $f(x) = \dfrac{x^2 - 9}{x - 3}$ have?
+opciones:
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: '$\dfrac{(x + 3)(x - 3)}{x - 3} = x + 3$ para $x \ne 3$: el límite en $3$ es $6$, finito. Es una
+      recta con un agujero, sin asíntota vertical.'
+    en: '$\dfrac{(x + 3)(x - 3)}{x - 3} = x + 3$ for $x \ne 3$: the limit at $3$ is $6$, finite. It is
+      a line with a hole, with no vertical asymptote.'
+- texto:
+    es: La recta $x = 3$
+    en: The line $x = 3$
+  porque:
+    es: 'No. $\dfrac{(x + 3)(x - 3)}{x - 3} = x + 3$ para $x \ne 3$: el límite en $3$ es $6$, finito.
+      Es una recta con un agujero, sin asíntota vertical.'
+    en: 'No. $\dfrac{(x + 3)(x - 3)}{x - 3} = x + 3$ for $x \ne 3$: the limit at $3$ is $6$, finite. It
+      is a line with a hole, with no vertical asymptote.'
+- texto:
+    es: La recta $x = -3$
+    en: The line $x = -3$
+  porque:
+    es: 'No. $\dfrac{(x + 3)(x - 3)}{x - 3} = x + 3$ para $x \ne 3$: el límite en $3$ es $6$, finito.
+      Es una recta con un agujero, sin asíntota vertical.'
+    en: 'No. $\dfrac{(x + 3)(x - 3)}{x - 3} = x + 3$ for $x \ne 3$: the limit at $3$ is $6$, finite. It
+      is a line with a hole, with no vertical asymptote.'
+pistas:
+- es: Busca los ceros del denominador (o del argumento del logaritmo) y comprueba si el factor se simplifica.
+  en: Find the zeros of the denominator (or of the argument of the logarithm) and check whether the factor
+    cancels.
+explicacion:
+  es: '$\dfrac{(x + 3)(x - 3)}{x - 3} = x + 3$ para $x \ne 3$: el límite en $3$ es $6$, finito. Es una
+    recta con un agujero, sin asíntota vertical. Ver [[asintota]].'
+  en: '$\dfrac{(x + 3)(x - 3)}{x - 3} = x + 3$ for $x \ne 3$: the limit at $3$ is $6$, finite. It is a
+    line with a hole, with no vertical asymptote. See [[asintota|asymptote]].'

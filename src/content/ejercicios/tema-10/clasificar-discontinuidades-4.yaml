@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- discontinuidad
+- factorizacion-de-polinomios
+enunciado:
+  es: ¿Qué discontinuidades tiene $f(x) = \dfrac{|x + 3|}{x^2 + 3x}$?
+  en: What discontinuities does $f(x) = \dfrac{|x + 3|}{x^2 + 3x}$ have?
+opciones:
+- texto:
+    es: De salto en $x = -3$ y asintótica en $x = 0$
+    en: Jump at $x = -3$ and infinite at $x = 0$
+  correcta: true
+  porque:
+    es: Es $\dfrac{|x + 3|}{x(x + 3)}$. Junto a $-3$, $\dfrac{|x + 3|}{x + 3}$ vale $\pm 1$, así que los
+      laterales son $\dfrac{-1}{-3} = \dfrac{1}{3}$ y $-\dfrac{1}{3}$ (salto). En $x = 0$ queda $\dfrac{3}{0}$
+      (asintótica).
+    en: It is $\dfrac{|x + 3|}{x(x + 3)}$. Near $-3$, $\dfrac{|x + 3|}{x + 3}$ is $\pm 1$, so the one-sided
+      limits are $\dfrac{-1}{-3} = \dfrac{1}{3}$ and $-\dfrac{1}{3}$ (jump). At $x = 0$ you get $\dfrac{3}{0}$
+      (infinite).
+- texto:
+    es: Evitable en $x = -3$ y asintótica en $x = 0$
+    en: Removable at $x = -3$ and infinite at $x = 0$
+  porque:
+    es: No. Es $\dfrac{|x + 3|}{x(x + 3)}$. Junto a $-3$, $\dfrac{|x + 3|}{x + 3}$ vale $\pm 1$, así que
+      los laterales son $\dfrac{-1}{-3} = \dfrac{1}{3}$ y $-\dfrac{1}{3}$ (salto). En $x = 0$ queda $\dfrac{3}{0}$
+      (asintótica).
+    en: No. It is $\dfrac{|x + 3|}{x(x + 3)}$. Near $-3$, $\dfrac{|x + 3|}{x + 3}$ is $\pm 1$, so the
+      one-sided limits are $\dfrac{-1}{-3} = \dfrac{1}{3}$ and $-\dfrac{1}{3}$ (jump). At $x = 0$ you
+      get $\dfrac{3}{0}$ (infinite).
+- texto:
+    es: Asintóticas en $x = -3$ y en $x = 0$
+    en: Infinite at $x = -3$ and at $x = 0$
+  porque:
+    es: No. Es $\dfrac{|x + 3|}{x(x + 3)}$. Junto a $-3$, $\dfrac{|x + 3|}{x + 3}$ vale $\pm 1$, así que
+      los laterales son $\dfrac{-1}{-3} = \dfrac{1}{3}$ y $-\dfrac{1}{3}$ (salto). En $x = 0$ queda $\dfrac{3}{0}$
+      (asintótica).
+    en: No. It is $\dfrac{|x + 3|}{x(x + 3)}$. Near $-3$, $\dfrac{|x + 3|}{x + 3}$ is $\pm 1$, so the
+      one-sided limits are $\dfrac{-1}{-3} = \dfrac{1}{3}$ and $-\dfrac{1}{3}$ (jump). At $x = 0$ you
+      get $\dfrac{3}{0}$ (infinite).
+pistas:
+- es: Factoriza, simplifica y calcula el límite en cada cero del denominador.
+  en: Factorise, cancel and find the limit at each zero of the denominator.
+explicacion:
+  es: Es $\dfrac{|x + 3|}{x(x + 3)}$. Junto a $-3$, $\dfrac{|x + 3|}{x + 3}$ vale $\pm 1$, así que los
+    laterales son $\dfrac{-1}{-3} = \dfrac{1}{3}$ y $-\dfrac{1}{3}$ (salto). En $x = 0$ queda $\dfrac{3}{0}$
+    (asintótica). Ver [[discontinuidad]].
+  en: It is $\dfrac{|x + 3|}{x(x + 3)}$. Near $-3$, $\dfrac{|x + 3|}{x + 3}$ is $\pm 1$, so the one-sided
+    limits are $\dfrac{-1}{-3} = \dfrac{1}{3}$ and $-\dfrac{1}{3}$ (jump). At $x = 0$ you get $\dfrac{3}{0}$
+    (infinite). See [[discontinuidad|discontinuity]].

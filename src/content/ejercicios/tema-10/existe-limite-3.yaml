@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: Con $f(x) = \begin{cases} e^x & \text{si } x < 0 \\ \cos x & \text{si } x \ge 0 \end{cases}$, ¿existe
+    $\lim_{x \to 0} f(x)$?
+  en: With $f(x) = \begin{cases} e^x & \text{if } x < 0 \\ \cos x & \text{if } x \ge 0 \end{cases}$, does
+    $\lim_{x \to 0} f(x)$ exist?
+opciones:
+- texto:
+    es: Sí existe y vale $1$
+    en: Yes, it exists and equals $1$
+  correcta: true
+  porque:
+    es: Por la izquierda y por la derecha se acerca a $1$.
+    en: From the left and from the right it approaches $1$.
+- texto:
+    es: No existe
+    en: No, it does not exist
+  porque:
+    es: Los laterales son distintos.
+    en: The one-sided limits are different.
+pistas:
+- es: Calcula los dos límites laterales y compáralos.
+  en: Find both one-sided limits and compare them.
+explicacion:
+  es: 'Por la izquierda vale $1$ y por la derecha $1$: coinciden, así que el límite existe y vale $1$.
+    Ver [[limites-laterales|límites laterales]].'
+  en: 'From the left it is $1$ and from the right $1$: they agree, so the limit exists and equals $1$.
+    See [[limites-laterales|one-sided limits]].'

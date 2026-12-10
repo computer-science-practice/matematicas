@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \left(5 + \dfrac{3}{x}\right)$.
+  en: Find $\lim_{x \to +\infty} \left(5 + \dfrac{3}{x}\right)$.
+respuesta:
+  valor: '5'
+pistas:
+- es: 'Recuerda los límites básicos: $\dfrac{k}{\pm\infty} = 0$, $e^x \to 0$ cuando $x \to -\infty$.'
+  en: 'Remember the basic limits: $\dfrac{k}{\pm\infty} = 0$, $e^x \to 0$ as $x \to -\infty$.'
+explicacion:
+  es: 'Cuando $x \to +\infty$, $\dfrac{3}{x}$ tiende a $0$, así que queda $5$: el límite es $5$ ([[limites-en-el-infinito|límites
+    en el infinito]]).'
+  en: 'As $x \to +\infty$, $\dfrac{3}{x}$ tends to $0$, so $5$ is left: the limit is $5$ ([[limites-en-el-infinito|limits
+    at infinity]]).'

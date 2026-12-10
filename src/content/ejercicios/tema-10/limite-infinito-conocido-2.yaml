@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to -\infty} e^x$.
+  en: Find $\lim_{x \to -\infty} e^x$.
+respuesta:
+  valor: '0'
+pistas:
+- es: 'Recuerda los límites básicos: $\dfrac{k}{\pm\infty} = 0$, $e^x \to 0$ cuando $x \to -\infty$.'
+  en: 'Remember the basic limits: $\dfrac{k}{\pm\infty} = 0$, $e^x \to 0$ as $x \to -\infty$.'
+explicacion:
+  es: 'Cuando $x \to -\infty$, la exponencial se acerca a su asíntota $y = 0$ por la izquierda: el límite
+    es $0$ ([[limites-en-el-infinito|límites en el infinito]]).'
+  en: 'As $x \to -\infty$, the exponential approaches its asymptote $y = 0$ on the left: the limit is
+    $0$ ([[limites-en-el-infinito|limits at infinity]]).'

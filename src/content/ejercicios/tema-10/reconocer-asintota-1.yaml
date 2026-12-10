@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- asintota
+- discontinuidad
+enunciado:
+  es: ¿Qué asíntotas verticales tiene $f(x) = \dfrac{x + 2}{x^2 - 4}$?
+  en: What vertical asymptotes does $f(x) = \dfrac{x + 2}{x^2 - 4}$ have?
+opciones:
+- texto:
+    es: Solo $x = 2$
+    en: Only $x = 2$
+  correcta: true
+  porque:
+    es: '$\dfrac{x + 2}{(x + 2)(x - 2)} = \dfrac{1}{x - 2}$ para $x \ne -2$: en $x = -2$ la discontinuidad
+      es evitable (el límite es $-\dfrac{1}{4}$) y solo $x = 2$ es asíntota vertical.'
+    en: '$\dfrac{x + 2}{(x + 2)(x - 2)} = \dfrac{1}{x - 2}$ for $x \ne -2$: at $x = -2$ the discontinuity
+      is removable (the limit is $-\dfrac{1}{4}$) and only $x = 2$ is a vertical asymptote.'
+- texto:
+    es: Las rectas $x = 2$ y $x = -2$
+    en: The lines $x = 2$ and $x = -2$
+  porque:
+    es: 'No. $\dfrac{x + 2}{(x + 2)(x - 2)} = \dfrac{1}{x - 2}$ para $x \ne -2$: en $x = -2$ la discontinuidad
+      es evitable (el límite es $-\dfrac{1}{4}$) y solo $x = 2$ es asíntota vertical.'
+    en: 'No. $\dfrac{x + 2}{(x + 2)(x - 2)} = \dfrac{1}{x - 2}$ for $x \ne -2$: at $x = -2$ the discontinuity
+      is removable (the limit is $-\dfrac{1}{4}$) and only $x = 2$ is a vertical asymptote.'
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: 'No. $\dfrac{x + 2}{(x + 2)(x - 2)} = \dfrac{1}{x - 2}$ para $x \ne -2$: en $x = -2$ la discontinuidad
+      es evitable (el límite es $-\dfrac{1}{4}$) y solo $x = 2$ es asíntota vertical.'
+    en: 'No. $\dfrac{x + 2}{(x + 2)(x - 2)} = \dfrac{1}{x - 2}$ for $x \ne -2$: at $x = -2$ the discontinuity
+      is removable (the limit is $-\dfrac{1}{4}$) and only $x = 2$ is a vertical asymptote.'
+pistas:
+- es: Busca los ceros del denominador (o del argumento del logaritmo) y comprueba si el factor se simplifica.
+  en: Find the zeros of the denominator (or of the argument of the logarithm) and check whether the factor
+    cancels.
+explicacion:
+  es: '$\dfrac{x + 2}{(x + 2)(x - 2)} = \dfrac{1}{x - 2}$ para $x \ne -2$: en $x = -2$ la discontinuidad
+    es evitable (el límite es $-\dfrac{1}{4}$) y solo $x = 2$ es asíntota vertical. Ver [[asintota]].'
+  en: '$\dfrac{x + 2}{(x + 2)(x - 2)} = \dfrac{1}{x - 2}$ for $x \ne -2$: at $x = -2$ the discontinuity
+    is removable (the limit is $-\dfrac{1}{4}$) and only $x = 2$ is a vertical asymptote. See [[asintota|asymptote]].'

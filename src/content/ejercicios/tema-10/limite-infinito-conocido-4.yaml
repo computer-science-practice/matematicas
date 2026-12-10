@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \left(2 - e^{-x}\right)$.
+  en: Find $\lim_{x \to +\infty} \left(2 - e^{-x}\right)$.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Recuerda los límites básicos: $\dfrac{k}{\pm\infty} = 0$, $e^x \to 0$ cuando $x \to -\infty$.'
+  en: 'Remember the basic limits: $\dfrac{k}{\pm\infty} = 0$, $e^x \to 0$ as $x \to -\infty$.'
+explicacion:
+  es: 'Cuando $x \to +\infty$, $e^{-x} = \dfrac{1}{e^x}$ tiende a $0$, así que queda $2$: el límite es
+    $2$ ([[limites-en-el-infinito|límites en el infinito]]).'
+  en: 'As $x \to +\infty$, $e^{-x} = \dfrac{1}{e^x}$ tends to $0$, so $2$ is left: the limit is $2$ ([[limites-en-el-infinito|limits
+    at infinity]]).'

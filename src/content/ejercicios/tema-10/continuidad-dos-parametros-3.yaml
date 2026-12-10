@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- continuidad
+- funcion-definida-a-trozos
+- sistema-de-ecuaciones
+enunciado:
+  es: ¿Para qué valores de $a$ y $b$ es continua en todo $\mathbb{R}$ la función $f(x) = \begin{cases}
+    ax + 1 & \text{si } x < 1 \\ x^2 + b & \text{si } 1 \le x < 3 \\ 2x + a & \text{si } x \ge 3 \end{cases}$?
+  en: For which values of $a$ and $b$ is $f(x) = \begin{cases} ax + 1 & \text{if } x < 1 \\ x^2 + b &
+    \text{if } 1 \le x < 3 \\ 2x + a & \text{if } x \ge 3 \end{cases}$ continuous on all of $\mathbb{R}$?
+opciones:
+- texto:
+    es: Para ningún par de valores
+    en: For no pair of values
+  correcta: true
+  porque:
+    es: Las dos condiciones son incompatibles.
+    en: The two conditions are incompatible.
+- texto:
+    es: Solo para $a = b = 0$
+    en: Only for $a = b = 0$
+  porque:
+    es: Con $a = b = 0$, en $x = 3$ queda $9 = 6$, que es falso.
+    en: With $a = b = 0$, at $x = 3$ you get $9 = 6$, which is false.
+- texto:
+    es: Para cualquier $a$, tomando $b = a$
+    en: For any $a$, taking $b = a$
+  porque:
+    es: Eso arregla $x = 1$, pero en $x = 3$ queda $9 + a = 6 + a$, que es falso.
+    en: That fixes $x = 1$, but at $x = 3$ you get $9 + a = 6 + a$, which is false.
+pistas:
+- es: Impón la continuidad en $x = 1$ y en $x = 3$ y resuelve el sistema.
+  en: Require continuity at $x = 1$ and at $x = 3$ and solve the system.
+explicacion:
+  es: 'En $x = 1$: $a + 1 = 1 + b$. En $x = 3$: $9 + b = 6 + a$. De la primera, $a = b$; entonces $9 +
+    a = 6 + a$, que es imposible: no hay ningún par que lo cumpla ([[continuidad]]).'
+  en: 'At $x = 1$: $a + 1 = 1 + b$. At $x = 3$: $9 + b = 6 + a$. From the first, $a = b$; then $9 + a
+    = 6 + a$, which is impossible: no pair works ([[continuidad|continuity]]).'

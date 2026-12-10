@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: ¿En cuál de estos intervalos asegura el teorema de Bolzano que $x^3 - 3x + 1 = 0$ tiene una solución?
+  en: In which of these intervals does Bolzano's theorem guarantee that $x^3 - 3x + 1 = 0$ has a solution?
+opciones:
+- texto:
+    es: En el intervalo $[0, 1]$
+    en: In the interval $[0, 1]$
+  correcta: true
+  porque:
+    es: '$f(0) > 0$ y $f(1) < 0$: cambia de signo.'
+    en: '$f(0) > 0$ and $f(1) < 0$: the sign changes.'
+- texto:
+    es: En el intervalo $[1, \dfrac{3}{2}]$
+    en: In the interval $[1, \dfrac{3}{2}]$
+  porque:
+    es: '$f(1) < 0$ y $f(\dfrac{3}{2}) < 0$: mismo signo, Bolzano no asegura nada.'
+    en: '$f(1) < 0$ and $f(\dfrac{3}{2}) < 0$: same sign, Bolzano guarantees nothing.'
+- texto:
+    es: En el intervalo $[2, 3]$
+    en: In the interval $[2, 3]$
+  porque:
+    es: '$f(2) > 0$ y $f(3) > 0$: mismo signo, Bolzano no asegura nada.'
+    en: '$f(2) > 0$ and $f(3) > 0$: same sign, Bolzano guarantees nothing.'
+pistas:
+- es: Escribe la ecuación como $f(x) = 0$, con $f$ continua, y busca el intervalo en cuyos extremos $f$
+    cambia de signo.
+  en: Write the equation as $f(x) = 0$, with $f$ continuous, and look for the interval at whose endpoints
+    $f$ changes sign.
+explicacion:
+  es: 'Con $f(x) = x^3 - 3x + 1$, continua: $f(0)$ y $f(1)$ tienen signos distintos, así que hay una solución
+    entre ellos ([[continuidad|teorema de Bolzano]]).'
+  en: 'With $f(x) = x^3 - 3x + 1$, which is continuous: $f(0)$ and $f(1)$ have different signs, so there
+    is a solution between them ([[continuidad|Bolzano''s theorem]]).'

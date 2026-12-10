@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to -\infty} \left(\dfrac{4}{x^3} + 1\right)$.
+  en: Find $\lim_{x \to -\infty} \left(\dfrac{4}{x^3} + 1\right)$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'Recuerda los límites básicos: $\dfrac{k}{\pm\infty} = 0$, $e^x \to 0$ cuando $x \to -\infty$.'
+  en: 'Remember the basic limits: $\dfrac{k}{\pm\infty} = 0$, $e^x \to 0$ as $x \to -\infty$.'
+explicacion:
+  es: 'Cuando $x \to -\infty$, $\dfrac{4}{x^3}$ tiende a $0$ (un número entre algo enorme), así que queda
+    $1$: el límite es $1$ ([[limites-en-el-infinito|límites en el infinito]]).'
+  en: 'As $x \to -\infty$, $\dfrac{4}{x^3}$ tends to $0$ (a number over something huge), so $1$ is left:
+    the limit is $1$ ([[limites-en-el-infinito|limits at infinity]]).'

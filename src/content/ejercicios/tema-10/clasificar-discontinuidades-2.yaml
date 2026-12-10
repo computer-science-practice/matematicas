@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- discontinuidad
+- factorizacion-de-polinomios
+enunciado:
+  es: ¿Qué discontinuidades tiene $f(x) = \dfrac{x^2 + x}{x^3 - x}$?
+  en: What discontinuities does $f(x) = \dfrac{x^2 + x}{x^3 - x}$ have?
+opciones:
+- texto:
+    es: Evitables en $x = 0$ y $x = -1$, asintótica en $x = 1$
+    en: Removable at $x = 0$ and $x = -1$, infinite at $x = 1$
+  correcta: true
+  porque:
+    es: $\dfrac{x(x + 1)}{x(x - 1)(x + 1)} = \dfrac{1}{x - 1}$ salvo en $0$ y $-1$, donde los límites
+      son $-1$ y $-\dfrac{1}{2}$ (evitables). En $x = 1$ queda $\dfrac{1}{0}$ (asintótica).
+    en: $\dfrac{x(x + 1)}{x(x - 1)(x + 1)} = \dfrac{1}{x - 1}$ except at $0$ and $-1$, where the limits
+      are $-1$ and $-\dfrac{1}{2}$ (removable). At $x = 1$ you get $\dfrac{1}{0}$ (infinite).
+- texto:
+    es: Asintóticas en $x = 0$, $x = 1$ y $x = -1$
+    en: Infinite at $x = 0$, $x = 1$ and $x = -1$
+  porque:
+    es: No. $\dfrac{x(x + 1)}{x(x - 1)(x + 1)} = \dfrac{1}{x - 1}$ salvo en $0$ y $-1$, donde los límites
+      son $-1$ y $-\dfrac{1}{2}$ (evitables). En $x = 1$ queda $\dfrac{1}{0}$ (asintótica).
+    en: No. $\dfrac{x(x + 1)}{x(x - 1)(x + 1)} = \dfrac{1}{x - 1}$ except at $0$ and $-1$, where the limits
+      are $-1$ and $-\dfrac{1}{2}$ (removable). At $x = 1$ you get $\dfrac{1}{0}$ (infinite).
+- texto:
+    es: Evitable en $x = -1$, asintóticas en $x = 0$ y $x = 1$
+    en: Removable at $x = -1$, infinite at $x = 0$ and $x = 1$
+  porque:
+    es: No. $\dfrac{x(x + 1)}{x(x - 1)(x + 1)} = \dfrac{1}{x - 1}$ salvo en $0$ y $-1$, donde los límites
+      son $-1$ y $-\dfrac{1}{2}$ (evitables). En $x = 1$ queda $\dfrac{1}{0}$ (asintótica).
+    en: No. $\dfrac{x(x + 1)}{x(x - 1)(x + 1)} = \dfrac{1}{x - 1}$ except at $0$ and $-1$, where the limits
+      are $-1$ and $-\dfrac{1}{2}$ (removable). At $x = 1$ you get $\dfrac{1}{0}$ (infinite).
+pistas:
+- es: Factoriza, simplifica y calcula el límite en cada cero del denominador.
+  en: Factorise, cancel and find the limit at each zero of the denominator.
+explicacion:
+  es: $\dfrac{x(x + 1)}{x(x - 1)(x + 1)} = \dfrac{1}{x - 1}$ salvo en $0$ y $-1$, donde los límites son
+    $-1$ y $-\dfrac{1}{2}$ (evitables). En $x = 1$ queda $\dfrac{1}{0}$ (asintótica). Ver [[discontinuidad]].
+  en: $\dfrac{x(x + 1)}{x(x - 1)(x + 1)} = \dfrac{1}{x - 1}$ except at $0$ and $-1$, where the limits
+    are $-1$ and $-\dfrac{1}{2}$ (removable). At $x = 1$ you get $\dfrac{1}{0}$ (infinite). See [[discontinuidad|discontinuity]].

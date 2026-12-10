@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion
+- racionalizar
+enunciado:
+  es: Calcula $\lim_{x \to 0} \dfrac{\sqrt{1 + x} - \sqrt{1 - x}}{x}$.
+  en: Find $\lim_{x \to 0} \dfrac{\sqrt{1 + x} - \sqrt{1 - x}}{x}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'Sale $\dfrac{0}{0}$: factoriza (con Ruffini si hace falta), opera las fracciones o usa el conjugado
+    hasta poder simplificar.'
+  en: 'You get $\dfrac{0}{0}$: factorise (with Ruffini if needed), combine the fractions or use the conjugate
+    until you can cancel.'
+explicacion:
+  es: 'Sale $\dfrac{0}{0}$. Por el conjugado, el numerador queda $(1 + x) - (1 - x) = 2x$, así que la
+    función es $\dfrac{2}{\sqrt{1 + x} + \sqrt{1 - x}}$, que en $0$ vale $\dfrac{2}{2}$: el límite es
+    $1$ ([[indeterminacion|indeterminación]]).'
+  en: 'You get $\dfrac{0}{0}$. By the conjugate, the numerator becomes $(1 + x) - (1 - x) = 2x$, so the
+    function is $\dfrac{2}{\sqrt{1 + x} + \sqrt{1 - x}}$, which at $0$ is $\dfrac{2}{2}$: the limit is
+    $1$ ([[indeterminacion|indeterminate form]]).'

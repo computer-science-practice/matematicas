@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion
+- racionalizar
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \left(\sqrt{x^2 + 6x} - x\right)$.
+  en: Find $\lim_{x \to +\infty} \left(\sqrt{x^2 + 6x} - x\right)$.
+respuesta:
+  valor: '3'
+pistas:
+- es: 'Sale $\infty - \infty$: multiplica y divide por el conjugado y después compara grados (la raíz
+    de $x^2$ cuenta como grado $1$).'
+  en: 'You get $\infty - \infty$: multiply and divide by the conjugate and then compare degrees (the root
+    of $x^2$ counts as degree $1$).'
+explicacion:
+  es: 'Con el conjugado queda $\dfrac{6x}{\sqrt{x^2 + 6x} + x}$, un $\dfrac{\infty}{\infty}$ de grado
+    $1$ arriba y abajo: el límite es $\dfrac{6}{2} = 3$ ([[indeterminacion|indeterminación]]).'
+  en: 'With the conjugate you get $\dfrac{6x}{\sqrt{x^2 + 6x} + x}$, an $\dfrac{\infty}{\infty}$ of degree
+    $1$ top and bottom: the limit is $\dfrac{6}{2} = 3$ ([[indeterminacion|indeterminate form]]).'

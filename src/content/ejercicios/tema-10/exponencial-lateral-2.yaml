@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limites-laterales
+- funcion-exponencial
+enunciado:
+  es: ¿Cuánto vale $\lim_{x \to 0^+} e^{1/x}$?
+  en: What is $\lim_{x \to 0^+} e^{1/x}$?
+opciones:
+- texto:
+    es: Vale $+\infty$
+    en: It is $+\infty$
+  correcta: true
+  porque:
+    es: 'Por la derecha de $0$, $\dfrac{1}{x} \to +\infty$, y la exponencial crece sin límite: $+\infty$.'
+    en: 'To the right of $0$, $\dfrac{1}{x} \to +\infty$, and the exponential grows without bound: $+\infty$.'
+- texto:
+    es: Vale $-\infty$
+    en: It is $-\infty$
+  porque:
+    es: 'No. Por la derecha de $0$, $\dfrac{1}{x} \to +\infty$, y la exponencial crece sin límite: $+\infty$.'
+    en: 'No. To the right of $0$, $\dfrac{1}{x} \to +\infty$, and the exponential grows without bound:
+      $+\infty$.'
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  porque:
+    es: 'No. Por la derecha de $0$, $\dfrac{1}{x} \to +\infty$, y la exponencial crece sin límite: $+\infty$.'
+    en: 'No. To the right of $0$, $\dfrac{1}{x} \to +\infty$, and the exponential grows without bound:
+      $+\infty$.'
+- texto:
+    es: No existe porque los laterales son distintos
+    en: It does not exist because the one-sided limits differ
+  porque:
+    es: 'No. Por la derecha de $0$, $\dfrac{1}{x} \to +\infty$, y la exponencial crece sin límite: $+\infty$.'
+    en: 'No. To the right of $0$, $\dfrac{1}{x} \to +\infty$, and the exponential grows without bound:
+      $+\infty$.'
+pistas:
+- es: Mira primero a qué tiende el exponente $\dfrac{1}{x}$.
+  en: First look at what the exponent $\dfrac{1}{x}$ tends to.
+explicacion:
+  es: 'Por la derecha de $0$, $\dfrac{1}{x} \to +\infty$, y la exponencial crece sin límite: $+\infty$.
+    Ver [[limites-en-el-infinito|límites infinitos y en el infinito]].'
+  en: 'To the right of $0$, $\dfrac{1}{x} \to +\infty$, and the exponential grows without bound: $+\infty$.
+    See [[limites-en-el-infinito|infinite limits and limits at infinity]].'

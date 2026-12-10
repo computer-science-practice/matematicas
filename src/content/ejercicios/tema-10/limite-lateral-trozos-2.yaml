@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} x^2 - 1 & \text{si } x < 2 \\ 3x - 4 & \text{si } x \ge 2 \end{cases}$,
+    calcula $\lim_{x \to 2^+} f(x)$.
+  en: With $f(x) = \begin{cases} x^2 - 1 & \text{if } x < 2 \\ 3x - 4 & \text{if } x \ge 2 \end{cases}$,
+    find $\lim_{x \to 2^+} f(x)$.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Por un lado solo cuentan los valores de $x$ de ese lado: usa la fórmula del trozo que les corresponde.'
+  en: 'From one side only the values of $x$ on that side count: use the formula of the piece they belong
+    to.'
+explicacion:
+  es: 'Por la derecha de $2$ se usa $3x - 4$: el límite es $3 \cdot 2 - 4 = 2$ ([[limites-laterales|límites
+    laterales]]).'
+  en: 'To the right of $2$ use $3x - 4$: the limit is $3 \cdot 2 - 4 = 2$ ([[limites-laterales|one-sided
+    limits]]).'

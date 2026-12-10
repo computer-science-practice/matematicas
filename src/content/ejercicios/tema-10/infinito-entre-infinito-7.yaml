@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to -\infty} \dfrac{x^2 - 1}{x^4 + x}$.
+  en: Find $\lim_{x \to -\infty} \dfrac{x^2 - 1}{x^4 + x}$.
+respuesta:
+  valor: '0'
+pistas:
+- es: 'Sale $\dfrac{\infty}{\infty}$: compara los grados del numerador y del denominador.'
+  en: 'You get $\dfrac{\infty}{\infty}$: compare the degrees of the numerator and the denominator.'
+explicacion:
+  es: Es $\dfrac{\infty}{\infty}$; el denominador tiene mayor grado, así que el límite es $0$ ([[indeterminacion|indeterminación]]).
+  en: It is $\dfrac{\infty}{\infty}$; the denominator has the higher degree, so the limit is $0$ ([[indeterminacion|indeterminate
+    form]]).

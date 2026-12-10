@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿En qué conjunto es continua $f(x) = \dfrac{2x}{x^2 - 9}$?
+  en: On which set is $f(x) = \dfrac{2x}{x^2 - 9}$ continuous?
+respuesta:
+  intervalo: (-inf; -3) U (-3; 3) U (3; inf)
+pistas:
+- es: Las funciones elementales son continuas en todo su dominio.
+  en: Elementary functions are continuous on their whole domain.
+explicacion:
+  es: Es continua salvo donde se anula el denominador, $x = \pm 3$. Es continua en $(-\infty, -3) \cup
+    (-3, 3) \cup (3, +\infty)$ ([[continuidad]]).
+  en: It is continuous except where the denominator is zero, $x = \pm 3$. It is continuous on $(-\infty,
+    -3) \cup (-3, 3) \cup (3, +\infty)$ ([[continuidad|continuity]]).

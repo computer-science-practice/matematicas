@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota
+- division-de-polinomios
+enunciado:
+  es: Halla la asíntota oblicua $y = mx + n$ de $f(x) = \dfrac{x^2 + 3x}{x - 1}$.
+  en: Find the oblique asymptote $y = mx + n$ of $f(x) = \dfrac{x^2 + 3x}{x - 1}$.
+respuesta:
+  valor: x + 4
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: 'El grado del numerador es uno más que el del denominador: la asíntota es el cociente de la división.'
+  en: 'The degree of the numerator is one more than that of the denominator: the asymptote is the quotient
+    of the division.'
+explicacion:
+  es: 'Dividiendo, $f(x) = x + 4 + \dfrac{4}{x - 1}$, y la fracción tiende a $0$ en el infinito: la asíntota
+    es $y = x + 4$ ([[asintota]]).'
+  en: 'Dividing, $f(x) = x + 4 + \dfrac{4}{x - 1}$, and the fraction tends to $0$ at infinity: the asymptote
+    is $y = x + 4$ ([[asintota|asymptote]]).'

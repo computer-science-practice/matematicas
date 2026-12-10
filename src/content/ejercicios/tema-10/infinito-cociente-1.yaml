@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- indeterminacion
+- limites-en-el-infinito
+enunciado:
+  es: ¿Cuánto vale $\lim_{x \to +\infty} \dfrac{x^3 + 1}{x^2 - 4}$?
+  en: What is $\lim_{x \to +\infty} \dfrac{x^3 + 1}{x^2 - 4}$?
+opciones:
+- texto:
+    es: Vale $+\infty$
+    en: It is $+\infty$
+  correcta: true
+  porque:
+    es: El numerador tiene mayor grado; el cociente se comporta como $\dfrac{x^3}{x^2} = x$, que tiende
+      a $+\infty$.
+    en: The numerator has the higher degree; the quotient behaves like $\dfrac{x^3}{x^2} = x$, which tends
+      to $+\infty$.
+- texto:
+    es: Vale $-\infty$
+    en: It is $-\infty$
+  porque:
+    es: No. El numerador tiene mayor grado; el cociente se comporta como $\dfrac{x^3}{x^2} = x$, que tiende
+      a $+\infty$.
+    en: No. The numerator has the higher degree; the quotient behaves like $\dfrac{x^3}{x^2} = x$, which
+      tends to $+\infty$.
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  porque:
+    es: No. El numerador tiene mayor grado; el cociente se comporta como $\dfrac{x^3}{x^2} = x$, que tiende
+      a $+\infty$.
+    en: No. The numerator has the higher degree; the quotient behaves like $\dfrac{x^3}{x^2} = x$, which
+      tends to $+\infty$.
+- texto:
+    es: No existe porque los laterales son distintos
+    en: It does not exist because the one-sided limits differ
+  porque:
+    es: No. El numerador tiene mayor grado; el cociente se comporta como $\dfrac{x^3}{x^2} = x$, que tiende
+      a $+\infty$.
+    en: No. The numerator has the higher degree; the quotient behaves like $\dfrac{x^3}{x^2} = x$, which
+      tends to $+\infty$.
+pistas:
+- es: 'Sale $\dfrac{\infty}{\infty}$: compara los grados del numerador y del denominador.'
+  en: 'You get $\dfrac{\infty}{\infty}$: compare the degrees of the numerator and the denominator.'
+explicacion:
+  es: El numerador tiene mayor grado; el cociente se comporta como $\dfrac{x^3}{x^2} = x$, que tiende
+    a $+\infty$. Ver [[limites-en-el-infinito|límites infinitos y en el infinito]].
+  en: The numerator has the higher degree; the quotient behaves like $\dfrac{x^3}{x^2} = x$, which tends
+    to $+\infty$. See [[limites-en-el-infinito|infinite limits and limits at infinity]].

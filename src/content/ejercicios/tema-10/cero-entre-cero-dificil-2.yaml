@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion
+- identidades-notables
+enunciado:
+  es: Calcula $\lim_{x \to 2} \dfrac{x^4 - 16}{x - 2}$.
+  en: Find $\lim_{x \to 2} \dfrac{x^4 - 16}{x - 2}$.
+respuesta:
+  valor: '32'
+pistas:
+- es: 'Sale $\dfrac{0}{0}$: factoriza (con Ruffini si hace falta), opera las fracciones o usa el conjugado
+    hasta poder simplificar.'
+  en: 'You get $\dfrac{0}{0}$: factorise (with Ruffini if needed), combine the fractions or use the conjugate
+    until you can cancel.'
+explicacion:
+  es: 'Sale $\dfrac{0}{0}$. $x^4 - 16 = (x^2 - 4)(x^2 + 4) = (x - 2)(x + 2)(x^2 + 4)$. Queda $(x + 2)(x^2
+    + 4)$, que en $2$ vale $4 \cdot 8$: el límite es $32$ ([[indeterminacion|indeterminación]]).'
+  en: 'You get $\dfrac{0}{0}$. $x^4 - 16 = (x^2 - 4)(x^2 + 4) = (x - 2)(x + 2)(x^2 + 4)$. What is left
+    is $(x + 2)(x^2 + 4)$, which at $2$ is $4 \cdot 8$: the limit is $32$ ([[indeterminacion|indeterminate
+    form]]).'

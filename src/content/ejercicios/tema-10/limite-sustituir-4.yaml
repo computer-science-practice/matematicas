@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- calculo-de-limites
+- limite
+enunciado:
+  es: Calcula $\lim_{x \to 4} \sqrt{x + 5}$.
+  en: Find $\lim_{x \to 4} \sqrt{x + 5}$.
+respuesta:
+  valor: '3'
+pistas:
+- es: Si la función existe y es continua en el punto, basta con sustituir.
+  en: If the function exists and is continuous at the point, just substitute.
+explicacion:
+  es: 'La función es continua en $x = 4$, así que el límite es su valor: $\sqrt{9} = 3$ ([[calculo-de-limites|cálculo
+    de límites]]).'
+  en: 'The function is continuous at $x = 4$, so the limit is its value: $\sqrt{9} = 3$ ([[calculo-de-limites|computing
+    limits]]).'

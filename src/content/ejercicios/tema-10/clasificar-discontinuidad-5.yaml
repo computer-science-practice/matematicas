@@ -1,0 +1,36 @@
+tipo: test
+dificultad: media
+conceptos:
+- discontinuidad
+enunciado:
+  es: ¿Qué tipo de discontinuidad tiene $f(x) = \dfrac{|x|}{x}$ en $x = 0$?
+  en: What type of discontinuity does $f(x) = \dfrac{|x|}{x}$ have at $x = 0$?
+opciones:
+- texto:
+    es: Discontinuidad evitable
+    en: Removable discontinuity
+  porque:
+    es: 'No: sería así si el límite existe y es finito, pero la función no existe o vale otra cosa.'
+    en: 'No: that would be if the limit exists and is finite, but the function does not exist there or
+      has another value.'
+- texto:
+    es: Discontinuidad de salto
+    en: Jump discontinuity
+  correcta: true
+  porque:
+    es: 'Sí: los laterales son finitos pero distintos.'
+    en: 'Yes: the one-sided limits are finite but different.'
+- texto:
+    es: Discontinuidad asintótica
+    en: Infinite (asymptotic) discontinuity
+  porque:
+    es: 'No: sería así si algún lateral es infinito.'
+    en: 'No: that would be if some one-sided limit is infinite.'
+pistas:
+- es: Calcula los límites laterales en el punto y compáralos con el valor de la función.
+  en: Find the one-sided limits at the point and compare them with the value of the function.
+explicacion:
+  es: 'Para $x > 0$, $\dfrac{|x|}{x} = 1$, y para $x < 0$, $\dfrac{|x|}{x} = -1$. Los laterales son $-1$
+    y $1$: es de salto. Ver [[discontinuidad]].'
+  en: 'For $x > 0$, $\dfrac{|x|}{x} = 1$, and for $x < 0$, $\dfrac{|x|}{x} = -1$. The one-sided limits
+    are $-1$ and $1$: it is a jump. See [[discontinuidad|discontinuity]].'

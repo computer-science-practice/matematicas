@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} e^x & \text{si } x < 0 \\ \cos x & \text{si } x \ge 0 \end{cases}$, calcula
+    $\lim_{x \to 0^-} f(x)$.
+  en: With $f(x) = \begin{cases} e^x & \text{if } x < 0 \\ \cos x & \text{if } x \ge 0 \end{cases}$, find
+    $\lim_{x \to 0^-} f(x)$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'Por un lado solo cuentan los valores de $x$ de ese lado: usa la fórmula del trozo que les corresponde.'
+  en: 'From one side only the values of $x$ on that side count: use the formula of the piece they belong
+    to.'
+explicacion:
+  es: 'Por la izquierda de $0$ se usa $e^x$: el límite es $e^0 = 1$ ([[limites-laterales|límites laterales]]).'
+  en: 'To the left of $0$ use $e^x$: the limit is $e^0 = 1$ ([[limites-laterales|one-sided limits]]).'

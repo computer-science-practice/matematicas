@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \dfrac{3 - x^2}{x^2 + 2x}$.
+  en: Find $\lim_{x \to +\infty} \dfrac{3 - x^2}{x^2 + 2x}$.
+respuesta:
+  valor: '-1'
+pistas:
+- es: 'Sale $\dfrac{\infty}{\infty}$: compara los grados del numerador y del denominador.'
+  en: 'You get $\dfrac{\infty}{\infty}$: compare the degrees of the numerator and the denominator.'
+explicacion:
+  es: 'Es $\dfrac{\infty}{\infty}$; mismo grado: $\dfrac{-1}{1}$, así que el límite es $-1$ ([[indeterminacion|indeterminación]]).'
+  en: 'It is $\dfrac{\infty}{\infty}$; same degree: $\dfrac{-1}{1}$, so the limit is $-1$ ([[indeterminacion|indeterminate
+    form]]).'

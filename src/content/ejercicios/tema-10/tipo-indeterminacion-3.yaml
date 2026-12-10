@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indeterminacion
+enunciado:
+  es: ¿Qué se obtiene al sustituir directamente en $\lim_{x \to 2} \dfrac{x + 4}{x - 2}$?
+  en: What do you get by substituting directly in $\lim_{x \to 2} \dfrac{x + 4}{x - 2}$?
+opciones:
+- texto:
+    es: La indeterminación $\dfrac{0}{0}$
+    en: The indeterminate form $\dfrac{0}{0}$
+  porque:
+    es: Aparece cuando numerador y denominador tienden a $0$.
+    en: It appears when numerator and denominator both tend to $0$.
+- texto:
+    es: La indeterminación $\dfrac{\infty}{\infty}$
+    en: The indeterminate form $\dfrac{\infty}{\infty}$
+  porque:
+    es: Aparece cuando numerador y denominador tienden a infinito.
+    en: It appears when numerator and denominator both tend to infinity.
+- texto:
+    es: Un número entre $0$, que no es una indeterminación
+    en: A number over $0$, which is not indeterminate
+  correcta: true
+  porque:
+    es: 'Sí: el numerador vale $6$ y el denominador, $0$.'
+    en: 'Yes: the numerator is $6$ and the denominator $0$.'
+pistas:
+- es: Mira a qué tienden por separado el numerador y el denominador.
+  en: Look at what the numerator and the denominator tend to separately.
+explicacion:
+  es: 'Al sustituir, el numerador vale $6$ y el denominador, $0$. No es una [[indeterminacion|indeterminación]]:
+    el límite es infinito y el signo lo dan los laterales.'
+  en: 'Substituting, the numerator is $6$ and the denominator $0$. It is not an [[indeterminacion|indeterminate
+    form]]: the limit is infinite and the sign comes from the one-sided limits.'

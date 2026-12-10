@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- asintota
+- discontinuidad
+enunciado:
+  es: ¿Qué asíntotas verticales tiene $f(x) = \dfrac{x}{x^2 + 1}$?
+  en: What vertical asymptotes does $f(x) = \dfrac{x}{x^2 + 1}$ have?
+opciones:
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: 'El denominador $x^2 + 1$ nunca vale $0$: la función es continua en $\mathbb{R}$ y no tiene asíntotas
+      verticales (sí una horizontal, $y = 0$).'
+    en: 'The denominator $x^2 + 1$ is never $0$: the function is continuous on $\mathbb{R}$ and has no
+      vertical asymptotes (it does have a horizontal one, $y = 0$).'
+- texto:
+    es: La recta $x = 1$
+    en: The line $x = 1$
+  porque:
+    es: 'No. El denominador $x^2 + 1$ nunca vale $0$: la función es continua en $\mathbb{R}$ y no tiene
+      asíntotas verticales (sí una horizontal, $y = 0$).'
+    en: 'No. The denominator $x^2 + 1$ is never $0$: the function is continuous on $\mathbb{R}$ and has
+      no vertical asymptotes (it does have a horizontal one, $y = 0$).'
+- texto:
+    es: La recta $x = -1$
+    en: The line $x = -1$
+  porque:
+    es: 'No. El denominador $x^2 + 1$ nunca vale $0$: la función es continua en $\mathbb{R}$ y no tiene
+      asíntotas verticales (sí una horizontal, $y = 0$).'
+    en: 'No. The denominator $x^2 + 1$ is never $0$: the function is continuous on $\mathbb{R}$ and has
+      no vertical asymptotes (it does have a horizontal one, $y = 0$).'
+pistas:
+- es: Busca los ceros del denominador (o del argumento del logaritmo) y comprueba si el factor se simplifica.
+  en: Find the zeros of the denominator (or of the argument of the logarithm) and check whether the factor
+    cancels.
+explicacion:
+  es: 'El denominador $x^2 + 1$ nunca vale $0$: la función es continua en $\mathbb{R}$ y no tiene asíntotas
+    verticales (sí una horizontal, $y = 0$). Ver [[asintota]].'
+  en: 'The denominator $x^2 + 1$ is never $0$: the function is continuous on $\mathbb{R}$ and has no vertical
+    asymptotes (it does have a horizontal one, $y = 0$). See [[asintota|asymptote]].'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion
+- regla-de-ruffini
+enunciado:
+  es: Calcula $\lim_{x \to -2} \dfrac{x^3 + 2x^2 - x - 2}{x^2 + 3x + 2}$.
+  en: Find $\lim_{x \to -2} \dfrac{x^3 + 2x^2 - x - 2}{x^2 + 3x + 2}$.
+respuesta:
+  valor: '-3'
+pistas:
+- es: 'Sale $\dfrac{0}{0}$: factoriza (con Ruffini si hace falta), opera las fracciones o usa el conjugado
+    hasta poder simplificar.'
+  en: 'You get $\dfrac{0}{0}$: factorise (with Ruffini if needed), combine the fractions or use the conjugate
+    until you can cancel.'
+explicacion:
+  es: 'Sale $\dfrac{0}{0}$. Por Ruffini, $x^3 + 2x^2 - x - 2 = (x + 2)(x^2 - 1)$, y el denominador es
+    $(x + 2)(x + 1)$. Queda $\dfrac{x^2 - 1}{x + 1} = x - 1$: el límite es $-3$ ([[indeterminacion|indeterminación]]).'
+  en: 'You get $\dfrac{0}{0}$. By Ruffini, $x^3 + 2x^2 - x - 2 = (x + 2)(x^2 - 1)$, and the denominator
+    is $(x + 2)(x + 1)$. What is left is $\dfrac{x^2 - 1}{x + 1} = x - 1$: the limit is $-3$ ([[indeterminacion|indeterminate
+    form]]).'

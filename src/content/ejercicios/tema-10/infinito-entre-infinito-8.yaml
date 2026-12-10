@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \dfrac{(2x + 1)^2}{x^2 + 3}$.
+  en: Find $\lim_{x \to +\infty} \dfrac{(2x + 1)^2}{x^2 + 3}$.
+respuesta:
+  valor: '4'
+pistas:
+- es: 'Sale $\dfrac{\infty}{\infty}$: compara los grados del numerador y del denominador.'
+  en: 'You get $\dfrac{\infty}{\infty}$: compare the degrees of the numerator and the denominator.'
+explicacion:
+  es: 'Es $\dfrac{\infty}{\infty}$; el numerador es $4x^2 + 4x + 1$: mismo grado, $\dfrac{4}{1}$, así
+    que el límite es $4$ ([[indeterminacion|indeterminación]]).'
+  en: 'It is $\dfrac{\infty}{\infty}$; the numerator is $4x^2 + 4x + 1$: same degree, $\dfrac{4}{1}$,
+    so the limit is $4$ ([[indeterminacion|indeterminate form]]).'

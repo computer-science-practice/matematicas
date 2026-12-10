@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- asintota
+- limites-en-el-infinito
+enunciado:
+  es: ¿Qué asíntota horizontal $y = L$ tiene $f(x) = \dfrac{5 - x}{2x + 1}$? Da el valor de $L$.
+  en: What horizontal asymptote $y = L$ does $f(x) = \dfrac{5 - x}{2x + 1}$ have? Give the value of $L$.
+respuesta:
+  valor: -1/2
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Calcula el límite de $f$ en el infinito.
+  en: Find the limit of $f$ at infinity.
+explicacion:
+  es: 'Los grados son iguales: $\dfrac{-1}{2} = -\dfrac{1}{2}$: la asíntota horizontal es $y = -\dfrac{1}{2}$
+    ([[asintota]]).'
+  en: 'The degrees are equal: $\dfrac{-1}{2} = -\dfrac{1}{2}$: the horizontal asymptote is $y = -\dfrac{1}{2}$
+    ([[asintota|asymptote]]).'

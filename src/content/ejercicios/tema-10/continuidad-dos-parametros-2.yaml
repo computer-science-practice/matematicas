@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+- funcion-definida-a-trozos
+- sistema-de-ecuaciones
+enunciado:
+  es: Halla $a$ y $b$ para que $f(x) = \begin{cases} x + a & \text{si } x < -1 \\ bx^2 & \text{si } -1
+    \le x \le 1 \\ 3x - a & \text{si } x > 1 \end{cases}$ sea continua en todo $\mathbb{R}$. Escribe el
+    resultado como el par $(a, b)$.
+  en: Find $a$ and $b$ so that $f(x) = \begin{cases} x + a & \text{if } x < -1 \\ bx^2 & \text{if } -1
+    \le x \le 1 \\ 3x - a & \text{if } x > 1 \end{cases}$ is continuous on all of $\mathbb{R}$. Write
+    the result as the pair $(a, b)$.
+respuesta:
+  punto:
+  - '2'
+  - '1'
+pistas:
+- es: 'Impón que los laterales coincidan en cada punto donde cambia la fórmula: salen dos ecuaciones con
+    $a$ y $b$.'
+  en: 'Require the one-sided limits to agree at each point where the formula changes: you get two equations
+    in $a$ and $b$.'
+explicacion:
+  es: 'En $x = -1$: $-1 + a = b$. En $x = 1$: $b = 3 - a$. Igualando, $-1 + a = 3 - a$, así que $a = 2$
+    y $b = 1$. Solución: $(a, b) = (2, 1)$ ([[continuidad]]).'
+  en: 'At $x = -1$: $-1 + a = b$. At $x = 1$: $b = 3 - a$. Setting them equal, $-1 + a = 3 - a$, so $a
+    = 2$ and $b = 1$. Solution: $(a, b) = (2, 1)$ ([[continuidad|continuity]]).'

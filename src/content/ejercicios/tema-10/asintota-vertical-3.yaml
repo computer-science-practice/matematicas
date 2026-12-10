@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- asintota
+enunciado:
+  es: ¿En qué recta $x = a$ tiene una asíntota vertical $f(x) = \ln(x - 7)$? Da el valor de $a$.
+  en: On which line $x = a$ does $f(x) = \ln(x - 7)$ have a vertical asymptote? Give the value of $a$.
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Busca dónde se anula un denominador (sin que se anule también el numerador) o el argumento de un
+    logaritmo.
+  en: Look for where a denominator is zero (without the numerator also being zero) or where the argument
+    of a logarithm is zero.
+explicacion:
+  es: 'El argumento del logaritmo tiende a $0$ cuando $x \to 7^+$, y el logaritmo se va a $-\infty$: la
+    asíntota vertical es $x = 7$ ([[asintota]]).'
+  en: 'The argument of the logarithm tends to $0$ as $x \to 7^+$, and the logarithm goes to $-\infty$:
+    the vertical asymptote is $x = 7$ ([[asintota|asymptote]]).'

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- discontinuidad
+enunciado:
+  es: ¿Qué tipo de discontinuidad tiene $f(x) = \dfrac{x^2 - 4x}{x - 4}$ en $x = 4$?
+  en: What type of discontinuity does $f(x) = \dfrac{x^2 - 4x}{x - 4}$ have at $x = 4$?
+opciones:
+- texto:
+    es: Discontinuidad evitable
+    en: Removable discontinuity
+  correcta: true
+  porque:
+    es: 'Sí: el límite existe y es finito, pero la función no existe o vale otra cosa.'
+    en: 'Yes: the limit exists and is finite, but the function does not exist there or has another value.'
+- texto:
+    es: Discontinuidad de salto
+    en: Jump discontinuity
+  porque:
+    es: 'No: sería así si los laterales son finitos pero distintos.'
+    en: 'No: that would be if the one-sided limits are finite but different.'
+- texto:
+    es: Discontinuidad asintótica
+    en: Infinite (asymptotic) discontinuity
+  porque:
+    es: 'No: sería así si algún lateral es infinito.'
+    en: 'No: that would be if some one-sided limit is infinite.'
+pistas:
+- es: Calcula los límites laterales en el punto y compáralos con el valor de la función.
+  en: Find the one-sided limits at the point and compare them with the value of the function.
+explicacion:
+  es: '$\dfrac{x(x - 4)}{x - 4} = x$ para $x \ne 4$: el límite es $4$, pero $f(4)$ no existe. Es evitable:
+    es la recta $y = x$ con un agujero. Ver [[discontinuidad]].'
+  en: '$\dfrac{x(x - 4)}{x - 4} = x$ for $x \ne 4$: the limit is $4$, but $f(4)$ does not exist. It is
+    removable: the line $y = x$ with a hole. See [[discontinuidad|discontinuity]].'

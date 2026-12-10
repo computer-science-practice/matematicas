@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- calculo-de-limites
+- limite
+enunciado:
+  es: Calcula $\lim_{x \to -1} \dfrac{2x + 5}{x + 3}$.
+  en: Find $\lim_{x \to -1} \dfrac{2x + 5}{x + 3}$.
+respuesta:
+  valor: 3/2
+pistas:
+- es: Si la función existe y es continua en el punto, basta con sustituir.
+  en: If the function exists and is continuous at the point, just substitute.
+explicacion:
+  es: 'La función es continua en $x = -1$, así que el límite es su valor: $\dfrac{-2 + 5}{-1 + 3} = \dfrac{3}{2}$
+    ([[calculo-de-limites|cálculo de límites]]).'
+  en: 'The function is continuous at $x = -1$, so the limit is its value: $\dfrac{-2 + 5}{-1 + 3} = \dfrac{3}{2}$
+    ([[calculo-de-limites|computing limits]]).'

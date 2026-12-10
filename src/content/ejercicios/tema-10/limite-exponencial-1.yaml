@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-en-el-infinito
+- funcion-exponencial
+enunciado:
+  es: Calcula $\lim_{x \to +\infty} \left(3 + 2e^{-x}\right)$.
+  en: Find $\lim_{x \to +\infty} \left(3 + 2e^{-x}\right)$.
+respuesta:
+  valor: '3'
+pistas:
+- es: 'Recuerda: $e^x \to 0$ si $x \to -\infty$, $e^{-x} \to 0$ si $x \to +\infty$.'
+  en: 'Remember: $e^x \to 0$ as $x \to -\infty$ and $e^{-x} \to 0$ as $x \to +\infty$.'
+explicacion:
+  es: Cuando $x \to +\infty$, $e^{-x} \to 0$, así que queda $3$ ([[limites-en-el-infinito|límites en el
+    infinito]]).
+  en: As $x \to +\infty$, $e^{-x} \to 0$, so $3$ is left ([[limites-en-el-infinito|limits at infinity]]).

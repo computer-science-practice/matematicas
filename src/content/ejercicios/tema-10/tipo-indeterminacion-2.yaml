@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indeterminacion
+enunciado:
+  es: ¿Qué se obtiene al sustituir directamente en $\lim_{x \to +\infty} \dfrac{3x^2 + 1}{x^2 + 5}$?
+  en: What do you get by substituting directly in $\lim_{x \to +\infty} \dfrac{3x^2 + 1}{x^2 + 5}$?
+opciones:
+- texto:
+    es: La indeterminación $\dfrac{0}{0}$
+    en: The indeterminate form $\dfrac{0}{0}$
+  porque:
+    es: Aparece cuando numerador y denominador tienden a $0$.
+    en: It appears when numerator and denominator both tend to $0$.
+- texto:
+    es: La indeterminación $\dfrac{\infty}{\infty}$
+    en: The indeterminate form $\dfrac{\infty}{\infty}$
+  correcta: true
+  porque:
+    es: 'Sí: numerador y denominador crecen sin límite.'
+    en: 'Yes: numerator and denominator both grow without bound.'
+- texto:
+    es: Un número entre $0$, que no es una indeterminación
+    en: A number over $0$, which is not indeterminate
+  porque:
+    es: Da $\pm\infty$, según el lado.
+    en: It gives $\pm\infty$, depending on the side.
+pistas:
+- es: Mira a qué tienden por separado el numerador y el denominador.
+  en: Look at what the numerator and the denominator tend to separately.
+explicacion:
+  es: 'Al sustituir, numerador y denominador crecen sin límite. Es una [[indeterminacion|indeterminación]]:
+    hay que comparar grados.'
+  en: 'Substituting, numerator and denominator both grow without bound. It is an [[indeterminacion|indeterminate
+    form]]: compare degrees.'

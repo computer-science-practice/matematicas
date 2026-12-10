@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+- valor-absoluto
+enunciado:
+  es: Calcula $\lim_{x \to 2^+} \dfrac{|x - 2|}{x - 2}$.
+  en: Find $\lim_{x \to 2^+} \dfrac{|x - 2|}{x - 2}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'Quita el valor absoluto según el lado: $|t| = t$ si $t > 0$ y $|t| = -t$ si $t < 0$.'
+  en: 'Remove the absolute value according to the side: $|t| = t$ if $t > 0$ and $|t| = -t$ if $t < 0$.'
+explicacion:
+  es: Para $x > 2$, $|x - 2| = x - 2$ y el cociente vale $1$ ([[limites-laterales|límites laterales]]).
+  en: For $x > 2$, $|x - 2| = x - 2$ and the quotient is $1$ ([[limites-laterales|one-sided limits]]).

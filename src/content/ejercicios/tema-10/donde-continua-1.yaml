@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿En qué conjunto es continua $f(x) = \dfrac{x + 1}{x - 5}$?
+  en: On which set is $f(x) = \dfrac{x + 1}{x - 5}$ continuous?
+respuesta:
+  intervalo: (-inf; 5) U (5; inf)
+pistas:
+- es: Las funciones elementales son continuas en todo su dominio.
+  en: Elementary functions are continuous on their whole domain.
+explicacion:
+  es: 'Es un cociente de polinomios: es continua salvo donde se anula el denominador, $x = 5$. Es continua
+    en $(-\infty, 5) \cup (5, +\infty)$ ([[continuidad]]).'
+  en: 'It is a quotient of polynomials: it is continuous except where the denominator is zero, $x = 5$.
+    It is continuous on $(-\infty, 5) \cup (5, +\infty)$ ([[continuidad|continuity]]).'

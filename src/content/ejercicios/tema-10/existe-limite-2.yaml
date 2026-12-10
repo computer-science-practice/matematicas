@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: Con $f(x) = \begin{cases} 2x + 1 & \text{si } x \le -1 \\ x^2 & \text{si } x > -1 \end{cases}$,
+    ¿existe $\lim_{x \to -1} f(x)$?
+  en: With $f(x) = \begin{cases} 2x + 1 & \text{if } x \le -1 \\ x^2 & \text{if } x > -1 \end{cases}$,
+    does $\lim_{x \to -1} f(x)$ exist?
+opciones:
+- texto:
+    es: Sí existe
+    en: Yes, it exists
+  porque:
+    es: Los dos laterales coinciden.
+    en: Both one-sided limits agree.
+- texto:
+    es: No existe
+    en: No, it does not exist
+  correcta: true
+  porque:
+    es: Por la izquierda se acerca a $-1$ y por la derecha a $1$.
+    en: From the left it approaches $-1$ and from the right $1$.
+pistas:
+- es: Calcula los dos límites laterales y compáralos.
+  en: Find both one-sided limits and compare them.
+explicacion:
+  es: 'Por la izquierda vale $-1$ y por la derecha $1$: son distintos, así que el límite no existe (la
+    gráfica da un salto). Ver [[limites-laterales|límites laterales]].'
+  en: 'From the left it is $-1$ and from the right $1$: they differ, so the limit does not exist (the
+    graph jumps). See [[limites-laterales|one-sided limits]].'

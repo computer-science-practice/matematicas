@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+- funcion-definida-a-trozos
+- sistema-de-ecuaciones
+enunciado:
+  es: Halla $a$ y $b$ para que $f(x) = \begin{cases} ax + b & \text{si } x < 0 \\ x^2 + 2 & \text{si }
+    0 \le x < 2 \\ ax - b & \text{si } x \ge 2 \end{cases}$ sea continua en todo $\mathbb{R}$. Escribe
+    el resultado como el par $(a, b)$.
+  en: Find $a$ and $b$ so that $f(x) = \begin{cases} ax + b & \text{if } x < 0 \\ x^2 + 2 & \text{if }
+    0 \le x < 2 \\ ax - b & \text{if } x \ge 2 \end{cases}$ is continuous on all of $\mathbb{R}$. Write
+    the result as the pair $(a, b)$.
+respuesta:
+  punto:
+  - '4'
+  - '2'
+pistas:
+- es: 'Impón que los laterales coincidan en cada punto donde cambia la fórmula: salen dos ecuaciones con
+    $a$ y $b$.'
+  en: 'Require the one-sided limits to agree at each point where the formula changes: you get two equations
+    in $a$ and $b$.'
+explicacion:
+  es: 'En $x = 0$: $b = 2$. En $x = 2$: $6 = 2a - b$, así que $2a = 8$ y $a = 4$. Solución: $(a, b) =
+    (4, 2)$ ([[continuidad]]).'
+  en: 'At $x = 0$: $b = 2$. At $x = 2$: $6 = 2a - b$, so $2a = 8$ and $a = 4$. Solution: $(a, b) = (4,
+    2)$ ([[continuidad|continuity]]).'

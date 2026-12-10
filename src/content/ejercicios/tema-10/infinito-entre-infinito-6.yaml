@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+- limites-en-el-infinito
+enunciado:
+  es: Calcula $\lim_{x \to -\infty} \dfrac{4x^2 + x}{5x^2 - 2}$.
+  en: Find $\lim_{x \to -\infty} \dfrac{4x^2 + x}{5x^2 - 2}$.
+respuesta:
+  valor: 4/5
+pistas:
+- es: 'Sale $\dfrac{\infty}{\infty}$: compara los grados del numerador y del denominador.'
+  en: 'You get $\dfrac{\infty}{\infty}$: compare the degrees of the numerator and the denominator.'
+explicacion:
+  es: 'Es $\dfrac{\infty}{\infty}$; mismo grado: $\dfrac{4}{5}$, así que el límite es $\dfrac{4}{5}$ ([[indeterminacion|indeterminación]]).'
+  en: 'It is $\dfrac{\infty}{\infty}$; same degree: $\dfrac{4}{5}$, so the limit is $\dfrac{4}{5}$ ([[indeterminacion|indeterminate
+    form]]).'

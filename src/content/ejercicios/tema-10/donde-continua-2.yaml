@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿En qué conjunto es continua $f(x) = \sqrt{x - 3}$?
+  en: On which set is $f(x) = \sqrt{x - 3}$ continuous?
+respuesta:
+  intervalo: '[3; inf)'
+pistas:
+- es: Las funciones elementales son continuas en todo su dominio.
+  en: Elementary functions are continuous on their whole domain.
+explicacion:
+  es: 'Una raíz es continua en su dominio: $x - 3 \ge 0$. Es continua en $[3, +\infty)$ ([[continuidad]]).'
+  en: 'A root is continuous on its domain: $x - 3 \ge 0$. It is continuous on $[3, +\infty)$ ([[continuidad|continuity]]).'

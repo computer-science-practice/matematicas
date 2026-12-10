@@ -13,6 +13,7 @@ export default defineSubject({
 		{ label: { es: 'Cálculo', en: 'Calculus' }, topics: [10, 11, 12] },
 	],
 	name: { es: 'Matemáticas para la Ingeniería', en: 'Mathematics for Engineering' },
+	starlight: { customCss: ['./src/styles/grafica.css'] },
 	description: {
 		es: 'Repaso de las matemáticas básicas de la carrera: números, ecuaciones, matrices, funciones, derivadas e integrales.',
 		en: 'A refresher of the basic mathematics of the degree: numbers, equations, matrices, functions, derivatives and integrals.',

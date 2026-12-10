@@ -12,9 +12,13 @@ interface Props {
 	lang: 'es' | 'en';
 	inline: (text: string) => string;
 	id: string;
+	/** Archivo del ejercicio (`src/content/ejercicios/tema-N/…`): dice de qué tema es. */
+	path?: string;
 }
 
-const { exercise, lang, inline, id } = Astro.props;
+const { exercise, lang, inline, id, path = '' } = Astro.props;
+/** La unión de intervalos se explica en el tema 2: en el tema 1 no hay botón ∪. */
+const withUnion = Number(/tema-(\d+)\//.exec(path)?.[1] ?? 0) !== 1;
 const t = (key: string) => Astro.locals.t(key as any) as string;
 const variant = variantOf(exercise);
 const matrix = variant === 'matriz';
@@ -48,7 +52,7 @@ const symbols = [
 				{ insert: '[', label: 'openBracket', show: '[' },
 				{ insert: ']', label: 'closeBracket', show: ']' },
 				{ insert: 'inf', label: 'infinity', show: '∞' },
-				{ insert: ' U ', label: 'union', show: '∪' },
+				...(withUnion ? [{ insert: ' U ', label: 'union', show: '∪' }] : []),
 			]
 		: []),
 	...(variant !== 'valor' && !matrix ? [{ insert: '; ', label: 'separator', show: ';' }] : []),

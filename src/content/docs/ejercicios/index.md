@@ -24,4 +24,8 @@ por lo que vale la respuesta, no por cómo se escribe.
 8. [Trigonometría](tema-8/) · [examen](tema-8/examen/)
 9. [Exponenciales y logaritmos](tema-9/) · [examen](tema-9/examen/)
 
+## Cálculo
+
+10. [Límites y continuidad](tema-10/) · [examen](tema-10/examen/)
+
 Los ejercicios de los demás temas están en preparación.

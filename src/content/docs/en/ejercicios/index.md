@@ -24,4 +24,8 @@ the value of the answer and not by how it is written.
 8. [Trigonometry](tema-8/) · [exam](tema-8/examen/)
 9. [Exponentials and logarithms](tema-9/) · [exam](tema-9/examen/)
 
+## Calculus
+
+10. [Limits and continuity](tema-10/) · [exam](tema-10/examen/)
+
 The exercises for the other topics are coming soon.

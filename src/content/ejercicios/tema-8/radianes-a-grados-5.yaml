@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- radian
+enunciado:
+  es: Pasa $\dfrac{11\pi}{12}$ rad a grados.
+  en: Convert $\dfrac{11\pi}{12}$ rad to degrees.
+respuesta:
+  valor: '165'
+etiqueta:
+  es: Grados
+  en: Degrees
+pistas:
+- es: Sustituye $\pi$ por $180°$.
+  en: Replace $\pi$ by $180°$.
+explicacion:
+  es: Como $\pi$ rad son $180°$, $\dfrac{11\pi}{12}$ rad son $\dfrac{11 \cdot 180}{12} = 165°$ ([[radian|radián]]).
+  en: Since $\pi$ rad is $180°$, $\dfrac{11\pi}{12}$ rad is $\dfrac{11 \cdot 180}{12} = 165°$ ([[radian|radian]]).

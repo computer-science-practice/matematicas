@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-trigonometricas-inversas
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Calcula $\operatorname{tg}\left(\arccos \dfrac{1}{3}\right)$ sin calculadora.
+  en: Find $\tan\left(\arccos \dfrac{1}{3}\right)$ without a calculator.
+respuesta:
+  valor: 2raiz(2)
+pistas:
+- es: 'Llama $\alpha$ al ángulo que da la inversa: conoces una de sus razones y el trozo en que está,
+    así que puedes calcular las demás.'
+  en: 'Call $\alpha$ the angle given by the inverse: you know one of its ratios and the piece it lies
+    in, so you can find the others.'
+explicacion:
+  es: 'Si $\alpha = \arccos \dfrac{1}{3}$, el seno es positivo: $\operatorname{sen} \alpha = \sqrt{1 -
+    \dfrac{1}{9}} = \dfrac{2\sqrt{2}}{3}$, y $\operatorname{tg} \alpha = \dfrac{2\sqrt{2}/3}{1/3} = 2\sqrt{2}$.
+    Ver [[funciones-trigonometricas-inversas|funciones trigonométricas inversas]].'
+  en: 'If $\alpha = \arccos \dfrac{1}{3}$, the sine is positive: $\sin \alpha = \sqrt{1 - \dfrac{1}{9}}
+    = \dfrac{2\sqrt{2}}{3}$, and $\tan \alpha = \dfrac{2\sqrt{2}/3}{1/3} = 2\sqrt{2}$. See [[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]].'

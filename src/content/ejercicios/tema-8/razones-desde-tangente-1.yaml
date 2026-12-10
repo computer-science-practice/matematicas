@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Si $\operatorname{tg} \alpha = 2$ y $\alpha$ está en el tercer cuadrante, calcula $\cos \alpha$.
+  en: If $\tan \alpha = 2$ and $\alpha$ is in the third quadrant, find $\cos \alpha$.
+respuesta:
+  valor: -raiz(5)/5
+pistas:
+- es: Escribe $\operatorname{sen} \alpha$ en función de $\cos \alpha$ (o al revés) y sustituye en $\operatorname{sen}^2
+    \alpha + \cos^2 \alpha = 1$. El cuadrante decide el signo.
+  en: Write $\sin \alpha$ in terms of $\cos \alpha$ (or the other way round) and substitute into $\sin^2
+    \alpha + \cos^2 \alpha = 1$. The quadrant decides the sign.
+explicacion:
+  es: 'Como $\operatorname{sen} \alpha = 2\cos \alpha$, la identidad fundamental da $4\cos^2 \alpha +
+    \cos^2 \alpha = 1$, es decir, $\cos^2 \alpha = \dfrac{1}{5}$. En el tercer cuadrante el coseno es
+    negativo: $\cos \alpha = -\dfrac{1}{\sqrt{5}} = -\dfrac{\sqrt{5}}{5}$. Ver [[identidad-fundamental-de-la-trigonometria|identidad
+    fundamental]].'
+  en: 'Since $\sin \alpha = 2\cos \alpha$, the fundamental identity gives $4\cos^2 \alpha + \cos^2 \alpha
+    = 1$, that is, $\cos^2 \alpha = \dfrac{1}{5}$. In the third quadrant the cosine is negative: $\cos
+    \alpha = -\dfrac{1}{\sqrt{5}} = -\dfrac{\sqrt{5}}{5}$. See [[identidad-fundamental-de-la-trigonometria|fundamental
+    identity]].'

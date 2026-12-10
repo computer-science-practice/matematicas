@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: ¿Qué punto de la circunferencia goniométrica corresponde al ángulo $\dfrac{3\pi}{2}$?
+  en: Which point of the unit circle corresponds to the angle $\dfrac{3\pi}{2}$?
+respuesta:
+  punto:
+  - '0'
+  - '-1'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: El punto es $(\cos \alpha, \operatorname{sen} \alpha)$.
+  en: The point is $(\cos \alpha, \sin \alpha)$.
+explicacion:
+  es: $P = (\cos \dfrac{3\pi}{2}, \operatorname{sen} \dfrac{3\pi}{2}) = (0, -1)$ ([[circunferencia-goniometrica|circunferencia
+    goniométrica]]).
+  en: $P = (\cos \dfrac{3\pi}{2}, \sin \dfrac{3\pi}{2}) = (0, -1)$ ([[circunferencia-goniometrica|unit
+    circle]]).

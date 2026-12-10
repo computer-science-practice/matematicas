@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-seno-y-coseno
+- amplitud-y-periodo
+enunciado:
+  es: ¿Cuál es el valor máximo de $f(x) = 3 - 2\operatorname{sen} x$?
+  en: What is the maximum value of $f(x) = 3 - 2\sin x$?
+respuesta:
+  valor: '5'
+pistas:
+- es: El seno y el coseno valen como mucho $1$ y como poco $-1$.
+  en: The sine and the cosine are at most $1$ and at least $-1$.
+explicacion:
+  es: 'Como $-1 \le \operatorname{sen} x \le 1$, el máximo de $3 - 2\operatorname{sen} x$ se alcanza cuando
+    $\operatorname{sen} x = -1$: $3 - 2 \cdot (-1) = 5$. Ver [[funciones-seno-y-coseno|funciones seno
+    y coseno]].'
+  en: 'Since $-1 \le \sin x \le 1$, the maximum of $3 - 2\sin x$ is reached when $\sin x = -1$: $3 - 2
+    \cdot (-1) = 5$. See [[funciones-seno-y-coseno|sine and cosine functions]].'

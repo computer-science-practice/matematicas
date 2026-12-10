@@ -1,0 +1,54 @@
+tipo: test
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿A qué es igual $(\operatorname{sen} x + \cos x)^2 - 2 \operatorname{sen} x \cos x$ (donde existe)?
+  en: What is $(\sin x + \cos x)^2 - 2 \sin x \cos x$ equal to (where it exists)?
+opciones:
+- texto:
+    es: La expresión $1$
+    en: The expression $1$
+  correcta: true
+  porque:
+    es: Al desarrollar el cuadrado sale $\operatorname{sen}^2 x + 2 \operatorname{sen} x \cos x + \cos^2
+      x$; al restar $2 \operatorname{sen} x \cos x$ queda $\operatorname{sen}^2 x + \cos^2 x = 1$.
+    en: Expanding the square gives $\sin^2 x + 2 \sin x \cos x + \cos^2 x$; subtracting $2 \sin x \cos
+      x$ leaves $\sin^2 x + \cos^2 x = 1$.
+- texto:
+    es: La expresión $0$
+    en: The expression $0$
+  porque:
+    es: 'No: al desarrollar el cuadrado sale $\operatorname{sen}^2 x + 2 \operatorname{sen} x \cos x +
+      \cos^2 x$; al restar $2 \operatorname{sen} x \cos x$ queda $\operatorname{sen}^2 x + \cos^2 x =
+      1$.'
+    en: 'No: expanding the square gives $\sin^2 x + 2 \sin x \cos x + \cos^2 x$; subtracting $2 \sin x
+      \cos x$ leaves $\sin^2 x + \cos^2 x = 1$.'
+- texto:
+    es: La expresión $2 \operatorname{sen} x \cos x$
+    en: The expression $2 \sin x \cos x$
+  porque:
+    es: 'No: al desarrollar el cuadrado sale $\operatorname{sen}^2 x + 2 \operatorname{sen} x \cos x +
+      \cos^2 x$; al restar $2 \operatorname{sen} x \cos x$ queda $\operatorname{sen}^2 x + \cos^2 x =
+      1$.'
+    en: 'No: expanding the square gives $\sin^2 x + 2 \sin x \cos x + \cos^2 x$; subtracting $2 \sin x
+      \cos x$ leaves $\sin^2 x + \cos^2 x = 1$.'
+- texto:
+    es: La expresión $\operatorname{sen}^2 x$
+    en: The expression $\sin^2 x$
+  porque:
+    es: 'No: al desarrollar el cuadrado sale $\operatorname{sen}^2 x + 2 \operatorname{sen} x \cos x +
+      \cos^2 x$; al restar $2 \operatorname{sen} x \cos x$ queda $\operatorname{sen}^2 x + \cos^2 x =
+      1$.'
+    en: 'No: expanding the square gives $\sin^2 x + 2 \sin x \cos x + \cos^2 x$; subtracting $2 \sin x
+      \cos x$ leaves $\sin^2 x + \cos^2 x = 1$.'
+pistas:
+- es: Usa $\operatorname{sen}^2 x + \cos^2 x = 1$ y $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos
+    x}$.
+  en: Use $\sin^2 x + \cos^2 x = 1$ and $\tan x = \dfrac{\sin x}{\cos x}$.
+explicacion:
+  es: Al desarrollar el cuadrado sale $\operatorname{sen}^2 x + 2 \operatorname{sen} x \cos x + \cos^2
+    x$; al restar $2 \operatorname{sen} x \cos x$ queda $\operatorname{sen}^2 x + \cos^2 x = 1$. Ver [[identidad-fundamental-de-la-trigonometria|identidad
+    fundamental]].
+  en: Expanding the square gives $\sin^2 x + 2 \sin x \cos x + \cos^2 x$; subtracting $2 \sin x \cos x$
+    leaves $\sin^2 x + \cos^2 x = 1$. See [[identidad-fundamental-de-la-trigonometria|fundamental identity]].

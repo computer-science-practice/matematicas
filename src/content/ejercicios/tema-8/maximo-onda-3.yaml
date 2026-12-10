@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-seno-y-coseno
+- amplitud-y-periodo
+enunciado:
+  es: ¿En qué valor de $x$ de $[0, 2\pi)$ alcanza su máximo $f(x) = 5 - 3\operatorname{sen} x$?
+  en: At which value of $x$ in $[0, 2\pi)$ does $f(x) = 5 - 3\sin x$ reach its maximum?
+respuesta:
+  valor: 3pi/2
+pistas:
+- es: El seno y el coseno valen como mucho $1$ y como poco $-1$.
+  en: The sine and the cosine are at most $1$ and at least $-1$.
+explicacion:
+  es: Es máximo cuando $\operatorname{sen} x$ es mínimo, es decir, $\operatorname{sen} x = -1$, que en
+    $[0, 2\pi)$ solo pasa en $x = \dfrac{3\pi}{2}$. Ver [[funciones-seno-y-coseno|funciones seno y coseno]].
+  en: It is largest when $\sin x$ is smallest, that is, $\sin x = -1$, which in $[0, 2\pi)$ only happens
+    at $x = \dfrac{3\pi}{2}$. See [[funciones-seno-y-coseno|sine and cosine functions]].

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-trigonometricas-inversas
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Calcula $\operatorname{sen}\left(\arccos \dfrac{5}{13}\right)$ sin calculadora.
+  en: Find $\sin\left(\arccos \dfrac{5}{13}\right)$ without a calculator.
+respuesta:
+  valor: 12/13
+pistas:
+- es: 'Llama $\alpha$ al ángulo que da la inversa: conoces una de sus razones y el trozo en que está,
+    así que puedes calcular las demás.'
+  en: 'Call $\alpha$ the angle given by the inverse: you know one of its ratios and the piece it lies
+    in, so you can find the others.'
+explicacion:
+  es: 'Si $\alpha = \arccos \dfrac{5}{13}$, entonces $\cos \alpha = \dfrac{5}{13}$ y $\alpha \in [0, \pi]$,
+    donde el seno es positivo: $\operatorname{sen} \alpha = \sqrt{1 - \dfrac{25}{169}} = \dfrac{12}{13}$.
+    Ver [[funciones-trigonometricas-inversas|funciones trigonométricas inversas]].'
+  en: 'If $\alpha = \arccos \dfrac{5}{13}$, then $\cos \alpha = \dfrac{5}{13}$ and $\alpha \in [0, \pi]$,
+    where the sine is positive: $\sin \alpha = \sqrt{1 - \dfrac{25}{169}} = \dfrac{12}{13}$. See [[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]].'

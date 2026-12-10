@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Si $\operatorname{sen} \alpha = \dfrac{20}{29}$ y $\alpha$ está en el segundo cuadrante, calcula
+    $\cos \alpha$.
+  en: If $\sin \alpha = \dfrac{20}{29}$ and $\alpha$ is in the second quadrant, find $\cos \alpha$.
+respuesta:
+  valor: -21/29
+pistas:
+- es: Usa $\operatorname{sen}^2 \alpha + \cos^2 \alpha = 1$; el cuadrante decide el signo de la raíz.
+  en: Use $\sin^2 \alpha + \cos^2 \alpha = 1$; the quadrant decides the sign of the root.
+explicacion:
+  es: 'Con la [[identidad-fundamental-de-la-trigonometria|identidad fundamental]], $\cos \alpha = -\sqrt{1
+    - \dfrac{400}{841}} = -\sqrt{\dfrac{441}{841}} = -\dfrac{21}{29}$: en el segundo cuadrante el coseno
+    es negativo.'
+  en: 'With the [[identidad-fundamental-de-la-trigonometria|fundamental identity]], $\cos \alpha = -\sqrt{1
+    - \dfrac{400}{841}} = -\sqrt{\dfrac{441}{841}} = -\dfrac{21}{29}$: in the second quadrant the cosine
+    is negative.'

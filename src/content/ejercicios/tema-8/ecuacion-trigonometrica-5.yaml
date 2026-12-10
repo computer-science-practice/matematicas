@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+- circunferencia-goniometrica
+enunciado:
+  es: Resuelve $\cos x = 0$ en $[0, 2\pi)$.
+  en: Solve $\cos x = 0$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - pi/2
+  - 3pi/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La función inversa da una solución; busca en la circunferencia el otro ángulo de $[0, 2\pi)$ con
+    la misma razón.
+  en: The inverse function gives one solution; look on the unit circle for the other angle in $[0, 2\pi)$
+    with the same ratio.
+explicacion:
+  es: 'En $[0, 2\pi)$, el coseno, la abscisa del punto, vale $0$ arriba y abajo de la circunferencia:
+    $x = \dfrac{\pi}{2}$ y $x = \dfrac{3\pi}{2}$ ([[funciones-trigonometricas-inversas|funciones trigonométricas
+    inversas]]).'
+  en: 'In $[0, 2\pi)$, the cosine, the $x$-coordinate of the point, is $0$ at the top and bottom of the
+    circle: $x = \dfrac{\pi}{2}$ and $x = \dfrac{3\pi}{2}$ ([[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]]).'

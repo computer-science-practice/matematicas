@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Un avión vuela a $1200$ m de altura. Desde un punto del suelo se ve con un ángulo de $30°$ sobre
+    la horizontal. ¿A qué distancia horizontal en metros está el avión de ese punto?
+  en: A plane flies at a height of $1200$ m. From a point on the ground it is seen at an angle of $30°$
+    above the horizontal. How far away horizontally, in metres, is the plane from that point?
+respuesta:
+  valor: 1200raiz(3)
+pistas:
+- es: Dibuja la figura y busca triángulos rectángulos en ella; plantea una razón trigonométrica en cada
+    uno.
+  en: Draw the figure and look for right triangles in it; write a trigonometric ratio in each one.
+explicacion:
+  es: 'La altura es el cateto opuesto y la distancia horizontal, el contiguo: $d = \dfrac{1200}{\operatorname{tg}
+    30°} = \dfrac{1200}{\sqrt{3}/3} = 1200\sqrt{3} \approx 2078{,}46$ m. Ver [[razones-trigonometricas|razones
+    trigonométricas]].'
+  en: 'The height is the opposite leg and the horizontal distance the adjacent one: $d = \dfrac{1200}{\tan
+    30°} = \dfrac{1200}{\sqrt{3}/3} = 1200\sqrt{3} \approx 2078.46$ m. See [[razones-trigonometricas|trigonometric
+    ratios]].'

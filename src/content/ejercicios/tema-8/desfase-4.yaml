@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- amplitud-y-periodo
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Cuál es el desfase de $f(x) = 2 \operatorname{sen}(4x + \pi) - 1$?
+  en: What is the phase shift of $f(x) = 2 \sin(4x + \pi) - 1$?
+respuesta:
+  valor: -pi/4
+pistas:
+- es: En $A \operatorname{sen}(Bx + C) + D$, el desfase es $-\dfrac{C}{B}$.
+  en: In $A \sin(Bx + C) + D$, the phase shift is $-\dfrac{C}{B}$.
+explicacion:
+  es: 'Aquí $B = 4$ y $C = \pi$, así que el desfase es $-\dfrac{C}{B} = -\dfrac{\pi}{4}$: la onda está
+    movida $\dfrac{\pi}{4}$ a la izquierda ([[amplitud-y-periodo|amplitud y periodo]]).'
+  en: 'Here $B = 4$ and $C = \pi$, so the phase shift is $-\dfrac{C}{B} = -\dfrac{\pi}{4}$: the wave is
+    moved $\dfrac{\pi}{4}$ to the left ([[amplitud-y-periodo|amplitude and period]]).'

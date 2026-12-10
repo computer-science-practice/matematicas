@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: ¿Cuál es la amplitud de $f(x) = 4 \operatorname{sen} x$?
+  en: What is the amplitude of $f(x) = 4 \sin x$?
+respuesta:
+  valor: '4'
+pistas:
+- es: En $A \operatorname{sen}(Bx + C) + D$ (o con coseno), la amplitud es $|A|$.
+  en: In $A \sin(Bx + C) + D$ (or with cosine), the amplitude is $|A|$.
+explicacion:
+  es: 'La amplitud es $|A|$, el número que multiplica a la razón: $|A| = 4$. La onda sube y baja $4$ desde
+    su línea central ([[amplitud-y-periodo|amplitud y periodo]]).'
+  en: 'The amplitude is $|A|$, the number multiplying the ratio: $|A| = 4$. The wave goes up and down
+    $4$ from its centre line ([[amplitud-y-periodo|amplitude and period]]).'

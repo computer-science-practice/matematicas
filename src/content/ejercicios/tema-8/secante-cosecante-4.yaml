@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- secante-y-cosecante
+enunciado:
+  es: Calcula $\operatorname{cotg} \dfrac{\pi}{6}$ sin calculadora.
+  en: Find $\cot \dfrac{\pi}{6}$ without a calculator.
+respuesta:
+  valor: raiz(3)
+pistas:
+- es: $\sec x = \dfrac{1}{\cos x}$, $\operatorname{cosec} x = \dfrac{1}{\operatorname{sen} x}$ y $\operatorname{cotg}
+    x = \dfrac{\cos x}{\operatorname{sen} x}$.
+  en: $\sec x = \dfrac{1}{\cos x}$, $\csc x = \dfrac{1}{\sin x}$ and $\cot x = \dfrac{\cos x}{\sin x}$.
+explicacion:
+  es: $\operatorname{cotg} \dfrac{\pi}{6} = \dfrac{\cos \frac{\pi}{6}}{\operatorname{sen} \frac{\pi}{6}}
+    = \dfrac{\sqrt{3}/2}{1/2} = \sqrt{3}$ ([[secante-y-cosecante|secante y cosecante]]).
+  en: $\cot \dfrac{\pi}{6} = \dfrac{\cos \frac{\pi}{6}}{\sin \frac{\pi}{6}} = \dfrac{\sqrt{3}/2}{1/2}
+    = \sqrt{3}$ ([[secante-y-cosecante|secant and cosecant]]).

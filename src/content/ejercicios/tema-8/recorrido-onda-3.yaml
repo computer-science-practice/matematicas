@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: Halla el recorrido de $f(x) = \dfrac{1}{2} \operatorname{sen}(4x) - 2$.
+  en: Find the range of $f(x) = \dfrac{1}{2} \sin(4x) - 2$.
+respuesta:
+  intervalo: '[-5/2; -3/2]'
+etiqueta:
+  es: $\operatorname{Rec} f =$
+  en: $\operatorname{Ran} f =$
+pistas:
+- es: La onda oscila alrededor de su línea central $y = D$, subiendo y bajando la amplitud $|A|$.
+  en: The wave oscillates around its centre line $y = D$, going up and down by the amplitude $|A|$.
+explicacion:
+  es: 'La línea central es $y = -2$ y la amplitud, $\dfrac{1}{2}$: el recorrido es $[-2 - \dfrac{1}{2},
+    -2 + \dfrac{1}{2}] = [-\frac{5}{2}, -\frac{3}{2}]$ ([[amplitud-y-periodo|amplitud y periodo]]).'
+  en: 'The centre line is $y = -2$ and the amplitude $\dfrac{1}{2}$: the range is $[-2 - \dfrac{1}{2},
+    -2 + \dfrac{1}{2}] = [-\frac{5}{2}, -\frac{3}{2}]$ ([[amplitud-y-periodo|amplitude and period]]).'

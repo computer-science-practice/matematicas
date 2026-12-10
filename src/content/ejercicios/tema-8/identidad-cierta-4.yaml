@@ -1,0 +1,60 @@
+tipo: test
+dificultad: alta
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿Cuál de estas igualdades es cierta para todo $x$ (donde existan las razones)?
+  en: Which of these identities holds for every $x$ (where the ratios exist)?
+opciones:
+- texto:
+    es: La igualdad $\operatorname{sen}\left(x + \dfrac{\pi}{2}\right) = \cos x$
+    en: The identity $\sin\left(x + \dfrac{\pi}{2}\right) = \cos x$
+  correcta: true
+  porque:
+    es: Un cuarto de vuelta más convierte el seno en el coseno. En cambio, $\cos\left(x + \dfrac{\pi}{2}\right)
+      = -\operatorname{sen} x$, $\operatorname{sen}\left(\dfrac{\pi}{2} - x\right) = \cos x$ y $\cos(-x)
+      = \cos x$.
+    en: A quarter turn more turns the sine into the cosine. On the other hand, $\cos\left(x + \dfrac{\pi}{2}\right)
+      = -\sin x$, $\sin\left(\dfrac{\pi}{2} - x\right) = \cos x$ and $\cos(-x) = \cos x$.
+- texto:
+    es: La igualdad $\cos\left(x + \dfrac{\pi}{2}\right) = \operatorname{sen} x$
+    en: The identity $\cos\left(x + \dfrac{\pi}{2}\right) = \sin x$
+  porque:
+    es: No es cierta. Un cuarto de vuelta más convierte el seno en el coseno. En cambio, $\cos\left(x
+      + \dfrac{\pi}{2}\right) = -\operatorname{sen} x$, $\operatorname{sen}\left(\dfrac{\pi}{2} - x\right)
+      = \cos x$ y $\cos(-x) = \cos x$.
+    en: It is not true. A quarter turn more turns the sine into the cosine. On the other hand, $\cos\left(x
+      + \dfrac{\pi}{2}\right) = -\sin x$, $\sin\left(\dfrac{\pi}{2} - x\right) = \cos x$ and $\cos(-x)
+      = \cos x$.
+- texto:
+    es: La igualdad $\operatorname{sen}\left(\dfrac{\pi}{2} - x\right) = -\cos x$
+    en: The identity $\sin\left(\dfrac{\pi}{2} - x\right) = -\cos x$
+  porque:
+    es: No es cierta. Un cuarto de vuelta más convierte el seno en el coseno. En cambio, $\cos\left(x
+      + \dfrac{\pi}{2}\right) = -\operatorname{sen} x$, $\operatorname{sen}\left(\dfrac{\pi}{2} - x\right)
+      = \cos x$ y $\cos(-x) = \cos x$.
+    en: It is not true. A quarter turn more turns the sine into the cosine. On the other hand, $\cos\left(x
+      + \dfrac{\pi}{2}\right) = -\sin x$, $\sin\left(\dfrac{\pi}{2} - x\right) = \cos x$ and $\cos(-x)
+      = \cos x$.
+- texto:
+    es: La igualdad $\cos(-x) = -\cos x$
+    en: The identity $\cos(-x) = -\cos x$
+  porque:
+    es: No es cierta. Un cuarto de vuelta más convierte el seno en el coseno. En cambio, $\cos\left(x
+      + \dfrac{\pi}{2}\right) = -\operatorname{sen} x$, $\operatorname{sen}\left(\dfrac{\pi}{2} - x\right)
+      = \cos x$ y $\cos(-x) = \cos x$.
+    en: It is not true. A quarter turn more turns the sine into the cosine. On the other hand, $\cos\left(x
+      + \dfrac{\pi}{2}\right) = -\sin x$, $\sin\left(\dfrac{\pi}{2} - x\right) = \cos x$ and $\cos(-x)
+      = \cos x$.
+pistas:
+- es: Prueba cada una con un ángulo sencillo, como $x = \dfrac{\pi}{4}$ o $x = \dfrac{\pi}{6}$, o piensa
+    en la circunferencia goniométrica.
+  en: Test each one with a simple angle, such as $x = \dfrac{\pi}{4}$ or $x = \dfrac{\pi}{6}$, or think
+    of the unit circle.
+explicacion:
+  es: Un cuarto de vuelta más convierte el seno en el coseno. En cambio, $\cos\left(x + \dfrac{\pi}{2}\right)
+    = -\operatorname{sen} x$, $\operatorname{sen}\left(\dfrac{\pi}{2} - x\right) = \cos x$ y $\cos(-x)
+    = \cos x$. Ver [[identidad-fundamental-de-la-trigonometria|identidad fundamental]].
+  en: A quarter turn more turns the sine into the cosine. On the other hand, $\cos\left(x + \dfrac{\pi}{2}\right)
+    = -\sin x$, $\sin\left(\dfrac{\pi}{2} - x\right) = \cos x$ and $\cos(-x) = \cos x$. See [[identidad-fundamental-de-la-trigonometria|fundamental
+    identity]].

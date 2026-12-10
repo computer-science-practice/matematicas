@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- radian
+enunciado:
+  es: Pasa $72°$ a radianes.
+  en: Convert $72°$ to radians.
+respuesta:
+  valor: 2pi/5
+etiqueta:
+  es: Radianes
+  en: Radians
+pistas:
+- es: 'Usa $180° = \pi$ rad: multiplica por $\dfrac{\pi}{180}$.'
+  en: 'Use $180° = \pi$ rad: multiply by $\dfrac{\pi}{180}$.'
+explicacion:
+  es: $72° = 72 \cdot \dfrac{\pi}{180} = \dfrac{2\pi}{5}$ rad ([[radian|radián]]).
+  en: $72° = 72 \cdot \dfrac{\pi}{180} = \dfrac{2\pi}{5}$ rad ([[radian|radian]]).

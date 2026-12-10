@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Una rampa de $8$ m de largo forma un ángulo de $30°$ con el suelo. ¿Cuántos metros de altura sube?
+  en: A ramp $8$ m long makes an angle of $30°$ with the ground. How many metres high does it rise?
+respuesta:
+  valor: '4'
+pistas:
+- es: Dibuja el triángulo rectángulo y decide qué lado es el opuesto, cuál el contiguo y cuál la hipotenusa.
+  en: Draw the right triangle and decide which side is opposite, which is adjacent and which is the hypotenuse.
+explicacion:
+  es: 'La altura es el cateto opuesto a $30°$ y la rampa, la hipotenusa: $h = 8 \operatorname{sen} 30°
+    = 8 \cdot \dfrac{1}{2} = 4$ m. Ver [[razones-trigonometricas|razones trigonométricas]].'
+  en: 'The height is the leg opposite $30°$ and the ramp is the hypotenuse: $h = 8 \sin 30° = 8 \cdot
+    \dfrac{1}{2} = 4$ m. See [[razones-trigonometricas|trigonometric ratios]].'

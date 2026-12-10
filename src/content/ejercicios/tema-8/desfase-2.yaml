@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- amplitud-y-periodo
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Cuál es el desfase de $f(x) = \cos\left(3x + \dfrac{\pi}{2}\right)$?
+  en: What is the phase shift of $f(x) = \cos\left(3x + \dfrac{\pi}{2}\right)$?
+respuesta:
+  valor: -pi/6
+pistas:
+- es: En $A \operatorname{sen}(Bx + C) + D$, el desfase es $-\dfrac{C}{B}$.
+  en: In $A \sin(Bx + C) + D$, the phase shift is $-\dfrac{C}{B}$.
+explicacion:
+  es: 'Aquí $B = 3$ y $C = \dfrac{\pi}{2}$, así que el desfase es $-\dfrac{C}{B} = -\dfrac{\pi}{6}$: la
+    onda está movida $\dfrac{\pi}{6}$ a la izquierda ([[amplitud-y-periodo|amplitud y periodo]]).'
+  en: 'Here $B = 3$ and $C = \dfrac{\pi}{2}$, so the phase shift is $-\dfrac{C}{B} = -\dfrac{\pi}{6}$:
+    the wave is moved $\dfrac{\pi}{6}$ to the left ([[amplitud-y-periodo|amplitude and period]]).'

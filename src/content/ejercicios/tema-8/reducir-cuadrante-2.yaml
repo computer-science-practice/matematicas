@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circunferencia-goniometrica
+- razones-trigonometricas
+enunciado:
+  es: Calcula $\operatorname{sen} 210°$ sin calculadora.
+  en: Find $\sin 210°$ without a calculator.
+respuesta:
+  valor: -1/2
+pistas:
+- es: 'Escribe el ángulo como $180° \pm \beta$ o $360° - \beta$ con $\beta$ agudo: las razones son las
+    de $\beta$, con el signo del cuadrante.'
+  en: 'Write the angle as $180° \pm \beta$ or $360° - \beta$ with $\beta$ acute: the ratios are those
+    of $\beta$, with the sign of the quadrant.'
+explicacion:
+  es: '$210° = 180° + 30°$: en el tercer cuadrante el seno es negativo, así que $\operatorname{sen} 210°
+    = -\operatorname{sen} 30° = -\dfrac{1}{2}$ ([[circunferencia-goniometrica|circunferencia goniométrica]]).'
+  en: '$210° = 180° + 30°$: in the third quadrant the sine is negative, so $\sin 210° = -\sin 30° = -\dfrac{1}{2}$
+    ([[circunferencia-goniometrica|unit circle]]).'

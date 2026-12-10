@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: Escribe una función $f(x) = A \operatorname{sen}(Bx) + D$, con $A > 0$ y $B > 0$, de amplitud $\dfrac{1}{2}$,
+    periodo $\dfrac{2\pi}{3}$ y línea central $y = 1$.
+  en: Write a function $f(x) = A \sin(Bx) + D$, with $A > 0$ and $B > 0$, with amplitude $\dfrac{1}{2}$,
+    period $\dfrac{2\pi}{3}$ and centre line $y = 1$.
+respuesta:
+  valor: 1/2*sen(3x) + 1
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: La amplitud da $A$, la línea central da $D$ y el periodo da $B$, porque $T = \dfrac{2\pi}{B}$.
+  en: The amplitude gives $A$, the centre line gives $D$ and the period gives $B$, because $T = \dfrac{2\pi}{B}$.
+explicacion:
+  es: '$A = \dfrac{1}{2}$, $D = 1$ y, como $T = \dfrac{2\pi}{B}$, $B = 2\pi : \dfrac{2\pi}{3} = 3$. Queda
+    $f(x) = \dfrac{1}{2} \operatorname{sen}(3x) + 1$ ([[amplitud-y-periodo|amplitud y periodo]]).'
+  en: '$A = \dfrac{1}{2}$, $D = 1$ and, since $T = \dfrac{2\pi}{B}$, $B = 2\pi : \dfrac{2\pi}{3} = 3$.
+    This gives $f(x) = \dfrac{1}{2} \sin(3x) + 1$ ([[amplitud-y-periodo|amplitude and period]]).'

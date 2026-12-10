@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-tangente
+- funciones-trigonometricas-inversas
+enunciado:
+  es: ¿Cuántas soluciones tiene $\operatorname{tg} x = 5$ en $[0, 2\pi)$?
+  en: How many solutions does $\tan x = 5$ have in $[0, 2\pi)$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Busca una solución y piensa en la circunferencia o en el periodo cuántas más hay en $[0, 2\pi)$.
+  en: Find one solution and use the unit circle or the period to see how many more there are in $[0, 2\pi)$.
+explicacion:
+  es: 'La tangente tiene periodo $\pi$ y en cada periodo toma cada valor una vez: $x = \operatorname{arctg}
+    5$ y $x = \operatorname{arctg} 5 + \pi$. Dos soluciones. Ver [[funciones-trigonometricas-inversas|funciones
+    trigonométricas inversas]].'
+  en: 'The tangent has period $\pi$ and takes each value once per period: $x = \arctan 5$ and $x = \arctan
+    5 + \pi$. Two solutions. See [[funciones-trigonometricas-inversas|inverse trigonometric functions]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Cuál es el recorrido de $f(x) = \operatorname{sen} x$?
+  en: What is the range of $f(x) = \sin x$?
+opciones:
+- texto:
+    es: El intervalo $[-1, 1]$
+    en: The interval $[-1, 1]$
+  correcta: true
+  porque:
+    es: 'El seno es la ordenada de un punto de una circunferencia de radio $1$: va de $-1$ a $1$ y toma
+      todos esos valores.'
+    en: 'The sine is the $y$-coordinate of a point on a circle of radius $1$: it goes from $-1$ to $1$
+      and takes every value in between.'
+- texto:
+    es: Todos los números reales
+    en: All real numbers
+  porque:
+    es: 'No. El seno es la ordenada de un punto de una circunferencia de radio $1$: va de $-1$ a $1$ y
+      toma todos esos valores.'
+    en: 'No. The sine is the $y$-coordinate of a point on a circle of radius $1$: it goes from $-1$ to
+      $1$ and takes every value in between.'
+- texto:
+    es: El intervalo $[0, 1]$
+    en: The interval $[0, 1]$
+  porque:
+    es: 'No. El seno es la ordenada de un punto de una circunferencia de radio $1$: va de $-1$ a $1$ y
+      toma todos esos valores.'
+    en: 'No. The sine is the $y$-coordinate of a point on a circle of radius $1$: it goes from $-1$ to
+      $1$ and takes every value in between.'
+pistas:
+- es: Piensa en el punto $(\cos x, \operatorname{sen} x)$ dando vueltas a la circunferencia de radio $1$.
+  en: Think of the point $(\cos x, \sin x)$ going round the circle of radius $1$.
+explicacion:
+  es: 'El seno es la ordenada de un punto de una circunferencia de radio $1$: va de $-1$ a $1$ y toma
+    todos esos valores. Ver [[funciones-seno-y-coseno|funciones seno y coseno]].'
+  en: 'The sine is the $y$-coordinate of a point on a circle of radius $1$: it goes from $-1$ to $1$ and
+    takes every value in between. See [[funciones-seno-y-coseno|sine and cosine functions]].'

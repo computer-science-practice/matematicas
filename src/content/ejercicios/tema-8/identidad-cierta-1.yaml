@@ -1,0 +1,55 @@
+tipo: test
+dificultad: alta
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿Cuál de estas igualdades es cierta para todo $x$ (donde existan las razones)?
+  en: Which of these identities holds for every $x$ (where the ratios exist)?
+opciones:
+- texto:
+    es: La igualdad $\operatorname{sen}(\pi - x) = \operatorname{sen} x$
+    en: The identity $\sin(\pi - x) = \sin x$
+  correcta: true
+  porque:
+    es: Los ángulos suplementarios tienen el mismo seno. En cambio, $\cos(\pi - x) = -\cos x$, $\operatorname{sen}(-x)
+      = -\operatorname{sen} x$ y $\operatorname{tg}(-x) = -\operatorname{tg} x$.
+    en: Supplementary angles have the same sine. On the other hand, $\cos(\pi - x) = -\cos x$, $\sin(-x)
+      = -\sin x$ and $\tan(-x) = -\tan x$.
+- texto:
+    es: La igualdad $\cos(\pi - x) = \cos x$
+    en: The identity $\cos(\pi - x) = \cos x$
+  porque:
+    es: No es cierta. Los ángulos suplementarios tienen el mismo seno. En cambio, $\cos(\pi - x) = -\cos
+      x$, $\operatorname{sen}(-x) = -\operatorname{sen} x$ y $\operatorname{tg}(-x) = -\operatorname{tg}
+      x$.
+    en: It is not true. Supplementary angles have the same sine. On the other hand, $\cos(\pi - x) = -\cos
+      x$, $\sin(-x) = -\sin x$ and $\tan(-x) = -\tan x$.
+- texto:
+    es: La igualdad $\operatorname{sen}(-x) = \operatorname{sen} x$
+    en: The identity $\sin(-x) = \sin x$
+  porque:
+    es: No es cierta. Los ángulos suplementarios tienen el mismo seno. En cambio, $\cos(\pi - x) = -\cos
+      x$, $\operatorname{sen}(-x) = -\operatorname{sen} x$ y $\operatorname{tg}(-x) = -\operatorname{tg}
+      x$.
+    en: It is not true. Supplementary angles have the same sine. On the other hand, $\cos(\pi - x) = -\cos
+      x$, $\sin(-x) = -\sin x$ and $\tan(-x) = -\tan x$.
+- texto:
+    es: La igualdad $\operatorname{tg}(-x) = \operatorname{tg} x$
+    en: The identity $\tan(-x) = \tan x$
+  porque:
+    es: No es cierta. Los ángulos suplementarios tienen el mismo seno. En cambio, $\cos(\pi - x) = -\cos
+      x$, $\operatorname{sen}(-x) = -\operatorname{sen} x$ y $\operatorname{tg}(-x) = -\operatorname{tg}
+      x$.
+    en: It is not true. Supplementary angles have the same sine. On the other hand, $\cos(\pi - x) = -\cos
+      x$, $\sin(-x) = -\sin x$ and $\tan(-x) = -\tan x$.
+pistas:
+- es: Prueba cada una con un ángulo sencillo, como $x = \dfrac{\pi}{4}$ o $x = \dfrac{\pi}{6}$, o piensa
+    en la circunferencia goniométrica.
+  en: Test each one with a simple angle, such as $x = \dfrac{\pi}{4}$ or $x = \dfrac{\pi}{6}$, or think
+    of the unit circle.
+explicacion:
+  es: Los ángulos suplementarios tienen el mismo seno. En cambio, $\cos(\pi - x) = -\cos x$, $\operatorname{sen}(-x)
+    = -\operatorname{sen} x$ y $\operatorname{tg}(-x) = -\operatorname{tg} x$. Ver [[identidad-fundamental-de-la-trigonometria|identidad
+    fundamental]].
+  en: Supplementary angles have the same sine. On the other hand, $\cos(\pi - x) = -\cos x$, $\sin(-x)
+    = -\sin x$ and $\tan(-x) = -\tan x$. See [[identidad-fundamental-de-la-trigonometria|fundamental identity]].

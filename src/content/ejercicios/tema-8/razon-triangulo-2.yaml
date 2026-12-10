@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: En un triángulo rectángulo, los catetos miden $8$ y $15$, y la hipotenusa, $17$. Si $\alpha$ es
+    el ángulo opuesto al cateto de $8$, calcula $\cos \alpha$.
+  en: In a right triangle, the legs measure $8$ and $15$, and the hypotenuse $17$. If $\alpha$ is the
+    angle opposite the leg of length $8$, find $\cos \alpha$.
+respuesta:
+  valor: 15/17
+pistas:
+- es: El cateto opuesto a $\alpha$ mide $8$ y el contiguo, $15$. $\cos \alpha = \dfrac{\text{contiguo}}{\text{hipotenusa}}$.
+  en: The leg opposite $\alpha$ measures $8$ and the adjacent one, $15$. $\cos \alpha = \dfrac{\text{adjacent}}{\text{hypotenuse}}$.
+explicacion:
+  es: $\cos \alpha = \dfrac{\text{contiguo}}{\text{hipotenusa}} = \dfrac{15}{17}$ ([[razones-trigonometricas|razones
+    trigonométricas]]).
+  en: $\cos \alpha = \dfrac{\text{adjacent}}{\text{hypotenuse}} = \dfrac{15}{17}$ ([[razones-trigonometricas|trigonometric
+    ratios]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- radian
+enunciado:
+  es: Pasa $\dfrac{5\pi}{2}$ rad a grados.
+  en: Convert $\dfrac{5\pi}{2}$ rad to degrees.
+respuesta:
+  valor: '450'
+etiqueta:
+  es: Grados
+  en: Degrees
+pistas:
+- es: Sustituye $\pi$ por $180°$.
+  en: Replace $\pi$ by $180°$.
+explicacion:
+  es: Como $\pi$ rad son $180°$, $\dfrac{5\pi}{2}$ rad son $\dfrac{5 \cdot 180}{2} = 450°$ ([[radian|radián]]).
+  en: Since $\pi$ rad is $180°$, $\dfrac{5\pi}{2}$ rad is $\dfrac{5 \cdot 180}{2} = 450°$ ([[radian|radian]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Una escalera apoyada en una pared forma $45°$ con el suelo y su pie está a $2$ m de la pared. ¿Cuánto
+    mide la escalera en metros?
+  en: A ladder leaning on a wall makes $45°$ with the ground and its foot is $2$ m from the wall. How
+    long is the ladder in metres?
+respuesta:
+  valor: 2raiz(2)
+pistas:
+- es: Dibuja el triángulo rectángulo y decide qué lado es el opuesto, cuál el contiguo y cuál la hipotenusa.
+  en: Draw the right triangle and decide which side is opposite, which is adjacent and which is the hypotenuse.
+explicacion:
+  es: $\cos 45° = \dfrac{2}{L}$, así que $L = \dfrac{2}{\cos 45°} = \dfrac{2}{\sqrt{2}/2} = 2\sqrt{2}
+    \approx 2{,}83$ m. Ver [[razones-trigonometricas|razones trigonométricas]].
+  en: $\cos 45° = \dfrac{2}{L}$, so $L = \dfrac{2}{\cos 45°} = \dfrac{2}{\sqrt{2}/2} = 2\sqrt{2} \approx
+    2.83$ m. See [[razones-trigonometricas|trigonometric ratios]].

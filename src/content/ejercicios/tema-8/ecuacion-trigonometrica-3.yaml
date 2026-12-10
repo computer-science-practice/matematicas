@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+- circunferencia-goniometrica
+enunciado:
+  es: Resuelve $\operatorname{tg} x = 1$ en $[0, 2\pi)$.
+  en: Solve $\tan x = 1$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - pi/4
+  - 5pi/4
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La función inversa da una solución; busca en la circunferencia el otro ángulo de $[0, 2\pi)$ con
+    la misma razón.
+  en: The inverse function gives one solution; look on the unit circle for the other angle in $[0, 2\pi)$
+    with the same ratio.
+explicacion:
+  es: 'En $[0, 2\pi)$, el arcotangente da $\dfrac{\pi}{4}$ y, como la tangente tiene periodo $\pi$, también
+    vale $\dfrac{\pi}{4} + \pi = \dfrac{5\pi}{4}$: $x = \dfrac{\pi}{4}$ y $x = \dfrac{5\pi}{4}$ ([[funciones-trigonometricas-inversas|funciones
+    trigonométricas inversas]]).'
+  en: 'In $[0, 2\pi)$, the arctangent gives $\dfrac{\pi}{4}$ and, since the tangent has period $\pi$,
+    so does $\dfrac{\pi}{4} + \pi = \dfrac{5\pi}{4}$: $x = \dfrac{\pi}{4}$ and $x = \dfrac{5\pi}{4}$ ([[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]]).'

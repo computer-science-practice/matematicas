@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: Si $\alpha$ está en el tercer cuadrante, ¿qué signos tienen su seno y su coseno?
+  en: If $\alpha$ is in the third quadrant, what signs do its sine and cosine have?
+opciones:
+- texto:
+    es: Seno $+$ y coseno $+$
+    en: Sine $+$ and cosine $+$
+  porque:
+    es: Es el primer cuadrante.
+    en: That is the first quadrant.
+- texto:
+    es: Seno $+$ y coseno $-$
+    en: Sine $+$ and cosine $-$
+  porque:
+    es: Es el segundo cuadrante.
+    en: That is the second quadrant.
+- texto:
+    es: Seno $-$ y coseno $-$
+    en: Sine $-$ and cosine $-$
+  correcta: true
+  porque:
+    es: En el tercer cuadrante, $P$ tiene abscisa $-$ y ordenada $-$.
+    en: In the third quadrant, $P$ has a $-$ $x$-coordinate and a $-$ $y$-coordinate.
+- texto:
+    es: Seno $-$ y coseno $+$
+    en: Sine $-$ and cosine $+$
+  porque:
+    es: Es el cuarto cuadrante.
+    en: That is the fourth quadrant.
+pistas:
+- es: El coseno es la abscisa del punto de la circunferencia goniométrica y el seno, su ordenada.
+  en: The cosine is the $x$-coordinate of the point on the unit circle and the sine, its $y$-coordinate.
+explicacion:
+  es: 'En la [[circunferencia-goniometrica|circunferencia goniométrica]], el tercer cuadrante tiene $x$
+    negativa e $y$ negativa: el coseno es $-$ y el seno, $-$.'
+  en: 'On the [[circunferencia-goniometrica|unit circle]], the third quadrant has negative $x$ and negative
+    $y$: the cosine is $-$ and the sine $-$.'

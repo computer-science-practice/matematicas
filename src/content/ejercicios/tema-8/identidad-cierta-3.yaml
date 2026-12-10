@@ -1,0 +1,53 @@
+tipo: test
+dificultad: alta
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿Cuál de estas igualdades es cierta para todo $x$ (donde existan las razones)?
+  en: Which of these identities holds for every $x$ (where the ratios exist)?
+opciones:
+- texto:
+    es: La igualdad $\cos(x + 2\pi) = \cos x$
+    en: The identity $\cos(x + 2\pi) = \cos x$
+  correcta: true
+  porque:
+    es: Sumar una vuelta, $2\pi$, no cambia nada. Media vuelta cambia el signo del seno y del coseno,
+      y la tangente tiene periodo $\pi$, no $\dfrac{\pi}{2}$.
+    en: Adding a full turn, $2\pi$, changes nothing. Half a turn changes the sign of the sine and the
+      cosine, and the tangent has period $\pi$, not $\dfrac{\pi}{2}$.
+- texto:
+    es: La igualdad $\cos(x + \pi) = \cos x$
+    en: The identity $\cos(x + \pi) = \cos x$
+  porque:
+    es: No es cierta. Sumar una vuelta, $2\pi$, no cambia nada. Media vuelta cambia el signo del seno
+      y del coseno, y la tangente tiene periodo $\pi$, no $\dfrac{\pi}{2}$.
+    en: It is not true. Adding a full turn, $2\pi$, changes nothing. Half a turn changes the sign of the
+      sine and the cosine, and the tangent has period $\pi$, not $\dfrac{\pi}{2}$.
+- texto:
+    es: La igualdad $\operatorname{sen}(x + \pi) = \operatorname{sen} x$
+    en: The identity $\sin(x + \pi) = \sin x$
+  porque:
+    es: No es cierta. Sumar una vuelta, $2\pi$, no cambia nada. Media vuelta cambia el signo del seno
+      y del coseno, y la tangente tiene periodo $\pi$, no $\dfrac{\pi}{2}$.
+    en: It is not true. Adding a full turn, $2\pi$, changes nothing. Half a turn changes the sign of the
+      sine and the cosine, and the tangent has period $\pi$, not $\dfrac{\pi}{2}$.
+- texto:
+    es: La igualdad $\operatorname{tg}\left(x + \dfrac{\pi}{2}\right) = \operatorname{tg} x$
+    en: The identity $\tan\left(x + \dfrac{\pi}{2}\right) = \tan x$
+  porque:
+    es: No es cierta. Sumar una vuelta, $2\pi$, no cambia nada. Media vuelta cambia el signo del seno
+      y del coseno, y la tangente tiene periodo $\pi$, no $\dfrac{\pi}{2}$.
+    en: It is not true. Adding a full turn, $2\pi$, changes nothing. Half a turn changes the sign of the
+      sine and the cosine, and the tangent has period $\pi$, not $\dfrac{\pi}{2}$.
+pistas:
+- es: Prueba cada una con un ángulo sencillo, como $x = \dfrac{\pi}{4}$ o $x = \dfrac{\pi}{6}$, o piensa
+    en la circunferencia goniométrica.
+  en: Test each one with a simple angle, such as $x = \dfrac{\pi}{4}$ or $x = \dfrac{\pi}{6}$, or think
+    of the unit circle.
+explicacion:
+  es: Sumar una vuelta, $2\pi$, no cambia nada. Media vuelta cambia el signo del seno y del coseno, y
+    la tangente tiene periodo $\pi$, no $\dfrac{\pi}{2}$. Ver [[identidad-fundamental-de-la-trigonometria|identidad
+    fundamental]].
+  en: Adding a full turn, $2\pi$, changes nothing. Half a turn changes the sign of the sine and the cosine,
+    and the tangent has period $\pi$, not $\dfrac{\pi}{2}$. See [[identidad-fundamental-de-la-trigonometria|fundamental
+    identity]].

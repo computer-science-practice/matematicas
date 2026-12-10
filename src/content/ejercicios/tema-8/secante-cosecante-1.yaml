@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- secante-y-cosecante
+enunciado:
+  es: Calcula $\sec \dfrac{\pi}{4}$ sin calculadora.
+  en: Find $\sec \dfrac{\pi}{4}$ without a calculator.
+respuesta:
+  valor: raiz(2)
+pistas:
+- es: $\sec x = \dfrac{1}{\cos x}$, $\operatorname{cosec} x = \dfrac{1}{\operatorname{sen} x}$ y $\operatorname{cotg}
+    x = \dfrac{\cos x}{\operatorname{sen} x}$.
+  en: $\sec x = \dfrac{1}{\cos x}$, $\csc x = \dfrac{1}{\sin x}$ and $\cot x = \dfrac{\cos x}{\sin x}$.
+explicacion:
+  es: $\sec \dfrac{\pi}{4} = \dfrac{1}{\cos \frac{\pi}{4}} = \dfrac{1}{\sqrt{2}/2} = \dfrac{2}{\sqrt{2}}
+    = \sqrt{2}$ ([[secante-y-cosecante|secante y cosecante]]).
+  en: $\sec \dfrac{\pi}{4} = \dfrac{1}{\cos \frac{\pi}{4}} = \dfrac{1}{\sqrt{2}/2} = \dfrac{2}{\sqrt{2}}
+    = \sqrt{2}$ ([[secante-y-cosecante|secant and cosecant]]).

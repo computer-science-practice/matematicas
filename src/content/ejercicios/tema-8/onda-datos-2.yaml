@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: Una corriente alterna tiene un valor máximo de $10$ A y una frecuencia de $50$ Hz, es decir, completa
+    $50$ ciclos por segundo. Escríbela como $I(x) = A \operatorname{sen}(Bx)$, con $A > 0$, $B > 0$ y
+    $x$ en segundos.
+  en: An alternating current has a maximum value of $10$ A and a frequency of $50$ Hz, that is, it completes
+    $50$ cycles per second. Write it as $I(x) = A \sin(Bx)$, with $A > 0$, $B > 0$ and $x$ in seconds.
+respuesta:
+  valor: 10sen(100pi*x)
+variables:
+- x
+etiqueta:
+  es: $I(x) =$
+  en: $I(x) =$
+pistas:
+- es: La línea central es el punto medio entre el máximo y el mínimo, la amplitud es la mitad de su distancia
+    y el periodo da $B = \dfrac{2\pi}{T}$.
+  en: The centre line is the midpoint between the maximum and the minimum, the amplitude is half their
+    distance and the period gives $B = \dfrac{2\pi}{T}$.
+explicacion:
+  es: La amplitud es $A = 10$. Cada ciclo dura $T = \dfrac{1}{50}$ s, así que $B = \dfrac{2\pi}{1/50}
+    = 100\pi$. Queda $I(x) = 10 \operatorname{sen}(100\pi x)$. Ver [[amplitud-y-periodo|amplitud y periodo]].
+  en: The amplitude is $A = 10$. Each cycle lasts $T = \dfrac{1}{50}$ s, so $B = \dfrac{2\pi}{1/50} =
+    100\pi$. This gives $I(x) = 10 \sin(100\pi x)$. See [[amplitud-y-periodo|amplitude and period]].

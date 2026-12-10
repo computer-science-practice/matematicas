@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Si $\cos \alpha = -\dfrac{3}{5}$ y $\alpha$ está en el tercer cuadrante, calcula $\operatorname{tg}
+    \alpha$.
+  en: If $\cos \alpha = -\dfrac{3}{5}$ and $\alpha$ is in the third quadrant, find $\tan \alpha$.
+respuesta:
+  valor: 4/3
+pistas:
+- es: Usa $\operatorname{sen}^2 \alpha + \cos^2 \alpha = 1$ y $\operatorname{tg} \alpha = \dfrac{\operatorname{sen}
+    \alpha}{\cos \alpha}$; el cuadrante decide el signo de la raíz.
+  en: Use $\sin^2 \alpha + \cos^2 \alpha = 1$ and $\tan \alpha = \dfrac{\sin \alpha}{\cos \alpha}$; the
+    quadrant decides the sign of the root.
+explicacion:
+  es: 'Con la [[identidad-fundamental-de-la-trigonometria|identidad fundamental]], $\operatorname{sen}
+    \alpha = -\sqrt{1 - \dfrac{9}{25}} = -\dfrac{4}{5} \text{ y } \operatorname{tg} \alpha = \dfrac{-4/5}{-3/5}
+    = \dfrac{4}{3}$: en el tercer cuadrante el seno es negativo.'
+  en: 'With the [[identidad-fundamental-de-la-trigonometria|fundamental identity]], $\sin \alpha = -\sqrt{1
+    - \dfrac{9}{25}} = -\dfrac{4}{5} \text{ and } \tan \alpha = \dfrac{-4/5}{-3/5} = \dfrac{4}{3}$: in
+    the third quadrant the sine is negative.'

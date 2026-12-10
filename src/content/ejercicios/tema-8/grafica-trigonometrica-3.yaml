@@ -1,0 +1,56 @@
+tipo: test
+dificultad: alta
+conceptos:
+- amplitud-y-periodo
+- funcion-tangente
+enunciado:
+  es: ¿Cuál de estas funciones tiene periodo $\pi$?
+  en: Which of these functions has period $\pi$?
+opciones:
+- texto:
+    es: La función $\operatorname{sen}(2x)$
+    en: The function $\sin(2x)$
+  correcta: true
+  porque:
+    es: $\operatorname{sen}(2x)$ tiene periodo $\dfrac{2\pi}{2} = \pi$. $\operatorname{sen}\left(\dfrac{x}{2}\right)$
+      tiene periodo $4\pi$, $2 \operatorname{sen} x$ conserva el periodo $2\pi$ y $\operatorname{tg}(2x)$
+      tiene periodo $\dfrac{\pi}{2}$.
+    en: $\sin(2x)$ has period $\dfrac{2\pi}{2} = \pi$. $\sin\left(\dfrac{x}{2}\right)$ has period $4\pi$,
+      $2 \sin x$ keeps the period $2\pi$ and $\tan(2x)$ has period $\dfrac{\pi}{2}$.
+- texto:
+    es: La función $\operatorname{sen}\left(\dfrac{x}{2}\right)$
+    en: The function $\sin\left(\dfrac{x}{2}\right)$
+  porque:
+    es: No. $\operatorname{sen}(2x)$ tiene periodo $\dfrac{2\pi}{2} = \pi$. $\operatorname{sen}\left(\dfrac{x}{2}\right)$
+      tiene periodo $4\pi$, $2 \operatorname{sen} x$ conserva el periodo $2\pi$ y $\operatorname{tg}(2x)$
+      tiene periodo $\dfrac{\pi}{2}$.
+    en: No. $\sin(2x)$ has period $\dfrac{2\pi}{2} = \pi$. $\sin\left(\dfrac{x}{2}\right)$ has period
+      $4\pi$, $2 \sin x$ keeps the period $2\pi$ and $\tan(2x)$ has period $\dfrac{\pi}{2}$.
+- texto:
+    es: La función $2 \operatorname{sen} x$
+    en: The function $2 \sin x$
+  porque:
+    es: No. $\operatorname{sen}(2x)$ tiene periodo $\dfrac{2\pi}{2} = \pi$. $\operatorname{sen}\left(\dfrac{x}{2}\right)$
+      tiene periodo $4\pi$, $2 \operatorname{sen} x$ conserva el periodo $2\pi$ y $\operatorname{tg}(2x)$
+      tiene periodo $\dfrac{\pi}{2}$.
+    en: No. $\sin(2x)$ has period $\dfrac{2\pi}{2} = \pi$. $\sin\left(\dfrac{x}{2}\right)$ has period
+      $4\pi$, $2 \sin x$ keeps the period $2\pi$ and $\tan(2x)$ has period $\dfrac{\pi}{2}$.
+- texto:
+    es: La función $\operatorname{tg}(2x)$
+    en: The function $\tan(2x)$
+  porque:
+    es: No. $\operatorname{sen}(2x)$ tiene periodo $\dfrac{2\pi}{2} = \pi$. $\operatorname{sen}\left(\dfrac{x}{2}\right)$
+      tiene periodo $4\pi$, $2 \operatorname{sen} x$ conserva el periodo $2\pi$ y $\operatorname{tg}(2x)$
+      tiene periodo $\dfrac{\pi}{2}$.
+    en: No. $\sin(2x)$ has period $\dfrac{2\pi}{2} = \pi$. $\sin\left(\dfrac{x}{2}\right)$ has period
+      $4\pi$, $2 \sin x$ keeps the period $2\pi$ and $\tan(2x)$ has period $\dfrac{\pi}{2}$.
+pistas:
+- es: Piensa dónde se anula el denominador o cómo cambia el periodo al multiplicar la $x$.
+  en: Think about where the denominator is zero or how the period changes when $x$ is multiplied.
+explicacion:
+  es: $\operatorname{sen}(2x)$ tiene periodo $\dfrac{2\pi}{2} = \pi$. $\operatorname{sen}\left(\dfrac{x}{2}\right)$
+    tiene periodo $4\pi$, $2 \operatorname{sen} x$ conserva el periodo $2\pi$ y $\operatorname{tg}(2x)$
+    tiene periodo $\dfrac{\pi}{2}$. Ver [[amplitud-y-periodo|amplitud y periodo]].
+  en: $\sin(2x)$ has period $\dfrac{2\pi}{2} = \pi$. $\sin\left(\dfrac{x}{2}\right)$ has period $4\pi$,
+    $2 \sin x$ keeps the period $2\pi$ and $\tan(2x)$ has period $\dfrac{\pi}{2}$. See [[amplitud-y-periodo|amplitude
+    and period]].

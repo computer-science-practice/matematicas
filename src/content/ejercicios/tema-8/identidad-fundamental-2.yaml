@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Si $\operatorname{sen} \alpha = -\dfrac{7}{25}$ y $\alpha$ está en el tercer cuadrante, calcula
+    $\cos \alpha$.
+  en: If $\sin \alpha = -\dfrac{7}{25}$ and $\alpha$ is in the third quadrant, find $\cos \alpha$.
+respuesta:
+  valor: -24/25
+pistas:
+- es: Usa $\operatorname{sen}^2 \alpha + \cos^2 \alpha = 1$; el cuadrante decide el signo de la raíz.
+  en: Use $\sin^2 \alpha + \cos^2 \alpha = 1$; the quadrant decides the sign of the root.
+explicacion:
+  es: 'Con la [[identidad-fundamental-de-la-trigonometria|identidad fundamental]], $\cos \alpha = -\sqrt{1
+    - \dfrac{49}{625}} = -\sqrt{\dfrac{576}{625}} = -\dfrac{24}{25}$: en el tercer cuadrante el coseno
+    es negativo.'
+  en: 'With the [[identidad-fundamental-de-la-trigonometria|fundamental identity]], $\cos \alpha = -\sqrt{1
+    - \dfrac{49}{625}} = -\sqrt{\dfrac{576}{625}} = -\dfrac{24}{25}$: in the third quadrant the cosine
+    is negative.'

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: ¿Cuáles son las coordenadas del punto de la circunferencia goniométrica que corresponde a $300°$?
+  en: What are the coordinates of the point of the unit circle that corresponds to $300°$?
+respuesta:
+  punto:
+  - 1/2
+  - -raiz(3)/2
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: El punto es $(\cos \alpha, \operatorname{sen} \alpha)$; reduce el ángulo al primer cuadrante y pon
+    los signos del cuadrante.
+  en: The point is $(\cos \alpha, \sin \alpha)$; reduce the angle to the first quadrant and use the signs
+    of the quadrant.
+explicacion:
+  es: $300°$ está en el cuarto cuadrante y su ángulo de referencia es agudo; con los signos de ese cuadrante,
+    $P = (\cos 300°, \operatorname{sen} 300°) = (\dfrac{1}{2}, -\dfrac{\sqrt{3}}{2})$ ([[circunferencia-goniometrica|circunferencia
+    goniométrica]]).
+  en: $300°$ is in the fourth quadrant and its reference angle is acute; with the signs of that quadrant,
+    $P = (\cos 300°, \sin 300°) = (\dfrac{1}{2}, -\dfrac{\sqrt{3}}{2})$ ([[circunferencia-goniometrica|unit
+    circle]]).

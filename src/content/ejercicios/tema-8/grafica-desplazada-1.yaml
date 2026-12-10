@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-seno-y-coseno
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿Qué función tiene la misma gráfica que $f(x) = \operatorname{sen}\left(x + \dfrac{\pi}{2}\right)$?
+  en: Which function has the same graph as $f(x) = \sin\left(x + \dfrac{\pi}{2}\right)$?
+opciones:
+- texto:
+    es: La función $\cos x$
+    en: The function $\cos x$
+  correcta: true
+  porque:
+    es: 'Un cuarto de vuelta más: $\operatorname{sen}\left(x + \dfrac{\pi}{2}\right) = \cos x$. La gráfica
+      del seno movida $\dfrac{\pi}{2}$ a la izquierda es la del coseno.'
+    en: 'A quarter turn more: $\sin\left(x + \dfrac{\pi}{2}\right) = \cos x$. The graph of the sine moved
+      $\dfrac{\pi}{2}$ to the left is that of the cosine.'
+- texto:
+    es: La función $-\cos x$
+    en: The function $-\cos x$
+  porque:
+    es: No coincide con ella.
+    en: It does not match.
+- texto:
+    es: La función $\operatorname{sen} x$
+    en: The function $\sin x$
+  porque:
+    es: No coincide con ella.
+    en: It does not match.
+- texto:
+    es: La función $-\operatorname{sen} x$
+    en: The function $-\sin x$
+  porque:
+    es: No coincide con ella.
+    en: It does not match.
+pistas:
+- es: Usa las relaciones entre ángulos opuestos, complementarios o que se diferencian en un cuarto de
+    vuelta.
+  en: Use the relations between opposite angles, complementary angles or angles a quarter turn apart.
+explicacion:
+  es: 'Un cuarto de vuelta más: $\operatorname{sen}\left(x + \dfrac{\pi}{2}\right) = \cos x$. La gráfica
+    del seno movida $\dfrac{\pi}{2}$ a la izquierda es la del coseno. Ver [[funciones-seno-y-coseno|funciones
+    seno y coseno]].'
+  en: 'A quarter turn more: $\sin\left(x + \dfrac{\pi}{2}\right) = \cos x$. The graph of the sine moved
+    $\dfrac{\pi}{2}$ to the left is that of the cosine. See [[funciones-seno-y-coseno|sine and cosine
+    functions]].'

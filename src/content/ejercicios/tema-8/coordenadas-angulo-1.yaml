@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: ¿Cuáles son las coordenadas del punto de la circunferencia goniométrica que corresponde a $135°$?
+  en: What are the coordinates of the point of the unit circle that corresponds to $135°$?
+respuesta:
+  punto:
+  - -raiz(2)/2
+  - raiz(2)/2
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: El punto es $(\cos \alpha, \operatorname{sen} \alpha)$; reduce el ángulo al primer cuadrante y pon
+    los signos del cuadrante.
+  en: The point is $(\cos \alpha, \sin \alpha)$; reduce the angle to the first quadrant and use the signs
+    of the quadrant.
+explicacion:
+  es: $135°$ está en el segundo cuadrante y su ángulo de referencia es agudo; con los signos de ese cuadrante,
+    $P = (\cos 135°, \operatorname{sen} 135°) = (-\dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{2}}{2})$ ([[circunferencia-goniometrica|circunferencia
+    goniométrica]]).
+  en: $135°$ is in the second quadrant and its reference angle is acute; with the signs of that quadrant,
+    $P = (\cos 135°, \sin 135°) = (-\dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{2}}{2})$ ([[circunferencia-goniometrica|unit
+    circle]]).

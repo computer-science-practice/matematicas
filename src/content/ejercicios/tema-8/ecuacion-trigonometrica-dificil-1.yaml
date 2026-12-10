@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-trigonometricas-inversas
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Resuelve $2\operatorname{sen}^2 x - \operatorname{sen} x - 1 = 0$ en $[0, 2\pi)$.
+  en: Solve $2\sin^2 x - \sin x - 1 = 0$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - pi/2
+  - 7pi/6
+  - 11pi/6
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si aparece la misma razón al cuadrado y sin elevar, llámala $t$ y resuelve la ecuación de segundo
+    grado; luego busca los ángulos.
+  en: If the same ratio appears squared and unsquared, call it $t$ and solve the quadratic; then find
+    the angles.
+explicacion:
+  es: Con $t = \operatorname{sen} x$ queda $2t^2 - t - 1 = 0$, de soluciones $t = 1$ y $t = -\dfrac{1}{2}$.
+    $\operatorname{sen} x = 1$ da $x = \dfrac{\pi}{2}$, y $\operatorname{sen} x = -\dfrac{1}{2}$ da $\dfrac{7\pi}{6}$
+    y $\dfrac{11\pi}{6}$. Ver [[funciones-trigonometricas-inversas|funciones trigonométricas inversas]].
+  en: With $t = \sin x$ you get $2t^2 - t - 1 = 0$, with solutions $t = 1$ and $t = -\dfrac{1}{2}$. $\sin
+    x = 1$ gives $x = \dfrac{\pi}{2}$, and $\sin x = -\dfrac{1}{2}$ gives $\dfrac{7\pi}{6}$ and $\dfrac{11\pi}{6}$.
+    See [[funciones-trigonometricas-inversas|inverse trigonometric functions]].

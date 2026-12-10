@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+enunciado:
+  es: Calcula $\operatorname{arcsen} \dfrac{\sqrt{3}}{2}$ en radianes, sin calculadora.
+  en: Find $\arcsin \dfrac{\sqrt{3}}{2}$ in radians, without a calculator.
+respuesta:
+  valor: pi/3
+pistas:
+- es: 'La inversa devuelve un ángulo de un trozo concreto: $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    para el arcoseno y el arcotangente, $[0, \pi]$ para el arcocoseno.'
+  en: 'The inverse returns an angle from a specific piece: $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    for arcsine and arctangent, $[0, \pi]$ for arccosine.'
+explicacion:
+  es: '$\operatorname{arcsen} \dfrac{\sqrt{3}}{2}$ es el ángulo de $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    con seno $\dfrac{\sqrt{3}}{2}$: $\dfrac{\pi}{3}$ ([[funciones-trigonometricas-inversas|funciones trigonométricas
+    inversas]]).'
+  en: '$\arcsin \dfrac{\sqrt{3}}{2}$ is the angle in $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$ with
+    sine $\dfrac{\sqrt{3}}{2}$: $\dfrac{\pi}{3}$ ([[funciones-trigonometricas-inversas|inverse trigonometric
+    functions]]).'

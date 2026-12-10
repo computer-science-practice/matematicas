@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Qué simetría tiene la función $\cos x$?
+  en: What symmetry does the function $\cos x$ have?
+opciones:
+- texto:
+    es: 'Es par: $\cos(-x) = \cos x$'
+    en: 'It is even: $\cos(-x) = \cos x$'
+  correcta: true
+  porque:
+    es: Los ángulos opuestos tienen el mismo coseno, así que la gráfica es simétrica respecto del eje
+      $Y$. El seno, en cambio, es impar.
+    en: Opposite angles have the same cosine, so the graph is symmetric about the $Y$ axis. The sine,
+      on the other hand, is odd.
+- texto:
+    es: 'Es impar: $\cos(-x) = -\cos x$'
+    en: 'It is odd: $\cos(-x) = -\cos x$'
+  porque:
+    es: No. Los ángulos opuestos tienen el mismo coseno, así que la gráfica es simétrica respecto del
+      eje $Y$. El seno, en cambio, es impar.
+    en: No. Opposite angles have the same cosine, so the graph is symmetric about the $Y$ axis. The sine,
+      on the other hand, is odd.
+- texto:
+    es: No es par ni impar
+    en: It is neither even nor odd
+  porque:
+    es: No. Los ángulos opuestos tienen el mismo coseno, así que la gráfica es simétrica respecto del
+      eje $Y$. El seno, en cambio, es impar.
+    en: No. Opposite angles have the same cosine, so the graph is symmetric about the $Y$ axis. The sine,
+      on the other hand, is odd.
+pistas:
+- es: Piensa en el punto $(\cos x, \operatorname{sen} x)$ dando vueltas a la circunferencia de radio $1$.
+  en: Think of the point $(\cos x, \sin x)$ going round the circle of radius $1$.
+explicacion:
+  es: Los ángulos opuestos tienen el mismo coseno, así que la gráfica es simétrica respecto del eje $Y$.
+    El seno, en cambio, es impar. Ver [[funciones-seno-y-coseno|funciones seno y coseno]].
+  en: Opposite angles have the same cosine, so the graph is symmetric about the $Y$ axis. The sine, on
+    the other hand, is odd. See [[funciones-seno-y-coseno|sine and cosine functions]].

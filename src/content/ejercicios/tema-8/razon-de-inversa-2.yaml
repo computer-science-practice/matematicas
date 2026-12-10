@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-trigonometricas-inversas
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Calcula $\cos\left(\operatorname{arcsen}\left(-\dfrac{8}{17}\right)\right)$ sin calculadora.
+  en: Find $\cos\left(\arcsin\left(-\dfrac{8}{17}\right)\right)$ without a calculator.
+respuesta:
+  valor: 15/17
+pistas:
+- es: 'Llama $\alpha$ al ángulo que da la inversa: conoces una de sus razones y el trozo en que está,
+    así que puedes calcular las demás.'
+  en: 'Call $\alpha$ the angle given by the inverse: you know one of its ratios and the piece it lies
+    in, so you can find the others.'
+explicacion:
+  es: 'Si $\alpha = \operatorname{arcsen}\left(-\dfrac{8}{17}\right)$, está en $\left[-\dfrac{\pi}{2},
+    \dfrac{\pi}{2}\right]$, donde el coseno es positivo: $\cos \alpha = \sqrt{1 - \dfrac{64}{289}} = \dfrac{15}{17}$.
+    Ver [[funciones-trigonometricas-inversas|funciones trigonométricas inversas]].'
+  en: 'If $\alpha = \arcsin\left(-\dfrac{8}{17}\right)$, it is in $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$,
+    where the cosine is positive: $\cos \alpha = \sqrt{1 - \dfrac{64}{289}} = \dfrac{15}{17}$. See [[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]].'

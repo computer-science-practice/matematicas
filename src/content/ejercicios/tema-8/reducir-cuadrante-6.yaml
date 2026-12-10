@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circunferencia-goniometrica
+- razones-trigonometricas
+enunciado:
+  es: Calcula $\operatorname{tg} \dfrac{2\pi}{3}$ sin calculadora.
+  en: Find $\tan \dfrac{2\pi}{3}$ without a calculator.
+respuesta:
+  valor: -raiz(3)
+pistas:
+- es: 'Escribe el ángulo como $180° \pm \beta$ o $360° - \beta$ con $\beta$ agudo: las razones son las
+    de $\beta$, con el signo del cuadrante.'
+  en: 'Write the angle as $180° \pm \beta$ or $360° - \beta$ with $\beta$ acute: the ratios are those
+    of $\beta$, with the sign of the quadrant.'
+explicacion:
+  es: '$\dfrac{2\pi}{3} = \pi - \dfrac{\pi}{3}$: en el segundo cuadrante la tangente es negativa, así
+    que $\operatorname{tg} \dfrac{2\pi}{3} = -\operatorname{tg} \dfrac{\pi}{3} = -\sqrt{3}$ ([[circunferencia-goniometrica|circunferencia
+    goniométrica]]).'
+  en: '$\dfrac{2\pi}{3} = \pi - \dfrac{\pi}{3}$: in the second quadrant the tangent is negative, so $\tan
+    \dfrac{2\pi}{3} = -\tan \dfrac{\pi}{3} = -\sqrt{3}$ ([[circunferencia-goniometrica|unit circle]]).'

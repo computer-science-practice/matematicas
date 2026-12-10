@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circunferencia-goniometrica
+- razones-trigonometricas
+enunciado:
+  es: Calcula $\cos 135°$ sin calculadora.
+  en: Find $\cos 135°$ without a calculator.
+respuesta:
+  valor: -raiz(2)/2
+pistas:
+- es: 'Escribe el ángulo como $180° \pm \beta$ o $360° - \beta$ con $\beta$ agudo: las razones son las
+    de $\beta$, con el signo del cuadrante.'
+  en: 'Write the angle as $180° \pm \beta$ or $360° - \beta$ with $\beta$ acute: the ratios are those
+    of $\beta$, with the sign of the quadrant.'
+explicacion:
+  es: '$135° = 180° - 45°$: en el segundo cuadrante el coseno es negativo, así que $\cos 135° = -\cos
+    45° = -\dfrac{\sqrt{2}}{2}$ ([[circunferencia-goniometrica|circunferencia goniométrica]]).'
+  en: '$135° = 180° - 45°$: in the second quadrant the cosine is negative, so $\cos 135° = -\cos 45° =
+    -\dfrac{\sqrt{2}}{2}$ ([[circunferencia-goniometrica|unit circle]]).'

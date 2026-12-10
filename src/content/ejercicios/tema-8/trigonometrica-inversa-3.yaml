@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+enunciado:
+  es: Calcula $\operatorname{arctg}(-1)$ en radianes, sin calculadora.
+  en: Find $\arctan(-1)$ in radians, without a calculator.
+respuesta:
+  valor: -pi/4
+pistas:
+- es: 'La inversa devuelve un ángulo de un trozo concreto: $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    para el arcoseno y el arcotangente, $[0, \pi]$ para el arcocoseno.'
+  en: 'The inverse returns an angle from a specific piece: $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    for arcsine and arctangent, $[0, \pi]$ for arccosine.'
+explicacion:
+  es: '$\operatorname{arctg}(-1)$ es el ángulo de $\left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$ con tangente
+    $-1$: $-\dfrac{\pi}{4}$ ([[funciones-trigonometricas-inversas|funciones trigonométricas inversas]]).'
+  en: '$\arctan(-1)$ is the angle in $\left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$ with tangent $-1$:
+    $-\dfrac{\pi}{4}$ ([[funciones-trigonometricas-inversas|inverse trigonometric functions]]).'

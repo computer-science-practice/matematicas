@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: En un triángulo rectángulo, los catetos miden $20$ y $21$, y la hipotenusa, $29$. Si $\alpha$ es
+    el ángulo opuesto al cateto de $20$, calcula $\cos \alpha$.
+  en: In a right triangle, the legs measure $20$ and $21$, and the hypotenuse $29$. If $\alpha$ is the
+    angle opposite the leg of length $20$, find $\cos \alpha$.
+respuesta:
+  valor: 21/29
+pistas:
+- es: El cateto opuesto a $\alpha$ mide $20$ y el contiguo, $21$. $\cos \alpha = \dfrac{\text{contiguo}}{\text{hipotenusa}}$.
+  en: The leg opposite $\alpha$ measures $20$ and the adjacent one, $21$. $\cos \alpha = \dfrac{\text{adjacent}}{\text{hypotenuse}}$.
+explicacion:
+  es: $\cos \alpha = \dfrac{\text{contiguo}}{\text{hipotenusa}} = \dfrac{21}{29}$ ([[razones-trigonometricas|razones
+    trigonométricas]]).
+  en: $\cos \alpha = \dfrac{\text{adjacent}}{\text{hypotenuse}} = \dfrac{21}{29}$ ([[razones-trigonometricas|trigonometric
+    ratios]]).

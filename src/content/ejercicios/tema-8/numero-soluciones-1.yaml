@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-seno-y-coseno
+- funciones-trigonometricas-inversas
+enunciado:
+  es: ¿Cuántas soluciones tiene $\operatorname{sen}(3x) = 0$ en $[0, 2\pi)$?
+  en: How many solutions does $\sin(3x) = 0$ have in $[0, 2\pi)$?
+respuesta:
+  valor: '6'
+pistas:
+- es: Busca una solución y piensa en la circunferencia o en el periodo cuántas más hay en $[0, 2\pi)$.
+  en: Find one solution and use the unit circle or the period to see how many more there are in $[0, 2\pi)$.
+explicacion:
+  es: '$3x = k\pi$, es decir, $x = \dfrac{k\pi}{3}$. En $[0, 2\pi)$ caben $k = 0, 1, \dots, 5$: seis soluciones.
+    Al triplicar la $x$, el periodo pasa a ser $\dfrac{2\pi}{3}$ y hay tres veces más ceros. Ver [[funciones-trigonometricas-inversas|funciones
+    trigonométricas inversas]].'
+  en: '$3x = k\pi$, that is, $x = \dfrac{k\pi}{3}$. In $[0, 2\pi)$ there are $k = 0, 1, \dots, 5$: six
+    solutions. Tripling $x$ makes the period $\dfrac{2\pi}{3}$, so there are three times as many zeros.
+    See [[funciones-trigonometricas-inversas|inverse trigonometric functions]].'

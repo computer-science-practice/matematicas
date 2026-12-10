@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿A qué es igual $\dfrac{1 - \cos^2 x}{\operatorname{sen} x}$ (donde existe)?
+  en: What is $\dfrac{1 - \cos^2 x}{\sin x}$ equal to (where it exists)?
+opciones:
+- texto:
+    es: La expresión $\operatorname{sen} x$
+    en: The expression $\sin x$
+  correcta: true
+  porque:
+    es: $1 - \cos^2 x = \operatorname{sen}^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\operatorname{sen}
+      x} = \operatorname{sen} x$.
+    en: $1 - \cos^2 x = \sin^2 x$, which leaves $\dfrac{\sin^2 x}{\sin x} = \sin x$.
+- texto:
+    es: La expresión $\cos x$
+    en: The expression $\cos x$
+  porque:
+    es: 'No: $1 - \cos^2 x = \operatorname{sen}^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\operatorname{sen}
+      x} = \operatorname{sen} x$.'
+    en: 'No: $1 - \cos^2 x = \sin^2 x$, which leaves $\dfrac{\sin^2 x}{\sin x} = \sin x$.'
+- texto:
+    es: La expresión $1$
+    en: The expression $1$
+  porque:
+    es: 'No: $1 - \cos^2 x = \operatorname{sen}^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\operatorname{sen}
+      x} = \operatorname{sen} x$.'
+    en: 'No: $1 - \cos^2 x = \sin^2 x$, which leaves $\dfrac{\sin^2 x}{\sin x} = \sin x$.'
+- texto:
+    es: La expresión $\operatorname{tg} x$
+    en: The expression $\tan x$
+  porque:
+    es: 'No: $1 - \cos^2 x = \operatorname{sen}^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\operatorname{sen}
+      x} = \operatorname{sen} x$.'
+    en: 'No: $1 - \cos^2 x = \sin^2 x$, which leaves $\dfrac{\sin^2 x}{\sin x} = \sin x$.'
+pistas:
+- es: Usa $\operatorname{sen}^2 x + \cos^2 x = 1$ y $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos
+    x}$.
+  en: Use $\sin^2 x + \cos^2 x = 1$ and $\tan x = \dfrac{\sin x}{\cos x}$.
+explicacion:
+  es: $1 - \cos^2 x = \operatorname{sen}^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\operatorname{sen}
+    x} = \operatorname{sen} x$. Ver [[identidad-fundamental-de-la-trigonometria|identidad fundamental]].
+  en: $1 - \cos^2 x = \sin^2 x$, which leaves $\dfrac{\sin^2 x}{\sin x} = \sin x$. See [[identidad-fundamental-de-la-trigonometria|fundamental
+    identity]].

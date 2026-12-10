@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+- circunferencia-goniometrica
+enunciado:
+  es: Resuelve $\operatorname{sen} x = -\dfrac{1}{2}$ en $[0, 2\pi)$.
+  en: Solve $\sin x = -\dfrac{1}{2}$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - 7pi/6
+  - 11pi/6
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La función inversa da una solución; busca en la circunferencia el otro ángulo de $[0, 2\pi)$ con
+    la misma razón.
+  en: The inverse function gives one solution; look on the unit circle for the other angle in $[0, 2\pi)$
+    with the same ratio.
+explicacion:
+  es: 'En $[0, 2\pi)$, el seno es negativo en el tercer y el cuarto cuadrante; con el ángulo de referencia
+    $\dfrac{\pi}{6}$, salen $\pi + \dfrac{\pi}{6} = \dfrac{7\pi}{6}$ y $2\pi - \dfrac{\pi}{6} = \dfrac{11\pi}{6}$:
+    $x = \dfrac{7\pi}{6}$ y $x = \dfrac{11\pi}{6}$ ([[funciones-trigonometricas-inversas|funciones trigonométricas
+    inversas]]).'
+  en: 'In $[0, 2\pi)$, the sine is negative in the third and fourth quadrants; with the reference angle
+    $\dfrac{\pi}{6}$, you get $\pi + \dfrac{\pi}{6} = \dfrac{7\pi}{6}$ and $2\pi - \dfrac{\pi}{6} = \dfrac{11\pi}{6}$:
+    $x = \dfrac{7\pi}{6}$ and $x = \dfrac{11\pi}{6}$ ([[funciones-trigonometricas-inversas|inverse trigonometric
+    functions]]).'

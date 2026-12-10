@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- radian
+enunciado:
+  es: Pasa $\dfrac{7\pi}{4}$ rad a grados.
+  en: Convert $\dfrac{7\pi}{4}$ rad to degrees.
+respuesta:
+  valor: '315'
+etiqueta:
+  es: Grados
+  en: Degrees
+pistas:
+- es: Sustituye $\pi$ por $180°$.
+  en: Replace $\pi$ by $180°$.
+explicacion:
+  es: Como $\pi$ rad son $180°$, $\dfrac{7\pi}{4}$ rad son $\dfrac{7 \cdot 180}{4} = 315°$ ([[radian|radián]]).
+  en: Since $\pi$ rad is $180°$, $\dfrac{7\pi}{4}$ rad is $\dfrac{7 \cdot 180}{4} = 315°$ ([[radian|radian]]).

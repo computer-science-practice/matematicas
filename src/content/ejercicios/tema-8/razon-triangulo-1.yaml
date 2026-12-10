@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: En un triángulo rectángulo, los catetos miden $5$ y $12$, y la hipotenusa, $13$. Si $\alpha$ es
+    el ángulo opuesto al cateto de $5$, calcula $\operatorname{sen} \alpha$.
+  en: In a right triangle, the legs measure $5$ and $12$, and the hypotenuse $13$. If $\alpha$ is the
+    angle opposite the leg of length $5$, find $\sin \alpha$.
+respuesta:
+  valor: 5/13
+pistas:
+- es: El cateto opuesto a $\alpha$ mide $5$ y el contiguo, $12$. $\operatorname{sen} \alpha = \dfrac{\text{opuesto}}{\text{hipotenusa}}$.
+  en: The leg opposite $\alpha$ measures $5$ and the adjacent one, $12$. $\sin \alpha = \dfrac{\text{opposite}}{\text{hypotenuse}}$.
+explicacion:
+  es: $\operatorname{sen} \alpha = \dfrac{\text{opuesto}}{\text{hipotenusa}} = \dfrac{5}{13}$ ([[razones-trigonometricas|razones
+    trigonométricas]]).
+  en: $\sin \alpha = \dfrac{\text{opposite}}{\text{hypotenuse}} = \dfrac{5}{13}$ ([[razones-trigonometricas|trigonometric
+    ratios]]).

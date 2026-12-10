@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- secante-y-cosecante
+enunciado:
+  es: Calcula $\operatorname{cosec}\left(-\dfrac{\pi}{2}\right)$ sin calculadora.
+  en: Find $\csc\left(-\dfrac{\pi}{2}\right)$ without a calculator.
+respuesta:
+  valor: '-1'
+pistas:
+- es: $\sec x = \dfrac{1}{\cos x}$, $\operatorname{cosec} x = \dfrac{1}{\operatorname{sen} x}$ y $\operatorname{cotg}
+    x = \dfrac{\cos x}{\operatorname{sen} x}$.
+  en: $\sec x = \dfrac{1}{\cos x}$, $\csc x = \dfrac{1}{\sin x}$ and $\cot x = \dfrac{\cos x}{\sin x}$.
+explicacion:
+  es: $\operatorname{cosec}\left(-\dfrac{\pi}{2}\right) = \dfrac{1}{\operatorname{sen}\left(-\frac{\pi}{2}\right)}
+    = \dfrac{1}{-1} = -1$ ([[secante-y-cosecante|secante y cosecante]]).
+  en: $\csc\left(-\dfrac{\pi}{2}\right) = \dfrac{1}{\sin\left(-\frac{\pi}{2}\right)} = \dfrac{1}{-1} =
+    -1$ ([[secante-y-cosecante|secant and cosecant]]).

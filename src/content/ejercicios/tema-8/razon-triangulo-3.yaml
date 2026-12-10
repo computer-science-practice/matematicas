@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: En un triángulo rectángulo, los catetos miden $7$ y $24$, y la hipotenusa, $25$. Si $\alpha$ es
+    el ángulo opuesto al cateto de $7$, calcula $\operatorname{tg} \alpha$.
+  en: In a right triangle, the legs measure $7$ and $24$, and the hypotenuse $25$. If $\alpha$ is the
+    angle opposite the leg of length $7$, find $\tan \alpha$.
+respuesta:
+  valor: 7/24
+pistas:
+- es: El cateto opuesto a $\alpha$ mide $7$ y el contiguo, $24$. $\operatorname{tg} \alpha = \dfrac{\text{opuesto}}{\text{contiguo}}$.
+  en: The leg opposite $\alpha$ measures $7$ and the adjacent one, $24$. $\tan \alpha = \dfrac{\text{opposite}}{\text{adjacent}}$.
+explicacion:
+  es: $\operatorname{tg} \alpha = \dfrac{\text{opuesto}}{\text{contiguo}} = \dfrac{7}{24}$ ([[razones-trigonometricas|razones
+    trigonométricas]]).
+  en: $\tan \alpha = \dfrac{\text{opposite}}{\text{adjacent}} = \dfrac{7}{24}$ ([[razones-trigonometricas|trigonometric
+    ratios]]).

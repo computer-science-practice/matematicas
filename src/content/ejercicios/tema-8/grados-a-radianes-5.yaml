@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- radian
+enunciado:
+  es: Pasa $540°$ a radianes.
+  en: Convert $540°$ to radians.
+respuesta:
+  valor: 3pi
+etiqueta:
+  es: Radianes
+  en: Radians
+pistas:
+- es: 'Usa $180° = \pi$ rad: multiplica por $\dfrac{\pi}{180}$.'
+  en: 'Use $180° = \pi$ rad: multiply by $\dfrac{\pi}{180}$.'
+explicacion:
+  es: $540° = 540 \cdot \dfrac{\pi}{180} = 3\pi$ rad ([[radian|radián]]).
+  en: $540° = 540 \cdot \dfrac{\pi}{180} = 3\pi$ rad ([[radian|radian]]).

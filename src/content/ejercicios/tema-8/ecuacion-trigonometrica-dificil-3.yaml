@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-trigonometricas-inversas
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Resuelve $\operatorname{sen}(2x) = 0$ en $[0, 2\pi)$.
+  en: Solve $\sin(2x) = 0$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - '0'
+  - pi/2
+  - pi
+  - 3pi/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si aparece la misma razón al cuadrado y sin elevar, llámala $t$ y resuelve la ecuación de segundo
+    grado; luego busca los ángulos.
+  en: If the same ratio appears squared and unsquared, call it $t$ and solve the quadratic; then find
+    the angles.
+explicacion:
+  es: 'El seno vale $0$ en los múltiplos de $\pi$: $2x = k\pi$, es decir, $x = \dfrac{k\pi}{2}$. En $[0,
+    2\pi)$ son $0$, $\dfrac{\pi}{2}$, $\pi$ y $\dfrac{3\pi}{2}$. Ver [[funciones-trigonometricas-inversas|funciones
+    trigonométricas inversas]].'
+  en: 'The sine is $0$ at the multiples of $\pi$: $2x = k\pi$, that is, $x = \dfrac{k\pi}{2}$. In $[0,
+    2\pi)$ these are $0$, $\dfrac{\pi}{2}$, $\pi$ and $\dfrac{3\pi}{2}$. See [[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]].'

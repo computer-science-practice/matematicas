@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Un poste de $12$ m proyecta una sombra de $12\sqrt{3}$ m. ¿Qué ángulo en grados forman los rayos
+    del sol con el suelo?
+  en: A $12$ m pole casts a $12\sqrt{3}$ m shadow. What angle in degrees do the sun's rays make with the
+    ground?
+respuesta:
+  valor: '30'
+pistas:
+- es: Dibuja el triángulo rectángulo y decide qué lado es el opuesto, cuál el contiguo y cuál la hipotenusa.
+  en: Draw the right triangle and decide which side is opposite, which is adjacent and which is the hypotenuse.
+explicacion:
+  es: $\operatorname{tg} \alpha = \dfrac{12}{12\sqrt{3}} = \dfrac{1}{\sqrt{3}} = \dfrac{\sqrt{3}}{3}$,
+    así que $\alpha = 30°$. Ver [[razones-trigonometricas|razones trigonométricas]].
+  en: $\tan \alpha = \dfrac{12}{12\sqrt{3}} = \dfrac{1}{\sqrt{3}} = \dfrac{\sqrt{3}}{3}$, so $\alpha =
+    30°$. See [[razones-trigonometricas|trigonometric ratios]].

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-tangente
+enunciado:
+  es: Calcula $\operatorname{tg} \dfrac{5\pi}{4}$ sin calculadora.
+  en: Find $\tan \dfrac{5\pi}{4}$ without a calculator.
+respuesta:
+  valor: '1'
+pistas:
+- es: $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos x}$, y su periodo es $\pi$.
+  en: $\tan x = \dfrac{\sin x}{\cos x}$, and its period is $\pi$.
+explicacion:
+  es: 'La tangente tiene periodo $\pi$: $\operatorname{tg} \dfrac{5\pi}{4} = \operatorname{tg}\left(\pi
+    + \dfrac{\pi}{4}\right) = \operatorname{tg} \dfrac{\pi}{4} = 1$. Ver [[funcion-tangente|función tangente]].'
+  en: 'The tangent has period $\pi$: $\tan \dfrac{5\pi}{4} = \tan\left(\pi + \dfrac{\pi}{4}\right) = \tan
+    \dfrac{\pi}{4} = 1$. See [[funcion-tangente|tangent function]].'

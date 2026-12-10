@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-seno-y-coseno
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿Qué función tiene la misma gráfica que $f(x) = \cos\left(\dfrac{\pi}{2} - x\right)$?
+  en: Which function has the same graph as $f(x) = \cos\left(\dfrac{\pi}{2} - x\right)$?
+opciones:
+- texto:
+    es: La función $\cos x$
+    en: The function $\cos x$
+  porque:
+    es: No coincide con ella.
+    en: It does not match.
+- texto:
+    es: La función $-\cos x$
+    en: The function $-\cos x$
+  porque:
+    es: No coincide con ella.
+    en: It does not match.
+- texto:
+    es: La función $\operatorname{sen} x$
+    en: The function $\sin x$
+  correcta: true
+  porque:
+    es: 'Son ángulos complementarios: $\cos\left(\dfrac{\pi}{2} - x\right) = \operatorname{sen} x$.'
+    en: 'They are complementary angles: $\cos\left(\dfrac{\pi}{2} - x\right) = \sin x$.'
+- texto:
+    es: La función $-\operatorname{sen} x$
+    en: The function $-\sin x$
+  porque:
+    es: No coincide con ella.
+    en: It does not match.
+pistas:
+- es: Usa las relaciones entre ángulos opuestos, complementarios o que se diferencian en un cuarto de
+    vuelta.
+  en: Use the relations between opposite angles, complementary angles or angles a quarter turn apart.
+explicacion:
+  es: 'Son ángulos complementarios: $\cos\left(\dfrac{\pi}{2} - x\right) = \operatorname{sen} x$. Ver
+    [[funciones-seno-y-coseno|funciones seno y coseno]].'
+  en: 'They are complementary angles: $\cos\left(\dfrac{\pi}{2} - x\right) = \sin x$. See [[funciones-seno-y-coseno|sine
+    and cosine functions]].'

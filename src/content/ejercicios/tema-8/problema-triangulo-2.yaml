@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Una cometa está sujeta con $50$ m de hilo tenso, que forma $45°$ con el suelo. ¿A qué altura en
+    metros está, sin contar la altura de la mano?
+  en: A kite is held with $50$ m of taut string, which makes $45°$ with the ground. How high is it in
+    metres, ignoring the height of the hand?
+respuesta:
+  valor: 25raiz(2)
+pistas:
+- es: Dibuja el triángulo rectángulo y decide qué lado es el opuesto, cuál el contiguo y cuál la hipotenusa.
+  en: Draw the right triangle and decide which side is opposite, which is adjacent and which is the hypotenuse.
+explicacion:
+  es: 'El hilo es la hipotenusa y la altura, el cateto opuesto: $h = 50 \operatorname{sen} 45° = 50 \cdot
+    \dfrac{\sqrt{2}}{2} = 25\sqrt{2} \approx 35{,}36$ m. Ver [[razones-trigonometricas|razones trigonométricas]].'
+  en: 'The string is the hypotenuse and the height the opposite leg: $h = 50 \sin 45° = 50 \cdot \dfrac{\sqrt{2}}{2}
+    = 25\sqrt{2} \approx 35.36$ m. See [[razones-trigonometricas|trigonometric ratios]].'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: Escribe una función $f(x) = A \cos(Bx) + D$, con $A > 0$ y $B > 0$, de amplitud $4$, periodo $\dfrac{2\pi}{5}$
+    y línea central $y = 2$.
+  en: Write a function $f(x) = A \cos(Bx) + D$, with $A > 0$ and $B > 0$, with amplitude $4$, period $\dfrac{2\pi}{5}$
+    and centre line $y = 2$.
+respuesta:
+  valor: 4cos(5x) + 2
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: La amplitud da $A$, la línea central da $D$ y el periodo da $B$, porque $T = \dfrac{2\pi}{B}$.
+  en: The amplitude gives $A$, the centre line gives $D$ and the period gives $B$, because $T = \dfrac{2\pi}{B}$.
+explicacion:
+  es: '$A = 4$, $D = 2$ y, como $T = \dfrac{2\pi}{B}$, $B = 2\pi : \dfrac{2\pi}{5} = 5$. Queda $f(x) =
+    4\cos(5x) + 2$ ([[amplitud-y-periodo|amplitud y periodo]]).'
+  en: '$A = 4$, $D = 2$ and, since $T = \dfrac{2\pi}{B}$, $B = 2\pi : \dfrac{2\pi}{5} = 5$. This gives
+    $f(x) = 4\cos(5x) + 2$ ([[amplitud-y-periodo|amplitude and period]]).'

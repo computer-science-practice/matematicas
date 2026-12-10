@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: Halla el recorrido de $f(x) = 5 - 4\cos x$.
+  en: Find the range of $f(x) = 5 - 4\cos x$.
+respuesta:
+  intervalo: '[1; 9]'
+etiqueta:
+  es: $\operatorname{Rec} f =$
+  en: $\operatorname{Ran} f =$
+pistas:
+- es: La onda oscila alrededor de su línea central $y = D$, subiendo y bajando la amplitud $|A|$.
+  en: The wave oscillates around its centre line $y = D$, going up and down by the amplitude $|A|$.
+explicacion:
+  es: 'La línea central es $y = 5$ y la amplitud, $4$: el recorrido es $[5 - 4, 5 + 4] = [1, 9]$ ([[amplitud-y-periodo|amplitud
+    y periodo]]).'
+  en: 'The centre line is $y = 5$ and the amplitude $4$: the range is $[5 - 4, 5 + 4] = [1, 9]$ ([[amplitud-y-periodo|amplitude
+    and period]]).'

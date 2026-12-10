@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-tangente
+enunciado:
+  es: ¿Dónde tiene asíntotas verticales $f(x) = \operatorname{tg}(2x)$?
+  en: Where does $f(x) = \tan(2x)$ have vertical asymptotes?
+opciones:
+- texto:
+    es: En $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$, con $k$ entero
+    en: At $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$, with $k$ an integer
+  correcta: true
+  porque:
+    es: 'La tangente no existe donde su ángulo es $\dfrac{\pi}{2} + k\pi$: $2x = \dfrac{\pi}{2} + k\pi$,
+      es decir, $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$.'
+    en: 'The tangent does not exist where its angle is $\dfrac{\pi}{2} + k\pi$: $2x = \dfrac{\pi}{2} +
+      k\pi$, that is, $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$.'
+- texto:
+    es: En $x = \dfrac{\pi}{2} + k\pi$, con $k$ entero
+    en: At $x = \dfrac{\pi}{2} + k\pi$, with $k$ an integer
+  porque:
+    es: 'No. La tangente no existe donde su ángulo es $\dfrac{\pi}{2} + k\pi$: $2x = \dfrac{\pi}{2} +
+      k\pi$, es decir, $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$.'
+    en: 'No. The tangent does not exist where its angle is $\dfrac{\pi}{2} + k\pi$: $2x = \dfrac{\pi}{2}
+      + k\pi$, that is, $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$.'
+- texto:
+    es: En $x = \pi + 2k\pi$, con $k$ entero
+    en: At $x = \pi + 2k\pi$, with $k$ an integer
+  porque:
+    es: 'No. La tangente no existe donde su ángulo es $\dfrac{\pi}{2} + k\pi$: $2x = \dfrac{\pi}{2} +
+      k\pi$, es decir, $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$.'
+    en: 'No. The tangent does not exist where its angle is $\dfrac{\pi}{2} + k\pi$: $2x = \dfrac{\pi}{2}
+      + k\pi$, that is, $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$.'
+pistas:
+- es: Piensa dónde se anula el denominador o cómo cambia el periodo al multiplicar la $x$.
+  en: Think about where the denominator is zero or how the period changes when $x$ is multiplied.
+explicacion:
+  es: 'La tangente no existe donde su ángulo es $\dfrac{\pi}{2} + k\pi$: $2x = \dfrac{\pi}{2} + k\pi$,
+    es decir, $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$. Ver [[funcion-tangente|función tangente]].'
+  en: 'The tangent does not exist where its angle is $\dfrac{\pi}{2} + k\pi$: $2x = \dfrac{\pi}{2} + k\pi$,
+    that is, $x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}$. See [[funcion-tangente|tangent function]].'

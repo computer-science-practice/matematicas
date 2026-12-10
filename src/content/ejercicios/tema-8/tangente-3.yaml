@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-tangente
+enunciado:
+  es: Si $\operatorname{sen} \alpha = -\dfrac{\sqrt{3}}{2}$ y $\cos \alpha = \dfrac{1}{2}$, ¿cuánto vale
+    $\operatorname{tg} \alpha$?
+  en: If $\sin \alpha = -\dfrac{\sqrt{3}}{2}$ and $\cos \alpha = \dfrac{1}{2}$, what is $\tan \alpha$?
+respuesta:
+  valor: -raiz(3)
+pistas:
+- es: $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos x}$, y su periodo es $\pi$.
+  en: $\tan x = \dfrac{\sin x}{\cos x}$, and its period is $\pi$.
+explicacion:
+  es: $\operatorname{tg} \alpha = \dfrac{\operatorname{sen} \alpha}{\cos \alpha} = \dfrac{-\sqrt{3}/2}{1/2}
+    = -\sqrt{3}$. Ver [[funcion-tangente|función tangente]].
+  en: $\tan \alpha = \dfrac{\sin \alpha}{\cos \alpha} = \dfrac{-\sqrt{3}/2}{1/2} = -\sqrt{3}$. See [[funcion-tangente|tangent
+    function]].

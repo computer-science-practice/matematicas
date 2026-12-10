@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Desde un punto del suelo, la parte alta de una torre se ve con un ángulo de $45°$. Al acercarse
+    $10$ m, se ve con un ángulo de $60°$. ¿Qué altura en metros tiene la torre?
+  en: From a point on the ground, the top of a tower is seen at an angle of $45°$. After walking $10$
+    m closer, it is seen at an angle of $60°$. How tall is the tower in metres?
+respuesta:
+  valor: 15 + 5raiz(3)
+pistas:
+- es: Dibuja la figura y busca triángulos rectángulos en ella; plantea una razón trigonométrica en cada
+    uno.
+  en: Draw the figure and look for right triangles in it; write a trigonometric ratio in each one.
+explicacion:
+  es: 'Con $h$ la altura y $d$ la distancia desde el segundo punto: $\operatorname{tg} 60° = \dfrac{h}{d}$
+    y $\operatorname{tg} 45° = \dfrac{h}{d + 10}$. Así, $h = \sqrt{3}\,d$ y $h = d + 10$, de donde $d
+    = \dfrac{10}{\sqrt{3} - 1} = 5(\sqrt{3} + 1)$ y $h = 5\sqrt{3}(\sqrt{3} + 1) = 15 + 5\sqrt{3} \approx
+    23{,}66$ m. Ver [[razones-trigonometricas|razones trigonométricas]].'
+  en: 'With $h$ the height and $d$ the distance from the second point: $\tan 60° = \dfrac{h}{d}$ and $\tan
+    45° = \dfrac{h}{d + 10}$. So $h = \sqrt{3}\,d$ and $h = d + 10$, which gives $d = \dfrac{10}{\sqrt{3}
+    - 1} = 5(\sqrt{3} + 1)$ and $h = 5\sqrt{3}(\sqrt{3} + 1) = 15 + 5\sqrt{3} \approx 23.66$ m. See [[razones-trigonometricas|trigonometric
+    ratios]].'

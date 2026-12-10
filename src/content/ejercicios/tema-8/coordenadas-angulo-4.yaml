@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: ¿Cuáles son las coordenadas del punto de la circunferencia goniométrica que corresponde a $\dfrac{5\pi}{6}$?
+  en: What are the coordinates of the point of the unit circle that corresponds to $\dfrac{5\pi}{6}$?
+respuesta:
+  punto:
+  - -raiz(3)/2
+  - 1/2
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: El punto es $(\cos \alpha, \operatorname{sen} \alpha)$; reduce el ángulo al primer cuadrante y pon
+    los signos del cuadrante.
+  en: The point is $(\cos \alpha, \sin \alpha)$; reduce the angle to the first quadrant and use the signs
+    of the quadrant.
+explicacion:
+  es: $\dfrac{5\pi}{6}$ está en el segundo cuadrante y su ángulo de referencia es agudo; con los signos
+    de ese cuadrante, $P = (\cos \dfrac{5\pi}{6}, \operatorname{sen} \dfrac{5\pi}{6}) = (-\dfrac{\sqrt{3}}{2},
+    \dfrac{1}{2})$ ([[circunferencia-goniometrica|circunferencia goniométrica]]).
+  en: $\dfrac{5\pi}{6}$ is in the second quadrant and its reference angle is acute; with the signs of
+    that quadrant, $P = (\cos \dfrac{5\pi}{6}, \sin \dfrac{5\pi}{6}) = (-\dfrac{\sqrt{3}}{2}, \dfrac{1}{2})$
+    ([[circunferencia-goniometrica|unit circle]]).

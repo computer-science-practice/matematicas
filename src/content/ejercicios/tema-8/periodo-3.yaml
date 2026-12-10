@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: ¿Cuál es el periodo de $f(x) = \operatorname{sen}(\pi x)$?
+  en: What is the period of $f(x) = \sin(\pi x)$?
+respuesta:
+  valor: '2'
+pistas:
+- es: El periodo de $\operatorname{sen}(Bx)$ y de $\cos(Bx)$ es $T = \dfrac{2\pi}{|B|}$.
+  en: The period of $\sin(Bx)$ and of $\cos(Bx)$ is $T = \dfrac{2\pi}{|B|}$.
+explicacion:
+  es: Aquí $B = \pi$, así que $T = \dfrac{2\pi}{\pi} = 2$ ([[amplitud-y-periodo|amplitud y periodo]]).
+  en: Here $B = \pi$, so $T = \dfrac{2\pi}{\pi} = 2$ ([[amplitud-y-periodo|amplitude and period]]).

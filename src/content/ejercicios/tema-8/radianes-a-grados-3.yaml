@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- radian
+enunciado:
+  es: Pasa $\dfrac{2\pi}{9}$ rad a grados.
+  en: Convert $\dfrac{2\pi}{9}$ rad to degrees.
+respuesta:
+  valor: '40'
+etiqueta:
+  es: Grados
+  en: Degrees
+pistas:
+- es: Sustituye $\pi$ por $180°$.
+  en: Replace $\pi$ by $180°$.
+explicacion:
+  es: Como $\pi$ rad son $180°$, $\dfrac{2\pi}{9}$ rad son $\dfrac{2 \cdot 180}{9} = 40°$ ([[radian|radián]]).
+  en: Since $\pi$ rad is $180°$, $\dfrac{2\pi}{9}$ rad is $\dfrac{2 \cdot 180}{9} = 40°$ ([[radian|radian]]).

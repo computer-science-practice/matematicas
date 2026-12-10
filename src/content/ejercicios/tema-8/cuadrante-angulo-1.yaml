@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: ¿En qué cuadrante cae el ángulo $200°$?
+  en: Which quadrant does the angle $200°$ lie in?
+opciones:
+- texto:
+    es: En el primer cuadrante
+    en: In the first quadrant
+  porque:
+    es: El primer cuadrante va de $0°$ a $90°$.
+    en: The first quadrant goes from $0°$ to $90°$.
+- texto:
+    es: En el segundo cuadrante
+    en: In the second quadrant
+  porque:
+    es: El segundo cuadrante va de $90°$ a $180°$.
+    en: The second quadrant goes from $90°$ to $180°$.
+- texto:
+    es: En el tercer cuadrante
+    en: In the third quadrant
+  correcta: true
+  porque:
+    es: $180° < 200° < 270°$.
+    en: $180° < 200° < 270°$.
+- texto:
+    es: En el cuarto cuadrante
+    en: In the fourth quadrant
+  porque:
+    es: El cuarto cuadrante va de $270°$ a $360°$.
+    en: The fourth quadrant goes from $270°$ to $360°$.
+pistas:
+- es: Pásalo a grados si hace falta y compáralo con $90°$, $180°$, $270°$ y $360°$.
+  en: Convert it to degrees if needed and compare it with $90°$, $180°$, $270°$ and $360°$.
+explicacion:
+  es: $180° < 200° < 270°$. Está en el tercer cuadrante de la [[circunferencia-goniometrica|circunferencia
+    goniométrica]].
+  en: $180° < 200° < 270°$. It is in the third quadrant of the [[circunferencia-goniometrica|unit circle]].

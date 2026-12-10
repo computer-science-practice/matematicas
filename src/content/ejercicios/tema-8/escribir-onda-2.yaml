@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: Escribe una función $f(x) = A \operatorname{sen}(Bx) + D$, con $A > 0$ y $B > 0$, de amplitud $2$,
+    periodo $4\pi$ y línea central $y = 0$.
+  en: Write a function $f(x) = A \sin(Bx) + D$, with $A > 0$ and $B > 0$, with amplitude $2$, period $4\pi$
+    and centre line $y = 0$.
+respuesta:
+  valor: 2sen(x/2)
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: La amplitud da $A$, la línea central da $D$ y el periodo da $B$, porque $T = \dfrac{2\pi}{B}$.
+  en: The amplitude gives $A$, the centre line gives $D$ and the period gives $B$, because $T = \dfrac{2\pi}{B}$.
+explicacion:
+  es: $A = 2$, $D = 0$ y, como $T = \dfrac{2\pi}{B}$, $B = \dfrac{2\pi}{4\pi} = \dfrac{1}{2}$. Queda $f(x)
+    = 2 \operatorname{sen}\left(\dfrac{x}{2}\right)$ ([[amplitud-y-periodo|amplitud y periodo]]).
+  en: $A = 2$, $D = 0$ and, since $T = \dfrac{2\pi}{B}$, $B = \dfrac{2\pi}{4\pi} = \dfrac{1}{2}$. This
+    gives $f(x) = 2 \sin\left(\dfrac{x}{2}\right)$ ([[amplitud-y-periodo|amplitude and period]]).

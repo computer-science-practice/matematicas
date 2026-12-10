@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Dónde vale $0$ la función $\cos x$?
+  en: Where is the function $\cos x$ equal to $0$?
+opciones:
+- texto:
+    es: En $x = \dfrac{\pi}{2} + k\pi$, con $k$ entero
+    en: At $x = \dfrac{\pi}{2} + k\pi$, with $k$ an integer
+  correcta: true
+  porque:
+    es: 'El coseno es la abscisa del punto: vale $0$ arriba y abajo de la circunferencia, en $\dfrac{\pi}{2}$,
+      $\dfrac{3\pi}{2}$, … Los $k\pi$ son los ceros del seno.'
+    en: 'The cosine is the $x$-coordinate of the point: it is $0$ at the top and bottom of the circle,
+      at $\dfrac{\pi}{2}$, $\dfrac{3\pi}{2}$, … The $k\pi$ are the zeros of the sine.'
+- texto:
+    es: En $x = k\pi$, con $k$ entero
+    en: At $x = k\pi$, with $k$ an integer
+  porque:
+    es: 'No. El coseno es la abscisa del punto: vale $0$ arriba y abajo de la circunferencia, en $\dfrac{\pi}{2}$,
+      $\dfrac{3\pi}{2}$, … Los $k\pi$ son los ceros del seno.'
+    en: 'No. The cosine is the $x$-coordinate of the point: it is $0$ at the top and bottom of the circle,
+      at $\dfrac{\pi}{2}$, $\dfrac{3\pi}{2}$, … The $k\pi$ are the zeros of the sine.'
+- texto:
+    es: En ningún punto
+    en: Nowhere
+  porque:
+    es: 'No. El coseno es la abscisa del punto: vale $0$ arriba y abajo de la circunferencia, en $\dfrac{\pi}{2}$,
+      $\dfrac{3\pi}{2}$, … Los $k\pi$ son los ceros del seno.'
+    en: 'No. The cosine is the $x$-coordinate of the point: it is $0$ at the top and bottom of the circle,
+      at $\dfrac{\pi}{2}$, $\dfrac{3\pi}{2}$, … The $k\pi$ are the zeros of the sine.'
+pistas:
+- es: Piensa en el punto $(\cos x, \operatorname{sen} x)$ dando vueltas a la circunferencia de radio $1$.
+  en: Think of the point $(\cos x, \sin x)$ going round the circle of radius $1$.
+explicacion:
+  es: 'El coseno es la abscisa del punto: vale $0$ arriba y abajo de la circunferencia, en $\dfrac{\pi}{2}$,
+    $\dfrac{3\pi}{2}$, … Los $k\pi$ son los ceros del seno. Ver [[funciones-seno-y-coseno|funciones seno
+    y coseno]].'
+  en: 'The cosine is the $x$-coordinate of the point: it is $0$ at the top and bottom of the circle, at
+    $\dfrac{\pi}{2}$, $\dfrac{3\pi}{2}$, … The $k\pi$ are the zeros of the sine. See [[funciones-seno-y-coseno|sine
+    and cosine functions]].'

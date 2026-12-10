@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Un tobogán mide $6$ m de largo y su sombra en el suelo, justo debajo, mide $3$ m. ¿Qué ángulo en
+    grados forma con el suelo?
+  en: A slide is $6$ m long and its shadow on the ground, right below it, is $3$ m. What angle in degrees
+    does it make with the ground?
+respuesta:
+  valor: '60'
+pistas:
+- es: Dibuja el triángulo rectángulo y decide qué lado es el opuesto, cuál el contiguo y cuál la hipotenusa.
+  en: Draw the right triangle and decide which side is opposite, which is adjacent and which is the hypotenuse.
+explicacion:
+  es: $\cos \alpha = \dfrac{3}{6} = \dfrac{1}{2}$, y el ángulo agudo con ese coseno es $\alpha = 60°$.
+    Ver [[razones-trigonometricas|razones trigonométricas]].
+  en: $\cos \alpha = \dfrac{3}{6} = \dfrac{1}{2}$, and the acute angle with that cosine is $\alpha = 60°$.
+    See [[razones-trigonometricas|trigonometric ratios]].

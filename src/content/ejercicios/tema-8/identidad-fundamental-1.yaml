@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Si $\cos \alpha = \dfrac{8}{17}$ y $\alpha$ está en el cuarto cuadrante, calcula $\operatorname{sen}
+    \alpha$.
+  en: If $\cos \alpha = \dfrac{8}{17}$ and $\alpha$ is in the fourth quadrant, find $\sin \alpha$.
+respuesta:
+  valor: -15/17
+pistas:
+- es: Usa $\operatorname{sen}^2 \alpha + \cos^2 \alpha = 1$; el cuadrante decide el signo de la raíz.
+  en: Use $\sin^2 \alpha + \cos^2 \alpha = 1$; the quadrant decides the sign of the root.
+explicacion:
+  es: 'Con la [[identidad-fundamental-de-la-trigonometria|identidad fundamental]], $\operatorname{sen}
+    \alpha = -\sqrt{1 - \dfrac{64}{289}} = -\sqrt{\dfrac{225}{289}} = -\dfrac{15}{17}$: en el cuarto cuadrante
+    el seno es negativo.'
+  en: 'With the [[identidad-fundamental-de-la-trigonometria|fundamental identity]], $\sin \alpha = -\sqrt{1
+    - \dfrac{64}{289}} = -\sqrt{\dfrac{225}{289}} = -\dfrac{15}{17}$: in the fourth quadrant the sine
+    is negative.'

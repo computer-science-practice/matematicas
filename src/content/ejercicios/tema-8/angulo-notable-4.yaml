@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Calcula $\cos \dfrac{\pi}{3}$ sin calculadora.
+  en: Find $\cos \dfrac{\pi}{3}$ without a calculator.
+respuesta:
+  valor: 1/2
+pistas:
+- es: 'Es un ángulo notable: sale de medio triángulo equilátero o de medio cuadrado.'
+  en: 'It is a special angle: it comes from half an equilateral triangle or half a square.'
+explicacion:
+  es: 'Es uno de los ángulos notables: $\cos \dfrac{\pi}{3} = \dfrac{1}{2}$ ([[razones-trigonometricas|razones
+    trigonométricas]]).'
+  en: 'It is one of the special angles: $\cos \dfrac{\pi}{3} = \dfrac{1}{2}$ ([[razones-trigonometricas|trigonometric
+    ratios]]).'

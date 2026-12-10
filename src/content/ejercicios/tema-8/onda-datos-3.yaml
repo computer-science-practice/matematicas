@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: La altura del agua en un puerto varía entre $1$ m y $7$ m, con un periodo de $12$ horas, y a las
+    $0$ h está en su máximo. Escríbela como $h(x) = A\cos(Bx) + D$, con $A > 0$, $B > 0$ y $x$ en horas.
+  en: The water level in a harbour varies between $1$ m and $7$ m, with a period of $12$ hours, and at
+    $0$ h it is at its maximum. Write it as $h(x) = A\cos(Bx) + D$, with $A > 0$, $B > 0$ and $x$ in hours.
+respuesta:
+  valor: 3cos(pi*x/6) + 4
+variables:
+- x
+etiqueta:
+  es: $h(x) =$
+  en: $h(x) =$
+pistas:
+- es: La línea central es el punto medio entre el máximo y el mínimo, la amplitud es la mitad de su distancia
+    y el periodo da $B = \dfrac{2\pi}{T}$.
+  en: The centre line is the midpoint between the maximum and the minimum, the amplitude is half their
+    distance and the period gives $B = \dfrac{2\pi}{T}$.
+explicacion:
+  es: '$D = \dfrac{1 + 7}{2} = 4$, $A = \dfrac{7 - 1}{2} = 3$ y $B = \dfrac{2\pi}{12} = \dfrac{\pi}{6}$.
+    El coseno empieza en su máximo, como pide el enunciado: $h(x) = 3\cos\left(\dfrac{\pi}{6}x\right)
+    + 4$. Ver [[amplitud-y-periodo|amplitud y periodo]].'
+  en: '$D = \dfrac{1 + 7}{2} = 4$, $A = \dfrac{7 - 1}{2} = 3$ and $B = \dfrac{2\pi}{12} = \dfrac{\pi}{6}$.
+    The cosine starts at its maximum, as required: $h(x) = 3\cos\left(\dfrac{\pi}{6}x\right) + 4$. See
+    [[amplitud-y-periodo|amplitude and period]].'

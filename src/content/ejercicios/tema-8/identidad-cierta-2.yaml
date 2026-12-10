@@ -1,0 +1,53 @@
+tipo: test
+dificultad: alta
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿Cuál de estas igualdades es cierta para todo $x$ (donde existan las razones)?
+  en: Which of these identities holds for every $x$ (where the ratios exist)?
+opciones:
+- texto:
+    es: La igualdad $1 + \operatorname{tg}^2 x = \sec^2 x$
+    en: The identity $1 + \tan^2 x = \sec^2 x$
+  correcta: true
+  porque:
+    es: Al dividir $\operatorname{sen}^2 x + \cos^2 x = 1$ entre $\cos^2 x$ queda $\operatorname{tg}^2
+      x + 1 = \sec^2 x$. Las otras fallan, por ejemplo, en $x = \dfrac{\pi}{4}$.
+    en: Dividing $\sin^2 x + \cos^2 x = 1$ by $\cos^2 x$ gives $\tan^2 x + 1 = \sec^2 x$. The others fail,
+      for example, at $x = \dfrac{\pi}{4}$.
+- texto:
+    es: La igualdad $1 + \operatorname{tg}^2 x = \operatorname{cosec}^2 x$
+    en: The identity $1 + \tan^2 x = \csc^2 x$
+  porque:
+    es: No es cierta. Al dividir $\operatorname{sen}^2 x + \cos^2 x = 1$ entre $\cos^2 x$ queda $\operatorname{tg}^2
+      x + 1 = \sec^2 x$. Las otras fallan, por ejemplo, en $x = \dfrac{\pi}{4}$.
+    en: It is not true. Dividing $\sin^2 x + \cos^2 x = 1$ by $\cos^2 x$ gives $\tan^2 x + 1 = \sec^2
+      x$. The others fail, for example, at $x = \dfrac{\pi}{4}$.
+- texto:
+    es: La igualdad $\operatorname{sen} x + \cos x = 1$
+    en: The identity $\sin x + \cos x = 1$
+  porque:
+    es: No es cierta. Al dividir $\operatorname{sen}^2 x + \cos^2 x = 1$ entre $\cos^2 x$ queda $\operatorname{tg}^2
+      x + 1 = \sec^2 x$. Las otras fallan, por ejemplo, en $x = \dfrac{\pi}{4}$.
+    en: It is not true. Dividing $\sin^2 x + \cos^2 x = 1$ by $\cos^2 x$ gives $\tan^2 x + 1 = \sec^2
+      x$. The others fail, for example, at $x = \dfrac{\pi}{4}$.
+- texto:
+    es: La igualdad $\operatorname{sen}^2 x - \cos^2 x = 1$
+    en: The identity $\sin^2 x - \cos^2 x = 1$
+  porque:
+    es: No es cierta. Al dividir $\operatorname{sen}^2 x + \cos^2 x = 1$ entre $\cos^2 x$ queda $\operatorname{tg}^2
+      x + 1 = \sec^2 x$. Las otras fallan, por ejemplo, en $x = \dfrac{\pi}{4}$.
+    en: It is not true. Dividing $\sin^2 x + \cos^2 x = 1$ by $\cos^2 x$ gives $\tan^2 x + 1 = \sec^2
+      x$. The others fail, for example, at $x = \dfrac{\pi}{4}$.
+pistas:
+- es: Prueba cada una con un ángulo sencillo, como $x = \dfrac{\pi}{4}$ o $x = \dfrac{\pi}{6}$, o piensa
+    en la circunferencia goniométrica.
+  en: Test each one with a simple angle, such as $x = \dfrac{\pi}{4}$ or $x = \dfrac{\pi}{6}$, or think
+    of the unit circle.
+explicacion:
+  es: Al dividir $\operatorname{sen}^2 x + \cos^2 x = 1$ entre $\cos^2 x$ queda $\operatorname{tg}^2 x
+    + 1 = \sec^2 x$. Las otras fallan, por ejemplo, en $x = \dfrac{\pi}{4}$. Ver [[identidad-fundamental-de-la-trigonometria|identidad
+    fundamental]].
+  en: Dividing $\sin^2 x + \cos^2 x = 1$ by $\cos^2 x$ gives $\tan^2 x + 1 = \sec^2 x$. The others fail,
+    for example, at $x = \dfrac{\pi}{4}$. See [[identidad-fundamental-de-la-trigonometria|fundamental
+    identity]].

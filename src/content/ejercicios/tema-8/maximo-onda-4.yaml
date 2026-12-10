@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-seno-y-coseno
+- amplitud-y-periodo
+enunciado:
+  es: ¿En qué valor de $x$ de $[0, \pi)$ alcanza su mínimo $f(x) = \cos(2x)$?
+  en: At which value of $x$ in $[0, \pi)$ does $f(x) = \cos(2x)$ reach its minimum?
+respuesta:
+  valor: pi/2
+pistas:
+- es: El seno y el coseno valen como mucho $1$ y como poco $-1$.
+  en: The sine and the cosine are at most $1$ and at least $-1$.
+explicacion:
+  es: 'El coseno vale $-1$ cuando su ángulo es $\pi$ (más vueltas): $2x = \pi$, es decir, $x = \dfrac{\pi}{2}$,
+    el único de $[0, \pi)$. Ver [[funciones-seno-y-coseno|funciones seno y coseno]].'
+  en: 'The cosine is $-1$ when its angle is $\pi$ (plus whole turns): $2x = \pi$, that is, $x = \dfrac{\pi}{2}$,
+    the only one in $[0, \pi)$. See [[funciones-seno-y-coseno|sine and cosine functions]].'

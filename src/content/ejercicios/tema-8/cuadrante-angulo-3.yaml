@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: ¿En qué cuadrante cae el ángulo $-\dfrac{\pi}{4}$?
+  en: Which quadrant does the angle $-\dfrac{\pi}{4}$ lie in?
+opciones:
+- texto:
+    es: En el primer cuadrante
+    en: In the first quadrant
+  porque:
+    es: El primer cuadrante va de $0°$ a $90°$.
+    en: The first quadrant goes from $0°$ to $90°$.
+- texto:
+    es: En el segundo cuadrante
+    en: In the second quadrant
+  porque:
+    es: El segundo cuadrante va de $90°$ a $180°$.
+    en: The second quadrant goes from $90°$ to $180°$.
+- texto:
+    es: En el tercer cuadrante
+    en: In the third quadrant
+  porque:
+    es: El tercer cuadrante va de $180°$ a $270°$.
+    en: The third quadrant goes from $180°$ to $270°$.
+- texto:
+    es: En el cuarto cuadrante
+    en: In the fourth quadrant
+  correcta: true
+  porque:
+    es: 'Un ángulo negativo gira en el sentido de las agujas del reloj: $-45°$ queda por debajo del semieje
+      $X$ positivo, igual que $315°$.'
+    en: 'A negative angle turns clockwise: $-45°$ lies below the positive $X$ semi-axis, like $315°$.'
+pistas:
+- es: Pásalo a grados si hace falta y compáralo con $90°$, $180°$, $270°$ y $360°$.
+  en: Convert it to degrees if needed and compare it with $90°$, $180°$, $270°$ and $360°$.
+explicacion:
+  es: 'Un ángulo negativo gira en el sentido de las agujas del reloj: $-45°$ queda por debajo del semieje
+    $X$ positivo, igual que $315°$. Está en el cuarto cuadrante de la [[circunferencia-goniometrica|circunferencia
+    goniométrica]].'
+  en: 'A negative angle turns clockwise: $-45°$ lies below the positive $X$ semi-axis, like $315°$. It
+    is in the fourth quadrant of the [[circunferencia-goniometrica|unit circle]].'

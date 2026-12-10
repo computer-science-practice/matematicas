@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-tangente
+enunciado:
+  es: ¿En qué puntos no existe $f(x) = \operatorname{tg} x$?
+  en: At which points does $f(x) = \tan x$ not exist?
+opciones:
+- texto:
+    es: En $x = \dfrac{\pi}{2} + k\pi$, con $k$ entero
+    en: At $x = \dfrac{\pi}{2} + k\pi$, with $k$ an integer
+  correcta: true
+  porque:
+    es: Ahí el coseno vale $0$ y la tangente tiene asíntotas verticales.
+    en: There the cosine is $0$ and the tangent has vertical asymptotes.
+- texto:
+    es: En $x = k\pi$, con $k$ entero
+    en: At $x = k\pi$, with $k$ an integer
+  porque:
+    es: 'Ahí el seno vale $0$: la tangente vale $0$, sí existe.'
+    en: 'There the sine is $0$: the tangent is $0$, so it exists.'
+- texto:
+    es: Existe en todos los números reales
+    en: It exists for every real number
+  porque:
+    es: Es un cociente y su denominador, el coseno, se anula.
+    en: It is a quotient and its denominator, the cosine, can be zero.
+pistas:
+- es: '$\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos x}$: ¿dónde se anula el denominador?'
+  en: '$\tan x = \dfrac{\sin x}{\cos x}$: where is the denominator zero?'
+explicacion:
+  es: Como $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos x}$, no existe donde $\cos x = 0$,
+    es decir, en $x = \dfrac{\pi}{2} + k\pi$ ([[funcion-tangente|función tangente]]).
+  en: Since $\tan x = \dfrac{\sin x}{\cos x}$, it does not exist where $\cos x = 0$, that is, at $x =
+    \dfrac{\pi}{2} + k\pi$ ([[funcion-tangente|tangent function]]).

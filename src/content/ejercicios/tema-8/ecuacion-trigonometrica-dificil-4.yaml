@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-trigonometricas-inversas
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Resuelve $\operatorname{tg}^2 x = 1$ en $[0, 2\pi)$.
+  en: Solve $\tan^2 x = 1$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - pi/4
+  - 3pi/4
+  - 5pi/4
+  - 7pi/4
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si aparece la misma razón al cuadrado y sin elevar, llámala $t$ y resuelve la ecuación de segundo
+    grado; luego busca los ángulos.
+  en: If the same ratio appears squared and unsquared, call it $t$ and solve the quadratic; then find
+    the angles.
+explicacion:
+  es: $\operatorname{tg} x = 1$ da $\dfrac{\pi}{4}$ y $\dfrac{5\pi}{4}$ (la tangente tiene periodo $\pi$),
+    y $\operatorname{tg} x = -1$ da $\dfrac{3\pi}{4}$ y $\dfrac{7\pi}{4}$. Ver [[funciones-trigonometricas-inversas|funciones
+    trigonométricas inversas]].
+  en: $\tan x = 1$ gives $\dfrac{\pi}{4}$ and $\dfrac{5\pi}{4}$ (the tangent has period $\pi$), and $\tan
+    x = -1$ gives $\dfrac{3\pi}{4}$ and $\dfrac{7\pi}{4}$. See [[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]].

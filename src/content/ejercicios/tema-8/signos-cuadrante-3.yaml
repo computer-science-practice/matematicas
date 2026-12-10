@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: Si $\operatorname{sen} \alpha < 0$ y $\cos \alpha > 0$, ¿en qué cuadrante está $\alpha$?
+  en: If $\sin \alpha < 0$ and $\cos \alpha > 0$, which quadrant is $\alpha$ in?
+opciones:
+- texto:
+    es: En el primer cuadrante
+    en: In the first quadrant
+  porque:
+    es: Ahí el seno es $+$ y el coseno $+$.
+    en: There the sine is $+$ and the cosine $+$.
+- texto:
+    es: En el segundo cuadrante
+    en: In the second quadrant
+  porque:
+    es: Ahí el seno es $+$ y el coseno $-$.
+    en: There the sine is $+$ and the cosine $-$.
+- texto:
+    es: En el tercer cuadrante
+    en: In the third quadrant
+  porque:
+    es: Ahí el seno es $-$ y el coseno $-$.
+    en: There the sine is $-$ and the cosine $-$.
+- texto:
+    es: En el cuarto cuadrante
+    en: In the fourth quadrant
+  correcta: true
+  porque:
+    es: Ahí el seno es $-$ y el coseno $+$.
+    en: There the sine is $-$ and the cosine $+$.
+pistas:
+- es: 'El coseno es la abscisa y el seno, la ordenada: busca el cuadrante con esos signos de $x$ y de
+    $y$.'
+  en: 'The cosine is the $x$-coordinate and the sine the $y$-coordinate: find the quadrant with those
+    signs of $x$ and $y$.'
+explicacion:
+  es: Con abscisa $+$ y ordenada $-$, el punto de la [[circunferencia-goniometrica|circunferencia goniométrica]]
+    está en el cuarto cuadrante.
+  en: With a $+$ $x$-coordinate and a $-$ $y$-coordinate, the point on the [[circunferencia-goniometrica|unit
+    circle]] is in the fourth quadrant.

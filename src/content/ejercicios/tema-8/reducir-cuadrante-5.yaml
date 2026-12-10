@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circunferencia-goniometrica
+- razones-trigonometricas
+enunciado:
+  es: Calcula $\operatorname{sen} \dfrac{5\pi}{4}$ sin calculadora.
+  en: Find $\sin \dfrac{5\pi}{4}$ without a calculator.
+respuesta:
+  valor: -raiz(2)/2
+pistas:
+- es: 'Escribe el ángulo como $180° \pm \beta$ o $360° - \beta$ con $\beta$ agudo: las razones son las
+    de $\beta$, con el signo del cuadrante.'
+  en: 'Write the angle as $180° \pm \beta$ or $360° - \beta$ with $\beta$ acute: the ratios are those
+    of $\beta$, with the sign of the quadrant.'
+explicacion:
+  es: '$\dfrac{5\pi}{4} = \pi + \dfrac{\pi}{4}$: en el tercer cuadrante el seno es negativo, así que $\operatorname{sen}
+    \dfrac{5\pi}{4} = -\operatorname{sen} \dfrac{\pi}{4} = -\dfrac{\sqrt{2}}{2}$ ([[circunferencia-goniometrica|circunferencia
+    goniométrica]]).'
+  en: '$\dfrac{5\pi}{4} = \pi + \dfrac{\pi}{4}$: in the third quadrant the sine is negative, so $\sin
+    \dfrac{5\pi}{4} = -\sin \dfrac{\pi}{4} = -\dfrac{\sqrt{2}}{2}$ ([[circunferencia-goniometrica|unit
+    circle]]).'

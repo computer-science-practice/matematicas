@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Desde $30$ m del pie de un árbol, su copa se ve con un ángulo de $60°$ sobre la horizontal. ¿Qué
+    altura en metros tiene el árbol?
+  en: From $30$ m from the foot of a tree, its top is seen at an angle of $60°$ above the horizontal.
+    How tall is the tree in metres?
+respuesta:
+  valor: 30raiz(3)
+pistas:
+- es: Dibuja el triángulo rectángulo y decide qué lado es el opuesto, cuál el contiguo y cuál la hipotenusa.
+  en: Draw the right triangle and decide which side is opposite, which is adjacent and which is the hypotenuse.
+explicacion:
+  es: 'La distancia es el cateto contiguo y la altura, el opuesto: $h = 30 \operatorname{tg} 60° = 30\sqrt{3}
+    \approx 51{,}96$ m. Ver [[razones-trigonometricas|razones trigonométricas]].'
+  en: 'The distance is the adjacent leg and the height the opposite one: $h = 30 \tan 60° = 30\sqrt{3}
+    \approx 51.96$ m. See [[razones-trigonometricas|trigonometric ratios]].'

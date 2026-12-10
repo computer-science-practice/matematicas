@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- amplitud-y-periodo
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Cuál es el desfase de $f(x) = \operatorname{sen}\left(\dfrac{x}{2} - \dfrac{\pi}{4}\right)$?
+  en: What is the phase shift of $f(x) = \sin\left(\dfrac{x}{2} - \dfrac{\pi}{4}\right)$?
+respuesta:
+  valor: pi/2
+pistas:
+- es: En $A \operatorname{sen}(Bx + C) + D$, el desfase es $-\dfrac{C}{B}$.
+  en: In $A \sin(Bx + C) + D$, the phase shift is $-\dfrac{C}{B}$.
+explicacion:
+  es: 'Aquí $B = \dfrac{1}{2}$ y $C = -\dfrac{\pi}{4}$, así que el desfase es $-\dfrac{C}{B} = \dfrac{\pi}{2}$:
+    la onda está movida $\dfrac{\pi}{2}$ a la derecha ([[amplitud-y-periodo|amplitud y periodo]]).'
+  en: 'Here $B = \dfrac{1}{2}$ and $C = -\dfrac{\pi}{4}$, so the phase shift is $-\dfrac{C}{B} = \dfrac{\pi}{2}$:
+    the wave is moved $\dfrac{\pi}{2}$ to the right ([[amplitud-y-periodo|amplitude and period]]).'

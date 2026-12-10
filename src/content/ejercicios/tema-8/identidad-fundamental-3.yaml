@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Si $\cos \alpha = -\dfrac{12}{13}$ y $\alpha$ está en el segundo cuadrante, calcula $\operatorname{tg}
+    \alpha$.
+  en: If $\cos \alpha = -\dfrac{12}{13}$ and $\alpha$ is in the second quadrant, find $\tan \alpha$.
+respuesta:
+  valor: -5/12
+pistas:
+- es: Usa $\operatorname{sen}^2 \alpha + \cos^2 \alpha = 1$ y $\operatorname{tg} \alpha = \dfrac{\operatorname{sen}
+    \alpha}{\cos \alpha}$; el cuadrante decide el signo de la raíz.
+  en: Use $\sin^2 \alpha + \cos^2 \alpha = 1$ and $\tan \alpha = \dfrac{\sin \alpha}{\cos \alpha}$; the
+    quadrant decides the sign of the root.
+explicacion:
+  es: 'Con la [[identidad-fundamental-de-la-trigonometria|identidad fundamental]], $\operatorname{sen}
+    \alpha = \sqrt{1 - \dfrac{144}{169}} = \dfrac{5}{13} \text{ y } \operatorname{tg} \alpha = \dfrac{5/13}{-12/13}
+    = -\dfrac{5}{12}$: en el segundo cuadrante el seno es positivo.'
+  en: 'With the [[identidad-fundamental-de-la-trigonometria|fundamental identity]], $\sin \alpha = \sqrt{1
+    - \dfrac{144}{169}} = \dfrac{5}{13} \text{ and } \tan \alpha = \dfrac{5/13}{-12/13} = -\dfrac{5}{12}$:
+    in the second quadrant the sine is positive.'

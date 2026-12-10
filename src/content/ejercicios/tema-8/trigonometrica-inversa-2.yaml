@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+enunciado:
+  es: Calcula $\arccos\left(-\dfrac{1}{2}\right)$ en radianes, sin calculadora.
+  en: Find $\arccos\left(-\dfrac{1}{2}\right)$ in radians, without a calculator.
+respuesta:
+  valor: 2pi/3
+pistas:
+- es: 'La inversa devuelve un ángulo de un trozo concreto: $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    para el arcoseno y el arcotangente, $[0, \pi]$ para el arcocoseno.'
+  en: 'The inverse returns an angle from a specific piece: $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    for arcsine and arctangent, $[0, \pi]$ for arccosine.'
+explicacion:
+  es: '$\arccos\left(-\dfrac{1}{2}\right)$ es el ángulo de $[0, \pi]$ con coseno $-\dfrac{1}{2}$ (segundo
+    cuadrante, porque el coseno es negativo): $\dfrac{2\pi}{3}$ ([[funciones-trigonometricas-inversas|funciones
+    trigonométricas inversas]]).'
+  en: '$\arccos\left(-\dfrac{1}{2}\right)$ is the angle in $[0, \pi]$ with cosine $-\dfrac{1}{2}$ (second
+    quadrant, because the cosine is negative): $\dfrac{2\pi}{3}$ ([[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]]).'

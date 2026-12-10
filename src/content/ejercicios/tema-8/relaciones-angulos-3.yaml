@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Si $\operatorname{sen} \alpha = \dfrac{5}{9}$, ¿cuánto vale $\cos\left(\dfrac{\pi}{2} - \alpha\right)$?
+  en: If $\sin \alpha = \dfrac{5}{9}$, what is $\cos\left(\dfrac{\pi}{2} - \alpha\right)$?
+respuesta:
+  valor: 5/9
+pistas:
+- es: 'Piensa en la posición de los dos ángulos en la circunferencia goniométrica: simétricos respecto
+    de un eje o girados un cuarto de vuelta.'
+  en: 'Think of where the two angles are on the unit circle: symmetric about an axis or turned a quarter
+    turn.'
+explicacion:
+  es: Para ángulos complementarios, $\cos\left(\dfrac{\pi}{2} - \alpha\right) = \operatorname{sen} \alpha$,
+    así que vale $\dfrac{5}{9}$ ([[identidad-fundamental-de-la-trigonometria|relaciones entre ángulos]]).
+  en: For complementary angles, $\cos\left(\dfrac{\pi}{2} - \alpha\right) = \sin \alpha$, so it is $\dfrac{5}{9}$
+    ([[identidad-fundamental-de-la-trigonometria|relations between angles]]).

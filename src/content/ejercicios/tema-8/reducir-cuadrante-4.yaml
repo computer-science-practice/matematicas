@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circunferencia-goniometrica
+- razones-trigonometricas
+enunciado:
+  es: Calcula $\cos 330°$ sin calculadora.
+  en: Find $\cos 330°$ without a calculator.
+respuesta:
+  valor: raiz(3)/2
+pistas:
+- es: 'Escribe el ángulo como $180° \pm \beta$ o $360° - \beta$ con $\beta$ agudo: las razones son las
+    de $\beta$, con el signo del cuadrante.'
+  en: 'Write the angle as $180° \pm \beta$ or $360° - \beta$ with $\beta$ acute: the ratios are those
+    of $\beta$, with the sign of the quadrant.'
+explicacion:
+  es: '$330° = 360° - 30°$: en el cuarto cuadrante el coseno es positivo, así que $\cos 330° = \cos 30°
+    = \dfrac{\sqrt{3}}{2}$ ([[circunferencia-goniometrica|circunferencia goniométrica]]).'
+  en: '$330° = 360° - 30°$: in the fourth quadrant the cosine is positive, so $\cos 330° = \cos 30° =
+    \dfrac{\sqrt{3}}{2}$ ([[circunferencia-goniometrica|unit circle]]).'

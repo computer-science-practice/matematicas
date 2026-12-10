@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: ¿Qué punto de la circunferencia goniométrica corresponde al ángulo $\dfrac{\pi}{4}$?
+  en: Which point of the unit circle corresponds to the angle $\dfrac{\pi}{4}$?
+respuesta:
+  punto:
+  - raiz(2)/2
+  - raiz(2)/2
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: El punto es $(\cos \alpha, \operatorname{sen} \alpha)$.
+  en: The point is $(\cos \alpha, \sin \alpha)$.
+explicacion:
+  es: $P = (\cos \dfrac{\pi}{4}, \operatorname{sen} \dfrac{\pi}{4}) = (\dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{2}}{2})$
+    ([[circunferencia-goniometrica|circunferencia goniométrica]]).
+  en: $P = (\cos \dfrac{\pi}{4}, \sin \dfrac{\pi}{4}) = (\dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{2}}{2})$ ([[circunferencia-goniometrica|unit
+    circle]]).

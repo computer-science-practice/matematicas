@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funciones-trigonometricas-inversas
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: Resuelve $2\cos^2 x + 3\cos x + 1 = 0$ en $[0, 2\pi)$.
+  en: Solve $2\cos^2 x + 3\cos x + 1 = 0$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - 2pi/3
+  - pi
+  - 4pi/3
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si aparece la misma razón al cuadrado y sin elevar, llámala $t$ y resuelve la ecuación de segundo
+    grado; luego busca los ángulos.
+  en: If the same ratio appears squared and unsquared, call it $t$ and solve the quadratic; then find
+    the angles.
+explicacion:
+  es: Con $t = \cos x$ queda $2t^2 + 3t + 1 = 0$, de soluciones $t = -1$ y $t = -\dfrac{1}{2}$. $\cos
+    x = -1$ da $x = \pi$, y $\cos x = -\dfrac{1}{2}$ da $\dfrac{2\pi}{3}$ y $\dfrac{4\pi}{3}$. Ver [[funciones-trigonometricas-inversas|funciones
+    trigonométricas inversas]].
+  en: With $t = \cos x$ you get $2t^2 + 3t + 1 = 0$, with solutions $t = -1$ and $t = -\dfrac{1}{2}$.
+    $\cos x = -1$ gives $x = \pi$, and $\cos x = -\dfrac{1}{2}$ gives $\dfrac{2\pi}{3}$ and $\dfrac{4\pi}{3}$.
+    See [[funciones-trigonometricas-inversas|inverse trigonometric functions]].

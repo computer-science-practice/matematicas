@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+- circunferencia-goniometrica
+enunciado:
+  es: Resuelve $2\cos x + \sqrt{3} = 0$ en $[0, 2\pi)$.
+  en: Solve $2\cos x + \sqrt{3} = 0$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - 5pi/6
+  - 7pi/6
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La función inversa da una solución; busca en la circunferencia el otro ángulo de $[0, 2\pi)$ con
+    la misma razón.
+  en: The inverse function gives one solution; look on the unit circle for the other angle in $[0, 2\pi)$
+    with the same ratio.
+explicacion:
+  es: 'En $[0, 2\pi)$, despejando, $\cos x = -\dfrac{\sqrt{3}}{2}$; el coseno es negativo en el segundo
+    y el tercer cuadrante, y con el ángulo de referencia $\dfrac{\pi}{6}$ salen $\dfrac{5\pi}{6}$ y $\dfrac{7\pi}{6}$:
+    $x = \dfrac{5\pi}{6}$ y $x = \dfrac{7\pi}{6}$ ([[funciones-trigonometricas-inversas|funciones trigonométricas
+    inversas]]).'
+  en: 'In $[0, 2\pi)$, solving, $\cos x = -\dfrac{\sqrt{3}}{2}$; the cosine is negative in the second
+    and third quadrants, and with the reference angle $\dfrac{\pi}{6}$ you get $\dfrac{5\pi}{6}$ and $\dfrac{7\pi}{6}$:
+    $x = \dfrac{5\pi}{6}$ and $x = \dfrac{7\pi}{6}$ ([[funciones-trigonometricas-inversas|inverse trigonometric
+    functions]]).'

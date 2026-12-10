@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- circunferencia-goniometrica
+enunciado:
+  es: ¿Qué punto de la circunferencia goniométrica corresponde al ángulo $\pi$?
+  en: Which point of the unit circle corresponds to the angle $\pi$?
+respuesta:
+  punto:
+  - '-1'
+  - '0'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: El punto es $(\cos \alpha, \operatorname{sen} \alpha)$.
+  en: The point is $(\cos \alpha, \sin \alpha)$.
+explicacion:
+  es: $P = (\cos \pi, \operatorname{sen} \pi) = (-1, 0)$ ([[circunferencia-goniometrica|circunferencia
+    goniométrica]]).
+  en: $P = (\cos \pi, \sin \pi) = (-1, 0)$ ([[circunferencia-goniometrica|unit circle]]).

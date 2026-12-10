@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+- circunferencia-goniometrica
+enunciado:
+  es: Resuelve $\operatorname{sen} x = \dfrac{\sqrt{3}}{2}$ en $[0, 2\pi)$.
+  en: Solve $\sin x = \dfrac{\sqrt{3}}{2}$ in $[0, 2\pi)$.
+respuesta:
+  soluciones:
+  - pi/3
+  - 2pi/3
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La función inversa da una solución; busca en la circunferencia el otro ángulo de $[0, 2\pi)$ con
+    la misma razón.
+  en: The inverse function gives one solution; look on the unit circle for the other angle in $[0, 2\pi)$
+    with the same ratio.
+explicacion:
+  es: 'En $[0, 2\pi)$, el arcoseno da $\dfrac{\pi}{3}$ y el suplementario, $\pi - \dfrac{\pi}{3} = \dfrac{2\pi}{3}$,
+    tiene el mismo seno: $x = \dfrac{\pi}{3}$ y $x = \dfrac{2\pi}{3}$ ([[funciones-trigonometricas-inversas|funciones
+    trigonométricas inversas]]).'
+  en: 'In $[0, 2\pi)$, the arcsine gives $\dfrac{\pi}{3}$ and the supplementary angle, $\pi - \dfrac{\pi}{3}
+    = \dfrac{2\pi}{3}$, has the same sine: $x = \dfrac{\pi}{3}$ and $x = \dfrac{2\pi}{3}$ ([[funciones-trigonometricas-inversas|inverse
+    trigonometric functions]]).'

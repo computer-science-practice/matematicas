@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- radian
+enunciado:
+  es: Pasa $20°$ a radianes.
+  en: Convert $20°$ to radians.
+respuesta:
+  valor: pi/9
+etiqueta:
+  es: Radianes
+  en: Radians
+pistas:
+- es: 'Usa $180° = \pi$ rad: multiplica por $\dfrac{\pi}{180}$.'
+  en: 'Use $180° = \pi$ rad: multiply by $\dfrac{\pi}{180}$.'
+explicacion:
+  es: $20° = 20 \cdot \dfrac{\pi}{180} = \dfrac{\pi}{9}$ rad ([[radian|radián]]).
+  en: $20° = 20 \cdot \dfrac{\pi}{180} = \dfrac{\pi}{9}$ rad ([[radian|radian]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-tangente
+enunciado:
+  es: ¿Cuál es el periodo de $f(x) = \operatorname{tg}(3x)$?
+  en: What is the period of $f(x) = \tan(3x)$?
+respuesta:
+  valor: pi/3
+pistas:
+- es: $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos x}$, y su periodo es $\pi$.
+  en: $\tan x = \dfrac{\sin x}{\cos x}$, and its period is $\pi$.
+explicacion:
+  es: '$\operatorname{tg} x$ tiene periodo $\pi$, así que $\operatorname{tg}(3x)$ se repite tres veces
+    más deprisa: $T = \dfrac{\pi}{3}$. Ver [[funcion-tangente|función tangente]].'
+  en: '$\tan x$ has period $\pi$, so $\tan(3x)$ repeats three times as fast: $T = \dfrac{\pi}{3}$. See
+    [[funcion-tangente|tangent function]].'

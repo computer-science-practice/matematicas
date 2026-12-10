@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: Una onda $f(x) = A \operatorname{sen}(Bx) + D$, con $A > 0$ y $B > 0$, oscila entre $-1$ y $5$ y
+    tiene periodo $\pi$. Escribe su fórmula.
+  en: A wave $f(x) = A \sin(Bx) + D$, with $A > 0$ and $B > 0$, oscillates between $-1$ and $5$ and has
+    period $\pi$. Write its formula.
+respuesta:
+  valor: 3sen(2x) + 2
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: La línea central es el punto medio entre el máximo y el mínimo, la amplitud es la mitad de su distancia
+    y el periodo da $B = \dfrac{2\pi}{T}$.
+  en: The centre line is the midpoint between the maximum and the minimum, the amplitude is half their
+    distance and the period gives $B = \dfrac{2\pi}{T}$.
+explicacion:
+  es: 'La línea central está en medio: $D = \dfrac{-1 + 5}{2} = 2$; la amplitud es la mitad de la distancia:
+    $A = \dfrac{5 - (-1)}{2} = 3$; y $B = \dfrac{2\pi}{\pi} = 2$. Queda $f(x) = 3 \operatorname{sen}(2x)
+    + 2$. Ver [[amplitud-y-periodo|amplitud y periodo]].'
+  en: 'The centre line is halfway: $D = \dfrac{-1 + 5}{2} = 2$; the amplitude is half the distance: $A
+    = \dfrac{5 - (-1)}{2} = 3$; and $B = \dfrac{2\pi}{\pi} = 2$. This gives $f(x) = 3 \sin(2x) + 2$. See
+    [[amplitud-y-periodo|amplitude and period]].'

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- radian
+enunciado:
+  es: Pasa $330°$ a radianes.
+  en: Convert $330°$ to radians.
+respuesta:
+  valor: 11pi/6
+etiqueta:
+  es: Radianes
+  en: Radians
+pistas:
+- es: 'Usa $180° = \pi$ rad: multiplica por $\dfrac{\pi}{180}$.'
+  en: 'Use $180° = \pi$ rad: multiply by $\dfrac{\pi}{180}$.'
+explicacion:
+  es: $330° = 330 \cdot \dfrac{\pi}{180} = \dfrac{11\pi}{6}$ rad ([[radian|radián]]).
+  en: $330° = 330 \cdot \dfrac{\pi}{180} = \dfrac{11\pi}{6}$ rad ([[radian|radian]]).

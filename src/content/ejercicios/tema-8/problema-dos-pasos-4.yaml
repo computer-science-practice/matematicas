@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Un hexágono regular tiene lados de $4$ cm. ¿Cuánto mide su apotema (la distancia del centro al punto
+    medio de un lado) en centímetros?
+  en: A regular hexagon has sides of $4$ cm. How long is its apothem (the distance from the centre to
+    the midpoint of a side) in centimetres?
+respuesta:
+  valor: 2raiz(3)
+pistas:
+- es: Dibuja la figura y busca triángulos rectángulos en ella; plantea una razón trigonométrica en cada
+    uno.
+  en: Draw the figure and look for right triangles in it; write a trigonometric ratio in each one.
+explicacion:
+  es: 'El hexágono se divide en seis triángulos equiláteros de lado $4$, y la apotema es la altura de
+    uno: $a = 4 \operatorname{sen} 60° = 4 \cdot \dfrac{\sqrt{3}}{2} = 2\sqrt{3} \approx 3{,}46$ cm. Ver
+    [[razones-trigonometricas|razones trigonométricas]].'
+  en: 'The hexagon splits into six equilateral triangles of side $4$, and the apothem is the height of
+    one of them: $a = 4 \sin 60° = 4 \cdot \dfrac{\sqrt{3}}{2} = 2\sqrt{3} \approx 3.46$ cm. See [[razones-trigonometricas|trigonometric
+    ratios]].'

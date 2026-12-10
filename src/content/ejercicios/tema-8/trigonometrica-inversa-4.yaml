@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+enunciado:
+  es: Calcula $\arccos \dfrac{\sqrt{2}}{2}$ en radianes, sin calculadora.
+  en: Find $\arccos \dfrac{\sqrt{2}}{2}$ in radians, without a calculator.
+respuesta:
+  valor: pi/4
+pistas:
+- es: 'La inversa devuelve un ángulo de un trozo concreto: $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    para el arcoseno y el arcotangente, $[0, \pi]$ para el arcocoseno.'
+  en: 'The inverse returns an angle from a specific piece: $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$
+    for arcsine and arctangent, $[0, \pi]$ for arccosine.'
+explicacion:
+  es: '$\arccos \dfrac{\sqrt{2}}{2}$ es el ángulo de $[0, \pi]$ con coseno $\dfrac{\sqrt{2}}{2}$: $\dfrac{\pi}{4}$
+    ([[funciones-trigonometricas-inversas|funciones trigonométricas inversas]]).'
+  en: '$\arccos \dfrac{\sqrt{2}}{2}$ is the angle in $[0, \pi]$ with cosine $\dfrac{\sqrt{2}}{2}$: $\dfrac{\pi}{4}$
+    ([[funciones-trigonometricas-inversas|inverse trigonometric functions]]).'

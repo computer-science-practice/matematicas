@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: Halla el recorrido de $f(x) = -3\cos(2x) + 1$.
+  en: Find the range of $f(x) = -3\cos(2x) + 1$.
+respuesta:
+  intervalo: '[-2; 4]'
+etiqueta:
+  es: $\operatorname{Rec} f =$
+  en: $\operatorname{Ran} f =$
+pistas:
+- es: La onda oscila alrededor de su línea central $y = D$, subiendo y bajando la amplitud $|A|$.
+  en: The wave oscillates around its centre line $y = D$, going up and down by the amplitude $|A|$.
+explicacion:
+  es: 'La línea central es $y = 1$ y la amplitud, $3$: el recorrido es $[1 - 3, 1 + 3] = [-2, 4]$ ([[amplitud-y-periodo|amplitud
+    y periodo]]).'
+  en: 'The centre line is $y = 1$ and the amplitude $3$: the range is $[1 - 3, 1 + 3] = [-2, 4]$ ([[amplitud-y-periodo|amplitude
+    and period]]).'

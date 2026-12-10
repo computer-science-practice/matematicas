@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Un triángulo isósceles tiene los dos lados iguales de $10$ cm y el ángulo que forman mide $120°$.
+    ¿Cuánto mide el tercer lado en centímetros?
+  en: An isosceles triangle has its two equal sides of $10$ cm and the angle between them is $120°$. How
+    long is the third side in centimetres?
+respuesta:
+  valor: 10raiz(3)
+pistas:
+- es: Dibuja la figura y busca triángulos rectángulos en ella; plantea una razón trigonométrica en cada
+    uno.
+  en: Draw the figure and look for right triangles in it; write a trigonometric ratio in each one.
+explicacion:
+  es: 'La altura sobre el tercer lado lo parte en dos triángulos rectángulos con hipotenusa $10$ y ángulo
+    de $60°$ (la mitad de $120°$) frente a la mitad del lado: $\dfrac{b}{2} = 10 \operatorname{sen} 60°
+    = 5\sqrt{3}$, así que $b = 10\sqrt{3} \approx 17{,}32$ cm. Ver [[razones-trigonometricas|razones trigonométricas]].'
+  en: 'The height onto the third side splits it into two right triangles with hypotenuse $10$ and a $60°$
+    angle (half of $120°$) opposite half the side: $\dfrac{b}{2} = 10 \sin 60° = 5\sqrt{3}$, so $b = 10\sqrt{3}
+    \approx 17.32$ cm. See [[razones-trigonometricas|trigonometric ratios]].'

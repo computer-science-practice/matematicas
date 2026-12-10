@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- identidad-fundamental-de-la-trigonometria
+enunciado:
+  es: ¿A qué es igual $\dfrac{\operatorname{sen}^2 x}{1 - \operatorname{sen}^2 x}$ (donde existe)?
+  en: What is $\dfrac{\sin^2 x}{1 - \sin^2 x}$ equal to (where it exists)?
+opciones:
+- texto:
+    es: La expresión $\operatorname{tg}^2 x$
+    en: The expression $\tan^2 x$
+  correcta: true
+  porque:
+    es: $1 - \operatorname{sen}^2 x = \cos^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\cos^2
+      x} = \operatorname{tg}^2 x$.
+    en: $1 - \sin^2 x = \cos^2 x$, which leaves $\dfrac{\sin^2 x}{\cos^2 x} = \tan^2 x$.
+- texto:
+    es: La expresión $1$
+    en: The expression $1$
+  porque:
+    es: 'No: $1 - \operatorname{sen}^2 x = \cos^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\cos^2
+      x} = \operatorname{tg}^2 x$.'
+    en: 'No: $1 - \sin^2 x = \cos^2 x$, which leaves $\dfrac{\sin^2 x}{\cos^2 x} = \tan^2 x$.'
+- texto:
+    es: La expresión $\cos^2 x$
+    en: The expression $\cos^2 x$
+  porque:
+    es: 'No: $1 - \operatorname{sen}^2 x = \cos^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\cos^2
+      x} = \operatorname{tg}^2 x$.'
+    en: 'No: $1 - \sin^2 x = \cos^2 x$, which leaves $\dfrac{\sin^2 x}{\cos^2 x} = \tan^2 x$.'
+- texto:
+    es: La expresión $\sec^2 x$
+    en: The expression $\sec^2 x$
+  porque:
+    es: 'No: $1 - \operatorname{sen}^2 x = \cos^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\cos^2
+      x} = \operatorname{tg}^2 x$.'
+    en: 'No: $1 - \sin^2 x = \cos^2 x$, which leaves $\dfrac{\sin^2 x}{\cos^2 x} = \tan^2 x$.'
+pistas:
+- es: Usa $\operatorname{sen}^2 x + \cos^2 x = 1$ y $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos
+    x}$.
+  en: Use $\sin^2 x + \cos^2 x = 1$ and $\tan x = \dfrac{\sin x}{\cos x}$.
+explicacion:
+  es: $1 - \operatorname{sen}^2 x = \cos^2 x$, así que queda $\dfrac{\operatorname{sen}^2 x}{\cos^2 x}
+    = \operatorname{tg}^2 x$. Ver [[identidad-fundamental-de-la-trigonometria|identidad fundamental]].
+  en: $1 - \sin^2 x = \cos^2 x$, which leaves $\dfrac{\sin^2 x}{\cos^2 x} = \tan^2 x$. See [[identidad-fundamental-de-la-trigonometria|fundamental
+    identity]].

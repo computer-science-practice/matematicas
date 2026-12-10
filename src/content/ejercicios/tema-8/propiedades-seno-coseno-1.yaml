@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Cuál es el periodo de $f(x) = \operatorname{sen} x$?
+  en: What is the period of $f(x) = \sin x$?
+opciones:
+- texto:
+    es: $2\pi$, una vuelta completa
+    en: $2\pi$, one full turn
+  correcta: true
+  porque:
+    es: Al dar una vuelta entera, $2\pi$, el punto vuelve al mismo sitio y los valores se repiten.
+    en: After a full turn, $2\pi$, the point is back where it started and the values repeat.
+- texto:
+    es: $\pi$, media vuelta
+    en: $\pi$, half a turn
+  porque:
+    es: No. Al dar una vuelta entera, $2\pi$, el punto vuelve al mismo sitio y los valores se repiten.
+    en: No. After a full turn, $2\pi$, the point is back where it started and the values repeat.
+- texto:
+    es: $1$, porque el seno vale como mucho $1$
+    en: $1$, because the sine is at most $1$
+  porque:
+    es: No. Al dar una vuelta entera, $2\pi$, el punto vuelve al mismo sitio y los valores se repiten.
+    en: No. After a full turn, $2\pi$, the point is back where it started and the values repeat.
+pistas:
+- es: Piensa en el punto $(\cos x, \operatorname{sen} x)$ dando vueltas a la circunferencia de radio $1$.
+  en: Think of the point $(\cos x, \sin x)$ going round the circle of radius $1$.
+explicacion:
+  es: Al dar una vuelta entera, $2\pi$, el punto vuelve al mismo sitio y los valores se repiten. Ver [[funciones-seno-y-coseno|funciones
+    seno y coseno]].
+  en: After a full turn, $2\pi$, the point is back where it started and the values repeat. See [[funciones-seno-y-coseno|sine
+    and cosine functions]].

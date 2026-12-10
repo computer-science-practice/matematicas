@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- secante-y-cosecante
+enunciado:
+  es: Calcula $\sec \pi$ sin calculadora.
+  en: Find $\sec \pi$ without a calculator.
+respuesta:
+  valor: '-1'
+pistas:
+- es: $\sec x = \dfrac{1}{\cos x}$, $\operatorname{cosec} x = \dfrac{1}{\operatorname{sen} x}$ y $\operatorname{cotg}
+    x = \dfrac{\cos x}{\operatorname{sen} x}$.
+  en: $\sec x = \dfrac{1}{\cos x}$, $\csc x = \dfrac{1}{\sin x}$ and $\cot x = \dfrac{\cos x}{\sin x}$.
+explicacion:
+  es: $\sec \pi = \dfrac{1}{\cos \pi} = \dfrac{1}{-1} = -1$ ([[secante-y-cosecante|secante y cosecante]]).
+  en: $\sec \pi = \dfrac{1}{\cos \pi} = \dfrac{1}{-1} = -1$ ([[secante-y-cosecante|secant and cosecant]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: ¿Cuál es la amplitud de $f(x) = \dfrac{1}{2} \operatorname{sen}(x - 1) + 5$?
+  en: What is the amplitude of $f(x) = \dfrac{1}{2} \sin(x - 1) + 5$?
+respuesta:
+  valor: 1/2
+pistas:
+- es: En $A \operatorname{sen}(Bx + C) + D$ (o con coseno), la amplitud es $|A|$.
+  en: In $A \sin(Bx + C) + D$ (or with cosine), the amplitude is $|A|$.
+explicacion:
+  es: 'La amplitud es $|A|$, el número que multiplica a la razón: $|A| = \dfrac{1}{2}$. La onda sube y
+    baja $\dfrac{1}{2}$ desde su línea central ([[amplitud-y-periodo|amplitud y periodo]]).'
+  en: 'The amplitude is $|A|$, the number multiplying the ratio: $|A| = \dfrac{1}{2}$. The wave goes up
+    and down $\dfrac{1}{2}$ from its centre line ([[amplitud-y-periodo|amplitude and period]]).'

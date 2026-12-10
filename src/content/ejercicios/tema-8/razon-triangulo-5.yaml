@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: En un triángulo rectángulo, los catetos miden $9$ y $40$, y la hipotenusa, $41$. Si $\alpha$ es
+    el ángulo opuesto al cateto de $9$, calcula $\operatorname{tg} \alpha$.
+  en: In a right triangle, the legs measure $9$ and $40$, and the hypotenuse $41$. If $\alpha$ is the
+    angle opposite the leg of length $9$, find $\tan \alpha$.
+respuesta:
+  valor: 9/40
+pistas:
+- es: El cateto opuesto a $\alpha$ mide $9$ y el contiguo, $40$. $\operatorname{tg} \alpha = \dfrac{\text{opuesto}}{\text{contiguo}}$.
+  en: The leg opposite $\alpha$ measures $9$ and the adjacent one, $40$. $\tan \alpha = \dfrac{\text{opposite}}{\text{adjacent}}$.
+explicacion:
+  es: $\operatorname{tg} \alpha = \dfrac{\text{opuesto}}{\text{contiguo}} = \dfrac{9}{40}$ ([[razones-trigonometricas|razones
+    trigonométricas]]).
+  en: $\tan \alpha = \dfrac{\text{opposite}}{\text{adjacent}} = \dfrac{9}{40}$ ([[razones-trigonometricas|trigonometric
+    ratios]]).

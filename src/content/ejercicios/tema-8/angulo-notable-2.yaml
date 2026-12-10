@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Calcula $\operatorname{sen} \dfrac{\pi}{4}$ sin calculadora.
+  en: Find $\sin \dfrac{\pi}{4}$ without a calculator.
+respuesta:
+  valor: raiz(2)/2
+pistas:
+- es: 'Es un ángulo notable: sale de medio triángulo equilátero o de medio cuadrado.'
+  en: 'It is a special angle: it comes from half an equilateral triangle or half a square.'
+explicacion:
+  es: 'Es uno de los ángulos notables: $\operatorname{sen} \dfrac{\pi}{4} = \dfrac{\sqrt{2}}{2}$ ([[razones-trigonometricas|razones
+    trigonométricas]]).'
+  en: 'It is one of the special angles: $\sin \dfrac{\pi}{4} = \dfrac{\sqrt{2}}{2}$ ([[razones-trigonometricas|trigonometric
+    ratios]]).'

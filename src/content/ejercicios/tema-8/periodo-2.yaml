@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: ¿Cuál es el periodo de $f(x) = \cos\left(\dfrac{x}{3}\right)$?
+  en: What is the period of $f(x) = \cos\left(\dfrac{x}{3}\right)$?
+respuesta:
+  valor: 6pi
+pistas:
+- es: El periodo de $\operatorname{sen}(Bx)$ y de $\cos(Bx)$ es $T = \dfrac{2\pi}{|B|}$.
+  en: The period of $\sin(Bx)$ and of $\cos(Bx)$ is $T = \dfrac{2\pi}{|B|}$.
+explicacion:
+  es: Aquí $B = \dfrac{1}{3}$, así que $T = \dfrac{2\pi}{\dfrac{1}{3}} = 6\pi$ ([[amplitud-y-periodo|amplitud
+    y periodo]]).
+  en: Here $B = \dfrac{1}{3}$, so $T = \dfrac{2\pi}{\dfrac{1}{3}} = 6\pi$ ([[amplitud-y-periodo|amplitude
+    and period]]).

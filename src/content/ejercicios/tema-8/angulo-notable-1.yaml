@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- razones-trigonometricas
+enunciado:
+  es: Calcula $\cos 30°$ sin calculadora.
+  en: Find $\cos 30°$ without a calculator.
+respuesta:
+  valor: raiz(3)/2
+pistas:
+- es: 'Es un ángulo notable: sale de medio triángulo equilátero o de medio cuadrado.'
+  en: 'It is a special angle: it comes from half an equilateral triangle or half a square.'
+explicacion:
+  es: 'Es uno de los ángulos notables: $\cos 30° = \dfrac{\sqrt{3}}{2}$ ([[razones-trigonometricas|razones
+    trigonométricas]]).'
+  en: 'It is one of the special angles: $\cos 30° = \dfrac{\sqrt{3}}{2}$ ([[razones-trigonometricas|trigonometric
+    ratios]]).'

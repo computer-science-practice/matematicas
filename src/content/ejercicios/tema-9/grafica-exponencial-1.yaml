@@ -1,0 +1,106 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = 2^x$?
+  en: Which is the graph of $f(x) = 2^x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente que pasa por (0, 1) y (−2, 4) y se acerca al eje X por la derecha.
+        en: Decreasing curve through (0, 1) and (−2, 4) that approaches the X axis on the right.
+      x:
+      - -4
+      - 5
+      y:
+      - -2
+      - 6
+      curvas:
+      - f: (1/2)^x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\left(\frac{1}{2}\right)^x$, que decrece; con base $2 > 1$ la exponencial crece.'
+    en: 'No: it is $\left(\frac{1}{2}\right)^x$, which decreases; with base $2 > 1$ the exponential increases.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que pasa por (0, 1) y (2, 4) y se acerca al eje X por la izquierda sin tocarlo.
+        en: Increasing curve through (0, 1) and (2, 4) that approaches the X axis on the left without
+          touching it.
+      x:
+      - -4
+      - 5
+      y:
+      - -2
+      - 6
+      curvas:
+      - f: 2^x
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: pasa por $(0, 1)$, $(1, 2)$ y $(2, 4)$, y por la izquierda se acerca a $y = 0$.'
+    en: 'Yes: it goes through $(0, 1)$, $(1, 2)$ and $(2, 4)$, and on the left it approaches $y = 0$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que solo existe para x > 0, pasa por (1, 0) y (4, 2) y baja sin fin al acercarse
+          al eje Y.
+        en: Increasing curve that only exists for x > 0, goes through (1, 0) and (4, 2) and falls without
+          bound near the Y axis.
+      x:
+      - -4
+      - 5
+      y:
+      - -2
+      - 6
+      curvas:
+      - f: log(x; 2)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\log_2 x$, la inversa de $2^x$; pasa por $(1, 0)$.'
+    en: 'No: it is $\log_2 x$, the inverse of $2^x$; it goes through $(1, 0)$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola con el vértice en el origen que pasa por (2, 4) y (−2, 4).
+        en: Parabola with its vertex at the origin through (2, 4) and (−2, 4).
+      x:
+      - -4
+      - 5
+      y:
+      - -2
+      - 6
+      curvas:
+      - f: x^2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $x^2$; pasa por el origen, y $2^0 = 1$.'
+    en: 'No: it is $x^2$; it goes through the origin, and $2^0 = 1$.'
+pistas:
+- es: Toda exponencial $a^x$ pasa por $(0, 1)$.
+  en: Every exponential $a^x$ goes through $(0, 1)$.
+explicacion:
+  es: '$2^x$ es una [[funcion-exponencial|función exponencial]] de base mayor que $1$: crece, pasa por
+    $(0, 1)$, $(1, 2)$ y $(2, 4)$, es siempre positiva y tiene la asíntota $y = 0$ por la izquierda. Es
+    la gráfica B.'
+  en: '$2^x$ is an [[funcion-exponencial|exponential function]] with base greater than $1$: it increases,
+    goes through $(0, 1)$, $(1, 2)$ and $(2, 4)$, is always positive and has the asymptote $y = 0$ on
+    the left. It is graph B.'

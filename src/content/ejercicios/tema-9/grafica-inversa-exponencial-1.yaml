@@ -1,0 +1,108 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-logaritmica
+- funcion-inversa
+enunciado:
+  es: ¿Cuál es la gráfica de la inversa de $f(x) = 3^x$?
+  en: Which is the graph of the inverse of $f(x) = 3^x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que pasa por (0, 1) y (1, 3).
+        en: Increasing curve through (0, 1) and (1, 3).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: 3^x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es la gráfica de $f$, no la de su inversa.'
+    en: 'No: it is the graph of $f$, not that of its inverse.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente que pasa por (0, 1) y (−1, 3).
+        en: Decreasing curve through (0, 1) and (−1, 3).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: (1/3)^x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\left(\frac{1}{3}\right)^x = \frac{1}{3^x}$; la inversa no es lo mismo que el inverso
+      $\frac{1}{f(x)}$.'
+    en: 'No: it is $\left(\frac{1}{3}\right)^x = \frac{1}{3^x}$; the inverse function is not the reciprocal
+      $\frac{1}{f(x)}$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente que solo existe para x > 0 y pasa por (1, 0) y (3, −1).
+        en: Decreasing curve that only exists for x > 0 and goes through (1, 0) and (3, −1).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: -log(x; 3)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: pasa por $(3, -1)$, y la inversa tendría que pasar por $(3, 1)$.'
+    en: 'No: it goes through $(3, -1)$, and the inverse should go through $(3, 1)$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que solo existe para x > 0 y pasa por (1, 0) y (3, 1).
+        en: Increasing curve that only exists for x > 0 and goes through (1, 0) and (3, 1).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: log(x; 3)
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: es $\log_3 x$; pasa por $(1, 0)$ y $(3, 1)$, los puntos $(0, 1)$ y $(1, 3)$ de $f$ con las
+      coordenadas cambiadas.'
+    en: 'Yes: it is $\log_3 x$; it goes through $(1, 0)$ and $(3, 1)$, the points $(0, 1)$ and $(1, 3)$
+      of $f$ with the coordinates swapped.'
+pistas:
+- es: 'La inversa de $a^x$ es $\log_a x$: su gráfica es la simétrica respecto de $y = x$.'
+  en: 'The inverse of $a^x$ is $\log_a x$: its graph is the reflection in $y = x$.'
+explicacion:
+  es: 'La [[funcion-inversa|inversa]] de $3^x$ es $\log_3 x$: los puntos $(0, 1)$ y $(1, 3)$ de $f$ pasan
+    a ser $(1, 0)$ y $(3, 1)$, y la asíntota $y = 0$ pasa a ser $x = 0$. Es la gráfica D. Es una [[funcion-logaritmica|función
+    logarítmica]].'
+  en: 'The [[funcion-inversa|inverse]] of $3^x$ is $\log_3 x$: the points $(0, 1)$ and $(1, 3)$ of $f$
+    become $(1, 0)$ and $(3, 1)$, and the asymptote $y = 0$ becomes $x = 0$. It is graph D. It is a [[funcion-logaritmica|logarithmic
+    function]].'

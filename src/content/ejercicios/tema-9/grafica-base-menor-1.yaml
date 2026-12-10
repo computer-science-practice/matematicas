@@ -1,0 +1,101 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: ¿Cuál de estas gráficas es la de una exponencial $f(x) = a^x$ con $0 < a < 1$?
+  en: Which of these graphs is that of an exponential $f(x) = a^x$ with $0 < a < 1$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente que pasa por (0, 1) y (−1, 2) y se acerca al eje X por la derecha.
+        en: Decreasing curve through (0, 1) and (−1, 2) that approaches the X axis on the right.
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 5
+      curvas:
+      - f: (1/2)^x
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: pasa por $(0, 1)$, es positiva y decrece.'
+    en: 'Yes: it goes through $(0, 1)$, is positive and decreases.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que pasa por (0, 1) y (1, 2).
+        en: Increasing curve through (0, 1) and (1, 2).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 5
+      curvas:
+      - f: 2^x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: crece, así que su base es mayor que $1$.'
+    en: 'No: it increases, so its base is greater than $1$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente que solo existe para x > 0 y pasa por (1, 0).
+        en: Decreasing curve that only exists for x > 0 and goes through (1, 0).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 5
+      curvas:
+      - f: log(x; 1/2)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es un logaritmo (pasa por $(1, 0)$ y solo existe para $x > 0$), no una exponencial.'
+    en: 'No: it is a logarithm (it goes through $(1, 0)$ and only exists for $x > 0$), not an exponential.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente siempre negativa que pasa por (0, −1).
+        en: Decreasing curve, always negative, through (0, −1).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 5
+      curvas:
+      - f: -(2^x)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: toma valores negativos, y $a^x$ es siempre positiva.'
+    en: 'No: it takes negative values, and $a^x$ is always positive.'
+pistas:
+- es: Con $0 < a < 1$, $a^x$ decrece; y toda exponencial pasa por $(0, 1)$ y es positiva.
+  en: With $0 < a < 1$, $a^x$ decreases; and every exponential goes through $(0, 1)$ and is positive.
+explicacion:
+  es: Una [[funcion-exponencial|exponencial]] $a^x$ pasa por $(0, 1)$ y es siempre positiva; si $0 < a
+    < 1$, decrece y se acerca a $y = 0$ por la derecha. Es la gráfica A, la de $\left(\frac{1}{2}\right)^x$.
+  en: An [[funcion-exponencial|exponential]] $a^x$ goes through $(0, 1)$ and is always positive; if $0
+    < a < 1$, it decreases and approaches $y = 0$ on the right. It is graph A, that of $\left(\frac{1}{2}\right)^x$.

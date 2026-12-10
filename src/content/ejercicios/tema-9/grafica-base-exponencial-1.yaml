@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: La gráfica es la de $f(x) = a^x$ y pasa por el punto marcado. ¿Cuánto vale $a$?
+  en: The graph is that of $f(x) = a^x$ and goes through the marked point. What is $a$?
+figura:
+  grafica:
+    descripcion:
+      es: Curva exponencial creciente que pasa por (0, 1) y por el punto marcado (2, 9).
+      en: Increasing exponential curve through (0, 1) and through the marked point (2, 9).
+    x:
+    - -3
+    - 3
+    y:
+    - -1
+    - 10
+    marcas:
+    - 1
+    - 2
+    curvas:
+    - f: 3^x
+    puntos:
+    - x: 2
+      y: 9
+respuesta:
+  valor: '3'
+pistas:
+- es: 'Sustituye el punto: $a^2 = 9$.'
+  en: 'Substitute the point: $a^2 = 9$.'
+explicacion:
+  es: 'Pasa por $(2, 9)$: $a^2 = 9$, y como la base de una [[funcion-exponencial|exponencial]] es positiva,
+    $a = 3$.'
+  en: 'It goes through $(2, 9)$: $a^2 = 9$, and since the base of an [[funcion-exponencial|exponential]]
+    is positive, $a = 3$.'

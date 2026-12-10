@@ -1,0 +1,115 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-exponencial
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = 2^{x - 1} + 2$?
+  en: Which is the graph of $f(x) = 2^{x - 1} + 2$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente con asíntota horizontal y = 2 por la izquierda que pasa por (−1, 3) y (1,
+          6).
+        en: Increasing curve with horizontal asymptote y = 2 on the left through (−1, 3) and (1, 6).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 7
+      curvas:
+      - f: 2^(x + 1) + 2
+      horizontales:
+      - 2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: está movida a la izquierda; $x - 1$ la mueve a la derecha.'
+    en: 'No: it is moved to the left; $x - 1$ moves it to the right.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente con asíntota horizontal y = −2 por la izquierda que pasa por (1, −1).
+        en: Increasing curve with horizontal asymptote y = −2 on the left through (1, −1).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 7
+      curvas:
+      - f: 2^(x - 1) - 2
+      horizontales:
+      - -2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: su asíntota es $y = -2$; el $+2$ sube la gráfica.'
+    en: 'No: its asymptote is $y = -2$; the $+2$ moves the graph up.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente con asíntota horizontal y = 2 por la izquierda que pasa por (1, 3) y (3, 6).
+        en: Increasing curve with horizontal asymptote y = 2 on the left through (1, 3) and (3, 6).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 7
+      curvas:
+      - f: 2^(x - 1) + 2
+      horizontales:
+      - 2
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: es $2^x$ movida $1$ a la derecha y $2$ hacia arriba: pasa por $(1, 3)$ y su asíntota es $y
+      = 2$.'
+    en: 'Yes: it is $2^x$ moved $1$ to the right and $2$ up: it goes through $(1, 3)$ and its asymptote
+      is $y = 2$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente con asíntota horizontal y = 2 por la derecha que pasa por (1, 3).
+        en: Decreasing curve with horizontal asymptote y = 2 on the right through (1, 3).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 7
+      curvas:
+      - f: 2^(1 - x) + 2
+      horizontales:
+      - 2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: decrece; es $2^{1 - x} + 2$.'
+    en: 'No: it decreases; it is $2^{1 - x} + 2$.'
+pistas:
+- es: 'Parte de $2^x$: $x - 1$ la mueve a la derecha y el $+2$, hacia arriba (también la asíntota).'
+  en: 'Start from $2^x$: $x - 1$ moves it to the right and the $+2$ up (the asymptote too).'
+explicacion:
+  es: '$2^{x - 1} + 2$ es $2^x$ trasladada $1$ a la derecha y $2$ hacia arriba: el punto $(0, 1)$ pasa
+    a $(1, 3)$ y la asíntota $y = 0$, a $y = 2$. Es la gráfica C. Son las [[transformaciones-de-funciones|traslaciones]]
+    de una [[funcion-exponencial|exponencial]].'
+  en: '$2^{x - 1} + 2$ is $2^x$ moved $1$ to the right and $2$ up: the point $(0, 1)$ goes to $(1, 3)$
+    and the asymptote $y = 0$ to $y = 2$. It is graph C. They are [[transformaciones-de-funciones|translations]]
+    of an [[funcion-exponencial|exponential]].'

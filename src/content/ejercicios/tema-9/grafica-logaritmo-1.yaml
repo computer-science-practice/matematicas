@@ -1,0 +1,104 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-logaritmica
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = \ln x$?
+  en: Which is the graph of $f(x) = \ln x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que pasa por (0, 1) y se acerca al eje X por la izquierda.
+        en: Increasing curve through (0, 1) that approaches the X axis on the left.
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: e^x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $e^x$, la inversa de $\ln x$; pasa por $(0, 1)$.'
+    en: 'No: it is $e^x$, the inverse of $\ln x$; it goes through $(0, 1)$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que pasa por el origen y existe para x > −1, con asíntota vertical x = −1.
+        en: Increasing curve through the origin that exists for x > −1, with vertical asymptote x = −1.
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: ln(x + 1)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\ln(x + 1)$, movida $1$ a la izquierda: pasa por el origen.'
+    en: 'No: it is $\ln(x + 1)$, moved $1$ to the left: it goes through the origin.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente que solo existe para x > 0 y pasa por (1, 0).
+        en: Decreasing curve that only exists for x > 0 and goes through (1, 0).
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: -ln(x)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: decrece, y $\ln x$ crece porque $e > 1$.'
+    en: 'No: it decreases, and $\ln x$ increases because $e > 1$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que solo existe para x > 0, pasa por (1, 0) y baja sin fin al acercarse al
+          eje Y.
+        en: Increasing curve that only exists for x > 0, goes through (1, 0) and falls without bound near
+          the Y axis.
+      x:
+      - -4
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: ln(x)
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: solo existe para $x > 0$, pasa por $(1, 0)$ y crece despacio.'
+    en: 'Yes: it only exists for $x > 0$, goes through $(1, 0)$ and increases slowly.'
+pistas:
+- es: $\ln 1 = 0$ y el logaritmo solo existe para $x > 0$.
+  en: $\ln 1 = 0$ and the logarithm only exists for $x > 0$.
+explicacion:
+  es: '$\ln x$ es una [[funcion-logaritmica|función logarítmica]] de base $e > 1$: existe para $x > 0$,
+    crece, pasa por $(1, 0)$ y $(e, 1)$ y tiene la asíntota vertical $x = 0$. Es la gráfica D.'
+  en: '$\ln x$ is a [[funcion-logaritmica|logarithmic function]] with base $e > 1$: it exists for $x >
+    0$, increases, goes through $(1, 0)$ and $(e, 1)$ and has the vertical asymptote $x = 0$. It is graph
+    D.'

@@ -1,0 +1,47 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-logaritmica
+- transformaciones-de-funciones
+enunciado:
+  es: 'La gráfica es la de $f(x) = \ln(x - a) + b$: tiene la asíntota vertical que se ve y pasa por el
+    punto marcado. Escribe $f(x)$.'
+  en: 'The graph is that of $f(x) = \ln(x - a) + b$: it has the vertical asymptote shown and goes through
+    the marked point. Write $f(x)$.'
+figura:
+  grafica:
+    descripcion:
+      es: Curva logarítmica creciente con asíntota vertical x = 2 que pasa por el punto marcado (3, 1).
+      en: Increasing logarithmic curve with vertical asymptote x = 2 through the marked point (3, 1).
+    x:
+    - -1
+    - 8
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: ln(x - 2) + 1
+    verticales:
+    - 2
+    puntos:
+    - x: 3
+      y: 1
+respuesta:
+  valor: ln(x - 2) + 1
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: '$\ln x$ tiene la asíntota $x = 0$: ¿cuánto se ha movido?'
+  en: '$\ln x$ has the asymptote $x = 0$: how far has it moved?'
+- es: $\ln x$ pasa por $(1, 0)$; aquí ese punto es el marcado.
+  en: $\ln x$ goes through $(1, 0)$; here that point is the marked one.
+explicacion:
+  es: 'La asíntota $x = 0$ de $\ln x$ está en $x = 2$: $a = 2$. El punto $(1, 0)$ de $\ln x$ pasa a $(3,
+    b)$, y el marcado es $(3, 1)$: $b = 1$. Así, $f(x) = \ln(x - 2) + 1$. Son las [[transformaciones-de-funciones|traslaciones]]
+    de una [[funcion-logaritmica|función logarítmica]].'
+  en: 'The asymptote $x = 0$ of $\ln x$ is at $x = 2$: $a = 2$. The point $(1, 0)$ of $\ln x$ goes to
+    $(3, b)$, and the marked one is $(3, 1)$: $b = 1$. So $f(x) = \ln(x - 2) + 1$. They are [[transformaciones-de-funciones|translations]]
+    of a [[funcion-logaritmica|logarithmic function]].'

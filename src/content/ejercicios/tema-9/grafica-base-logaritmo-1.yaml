@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-logaritmica
+- logaritmo
+enunciado:
+  es: La gráfica es la de $f(x) = \log_a x$ y pasa por el punto marcado. ¿Cuánto vale $a$?
+  en: The graph is that of $f(x) = \log_a x$ and goes through the marked point. What is $a$?
+figura:
+  grafica:
+    descripcion:
+      es: Curva logarítmica creciente que pasa por (1, 0) y por el punto marcado (9, 2).
+      en: Increasing logarithmic curve through (1, 0) and through the marked point (9, 2).
+    x:
+    - -1
+    - 10
+    y:
+    - -3
+    - 3
+    curvas:
+    - f: log(x; 3)
+    puntos:
+    - x: 9
+      y: 2
+    - x: 1
+      y: 0
+respuesta:
+  valor: '3'
+pistas:
+- es: $\log_a 9 = 2$ quiere decir que $a^2 = 9$.
+  en: $\log_a 9 = 2$ means that $a^2 = 9$.
+explicacion:
+  es: 'Pasa por $(9, 2)$: $\log_a 9 = 2$, es decir, $a^2 = 9$. La base de un [[logaritmo]] es positiva,
+    así que $a = 3$.'
+  en: 'It goes through $(9, 2)$: $\log_a 9 = 2$, that is, $a^2 = 9$. The base of a [[logaritmo|logarithm]]
+    is positive, so $a = 3$.'

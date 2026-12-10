@@ -1,0 +1,47 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+- inecuacion
+enunciado:
+  es: En la gráfica están $y = 2^x$ y la recta $y = 4$. ¿Para qué valores de $x$ es $2^x > 4$?
+  en: The graph shows $y = 2^x$ and the line $y = 4$. For which values of $x$ is $2^x > 4$?
+figura:
+  grafica:
+    descripcion:
+      es: La curva y = 2^x y la recta horizontal y = 4, que se cortan en (2, 4); a la derecha la curva
+        queda por encima.
+      en: The curve y = 2^x and the horizontal line y = 4, which meet at (2, 4); to the right the curve
+        lies above.
+    x:
+    - -3
+    - 4
+    y:
+    - -1
+    - 7
+    curvas:
+    - f: 2^x
+      etiqueta:
+        es: $y = 2^x$
+        en: $y = 2^x$
+    - f: '4'
+      color: 1
+      discontinua: true
+      etiqueta:
+        es: $y = 4$
+        en: $y = 4$
+respuesta:
+  intervalo: (2; inf)
+etiqueta:
+  es: $x \in$
+  en: $x \in$
+pistas:
+- es: Busca dónde corta la curva a la recta y mira a qué lado queda por encima.
+  en: Find where the curve meets the line and see on which side it lies above.
+explicacion:
+  es: '$2^x = 4$ en $x = 2$, y como $2^x$ es creciente, queda por encima de la recta a la derecha de ese
+    punto: $x \in (2, +\infty)$. Se usa que la [[funcion-exponencial|exponencial]] de base mayor que $1$
+    crece.'
+  en: '$2^x = 4$ at $x = 2$, and since $2^x$ is increasing, it lies above the line to the right of that
+    point: $x \in (2, +\infty)$. It uses that the [[funcion-exponencial|exponential]] with base greater
+    than $1$ increases.'

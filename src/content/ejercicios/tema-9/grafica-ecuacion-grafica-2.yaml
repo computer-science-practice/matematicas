@@ -1,0 +1,42 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-logaritmica
+enunciado:
+  es: En la gráfica están $y = \log_2 x$ y $y = x - 1$. ¿Cuáles son las soluciones de $\log_2 x = x -
+    1$?
+  en: The graph shows $y = \log_2 x$ and $y = x - 1$. What are the solutions of $\log_2 x = x - 1$?
+figura:
+  grafica:
+    descripcion:
+      es: La curva y = log₂ x y la recta y = x − 1, que se cortan en (1, 0) y (2, 1).
+      en: The curve y = log₂ x and the line y = x − 1, which meet at (1, 0) and (2, 1).
+    x:
+    - -1
+    - 5
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: log(x; 2)
+      etiqueta:
+        es: $y = \log_2 x$
+        en: $y = \log_2 x$
+    - f: x - 1
+      color: 1
+      discontinua: true
+      etiqueta:
+        es: $y = x - 1$
+        en: $y = x - 1$
+respuesta:
+  soluciones:
+  - '1'
+  - '2'
+pistas:
+- es: Las soluciones son las $x$ de los puntos donde se cortan las dos gráficas.
+  en: The solutions are the $x$ of the points where the two graphs meet.
+explicacion:
+  es: 'Las gráficas se cortan en $x = 1$ y $x = 2$, y no vuelven a cortarse. Comprobación: $\log_2 1 =
+    0 = 1 - 1$ y $\log_2 2 = 1 = 2 - 1$. Esta ecuación no se resuelve despejando: la gráfica da las soluciones.'
+  en: 'The graphs meet at $x = 1$ and $x = 2$, and do not meet again. Check: $\log_2 1 = 0 = 1 - 1$ and
+    $\log_2 2 = 1 = 2 - 1$. This equation cannot be solved by isolating $x$: the graph gives the solutions.'

@@ -17,4 +17,8 @@ por lo que vale la respuesta, no por cómo se escribe.
 4. [Polinomios](tema-4/) · [examen](tema-4/examen/)
 5. [Matrices](tema-5/) · [examen](tema-5/examen/)
 
+## Funciones
+
+6. [Funciones](tema-6/) · [examen](tema-6/examen/)
+
 Los ejercicios de los demás temas están en preparación.

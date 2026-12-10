@@ -17,4 +17,8 @@ the value of the answer and not by how it is written.
 4. [Polynomials](tema-4/) · [exam](tema-4/examen/)
 5. [Matrices](tema-5/) · [exam](tema-5/examen/)
 
+## Functions
+
+6. [Functions](tema-6/) · [exam](tema-6/examen/)
+
 The exercises for the other topics are coming soon.

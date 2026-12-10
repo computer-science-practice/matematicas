@@ -4,6 +4,8 @@
 // calculadora (toolkit), así que lo que se ve es exactamente lo que se ha leído: los paréntesis
 // que sobran no salen y los que hacen falta se ponen.
 
+import { read, readSet, splitList, unwrap } from './answer.js';
+
 /** @typedef {import('@computer-science-practice/toolkit/calculator').Node} Node */
 
 /** Prioridad de cada nodo al escribirlo: las fracciones y las llamadas no necesitan paréntesis. */
@@ -132,6 +134,49 @@ export function toLatex(node) {
 				default:
 					return `${functionName(node.name)}${paren(args.join(';\\,'))}`;
 			}
+		}
+	}
+}
+
+/** Un extremo de un intervalo en LaTeX. */
+function endpointLatex(/** @type {string} */ text) {
+	const compact = text.replace(/\s+/g, '').toLowerCase();
+	if (/^\+?(inf|∞|infinito|infinity)$/.test(compact)) return '+\\infty';
+	if (/^[-−](inf|∞|infinito|infinity)$/.test(compact)) return '-\\infty';
+	return toLatex(read(text));
+}
+
+/**
+ * Vista previa de una respuesta según su variante. Lanza `AnswerError` si no se lee.
+ * @param {string} text
+ * @param {'valor' | 'soluciones' | 'punto' | 'intervalo'} variant
+ * @param {string[]} [variables]
+ */
+export function previewLatex(text, variant, variables = []) {
+	switch (variant) {
+		case 'valor':
+			return toLatex(read(text, variables));
+		case 'soluciones':
+			return splitList(text)
+				.map((item) => toLatex(read(item, variables)))
+				.join(';\\quad ');
+		case 'punto':
+			return `\\left(${splitList(unwrap(text))
+				.map((item) => toLatex(read(item, variables)))
+				.join(';\\ ')}\\right)`;
+		case 'intervalo': {
+			readSet(text);
+			const compact = text.trim();
+			if (/^(∅|\{\s*\}|vacio|vacío)$/i.test(compact)) return '\\varnothing';
+			if (/^(r|ℝ)$/i.test(compact)) return '\\mathbb{R}';
+			return compact
+				.split(/\s*(?:∪|\bU\b|\bu\b)\s*/)
+				.map((piece) => {
+					const match = /** @type {RegExpExecArray} */ (/^([[(])(.*)([\])])$/.exec(piece.trim()));
+					const [low, high] = splitList(match[2]).map(endpointLatex);
+					return `\\left${match[1]}${low};\\ ${high}\\right${match[3]}`;
+				})
+				.join(' \\cup ');
 		}
 	}
 }

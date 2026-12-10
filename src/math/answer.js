@@ -238,7 +238,7 @@ function checkSolutions(exercise, text, none) {
 }
 
 /** Quita un par de paréntesis que envuelva todo: `(1; 2)` → `1; 2`. */
-function unwrap(/** @type {string} */ text) {
+export function unwrap(/** @type {string} */ text) {
 	const trimmed = text.trim();
 	if (!trimmed.startsWith('(') || !trimmed.endsWith(')')) return trimmed;
 	let depth = 0;

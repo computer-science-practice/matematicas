@@ -28,5 +28,4 @@ por lo que vale la respuesta, no por cómo se escribe.
 
 10. [Límites y continuidad](tema-10/) · [examen](tema-10/examen/)
 11. [Derivadas](tema-11/) · [examen](tema-11/examen/)
-
-Los ejercicios de los demás temas están en preparación.
+12. [Integrales](tema-12/) · [examen](tema-12/examen/)

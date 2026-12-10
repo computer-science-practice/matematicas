@@ -28,5 +28,4 @@ the value of the answer and not by how it is written.
 
 10. [Limits and continuity](tema-10/) · [exam](tema-10/examen/)
 11. [Derivatives](tema-11/) · [exam](tema-11/examen/)
-
-The exercises for the other topics are coming soon.
+12. [Integrals](tema-12/) · [exam](tema-12/examen/)

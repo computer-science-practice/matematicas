@@ -14,8 +14,12 @@
  *   denominador y con las fracciones simplificadas (`6√2`, `√2/2`, `(1+√3)/2`).
  * - `cientifica`: notación científica, `a · 10^n` con 1 ≤ |a| < 10 (o `3,2E5`).
  * - `expandida`: un polinomio desarrollado y reducido (`x^2 + 2xy + y^2`).
+ * - `factorizada`: un polinomio escrito como producto de factores irreducibles: de grado 1 o de
+ *   grado 2 sin raíces reales, con sus potencias y números delante (`2(x - 1)^2 (x + 3)`).
+ * - `simplificada`: una fracción algebraica cuyo numerador y denominador no tienen factores
+ *   comunes (`(x - 2)/x`), o un polinomio.
  */
-export const FORMS = /** @type {const} */ (['fraccion', 'decimal', 'potencia', 'radical', 'cientifica', 'expandida']);
+export const FORMS = /** @type {const} */ (['fraccion', 'decimal', 'potencia', 'radical', 'cientifica', 'expandida', 'factorizada', 'simplificada']);
 
 const gcd = (/** @type {number} */ a, /** @type {number} */ b) => {
 	[a, b] = [Math.abs(a), Math.abs(b)];
@@ -243,6 +247,145 @@ function isExpanded(node) {
 	return new Set(signatures).size === signatures.length;
 }
 
+// ---------------------------------------------------------------- polinomios
+
+/** @typedef {number[]} Poly Coeficientes de menor a mayor grado. */
+
+const EPS = 1e-9;
+const trim = (/** @type {Poly} */ p) => {
+	const q = [...p];
+	while (q.length > 1 && Math.abs(q[q.length - 1]) < EPS) q.pop();
+	return q;
+};
+const degree = (/** @type {Poly} */ p) => trim(p).length - 1;
+const addP = (/** @type {Poly} */ a, /** @type {Poly} */ b, sign = 1) =>
+	trim(Array.from({ length: Math.max(a.length, b.length) }, (_, i) => (a[i] ?? 0) + sign * (b[i] ?? 0)));
+const mulP = (/** @type {Poly} */ a, /** @type {Poly} */ b) => {
+	const out = new Array(a.length + b.length - 1).fill(0);
+	a.forEach((x, i) => b.forEach((y, j) => (out[i + j] += x * y)));
+	return trim(out);
+};
+
+/**
+ * Lee el árbol como un polinomio en una sola variable, o `null` si no lo es.
+ * @param {Node} node
+ * @returns {Poly | null}
+ */
+function polynomialOf(node) {
+	/** @type {string | null} */
+	let variable = null;
+	/** @returns {Poly | null} */
+	const visit = (/** @type {Node} */ part) => {
+		switch (part.type) {
+			case 'num':
+				return [part.value];
+			case 'var':
+				if (variable !== null && variable !== part.name) return null;
+				variable = part.name;
+				return [0, 1];
+			case 'neg': {
+				const p = visit(part.arg);
+				return p && p.map((c) => -c);
+			}
+			case 'post': {
+				if (part.op !== '²' && part.op !== '³') return null;
+				const p = visit(part.arg);
+				return p && (part.op === '²' ? mulP(p, p) : mulP(mulP(p, p), p));
+			}
+			case 'bin': {
+				const [l, r] = [visit(part.left), visit(part.right)];
+				if (!l || !r) return null;
+				if (part.op === '+') return addP(l, r);
+				if (part.op === '-') return addP(l, r, -1);
+				if (part.op === '*') return mulP(l, r);
+				if (part.op === '/') return degree(r) === 0 && Math.abs(r[0]) > EPS ? l.map((c) => c / r[0]) : null;
+				if (part.op === '^') {
+					if (degree(r) !== 0 || !Number.isInteger(r[0]) || r[0] < 0 || r[0] > 20) return null;
+					let out = [1];
+					for (let k = 0; k < r[0]; k++) out = mulP(out, l);
+					return out;
+				}
+				return null;
+			}
+			default:
+				return null;
+		}
+	};
+	const p = visit(node);
+	return p && trim(p);
+}
+
+/** Factor irreducible: de grado 1, o de grado 2 sin raíces reales. */
+function isIrreducible(/** @type {Poly} */ p) {
+	const d = degree(p);
+	if (d === 1) return true;
+	if (d === 2) return p[1] * p[1] - 4 * p[2] * p[0] < -EPS;
+	return false;
+}
+
+/** Factores de un producto (los signos y los números de delante no cuentan). */
+function factors(/** @type {Node} */ node) {
+	/** @type {Node[]} */
+	const list = [];
+	const visit = (/** @type {Node} */ part) => {
+		if (part.type === 'neg') visit(part.arg);
+		else if (part.type === 'bin' && part.op === '*') {
+			visit(part.left);
+			visit(part.right);
+		} else if (part.type === 'bin' && part.op === '/' && degree(polynomialOf(part.right) ?? [0, 1]) === 0) visit(part.left);
+		else list.push(part);
+	};
+	visit(node);
+	return list;
+}
+
+/** @param {Node} node */
+function isFactored(node) {
+	if (!polynomialOf(node)) return false;
+	return factors(node).every((factor) => {
+		let base = factor;
+		if (factor.type === 'bin' && factor.op === '^') base = factor.left;
+		else if (factor.type === 'post' && (factor.op === '²' || factor.op === '³')) base = factor.arg;
+		const p = polynomialOf(base);
+		return p !== null && (degree(p) === 0 || isIrreducible(p));
+	});
+}
+
+/** Máximo común divisor de dos polinomios (algoritmo de Euclides, con coma flotante). */
+function gcdP(/** @type {Poly} */ a, /** @type {Poly} */ b) {
+	const norm = (/** @type {Poly} */ p) => {
+		const lead = p[p.length - 1];
+		return p.map((c) => c / lead);
+	};
+	let [x, y] = [trim(a), trim(b)];
+	while (!(y.length === 1 && Math.abs(y[0]) < 1e-7)) {
+		// resto de x entre y
+		let r = [...x];
+		const dy = degree(y);
+		while (degree(r) >= dy && !(r.length === 1 && Math.abs(r[0]) < 1e-7)) {
+			const k = r[r.length - 1] / y[dy];
+			const shift = degree(r) - dy;
+			r = trim(r.map((c, i) => (i >= shift && i - shift <= dy ? c - k * y[i - shift] : c)));
+			r[r.length - 1] = Math.abs(r[r.length - 1]) < 1e-7 ? 0 : r[r.length - 1];
+			r = trim(r);
+			if (r.length - 1 === degree(r) && r.length === 1) break;
+		}
+		[x, y] = [y, r.map((c) => (Math.abs(c) < 1e-7 ? 0 : c))];
+		y = trim(y);
+	}
+	return norm(x);
+}
+
+/** @param {Node} node */
+function isSimplifiedFraction(node) {
+	const inner = unsigned(node);
+	if (polynomialOf(inner)) return true;
+	if (inner.type !== 'bin' || inner.op !== '/') return false;
+	const [n, d] = [polynomialOf(inner.left), polynomialOf(inner.right)];
+	if (!n || !d) return false;
+	return degree(gcdP(n, d)) === 0;
+}
+
 /**
  * El árbol tiene la forma pedida.
  * @param {Node} node
@@ -262,6 +405,10 @@ export function matchesForm(node, form) {
 			return isScientific(node);
 		case 'expandida':
 			return isExpanded(node);
+		case 'factorizada':
+			return isFactored(node);
+		case 'simplificada':
+			return isSimplifiedFraction(node);
 		default:
 			throw new Error(`Forma desconocida: «${form}».`);
 	}

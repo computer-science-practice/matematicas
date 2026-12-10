@@ -35,6 +35,8 @@
   "matematicas.answer.form.radical": "The value is right, but it is not simplified: take factors out of the roots, remove roots from the denominator and work out what you can.",
   "matematicas.answer.form.cientifica": "The value is right, but it must be given in scientific notation: a · 10^n, with 1 ≤ |a| < 10.",
   "matematicas.answer.form.expandida": "The value is right, but it must be expanded and simplified: no brackets and no like terms.",
+  "matematicas.answer.form.factorizada": "The value is right, but it must be factorised: a product of factors that cannot be broken down any further.",
+  "matematicas.answer.form.simplificada": "The value is right, but it is not simplified: the numerator and the denominator still share a factor.",
   "matematicas.answer.item": "Item {item}: ",
   "matematicas.answer.error.empty": "Write your answer.",
   "matematicas.answer.error.syntax": "The expression is incomplete or has something out of place.",

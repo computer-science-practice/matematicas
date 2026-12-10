@@ -35,6 +35,8 @@
   "matematicas.answer.form.radical": "El valor es correcto, pero falta simplificar: saca los factores de las raíces, quita las raíces del denominador y opera lo que se pueda.",
   "matematicas.answer.form.cientifica": "El valor es correcto, pero hay que darlo en notación científica: a · 10^n, con 1 ≤ |a| < 10.",
   "matematicas.answer.form.expandida": "El valor es correcto, pero hay que desarrollarlo y reducirlo: sin paréntesis y sin términos semejantes.",
+  "matematicas.answer.form.factorizada": "El valor es correcto, pero hay que darlo factorizado: como producto de factores que no se puedan descomponer más.",
+  "matematicas.answer.form.simplificada": "El valor es correcto, pero falta simplificar: el numerador y el denominador aún tienen algún factor común.",
   "matematicas.answer.item": "Elemento {item}: ",
   "matematicas.answer.error.empty": "Escribe la respuesta.",
   "matematicas.answer.error.syntax": "La expresión está incompleta o tiene algo fuera de sitio.",

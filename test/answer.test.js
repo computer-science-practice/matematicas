@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { checkAnswer, exerciseProblem, readSet, sameSet, splitList } from '../src/math/answer.js';
+import { checkAnswer, exerciseProblem, read, readSet, sameSet, splitList } from '../src/math/answer.js';
+import { matchesForm } from '../src/math/forms.js';
 
 const value = (valor, extra = {}) => ({ respuesta: { valor }, ...extra });
 const result = (exercise, text, none = false) => checkAnswer(exercise, { text, none }).result;
@@ -134,4 +135,24 @@ test('la respuesta de cada ejercicio se comprueba al compilar', () => {
 	assert.match(exerciseProblem({ respuesta: { valor: '1', soluciones: ['1'] } }), /una sola variante/);
 	assert.match(exerciseProblem({ respuesta: { intervalo: '[5; 2]' } }), /no se lee/);
 	assert.equal(exerciseProblem({ respuesta: { soluciones: [] } }), null);
+});
+
+test('forma factorizada: producto de factores irreducibles', () => {
+	const f = (text) => matchesForm(read(text, ['x']), 'factorizada');
+	assert.equal(f('(x+1)(x-2)(x+3)'), true);
+	assert.equal(f('2(x-1)^2(x+3)'), true);
+	assert.equal(f('x(x^2+1)'), true);
+	assert.equal(f('-2(x-1)(x+3)'), true);
+	assert.equal(f('x^3+2x^2-5x-6'), false);
+	assert.equal(f('(x^2-1)(x+2)'), false);
+	assert.equal(f('x^2-9'), false);
+});
+
+test('forma simplificada: sin factores comunes arriba y abajo', () => {
+	const f = (text) => matchesForm(read(text, ['x']), 'simplificada');
+	assert.equal(f('(x-2)/x'), true);
+	assert.equal(f('(3x-1)/(x^2-1)'), true);
+	assert.equal(f('x(x-1)'), true);
+	assert.equal(f('(x^2-4)/(x^2+2x)'), false);
+	assert.equal(f('(2x-4)/(x-2)'), false);
 });

@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- monotonia-y-extremos
+- funcion-derivada
+enunciado:
+  es: La gráfica es la de la derivada $f'$, no la de $f$. ¿En qué intervalo decrece $f$?
+  en: The graph is that of the derivative $f'$, not that of $f$. On which interval is $f$ decreasing?
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de f'': parábola abierta hacia arriba que corta el eje X en x = −2 y x = 1, por debajo
+        del eje entre ellos.'
+      en: 'Graph of f'': upward parabola that crosses the X axis at x = −2 and x = 1, below the axis between
+        them.'
+    x:
+    - -4
+    - 3
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: (x + 2)(x - 1)/2
+      etiqueta:
+        es: $y = f'(x)$
+        en: $y = f'(x)$
+respuesta:
+  intervalo: (-2; 1)
+etiqueta:
+  es: $x \in$
+  en: $x \in$
+pistas:
+- es: '$f$ decrece donde $f'' < 0$: donde la gráfica que ves está por debajo del eje $X$.'
+  en: '$f$ decreases where $f'' < 0$: where the graph you see lies below the $X$ axis.'
+explicacion:
+  es: $f'$ es negativa entre sus ceros, $x = -2$ y $x = 1$ (ahí la gráfica está bajo el eje $X$). Así,
+    $f$ decrece en $(-2, 1)$ y crece fuera. Ver [[monotonia-y-extremos|crecimiento y extremos]].
+  en: $f'$ is negative between its zeros, $x = -2$ and $x = 1$ (there the graph lies below the $X$ axis).
+    So $f$ decreases on $(-2, 1)$ and increases outside. See [[monotonia-y-extremos|monotonicity and extremes]].

@@ -1,0 +1,120 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-derivada
+- monotonia-y-extremos
+enunciado:
+  es: La gráfica es la de $f$. ¿Cuál es la gráfica de su derivada $f'$?
+  en: The graph is that of $f$. Which is the graph of its derivative $f'$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Curva de f: sube hasta un máximo en (−1, 2), baja hasta un mínimo en (1, −2) y vuelve a subir.'
+      en: 'Graph of f: rises to a maximum at (−1, 2), falls to a minimum at (1, −2) and rises again.'
+    x:
+    - -3
+    - 3
+    y:
+    - -3
+    - 3
+    curvas:
+    - f: x^3 - 3x
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Recta creciente que pasa por el origen.
+        en: Increasing line through the origin.
+      x:
+      - -3
+      - 3
+      y:
+      - -4
+      - 5
+      curvas:
+      - f: 6x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $f''''$; se anula en $x = 0$, no en los extremos de $f$.'
+    en: 'No: it is $f''''$; it vanishes at $x = 0$, not at the extremes of $f$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo que corta el eje X en x = −1 y x = 1, con el vértice en (0, 3).
+        en: Downward parabola that crosses the X axis at x = −1 and x = 1, with its vertex at (0, 3).
+      x:
+      - -3
+      - 3
+      y:
+      - -4
+      - 5
+      curvas:
+      - f: 3 - 3x^2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: tiene los ceros bien, pero los signos al revés: sería positiva donde $f$ baja.'
+    en: 'No: its zeros are right, but its signs are reversed: it would be positive where $f$ falls.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba que corta el eje X en x = −1 y x = 1, con el vértice en (0,
+          −3).
+        en: Upward parabola that crosses the X axis at x = −1 and x = 1, with its vertex at (0, −3).
+      x:
+      - -3
+      - 3
+      y:
+      - -4
+      - 5
+      curvas:
+      - f: 3x^2 - 3
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: es positiva donde $f$ sube, negativa donde baja y vale $0$ en los extremos, $x = \pm 1$.'
+    en: 'Yes: it is positive where $f$ rises, negative where it falls and $0$ at the extremes, $x = \pm
+      1$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba con el vértice en (0, −3) que corta el eje X cerca de x = ±1,7.
+        en: Upward parabola with its vertex at (0, −3) crossing the X axis near x = ±1.7.
+      x:
+      - -3
+      - 3
+      y:
+      - -4
+      - 5
+      curvas:
+      - f: x^2 - 3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: se anula cerca de $x = \pm 1{,}7$, y $f$ tiene los extremos en $x = \pm 1$.'
+    en: 'No: it vanishes near $x = \pm 1.7$, and $f$ has its extremes at $x = \pm 1$.'
+pistas:
+- es: Donde $f$ crece, $f' > 0$; donde decrece, $f' < 0$; en sus máximos y mínimos, $f' = 0$.
+  en: Where $f$ increases, $f' > 0$; where it decreases, $f' < 0$; at its maximums and minimums, $f' =
+    0$.
+explicacion:
+  es: Donde $f$ sube, $f' > 0$; donde baja, $f' < 0$; en el máximo $(-1, 2)$ y el mínimo $(1, -2)$, $f'
+    = 0$. Así, $f'$ corta el eje $X$ en $x = -1$ y $x = 1$ y es negativa entre ellos. De hecho, $f'(x)
+    = 3x^2 - 3$. Es la gráfica C. Es la [[funcion-derivada|función derivada]].
+  en: Where $f$ rises, $f' > 0$; where it falls, $f' < 0$; at the maximum $(-1, 2)$ and the minimum $(1,
+    -2)$, $f' = 0$. So $f'$ crosses the $X$ axis at $x = -1$ and $x = 1$ and is negative between them.
+    In fact, $f'(x) = 3x^2 - 3$. It is graph C. It is the [[funcion-derivada|derivative function]].

@@ -1,0 +1,102 @@
+tipo: test
+dificultad: media
+conceptos:
+- concavidad
+- monotonia-y-extremos
+enunciado:
+  es: ¿Cuál de estas gráficas es la de una función con $f' > 0$ y $f'' < 0$ en todo el tramo que se ve?
+  en: Which of these graphs is that of a function with $f' > 0$ and $f'' < 0$ on the whole stretch shown?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente cada vez más empinada, curvada hacia arriba.
+        en: Increasing curve that gets steeper and steeper, bending upwards.
+      x:
+      - -3
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: e^(x/2) - 1
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: crece, pero se curva hacia arriba, $\cup$: $f'''' > 0$.'
+    en: 'No: it increases, but bends upwards, $\cup$: $f'''' > 0$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente que se va aplanando, curvada hacia arriba.
+        en: Decreasing curve that flattens out, bending upwards.
+      x:
+      - -3
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: e^(-x/2) - 1
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: decrece, así que $f'' < 0$.'
+    en: 'No: it decreases, so $f'' < 0$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente cada vez más empinada, curvada hacia abajo.
+        en: Decreasing curve that gets steeper and steeper, bending downwards.
+      x:
+      - -3
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: 2 - e^(x/2)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: decrece, así que $f'' < 0$.'
+    en: 'No: it decreases, so $f'' < 0$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: 'Curva creciente que se va aplanando: sube cada vez más despacio, curvada hacia abajo.'
+        en: 'Increasing curve that flattens out: it rises more and more slowly, bending downwards.'
+      x:
+      - -3
+      - 5
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: ln(x + 4)
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: crece ($f'' > 0$) y se curva hacia abajo, $\cap$ ($f'''' < 0$).'
+    en: 'Yes: it increases ($f'' > 0$) and bends downwards, $\cap$ ($f'''' < 0$).'
+pistas:
+- es: '$f'' > 0$: sube. $f'''' < 0$: se curva hacia abajo ($\cap$), así que sube cada vez más despacio.'
+  en: '$f'' > 0$: it rises. $f'''' < 0$: it bends downwards ($\cap$), so it rises more and more slowly.'
+explicacion:
+  es: '$f'' > 0$ quiere decir que la función crece, y $f'''' < 0$, que su pendiente va bajando: se curva
+    hacia abajo ($\cap$). Una curva que sube cada vez más despacio, como la D. Ver [[concavidad|curvatura]].'
+  en: '$f'' > 0$ means the function increases, and $f'''' < 0$ that its slope keeps going down: it bends
+    downwards ($\cap$). A curve that rises more and more slowly, like D. See [[concavidad|concavity]].'

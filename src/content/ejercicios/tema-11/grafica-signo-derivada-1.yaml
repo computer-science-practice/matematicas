@@ -1,0 +1,60 @@
+tipo: test
+dificultad: baja
+conceptos:
+- derivada-en-un-punto
+- monotonia-y-extremos
+enunciado:
+  es: La gráfica es la de una función $f$. ¿Qué signo tiene $f'(1)$?
+  en: The graph is that of a function $f$. What is the sign of $f'(1)$?
+figura:
+  grafica:
+    descripcion:
+      es: Curva que sube hasta un máximo cerca de x = −0,4, baja hasta un mínimo cerca de x = 2,4 y vuelve
+        a subir; el punto marcado (1, 1/3) está en el tramo que baja.
+      en: Curve that rises to a maximum near x = −0.4, falls to a minimum near x = 2.4 and rises again;
+        the marked point (1, 1/3) is on the falling stretch.
+    x:
+    - -3
+    - 5
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: x^3/3 - x^2 - x + 2
+    puntos:
+    - x: 1
+      y: 0.3333333333333333
+opciones:
+- texto:
+    es: Negativo
+    en: Negative
+  correcta: true
+  porque:
+    es: 'Sí: en $x = 1$ la gráfica baja, así que la pendiente de la tangente es negativa.'
+    en: 'Yes: at $x = 1$ the graph goes down, so the slope of the tangent is negative.'
+- texto:
+    es: Positivo
+    en: Positive
+  porque:
+    es: 'No: la gráfica baja en $x = 1$.'
+    en: 'No: the graph goes down at $x = 1$.'
+- texto:
+    es: Cero
+    en: Zero
+  porque:
+    es: 'No: en $x = 1$ la tangente no es horizontal; la gráfica está bajando.'
+    en: 'No: at $x = 1$ the tangent is not horizontal; the graph is going down.'
+- texto:
+    es: No se puede saber sin la fórmula
+    en: It cannot be known without the formula
+  porque:
+    es: 'No: el signo de la derivada se ve en la gráfica: sube o baja.'
+    en: 'No: the sign of the derivative shows on the graph: it goes up or down.'
+pistas:
+- es: '$f''(1)$ es la pendiente de la tangente en $x = 1$: ¿la gráfica sube o baja ahí?'
+  en: '$f''(1)$ is the slope of the tangent at $x = 1$: does the graph go up or down there?'
+explicacion:
+  es: $f'(1)$ es la pendiente de la recta tangente en $x = 1$. Ahí la gráfica baja (está entre el máximo
+    y el mínimo), así que $f'(1) < 0$. Es la [[derivada-en-un-punto|derivada en un punto]].
+  en: $f'(1)$ is the slope of the tangent line at $x = 1$. There the graph goes down (it is between the
+    maximum and the minimum), so $f'(1) < 0$. It is the [[derivada-en-un-punto|derivative at a point]].

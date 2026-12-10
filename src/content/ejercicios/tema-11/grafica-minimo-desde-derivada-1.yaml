@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia-y-extremos
+- funcion-derivada
+enunciado:
+  es: La gráfica es la de la derivada $f'$, no la de $f$. ¿En qué valor de $x$ tiene $f$ un mínimo relativo?
+  en: The graph is that of the derivative $f'$, not that of $f$. At which value of $x$ does $f$ have a
+    relative minimum?
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de f'': parábola abierta hacia arriba que corta el eje X en x = −1 y x = 2.'
+      en: 'Graph of f'': upward parabola that crosses the X axis at x = −1 and x = 2.'
+    x:
+    - -3
+    - 4
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: x^2 - x - 2
+      etiqueta:
+        es: $y = f'(x)$
+        en: $y = f'(x)$
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $f$ tiene un mínimo donde $f'$ pasa de negativa a positiva.
+  en: $f$ has a minimum where $f'$ goes from negative to positive.
+explicacion:
+  es: '$f''$ se anula en $x = -1$ y $x = 2$. En $x = 2$ pasa de negativa a positiva: $f$ deja de bajar
+    y empieza a subir, así que tiene un mínimo. En $x = -1$ pasa de positiva a negativa: ahí hay un máximo.
+    Ver [[monotonia-y-extremos|crecimiento y extremos]].'
+  en: '$f''$ vanishes at $x = -1$ and $x = 2$. At $x = 2$ it goes from negative to positive: $f$ stops
+    falling and starts rising, so it has a minimum. At $x = -1$ it goes from positive to negative: there
+    is a maximum there. See [[monotonia-y-extremos|monotonicity and extremes]].'

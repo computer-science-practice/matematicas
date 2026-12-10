@@ -1,0 +1,119 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-derivada
+- monotonia-y-extremos
+enunciado:
+  es: La gráfica es la de $f$. ¿Cuál es la gráfica de su derivada $f'$?
+  en: The graph is that of $f$. Which is the graph of its derivative $f'$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Curva de f: parábola abierta hacia abajo con el vértice en (2, 4) que pasa por el origen y
+        por (4, 0).'
+      en: 'Graph of f: downward parabola with its vertex at (2, 4) through the origin and (4, 0).'
+    x:
+    - -3
+    - 5
+    y:
+    - -3
+    - 5
+    curvas:
+    - f: 4x - x^2
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Recta creciente que corta el eje X en x = 2.
+        en: Increasing line that crosses the X axis at x = 2.
+      x:
+      - -3
+      - 5
+      y:
+      - -4
+      - 5
+      curvas:
+      - f: 2x - 4
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: tiene el cero bien, pero es negativa donde $f$ sube.'
+    en: 'No: its zero is right, but it is negative where $f$ rises.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Recta decreciente que corta el eje X en x = 2 y el eje Y en (0, 4).
+        en: Decreasing line that crosses the X axis at x = 2 and the Y axis at (0, 4).
+      x:
+      - -3
+      - 5
+      y:
+      - -4
+      - 5
+      curvas:
+      - f: 4 - 2x
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: positiva antes de $x = 2$ (donde $f$ sube), cero en el vértice y negativa después.'
+    en: 'Yes: positive before $x = 2$ (where $f$ rises), zero at the vertex and negative afterwards.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Recta decreciente que corta el eje X en x = 4.
+        en: Decreasing line that crosses the X axis at x = 4.
+      x:
+      - -3
+      - 5
+      y:
+      - -4
+      - 5
+      curvas:
+      - f: 4 - x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: se anula en $x = 4$, y el vértice de $f$ está en $x = 2$.'
+    en: 'No: it vanishes at $x = 4$, and the vertex of $f$ is at $x = 2$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Recta horizontal y = −2.
+        en: Horizontal line y = −2.
+      x:
+      - -3
+      - 5
+      y:
+      - -4
+      - 5
+      curvas:
+      - f: '-2'
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $f''''$, la derivada segunda; $f''$ cambia de signo en el vértice.'
+    en: 'No: it is $f''''$, the second derivative; $f''$ changes sign at the vertex.'
+pistas:
+- es: Donde $f$ crece, $f' > 0$; donde decrece, $f' < 0$; en sus máximos y mínimos, $f' = 0$.
+  en: Where $f$ increases, $f' > 0$; where it decreases, $f' < 0$; at its maximums and minimums, $f' =
+    0$.
+explicacion:
+  es: '$f$ sube hasta el vértice $(2, 4)$ y luego baja: $f''$ es positiva para $x < 2$, vale $0$ en $x
+    = 2$ y es negativa después. De hecho, $f''(x) = 4 - 2x$. Es la gráfica B. Es la [[funcion-derivada|función
+    derivada]].'
+  en: '$f$ rises up to the vertex $(2, 4)$ and then falls: $f''$ is positive for $x < 2$, $0$ at $x =
+    2$ and negative afterwards. In fact, $f''(x) = 4 - 2x$. It is graph B. It is the [[funcion-derivada|derivative
+    function]].'

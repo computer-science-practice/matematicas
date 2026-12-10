@@ -1,0 +1,120 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-derivada
+- monotonia-y-extremos
+enunciado:
+  es: La gráfica del enunciado es la de la derivada $f'$. ¿Cuál puede ser la gráfica de $f$?
+  en: The graph in the statement is that of the derivative $f'$. Which can be the graph of $f$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de f'': recta creciente que corta el eje X en x = 1 y el eje Y en (0, −2).'
+      en: 'Graph of f'': increasing line that crosses the X axis at x = 1 and the Y axis at (0, −2).'
+    x:
+    - -3
+    - 4
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: 2x - 2
+      etiqueta:
+        es: $y = f'(x)$
+        en: $y = f'(x)$
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo con el vértice en (1, 2).
+        en: Downward parabola with its vertex at (1, 2).
+      x:
+      - -3
+      - 4
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: 2 - (x - 1)^2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: sube antes de $x = 1$, cuando $f''$ es negativa ahí.'
+    en: 'No: it rises before $x = 1$, while $f''$ is negative there.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba con el vértice en (1, −2).
+        en: Upward parabola with its vertex at (1, −2).
+      x:
+      - -3
+      - 4
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: (x - 1)^2 - 2
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: baja hasta $x = 1$ y sube después, como dice el signo de $f''$.'
+    en: 'Yes: it falls until $x = 1$ and rises afterwards, as the sign of $f''$ says.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia arriba con el vértice en (−1, −2).
+        en: Upward parabola with its vertex at (−1, −2).
+      x:
+      - -3
+      - 4
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: (x + 1)^2 - 2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: su mínimo está en $x = -1$, y $f''$ se anula en $x = 1$.'
+    en: 'No: its minimum is at $x = -1$, and $f''$ vanishes at $x = 1$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Recta creciente que corta el eje X en x = 1.
+        en: Increasing line that crosses the X axis at x = 1.
+      x:
+      - -3
+      - 4
+      y:
+      - -4
+      - 4
+      curvas:
+      - f: 2x - 2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es la propia $f''$, no una función cuya derivada sea esa.'
+    en: 'No: it is $f''$ itself, not a function whose derivative is that.'
+pistas:
+- es: Donde $f'$ es negativa, $f$ baja; donde es positiva, sube.
+  en: Where $f'$ is negative, $f$ falls; where it is positive, it rises.
+explicacion:
+  es: '$f''(x) = 2x - 2$ es negativa para $x < 1$ y positiva para $x > 1$: $f$ baja hasta $x = 1$, donde
+    tiene un mínimo, y luego sube. Además $f''$ es una recta, así que $f$ es una parábola. Es la gráfica
+    B. Es la [[funcion-derivada|función derivada]] al revés.'
+  en: '$f''(x) = 2x - 2$ is negative for $x < 1$ and positive for $x > 1$: $f$ falls until $x = 1$, where
+    it has a minimum, and then rises. Also $f''$ is a line, so $f$ is a parabola. It is graph B. It is
+    the [[funcion-derivada|derivative function]] backwards.'

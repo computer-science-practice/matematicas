@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- concavidad
+- funcion-derivada
+enunciado:
+  es: La gráfica es la de la derivada $f'$, no la de $f$. ¿En qué valor de $x$ tiene $f$ un punto de inflexión?
+  en: The graph is that of the derivative $f'$, not that of $f$. At which value of $x$ does $f$ have an
+    inflection point?
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de f'': parábola abierta hacia arriba con el vértice en (1, −2).'
+      en: 'Graph of f'': upward parabola with its vertex at (1, −2).'
+    x:
+    - -3
+    - 5
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: (x - 1)^2 - 2
+      etiqueta:
+        es: $y = f'(x)$
+        en: $y = f'(x)$
+respuesta:
+  valor: '1'
+pistas:
+- es: En un punto de inflexión cambia el signo de $f''$, que es la derivada de lo que ves.
+  en: At an inflection point the sign of $f''$ changes, and $f''$ is the derivative of what you see.
+- es: $f''$ cambia de signo donde $f'$ pasa de bajar a subir.
+  en: $f''$ changes sign where $f'$ goes from falling to rising.
+explicacion:
+  es: '$f''''$ es la derivada de $f''$: es negativa donde $f''$ baja y positiva donde sube. $f''$ baja
+    hasta su vértice, en $x = 1$, y luego sube, así que $f''''$ cambia de signo en $x = 1$: ahí $f$ tiene
+    un punto de inflexión. Los ceros de $f''$ no importan aquí (son los extremos de $f$). Ver [[concavidad|curvatura]].'
+  en: '$f''''$ is the derivative of $f''$: it is negative where $f''$ falls and positive where it rises.
+    $f''$ falls down to its vertex, at $x = 1$, and then rises, so $f''''$ changes sign at $x = 1$: there
+    $f$ has an inflection point. The zeros of $f''$ do not matter here (they are the extremes of $f$).
+    See [[concavidad|concavity]].'

@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia-y-extremos
+enunciado:
+  es: La gráfica es la de una función $f$. ¿Cuál es su máximo relativo? Escribe el punto.
+  en: The graph is that of a function $f$. What is its relative maximum? Write the point.
+figura:
+  grafica:
+    descripcion:
+      es: Curva que sube hasta un máximo en (−1, 3), baja hasta un mínimo en (1, −1) y vuelve a subir.
+      en: Curve that rises to a maximum at (−1, 3), falls to a minimum at (1, −1) and rises again.
+    x:
+    - -3
+    - 3
+    y:
+    - -3
+    - 5
+    curvas:
+    - f: x^3 - 3x + 1
+respuesta:
+  punto:
+  - '-1'
+  - '3'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: Busca el punto donde la gráfica deja de subir y empieza a bajar.
+  en: Find the point where the graph stops rising and starts falling.
+explicacion:
+  es: 'La gráfica sube hasta $(-1, 3)$ y luego baja: es un máximo relativo (no el valor más alto de la
+    función, que sigue subiendo a la derecha). Ver [[monotonia-y-extremos|crecimiento y extremos]].'
+  en: 'The graph rises up to $(-1, 3)$ and then falls: it is a relative maximum (not the highest value
+    of the function, which keeps rising on the right). See [[monotonia-y-extremos|monotonicity and extremes]].'

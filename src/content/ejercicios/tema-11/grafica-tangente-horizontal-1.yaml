@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada-en-un-punto
+- recta-tangente
+enunciado:
+  es: La gráfica es la de $f(x) = x^3 - 3x^2$. ¿En qué valores de $x$ es horizontal su recta tangente?
+  en: The graph is that of $f(x) = x^3 - 3x^2$. At which values of $x$ is its tangent line horizontal?
+figura:
+  grafica:
+    descripcion:
+      es: Curva que sube hasta un máximo en el origen, baja hasta un mínimo en (2, −4) y vuelve a subir
+        cortando el eje X en x = 3.
+      en: Curve that rises to a maximum at the origin, falls to a minimum at (2, −4) and rises again crossing
+        the X axis at x = 3.
+    x:
+    - -2
+    - 4
+    y:
+    - -5
+    - 2
+    curvas:
+    - f: x^3 - 3x^2
+respuesta:
+  soluciones:
+  - '0'
+  - '2'
+pistas:
+- es: 'La tangente es horizontal donde $f''(x) = 0$: en la gráfica, en las cumbres y los valles.'
+  en: 'The tangent is horizontal where $f''(x) = 0$: on the graph, at the peaks and valleys.'
+explicacion:
+  es: 'En la gráfica se ve un máximo en $x = 0$ y un mínimo en $x = 2$. Se confirma: $f''(x) = 3x^2 -
+    6x = 3x(x - 2) = 0$ en $x = 0$ y $x = 2$. Ahí la [[recta-tangente|recta tangente]] tiene pendiente
+    $0$.'
+  en: 'The graph shows a maximum at $x = 0$ and a minimum at $x = 2$. It is confirmed: $f''(x) = 3x^2
+    - 6x = 3x(x - 2) = 0$ at $x = 0$ and $x = 2$. There the [[recta-tangente|tangent line]] has slope
+    $0$.'

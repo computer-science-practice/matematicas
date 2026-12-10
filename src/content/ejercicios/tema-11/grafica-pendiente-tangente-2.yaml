@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada-en-un-punto
+- recta-tangente
+enunciado:
+  es: En la gráfica están $f$ y su recta tangente en el punto marcado, con $x = 2$. ¿Cuánto vale $f'(2)$?
+  en: The graph shows $f$ and its tangent line at the marked point, with $x = 2$. What is $f'(2)$?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia abajo con el vértice en (0, 4) y su recta tangente en el punto marcado
+        (2, 3); la tangente pasa también por (0, 5) y (5, 0).
+      en: Downward parabola with its vertex at (0, 4) and its tangent line at the marked point (2, 3);
+        the tangent also goes through (0, 5) and (5, 0).
+    x:
+    - -3
+    - 5
+    y:
+    - -3
+    - 5
+    curvas:
+    - f: 4 - x^2/4
+    - f: -1x + (5)
+      color: 1
+      discontinua: true
+    puntos:
+    - x: 2
+      y: 3
+respuesta:
+  valor: '-1'
+pistas:
+- es: '$f''(2)$ es la pendiente de la recta tangente: lee dos puntos de la recta.'
+  en: '$f''(2)$ is the slope of the tangent line: read two points of the line.'
+explicacion:
+  es: 'La tangente pasa por $(0, 5)$ y $(2, 3)$: su pendiente es $\frac{3 - (5)}{2 - 0} = -1$. Como la
+    pendiente de la [[recta-tangente|recta tangente]] es la [[derivada-en-un-punto|derivada]], $f''(2)
+    = -1$.'
+  en: 'The tangent goes through $(0, 5)$ and $(2, 3)$: its slope is $\frac{3 - (5)}{2 - 0} = -1$. Since
+    the slope of the [[recta-tangente|tangent line]] is the [[derivada-en-un-punto|derivative]], $f''(2)
+    = -1$.'

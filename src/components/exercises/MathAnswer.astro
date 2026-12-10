@@ -89,7 +89,7 @@ const data = { respuesta: exercise.respuesta, variables: exercise.variables, for
 					type="button"
 					data-insert={insert}
 					data-cursor={cursor}
-					aria-label={label ? t(`matematicas.answer.symbol.${label}`) : undefined}
+					aria-label={label ? `${show} (${t(`matematicas.answer.symbol.${label}`)})` : undefined}
 					title={label ? t(`matematicas.answer.symbol.${label}`) : undefined}
 				>
 					{show}

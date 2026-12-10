@@ -1,0 +1,46 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: 'La gráfica es la de una función $f$: el punto vacío no es de la gráfica y el lleno, sí. ¿Cuál es
+    el dominio de $f$?'
+  en: 'The graph is that of a function $f$: the hollow point is not on the graph and the filled one is.
+    What is the domain of $f$?'
+figura:
+  grafica:
+    descripcion:
+      es: Trozo de parábola desde el punto vacío (−2, 6) hasta el punto lleno (3, 1), con el vértice en
+        (1, −3).
+      en: Piece of a parabola from the hollow point (−2, 6) to the filled point (3, 1), with its vertex
+        at (1, −3).
+    x:
+    - -4
+    - 5
+    y:
+    - -4
+    - 7
+    curvas:
+    - f: (x - 1)^2 - 3
+      desde: -2
+      hasta: 3
+    puntos:
+    - x: -2
+      y: 6
+      abierto: true
+    - x: 3
+      y: 1
+respuesta:
+  intervalo: (-2; 3]
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: 'El dominio son los $x$ que tienen punto en la gráfica: mira hasta dónde llega a izquierda y derecha.'
+  en: 'The domain is the set of $x$ that have a point on the graph: look how far it reaches to the left
+    and right.'
+explicacion:
+  es: La gráfica va de $x = -2$, que no está (punto vacío), a $x = 3$, que sí está (punto lleno). El [[dominio]]
+    es $(-2, 3]$.
+  en: The graph goes from $x = -2$, which is not included (hollow point), to $x = 3$, which is (filled
+    point). The [[dominio|domain]] is $(-2, 3]$.

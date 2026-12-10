@@ -1,0 +1,105 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion
+enunciado:
+  es: ¿Cuál de estas gráficas no es la de una función?
+  en: Which of these graphs is not that of a function?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Semicircunferencia superior de centro el origen y radio 2.
+        en: Upper half of the circle with centre at the origin and radius 2.
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: raiz(4 - x^2)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'Sí es una función: cada recta vertical la corta como mucho una vez.'
+    en: 'It is a function: each vertical line cuts it at most once.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola abierta hacia abajo con el vértice en (0, 2).
+        en: Downward parabola with its vertex at (0, 2).
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: 2 - x^2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'Sí es una función: cada recta vertical la corta una sola vez.'
+    en: 'It is a function: each vertical line cuts it exactly once.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Recta horizontal y = −1.
+        en: Horizontal line y = −1.
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: '-1'
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'Sí es una función (constante): cada $x$ tiene un solo valor, $-1$.'
+    en: 'It is a function (a constant one): each $x$ has a single value, $-1$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Circunferencia de centro el origen y radio 2.
+        en: Circle with centre at the origin and radius 2.
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: raiz(4 - x^2)
+        color: 0
+      - f: -raiz(4 - x^2)
+        color: 0
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Esta no: la recta vertical $x = 1$ la corta en dos puntos, así que a $x = 1$ le corresponden
+      dos valores.'
+    en: 'This one is not: the vertical line $x = 1$ cuts it at two points, so $x = 1$ has two values.'
+pistas:
+- es: 'Traza rectas verticales: en una función, cada una corta la gráfica como mucho una vez.'
+  en: 'Draw vertical lines: for a function, each one cuts the graph at most once.'
+explicacion:
+  es: 'Una [[funcion]] da a cada $x$ un solo valor, así que ninguna recta vertical corta su gráfica dos
+    veces. La circunferencia (gráfica D) no lo cumple: a cada $x$ entre $-2$ y $2$ le tocan dos puntos.'
+  en: 'A [[funcion|function]] gives each $x$ a single value, so no vertical line cuts its graph twice.
+    The circle (graph D) fails this: each $x$ between $-2$ and $2$ has two points.'

@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- grafica-de-una-funcion
+enunciado:
+  es: La gráfica es la de una función $f$. ¿Cuánto vale $f(-2)$?
+  en: The graph is that of a function $f$. What is $f(-2)$?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia abajo con el vértice en (0, 4) que pasa por (−2, 3) y (2, 3) y corta
+        el eje X en x = −4 y x = 4.
+      en: Downward parabola with its vertex at (0, 4) that goes through (−2, 3) and (2, 3) and crosses
+        the X axis at x = −4 and x = 4.
+    x:
+    - -5
+    - 5
+    y:
+    - -4
+    - 6
+    curvas:
+    - f: 4 - x^2/4
+respuesta:
+  valor: '3'
+pistas:
+- es: Busca el punto de la gráfica que está encima o debajo de $x = -2$.
+  en: Find the point of the graph above or below $x = -2$.
+explicacion:
+  es: El punto de la gráfica con $x = -2$ es $(-2, 3)$, así que $f(-2) = 3$. Cada punto $(x, y)$ de la
+    [[grafica-de-una-funcion|gráfica]] cumple $y = f(x)$.
+  en: The point of the graph with $x = -2$ is $(-2, 3)$, so $f(-2) = 3$. Every point $(x, y)$ of the [[grafica-de-una-funcion|graph]]
+    satisfies $y = f(x)$.

@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: En la gráfica están $f$ (azul, continua) y $g$ (naranja, discontinua). ¿Cuánto vale $(g \circ f)(2)$?
+  en: The graph shows $f$ (blue, solid) and $g$ (orange, dashed). What is $(g \circ f)(2)$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos gráficas: f, una parábola abierta hacia arriba con el vértice en (0, −1) que pasa por (2,
+        1); y g, una recta decreciente que pasa por (0, 3), (1, 2) y (3, 0).'
+      en: 'Two graphs: f, an upward parabola with its vertex at (0, −1) that goes through (2, 1); and
+        g, a decreasing line through (0, 3), (1, 2) and (3, 0).'
+    x:
+    - -3
+    - 4
+    y:
+    - -2
+    - 4
+    curvas:
+    - f: x^2/2 - 1
+      etiqueta:
+        es: $f$
+        en: $f$
+    - f: 3 - x
+      etiqueta:
+        es: $g$
+        en: $g$
+      color: 1
+      discontinua: true
+respuesta:
+  valor: '2'
+pistas:
+- es: '$(g \circ f)(2) = g(f(2))$: primero lee $f(2)$.'
+  en: '$(g \circ f)(2) = g(f(2))$: first read $f(2)$.'
+- es: En la gráfica de $f$, $f(2) = 1$. Ahora busca $g(1)$ en la de $g$.
+  en: On the graph of $f$, $f(2) = 1$. Now find $g(1)$ on the graph of $g$.
+explicacion:
+  es: '$(g \circ f)(2) = g(f(2))$. En la gráfica de $f$, $f(2) = 1$; en la de $g$, $g(1) = 2$. Así, $(g
+    \circ f)(2) = 2$. Es la [[composicion-de-funciones|composición de funciones]]: primero se aplica $f$
+    y luego $g$.'
+  en: '$(g \circ f)(2) = g(f(2))$. On the graph of $f$, $f(2) = 1$; on that of $g$, $g(1) = 2$. So $(g
+    \circ f)(2) = 2$. It is the [[composicion-de-funciones|composition of functions]]: first $f$ is applied
+    and then $g$.'

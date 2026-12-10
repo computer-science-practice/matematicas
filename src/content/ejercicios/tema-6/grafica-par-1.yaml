@@ -1,0 +1,106 @@
+tipo: test
+dificultad: media
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: ¿Cuál de estas gráficas es la de una función par?
+  en: Which of these graphs is that of an even function?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: 'Curva que pasa por el origen, sube hasta (−1, 2), baja hasta (1, −2) y vuelve a subir: simétrica
+          respecto del origen.'
+        en: 'Curve through the origin that rises to (−1, 2), falls to (1, −2) and rises again: symmetric
+          about the origin.'
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x^3 - 3x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es simétrica respecto del origen; es impar.'
+    en: 'No: it is symmetric about the origin; it is odd.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola con el vértice en (1, −1), simétrica respecto de la recta x = 1.
+        en: Parabola with its vertex at (1, −1), symmetric about the line x = 1.
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: (x - 1)^2 - 1
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es simétrica respecto de la recta $x = 1$, no del eje $Y$.'
+    en: 'No: it is symmetric about the line $x = 1$, not the $Y$ axis.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: 'Curva simétrica respecto del eje Y: baja desde la izquierda hasta (−1, −1), sube hasta (0,
+          0), vuelve a bajar hasta (1, −1) y sube.'
+        en: 'Curve symmetric about the Y axis: falls from the left to (−1, −1), rises to (0, 0), falls
+          again to (1, −1) and rises.'
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x^4 - 2x^2
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: es simétrica respecto del eje $Y$, así que $f(-x) = f(x)$.'
+    en: 'Yes: it is symmetric about the $Y$ axis, so $f(-x) = f(x)$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Recta creciente que pasa por (0, 1) y (1, 2).
+        en: Increasing line through (0, 1) and (1, 2).
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x + 1
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: no es simétrica respecto del eje $Y$.'
+    en: 'No: it is not symmetric about the $Y$ axis.'
+pistas:
+- es: Una función par tiene la gráfica simétrica respecto del eje $Y$.
+  en: An even function has a graph symmetric about the $Y$ axis.
+explicacion:
+  es: 'Una función es par si $f(-x) = f(x)$: su gráfica es simétrica respecto del eje $Y$. Solo la C lo
+    es; la que es simétrica respecto del origen es impar. Es la [[simetria-de-una-funcion|simetría de
+    una función]].'
+  en: 'A function is even if $f(-x) = f(x)$: its graph is symmetric about the $Y$ axis. Only C is; the
+    one symmetric about the origin is odd. It is the [[simetria-de-una-funcion|symmetry of a function]].'

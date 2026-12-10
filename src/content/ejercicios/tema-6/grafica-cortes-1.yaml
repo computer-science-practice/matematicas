@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cortes-con-los-ejes
+enunciado:
+  es: La gráfica es la de una función $f$. ¿En qué valores de $x$ corta al eje $X$?
+  en: The graph is that of a function $f$. At which values of $x$ does it cross the $X$ axis?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia arriba que corta el eje X en x = −2 y x = 3 y el eje Y en (0, −3).
+      en: Upward parabola that crosses the X axis at x = −2 and x = 3 and the Y axis at (0, −3).
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: (x^2 - x - 6)/2
+respuesta:
+  soluciones:
+  - '-2'
+  - '3'
+pistas:
+- es: Los cortes con el eje $X$ son los puntos de la gráfica con $y = 0$.
+  en: The $X$-intercepts are the points of the graph with $y = 0$.
+explicacion:
+  es: 'La gráfica toca el eje $X$ en $x = -2$ y $x = 3$: ahí $f(x) = 0$. Son los [[cortes-con-los-ejes|cortes
+    con el eje X]].'
+  en: 'The graph meets the $X$ axis at $x = -2$ and $x = 3$: there $f(x) = 0$. They are the [[cortes-con-los-ejes|X-intercepts]].'

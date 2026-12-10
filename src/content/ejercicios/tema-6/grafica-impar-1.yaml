@@ -1,0 +1,107 @@
+tipo: test
+dificultad: media
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: ¿Cuál de estas gráficas es la de una función impar?
+  en: Which of these graphs is that of an odd function?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: 'Curva que sube desde abajo hasta (−1, 3), baja hasta (1, −1) y sube: simétrica respecto del
+          punto (0, 1), no del origen.'
+        en: 'Curve that rises from below to (−1, 3), falls to (1, −1) and rises: symmetric about the point
+          (0, 1), not the origin.'
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: x^3 - 3x + 1
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es la impar subida una unidad; no pasa por el origen, así que $f(-x) \ne -f(x)$.'
+    en: 'No: it is the odd one moved up one unit; it does not go through the origin, so $f(-x) \ne -f(x)$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: 'Curva que sube desde abajo hasta (−1, 2), baja por el origen hasta (1, −2) y vuelve a subir:
+          simétrica respecto del origen.'
+        en: Curve that rises from below to (−1, 2), falls through the origin to (1, −2) and rises; symmetric
+          about the origin.
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x^3 - 3x
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: es simétrica respecto del origen, así que $f(-x) = -f(x)$.'
+    en: 'Yes: it is symmetric about the origin, so $f(-x) = -f(x)$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva en forma de W, simétrica respecto del eje Y, con mínimos en (−1, −1) y (1, −1) y un
+          máximo en el origen.
+        en: W-shaped curve, symmetric about the Y axis, with minimums at (−1, −1) and (1, −1) and a maximum
+          at the origin.
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x^4 - 2x^2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es simétrica respecto del eje $Y$; es par.'
+    en: 'No: it is symmetric about the $Y$ axis; it is even.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva siempre creciente que pasa por (1, 0), donde se aplana.
+        en: Always increasing curve through (1, 0), where it flattens.
+      x:
+      - -3
+      - 3
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: (x - 1)^3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: su centro de simetría es $(1, 0)$, no el origen.'
+    en: 'No: its centre of symmetry is $(1, 0)$, not the origin.'
+pistas:
+- es: Una función impar tiene la gráfica simétrica respecto del origen.
+  en: An odd function has a graph symmetric about the origin.
+explicacion:
+  es: 'Una función es impar si $f(-x) = -f(x)$: su gráfica es simétrica respecto del origen (si existe
+    en $0$, pasa por él). Solo la B lo es. Es la [[simetria-de-una-funcion|simetría de una función]].'
+  en: 'A function is odd if $f(-x) = -f(x)$: its graph is symmetric about the origin (if it exists at
+    $0$, it goes through it). Only B is. It is the [[simetria-de-una-funcion|symmetry of a function]].'

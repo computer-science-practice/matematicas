@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- grafica-de-una-funcion
+enunciado:
+  es: La gráfica es la de una función $f$. ¿Cuánto vale $f(3)$?
+  en: The graph is that of a function $f$. What is $f(3)$?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia arriba que corta el eje X en x = −1 y x = 3, con el vértice en (1, −2).
+      en: Upward parabola that crosses the X axis at x = −1 and x = 3, with its vertex at (1, −2).
+    x:
+    - -5
+    - 5
+    y:
+    - -4
+    - 6
+    curvas:
+    - f: (x^2 - 2x - 3)/2
+respuesta:
+  valor: '0'
+pistas:
+- es: Busca el punto de la gráfica que está encima o debajo de $x = 3$.
+  en: Find the point of the graph above or below $x = 3$.
+explicacion:
+  es: El punto de la gráfica con $x = 3$ es $(3, 0)$, así que $f(3) = 0$. Cada punto $(x, y)$ de la [[grafica-de-una-funcion|gráfica]]
+    cumple $y = f(x)$.
+  en: The point of the graph with $x = 3$ is $(3, 0)$, so $f(3) = 0$. Every point $(x, y)$ of the [[grafica-de-una-funcion|graph]]
+    satisfies $y = f(x)$.

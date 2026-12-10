@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- crecimiento-y-decrecimiento
+enunciado:
+  es: 'La gráfica es la de una función $f$ (fuera de lo que se ve sigue igual: sin más subidas ni bajadas).
+    ¿En qué intervalo decrece $f$?'
+  en: 'The graph is that of a function $f$ (beyond what is shown it carries on the same way: no more rises
+    or falls). On which interval is $f$ decreasing?'
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia arriba con el vértice en (2, −2) que pasa por el origen y por (4, 0).
+      en: Upward parabola with its vertex at (2, −2) that goes through the origin and through (4, 0).
+    x:
+    - -3
+    - 5
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: x^2/2 - 2x
+respuesta:
+  intervalo: (-inf; 2)
+pistas:
+- es: 'Recorre la gráfica de izquierda a derecha: decrece donde baja.'
+  en: 'Follow the graph from left to right: it decreases where it goes down.'
+explicacion:
+  es: 'Es una parábola con el vértice abajo, en $(2, -2)$: baja hasta él y sube después. Decrece en $(-\infty,
+    2)$. Es el [[crecimiento-y-decrecimiento|decrecimiento]].'
+  en: 'It is a parabola with its vertex at the bottom, at $(2, -2)$: it goes down to it and up afterwards.
+    It decreases on $(-\infty, 2)$. It is where the function [[crecimiento-y-decrecimiento|decreases]].'

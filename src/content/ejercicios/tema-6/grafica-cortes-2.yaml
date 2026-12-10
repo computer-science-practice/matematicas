@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cortes-con-los-ejes
+enunciado:
+  es: La gráfica es la de una función $f$. ¿En qué valores de $x$ corta al eje $X$?
+  en: The graph is that of a function $f$. At which values of $x$ does it cross the $X$ axis?
+figura:
+  grafica:
+    descripcion:
+      es: Curva que sube desde abajo, corta el eje X en x = −2, llega a un máximo, vuelve a cortarlo en
+        el origen, baja a un mínimo y lo corta en x = 2 antes de subir.
+      en: Curve that rises from below, crosses the X axis at x = −2, reaches a maximum, crosses it again
+        at the origin, falls to a minimum and crosses it at x = 2 before rising.
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: x^3/4 - x
+respuesta:
+  soluciones:
+  - '-2'
+  - '0'
+  - '2'
+pistas:
+- es: Los cortes con el eje $X$ son los puntos de la gráfica con $y = 0$.
+  en: The $X$-intercepts are the points of the graph with $y = 0$.
+explicacion:
+  es: 'La gráfica toca el eje $X$ en $x = -2$, $x = 0$ y $x = 2$: ahí $f(x) = 0$. Son los [[cortes-con-los-ejes|cortes
+    con el eje X]].'
+  en: 'The graph meets the $X$ axis at $x = -2$, $x = 0$ and $x = 2$: there $f(x) = 0$. They are the [[cortes-con-los-ejes|X-intercepts]].'

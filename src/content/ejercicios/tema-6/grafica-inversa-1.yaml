@@ -1,0 +1,121 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Sea $f(x) = \sqrt{x + 2}$, con dominio $[-2, +\infty)$ y recorrido $[0, +\infty)$. ¿Cuál es la gráfica
+    de su inversa $f^{-1}$?
+  en: Let $f(x) = \sqrt{x + 2}$, with domain $[-2, +\infty)$ and range $[0, +\infty)$. Which is the graph
+    of its inverse $f^{-1}$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Media parábola que empieza en el punto (0, −2) y sube hacia la derecha, pasando por (1, −1)
+          y (2, 2).
+        en: Half parabola that starts at the point (0, −2) and rises to the right, through (1, −1) and
+          (2, 2).
+      x:
+      - -3
+      - 4
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: x^2 - 2
+        desde: 0
+      puntos:
+      - x: 0
+        y: -2
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: es $y = x^2 - 2$ con $x \ge 0$, la simétrica de la gráfica de $f$ respecto de la recta $y
+      = x$.'
+    en: 'Yes: it is $y = x^2 - 2$ with $x \ge 0$, the reflection of the graph of $f$ in the line $y =
+      x$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola entera abierta hacia arriba con el vértice en (0, −2).
+        en: Whole upward parabola with its vertex at (0, −2).
+      x:
+      - -3
+      - 4
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: x^2 - 2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: la inversa solo existe en el recorrido de $f$, $[0, +\infty)$; la parábola entera no es inyectiva.'
+    en: 'No: the inverse only exists on the range of $f$, $[0, +\infty)$; the whole parabola is not one-to-one.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva de raíz que empieza en (−2, 0) y sube despacio hacia la derecha.
+        en: Square-root curve that starts at (−2, 0) and slowly rises to the right.
+      x:
+      - -3
+      - 4
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: raiz(x + 2)
+      puntos:
+      - x: -2
+        y: 0
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es la gráfica de $f$, no la de su inversa.'
+    en: 'No: it is the graph of $f$, not that of its inverse.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva de raíz que empieza en (−2, 0) y baja despacio hacia la derecha.
+        en: Square-root curve that starts at (−2, 0) and slowly falls to the right.
+      x:
+      - -3
+      - 4
+      y:
+      - -3
+      - 4
+      curvas:
+      - f: -raiz(x + 2)
+      puntos:
+      - x: -2
+        y: 0
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es la simétrica de $f$ respecto del eje $X$, no respecto de la recta $y = x$.'
+    en: 'No: it is the reflection of $f$ in the $X$ axis, not in the line $y = x$.'
+pistas:
+- es: 'La gráfica de la inversa es la simétrica de la de $f$ respecto de la recta $y = x$: los puntos
+    $(a, b)$ pasan a ser $(b, a)$.'
+  en: 'The graph of the inverse is the reflection of that of $f$ in the line $y = x$: points $(a, b)$
+    become $(b, a)$.'
+explicacion:
+  es: 'Despejando $x$ en $y = \sqrt{x + 2}$: $x = y^2 - 2$, así que $f^{-1}(x) = x^2 - 2$ con $x \ge 0$
+    (el recorrido de $f$). Es la gráfica A: la de $f$ reflejada en la recta $y = x$. Es la [[funcion-inversa|función
+    inversa]].'
+  en: 'Solving $y = \sqrt{x + 2}$ for $x$: $x = y^2 - 2$, so $f^{-1}(x) = x^2 - 2$ with $x \ge 0$ (the
+    range of $f$). It is graph A: that of $f$ reflected in the line $y = x$. It is the [[funcion-inversa|inverse
+    function]].'

@@ -12,5 +12,6 @@ por lo que vale la respuesta, no por cómo se escribe.
 ## Números y álgebra
 
 1. [Números](tema-1/) · [examen](tema-1/examen/)
+2. [Ecuaciones e inecuaciones](tema-2/) · [examen](tema-2/examen/)
 
 Los ejercicios de los demás temas están en preparación.

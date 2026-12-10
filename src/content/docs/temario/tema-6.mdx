@@ -281,6 +281,81 @@ muy útil para derivar, en el tema 11.
 
 </Explica>
 
+## Inyectiva, sobreyectiva y biyectiva
+
+<Explica concepto="funcion-inyectiva">
+
+Para estas tres propiedades no basta con la fórmula: hay que decir también entre qué conjuntos va
+la función. Se escribe $f\colon A \to B$, donde $A$ es el conjunto de **salida** (el dominio) y $B$
+el conjunto de **llegada**, donde caen las imágenes. Con la misma fórmula, cambiar $A$ o $B$ puede
+cambiar la respuesta.
+
+Una función es **inyectiva** si valores distintos de $x$ tienen siempre imágenes distintas:
+
+$$
+x_1 \ne x_2 \;\Rightarrow\; f(x_1) \ne f(x_2).
+$$
+
+Dicho de otra forma: cada valor de $B$ tiene **como mucho una** antiimagen. Para ver que una función
+no es inyectiva basta con encontrar dos valores con la misma imagen; para ver que lo es hay que
+razonarlo en general, normalmente partiendo de $f(x_1) = f(x_2)$ y llegando a $x_1 = x_2$.
+
+En la gráfica se ve con rectas horizontales: es inyectiva si ninguna la corta más de una vez.
+
+**Ejemplo.** $f(x) = 2x + 1$ es inyectiva en $\mathbb{R}$: si $2x_1 + 1 = 2x_2 + 1$, entonces
+$x_1 = x_2$. En cambio, $g(x) = x^2$ no lo es, porque $g(2) = g(-2) = 4$: la recta $y = 4$ corta
+su gráfica dos veces.
+
+<Grafica
+	descripcion="La parábola y = x² y la recta horizontal y = 4, dibujada a trazos, que la corta en dos puntos: x = −2 y x = 2."
+	x={[-4, 4]} y={[-1, 7]}
+	curvas={[
+		{ f: (x) => x * x, etiqueta: '$g(x) = x^2$' },
+		{ f: () => 4, etiqueta: '$y = 4$', discontinua: true, color: 2 },
+	]}
+	puntos={[{ x: -2, y: 4 }, { x: 2, y: 4 }]}
+/>
+
+</Explica>
+
+<Explica concepto="funcion-sobreyectiva">
+
+Una función $f\colon A \to B$ es **sobreyectiva** (o **exhaustiva**) si todo valor de $B$ es imagen
+de alguno de $A$: cada valor de llegada tiene **al menos una** antiimagen. Es lo mismo que decir que
+su recorrido es todo $B$.
+
+Para comprobarlo se toma un $y$ cualquiera de $B$ y se busca un $x$ de $A$ con $f(x) = y$. En la
+gráfica: toda recta horizontal a una altura de $B$ la corta al menos una vez.
+
+**Ejemplo.** $f\colon \mathbb{R} \to \mathbb{R}$, $f(x) = 2x + 1$, es sobreyectiva: dado $y$, el
+valor $x = \frac{y - 1}{2}$ cumple $f(x) = y$. En cambio, $g\colon \mathbb{R} \to \mathbb{R}$,
+$g(x) = x^2$, no lo es: ningún $x$ da $-4$. Pero si el conjunto de llegada es su recorrido,
+$g\colon \mathbb{R} \to [0, +\infty)$ sí es sobreyectiva.
+
+</Explica>
+
+<Explica concepto="funcion-biyectiva">
+
+Una función es **biyectiva** si es inyectiva y sobreyectiva a la vez: cada valor de $B$ tiene
+**exactamente una** antiimagen. Es la situación ideal para deshacer la función, y por eso las
+biyectivas son justo las que tienen inversa $f^{-1}\colon B \to A$, que se ve en el apartado
+siguiente.
+
+Con $g(x) = x^2$ y distintos conjuntos se dan todos los casos:
+
+| Función | Inyectiva | Sobreyectiva | Biyectiva |
+|---|---|---|---|
+| $g\colon \mathbb{R} \to \mathbb{R}$ | No | No | No |
+| $g\colon [0, +\infty) \to \mathbb{R}$ | Sí | No | No |
+| $g\colon \mathbb{R} \to [0, +\infty)$ | No | Sí | No |
+| $g\colon [0, +\infty) \to [0, +\infty)$ | Sí | Sí | Sí |
+
+La tabla muestra cómo se arregla cada fallo: si no es inyectiva, se **restringe el conjunto de
+salida** a un tramo donde no repita valores; si no es sobreyectiva, se **reduce el conjunto de
+llegada** a su recorrido.
+
+</Explica>
+
 ## Función inversa
 
 <Explica concepto="funcion-inversa">
@@ -292,10 +367,10 @@ $$
 (f^{-1} \circ f)(x) = x, \qquad (f \circ f^{-1})(x) = x.
 $$
 
-No toda función tiene inversa. Hace falta que sea **inyectiva**: que valores distintos de $x$
-tengan imágenes distintas; si no, la inversa no sabría a cuál volver. $x^2$ no es inyectiva, porque
-$2$ y $-2$ tienen la misma imagen; si se restringe a $[0, +\infty)$, sí lo es, y su inversa es
-$\sqrt{x}$.
+No toda función tiene inversa. Hace falta que sea **inyectiva**: si dos valores de $x$ tuvieran la
+misma imagen, la inversa no sabría a cuál volver. Entonces $f^{-1}$ va del recorrido de $f$ a su
+dominio; vista entre esos dos conjuntos, $f$ es biyectiva. $x^2$ no es inyectiva, porque $2$ y $-2$
+tienen la misma imagen; si se restringe a $[0, +\infty)$, sí lo es, y su inversa es $\sqrt{x}$.
 
 **Cómo se calcula.** Se escribe $y = f(x)$, se despeja $x$ y se intercambian los nombres de las
 variables:

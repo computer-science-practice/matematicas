@@ -1,0 +1,123 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-tangente
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = \operatorname{tg} x$?
+  en: Which is the graph of $f(x) = \tan x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Ramas decrecientes separadas por asíntotas verticales en −π/2, π/2 y 3π/2; pasa por el origen.
+        en: Decreasing branches separated by vertical asymptotes at −π/2, π/2 and 3π/2; it goes through
+          the origin.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: -tg(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: sus ramas decrecen; la tangente crece en cada tramo.'
+    en: 'No: its branches decrease; the tangent increases on each piece.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Una sola rama creciente entre las asíntotas verticales x = −π y x = π.
+        en: A single increasing branch between the vertical asymptotes x = −π and x = π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: tg(x/2)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: se repite cada $2\pi$ y tiene las asíntotas en $\pm\pi$; la tangente se repite cada $\pi$.'
+    en: 'No: it repeats every $2\pi$ and has its asymptotes at $\pm\pi$; the tangent repeats every $\pi$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Onda sin asíntotas entre −1 y 1 que pasa por el origen.
+        en: Wave without asymptotes between −1 and 1 that goes through the origin.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: sen(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es la del seno; no tiene asíntotas.'
+    en: 'No: it is the sine graph; it has no asymptotes.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Ramas crecientes separadas por asíntotas verticales en −π/2, π/2 y 3π/2; pasa por el origen
+          y por (π, 0).
+        en: Increasing branches separated by vertical asymptotes at −π/2, π/2 and 3π/2; it goes through
+          the origin and through (π, 0).
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: tg(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: pasa por $(0, 0)$, crece en cada tramo y tiene asíntotas en $x = \pm\frac{\pi}{2}$, $\frac{3\pi}{2}$…'
+    en: 'Yes: it goes through $(0, 0)$, increases on each piece and has asymptotes at $x = \pm\frac{\pi}{2}$,
+      $\frac{3\pi}{2}$…'
+pistas:
+- es: $\operatorname{tg} x = \frac{\operatorname{sen} x}{\cos x}$ no existe donde $\cos x = 0$.
+  en: $\tan x = \frac{\sin x}{\cos x}$ does not exist where $\cos x = 0$.
+explicacion:
+  es: $\operatorname{tg} x = \frac{\operatorname{sen} x}{\cos x}$ tiene asíntotas verticales donde $\cos
+    x = 0$ ($x = \frac{\pi}{2} + k\pi$), crece en cada tramo, pasa por $(0, 0)$ y se repite cada $\pi$.
+    Es la gráfica D. Es la [[funcion-tangente|función tangente]].
+  en: $\tan x = \frac{\sin x}{\cos x}$ has vertical asymptotes where $\cos x = 0$ ($x = \frac{\pi}{2}
+    + k\pi$), increases on each piece, goes through $(0, 0)$ and repeats every $\pi$. It is graph D. It
+    is the [[funcion-tangente|tangent function]].

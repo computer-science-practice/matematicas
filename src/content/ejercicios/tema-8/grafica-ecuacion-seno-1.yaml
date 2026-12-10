@@ -1,0 +1,58 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- circunferencia-goniometrica
+- funciones-seno-y-coseno
+enunciado:
+  es: En la gráfica están $y = \operatorname{sen} x$ y la recta $y = \frac{1}{2}$. ¿Cuáles son las soluciones
+    de $\operatorname{sen} x = \frac{1}{2}$ en $[0, 2\pi]$?
+  en: The graph shows $y = \sin x$ and the line $y = \frac{1}{2}$. What are the solutions of $\sin x =
+    \frac{1}{2}$ in $[0, 2\pi]$?
+figura:
+  grafica:
+    descripcion:
+      es: Onda del seno entre 0 y 2π y la recta horizontal y = 1/2, que la corta dos veces en el primer
+        arco, a la misma distancia de π/2.
+      en: Sine wave between 0 and 2π and the horizontal line y = 1/2, which cuts it twice on the first
+        arch, at the same distance from π/2.
+    x:
+    - 0
+    - 6.283185307179586
+    y:
+    - -1.5
+    - 1.5
+    paso:
+    - 1.5707963267948966
+    - 0.5
+    marcas:
+    - 1
+    - 2
+    curvas:
+    - f: sen(x)
+      etiqueta:
+        es: $y = \operatorname{sen} x$
+        en: $y = \sin x$
+    - f: 1/2
+      color: 1
+      discontinua: true
+      etiqueta:
+        es: $y = \frac{1}{2}$
+        en: $y = \frac{1}{2}$
+    radianes: true
+respuesta:
+  soluciones:
+  - pi/6
+  - 5pi/6
+pistas:
+- es: En $[0, 2\pi]$, la recta corta la onda dos veces, las dos en el primer arco (donde el seno es positivo).
+  en: In $[0, 2\pi]$, the line cuts the wave twice, both on the first arch (where the sine is positive).
+- es: $\operatorname{sen} \frac{\pi}{6} = \frac{1}{2}$; la otra es simétrica respecto de $x = \frac{\pi}{2}$.
+  en: $\sin \frac{\pi}{6} = \frac{1}{2}$; the other one is symmetric about $x = \frac{\pi}{2}$.
+explicacion:
+  es: La recta corta la onda en dos puntos de $[0, 2\pi]$, simétricos respecto de $x = \frac{\pi}{2}$.
+    Como $\operatorname{sen} \frac{\pi}{6} = \frac{1}{2}$, las soluciones son $x = \frac{\pi}{6}$ y $x
+    = \pi - \frac{\pi}{6} = \frac{5\pi}{6}$. Lo explica la [[circunferencia-goniometrica|circunferencia
+    goniométrica]].
+  en: The line cuts the wave at two points of $[0, 2\pi]$, symmetric about $x = \frac{\pi}{2}$. Since
+    $\sin \frac{\pi}{6} = \frac{1}{2}$, the solutions are $x = \frac{\pi}{6}$ and $x = \pi - \frac{\pi}{6}
+    = \frac{5\pi}{6}$. The [[circunferencia-goniometrica|unit circle]] explains it.

@@ -1,0 +1,42 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- amplitud-y-periodo
+- funciones-seno-y-coseno
+enunciado:
+  es: La gráfica es la de $f(x) = A \operatorname{sen}(kx)$, con $A > 0$ y $k > 0$. Escribe $f(x)$.
+  en: The graph is that of $f(x) = A \sin(kx)$, with $A > 0$ and $k > 0$. Write $f(x)$.
+figura:
+  grafica:
+    descripcion:
+      es: Onda entre −2 y 2 que pasa por el origen subiendo, vuelve a 0 en π/2 y completa una vuelta en
+        π.
+      en: Wave between −2 and 2 that goes up through the origin, returns to 0 at π/2 and completes a cycle
+        at π.
+    x:
+    - -3.141592653589793
+    - 6.283185307179586
+    y:
+    - -3
+    - 3
+    paso:
+    - 1.5707963267948966
+    - 1
+    curvas:
+    - f: 2sen(2x)
+    radianes: true
+respuesta:
+  valor: 2sen(2x)
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: La amplitud es $A$ y el periodo, $\frac{2\pi}{k}$.
+  en: The amplitude is $A$ and the period, $\frac{2\pi}{k}$.
+explicacion:
+  es: 'La onda va de $-2$ a $2$: $A = 2$. Se repite cada $\pi$: $\frac{2\pi}{k} = \pi$, así que $k = 2$.
+    Por tanto, $f(x) = 2\operatorname{sen}(2x)$. Son la [[amplitud-y-periodo|amplitud y el periodo]].'
+  en: 'The wave goes from $-2$ to $2$: $A = 2$. It repeats every $\pi$: $\frac{2\pi}{k} = \pi$, so $k
+    = 2$. Hence $f(x) = 2\sin(2x)$. They are the [[amplitud-y-periodo|amplitude and period]].'

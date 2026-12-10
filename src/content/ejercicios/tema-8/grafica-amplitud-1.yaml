@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: La gráfica es la de $f(x) = A \operatorname{sen} x$, con $A > 0$. ¿Cuánto vale $A$?
+  en: The graph is that of $f(x) = A \sin x$, with $A > 0$. What is $A$?
+figura:
+  grafica:
+    descripcion:
+      es: Onda que pasa por el origen subiendo, llega a 3 en π/2 y baja a −3 en 3π/2.
+      en: Wave that goes up through the origin, reaches 3 at π/2 and falls to −3 at 3π/2.
+    x:
+    - -3.141592653589793
+    - 6.283185307179586
+    y:
+    - -4
+    - 4
+    paso:
+    - 1.5707963267948966
+    - 1
+    curvas:
+    - f: 3sen(x)
+    radianes: true
+respuesta:
+  valor: '3'
+pistas:
+- es: $\operatorname{sen} x$ va de $-1$ a $1$; multiplicar por $A$ estira la onda.
+  en: $\sin x$ goes from $-1$ to $1$; multiplying by $A$ stretches the wave.
+explicacion:
+  es: 'La onda llega hasta $3$ y baja hasta $-3$: la [[amplitud-y-periodo|amplitud]] es $A = 3$, y $f(x)
+    = 3 \operatorname{sen} x$.'
+  en: 'The wave reaches $3$ and goes down to $-3$: the [[amplitud-y-periodo|amplitude]] is $A = 3$, and
+    $f(x) = 3 \sin x$.'

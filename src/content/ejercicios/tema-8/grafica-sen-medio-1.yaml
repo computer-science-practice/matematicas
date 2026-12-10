@@ -1,0 +1,121 @@
+tipo: test
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = \operatorname{sen}\frac{x}{2}$?
+  en: Which is the graph of $f(x) = \sin\frac{x}{2}$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre −1 y 1 que pasa por el origen y llega a 1 en π/4, con periodo π.
+        en: Wave between −1 and 1 through the origin that reaches 1 at π/4, with period π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -2
+      - 2
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: sen(2x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\operatorname{sen}(2x)$, con periodo $\pi$: más apretada, no más estirada.'
+    en: 'No: it is $\sin(2x)$, with period $\pi$: squeezed, not stretched.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre −1/2 y 1/2 que pasa por el origen y llega a 1/2 en π/2.
+        en: Wave between −1/2 and 1/2 through the origin that reaches 1/2 at π/2.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -2
+      - 2
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: sen(x)/2
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\frac{1}{2}\operatorname{sen} x$: cambia la amplitud, no el periodo.'
+    en: 'No: it is $\frac{1}{2}\sin x$: it changes the amplitude, not the period.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre −1 y 1 que pasa por el origen subiendo, llega a 1 en π y vuelve a 0 en 2π.
+        en: Wave between −1 and 1 that goes up through the origin, reaches 1 at π and returns to 0 at
+          2π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -2
+      - 2
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: sen(x/2)
+      radianes: true
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: periodo $\frac{2\pi}{1/2} = 4\pi$; llega a $1$ en $x = \pi$.'
+    en: 'Yes: period $\frac{2\pi}{1/2} = 4\pi$; it reaches $1$ at $x = \pi$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre −1 y 1 que corta el eje X en x = 2, subiendo.
+        en: Wave between −1 and 1 that crosses the X axis at x = 2, going up.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -2
+      - 2
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: sen(x - 2)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\operatorname{sen}(x - 2)$, el seno movido $2$ a la derecha.'
+    en: 'No: it is $\sin(x - 2)$, the sine moved $2$ to the right.'
+pistas:
+- es: Con $\operatorname{sen}(kx)$, el periodo es $\frac{2\pi}{k}$.
+  en: With $\sin(kx)$, the period is $\frac{2\pi}{k}$.
+explicacion:
+  es: 'Aquí $k = \frac{1}{2}$: el [[amplitud-y-periodo|periodo]] es $\frac{2\pi}{1/2} = 4\pi$ y la amplitud
+    sigue siendo $1$. La onda se estira en horizontal: llega a $1$ en $x = \pi$ y vuelve a $0$ en $x =
+    2\pi$. Es la gráfica C.'
+  en: 'Here $k = \frac{1}{2}$: the [[amplitud-y-periodo|period]] is $\frac{2\pi}{1/2} = 4\pi$ and the
+    amplitude is still $1$. The wave stretches horizontally: it reaches $1$ at $x = \pi$ and returns to
+    $0$ at $x = 2\pi$. It is graph C.'

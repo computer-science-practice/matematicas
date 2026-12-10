@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+enunciado:
+  es: La gráfica es la de $f(x) = \operatorname{sen}(kx)$, con $k > 0$. ¿Cuál es su periodo?
+  en: The graph is that of $f(x) = \sin(kx)$, with $k > 0$. What is its period?
+figura:
+  grafica:
+    descripcion:
+      es: Onda entre −1 y 1 que pasa por el origen subiendo, vuelve a 0 en π/2 y completa una vuelta en
+        π.
+      en: Wave between −1 and 1 that goes up through the origin, returns to 0 at π/2 and completes a cycle
+        at π.
+    x:
+    - -3.141592653589793
+    - 6.283185307179586
+    y:
+    - -2
+    - 2
+    paso:
+    - 1.5707963267948966
+    - 1
+    curvas:
+    - f: sen(2x)
+    radianes: true
+respuesta:
+  valor: pi
+pistas:
+- es: El periodo es lo que avanza $x$ hasta que la onda empieza a repetirse.
+  en: The period is how far $x$ moves until the wave starts repeating.
+explicacion:
+  es: 'La onda sube desde $0$, vuelve a $0$, baja y vuelve a $0$ en $x = \pi$, y ahí empieza a repetirse:
+    el [[amplitud-y-periodo|periodo]] es $\pi$. Como el periodo es $\frac{2\pi}{k}$, $k = 2$ y $f(x) =
+    \operatorname{sen}(2x)$.'
+  en: 'The wave goes up from $0$, back to $0$, down and back to $0$ at $x = \pi$, where it starts repeating:
+    the [[amplitud-y-periodo|period]] is $\pi$. Since the period is $\frac{2\pi}{k}$, $k = 2$ and $f(x)
+    = \sin(2x)$.'

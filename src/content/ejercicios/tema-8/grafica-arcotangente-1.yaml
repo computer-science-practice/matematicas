@@ -1,0 +1,129 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funciones-trigonometricas-inversas
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = \operatorname{arctg} x$?
+  en: Which is the graph of $f(x) = \arctan x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que solo existe entre x = −1 y x = 1, de (−1, −π/2) a (1, π/2).
+        en: Increasing curve that only exists between x = −1 and x = 1, from (−1, −π/2) to (1, π/2).
+      x:
+      - -5
+      - 5
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: arcsen(x)
+      horizontales:
+      - 1.5707963267948966
+      - -1.5707963267948966
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es el arcoseno, que solo existe en $[-1, 1]$; el arcotangente existe para todo $x$.'
+    en: 'No: it is the arcsine, which only exists on $[-1, 1]$; the arctangent exists for every $x$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: 'Una rama de la tangente: curva creciente entre las asíntotas verticales x = −π/2 y x = π/2.'
+        en: 'One branch of the tangent: increasing curve between the vertical asymptotes x = −π/2 and
+          x = π/2.'
+      x:
+      - -5
+      - 5
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: tg(x)
+        desde: -1.5607963267948965
+        hasta: 1.5607963267948965
+      verticales:
+      - 1.5707963267948966
+      - -1.5707963267948966
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es la tangente en $(-\frac{\pi}{2}, \frac{\pi}{2})$; el arcotangente es su inversa, con las
+      asíntotas horizontales.'
+    en: 'No: it is the tangent on $(-\frac{\pi}{2}, \frac{\pi}{2})$; the arctangent is its inverse, with
+      horizontal asymptotes.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente que pasa por el origen y se acerca a las rectas y = π/2 por la derecha e y
+          = −π/2 por la izquierda, sin tocarlas.
+        en: Increasing curve through the origin that approaches the lines y = π/2 on the right and y =
+          −π/2 on the left, without touching them.
+      x:
+      - -5
+      - 5
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: arctg(x)
+      horizontales:
+      - 1.5707963267948966
+      - -1.5707963267948966
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: está definida en todo $\mathbb{R}$, crece y sus valores quedan entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$.'
+    en: 'Yes: it is defined on all of $\mathbb{R}$, it increases and its values stay between $-\frac{\pi}{2}$
+      and $\frac{\pi}{2}$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente que pasa por el origen y se acerca a y = −π/2 por la derecha e y = π/2 por
+          la izquierda.
+        en: Decreasing curve through the origin that approaches y = −π/2 on the right and y = π/2 on the
+          left.
+      x:
+      - -5
+      - 5
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: -arctg(x)
+      horizontales:
+      - 1.5707963267948966
+      - -1.5707963267948966
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: decrece, y el arcotangente es creciente.'
+    en: 'No: it decreases, and the arctangent is increasing.'
+pistas:
+- es: '$\operatorname{arctg}$ es la inversa de la tangente en $(-\frac{\pi}{2}, \frac{\pi}{2})$: su gráfica
+    es la simétrica respecto de $y = x$.'
+  en: '$\arctan$ is the inverse of the tangent on $(-\frac{\pi}{2}, \frac{\pi}{2})$: its graph is the
+    reflection in $y = x$.'
+explicacion:
+  es: 'Al reflejar la rama de la tangente en la recta $y = x$, las asíntotas verticales $x = \pm\frac{\pi}{2}$
+    pasan a ser horizontales, $y = \pm\frac{\pi}{2}$: $\operatorname{arctg} x$ existe para todo $x$, crece
+    y pasa por el origen. Es la gráfica C. Son las [[funciones-trigonometricas-inversas|funciones trigonométricas
+    inversas]].'
+  en: 'Reflecting the tangent branch in the line $y = x$, the vertical asymptotes $x = \pm\frac{\pi}{2}$
+    become horizontal, $y = \pm\frac{\pi}{2}$: $\arctan x$ exists for every $x$, increases and goes through
+    the origin. It is graph C. They are the [[funciones-trigonometricas-inversas|inverse trigonometric
+    functions]].'

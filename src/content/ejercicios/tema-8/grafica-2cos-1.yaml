@@ -1,0 +1,118 @@
+tipo: test
+dificultad: media
+conceptos:
+- amplitud-y-periodo
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = 2\cos x$?
+  en: Which is the graph of $f(x) = 2\cos x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre −1 y 1 que vale 1 en el origen y −1 en π/2, con periodo π.
+        en: Wave between −1 and 1 that is 1 at the origin and −1 at π/2, with period π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 4
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: cos(2x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\cos(2x)$: amplitud $1$ y periodo $\pi$.'
+    en: 'No: it is $\cos(2x)$: amplitude $1$ and period $\pi$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre −2 y 2 que vale 2 en el origen y −2 en π.
+        en: Wave between −2 and 2 that is 2 at the origin and −2 at π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 4
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: 2cos(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: amplitud $2$ y periodo $2\pi$, y vale $2$ en $x = 0$.'
+    en: 'Yes: amplitude $2$ and period $2\pi$, and it is $2$ at $x = 0$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre 1 y 3 que vale 3 en el origen.
+        en: Wave between 1 and 3 that is 3 at the origin.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 4
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: cos(x) + 2
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $\cos x + 2$: la onda subida $2$, con amplitud $1$.'
+    en: 'No: it is $\cos x + 2$: the wave moved up $2$, with amplitude $1$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre −2 y 2 que vale −2 en el origen y 2 en π.
+        en: Wave between −2 and 2 that is −2 at the origin and 2 at π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 4
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: -2cos(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: vale $-2$ en $x = 0$, y $2\cos 0 = 2$.'
+    en: 'No: it is $-2$ at $x = 0$, and $2\cos 0 = 2$.'
+pistas:
+- es: Multiplicar fuera, $2\cos x$, cambia la amplitud; dentro, $\cos(2x)$, el periodo.
+  en: Multiplying outside, $2\cos x$, changes the amplitude; inside, $\cos(2x)$, the period.
+explicacion:
+  es: '$2\cos x$ es la onda del coseno estirada en vertical: [[amplitud-y-periodo|amplitud]] $2$, periodo
+    $2\pi$ y $f(0) = 2$. Es la gráfica B.'
+  en: '$2\cos x$ is the cosine wave stretched vertically: [[amplitud-y-periodo|amplitude]] $2$, period
+    $2\pi$ and $f(0) = 2$. It is graph B.'

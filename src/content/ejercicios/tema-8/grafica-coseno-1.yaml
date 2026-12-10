@@ -1,0 +1,117 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = \cos x$?
+  en: Which is the graph of $f(x) = \cos x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Onda que vale 1 en el origen, 0 en π/2, −1 en π y otra vez 1 en 2π.
+        en: Wave that is 1 at the origin, 0 at π/2, −1 at π and 1 again at 2π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: cos(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: vale $1$ en $x = 0$ y $-1$ en $x = \pi$, y se repite cada $2\pi$.'
+    en: 'Yes: it is $1$ at $x = 0$ and $-1$ at $x = \pi$, and it repeats every $2\pi$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Onda que pasa por el origen subiendo y llega a 1 en π/2.
+        en: Wave that goes up through the origin and reaches 1 at π/2.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: sen(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: vale $0$ en $x = 0$; es la del seno.'
+    en: 'No: it is $0$ at $x = 0$; it is the sine graph.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Onda que vale −1 en el origen y 1 en π.
+        en: Wave that is −1 at the origin and 1 at π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: -cos(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: vale $-1$ en $x = 0$, y $\cos 0 = 1$.'
+    en: 'No: it is $-1$ at $x = 0$, and $\cos 0 = 1$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre 0 y 2 que vale 2 en el origen y 0 en π.
+        en: Wave between 0 and 2 that is 2 at the origin and 0 at π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: cos(x) + 1
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: va de $0$ a $2$; el coseno va de $-1$ a $1$.'
+    en: 'No: it goes from $0$ to $2$; the cosine goes from $-1$ to $1$.'
+pistas:
+- es: Mira cuánto vale en $x = 0$ y entre qué valores se mueve.
+  en: Look at its value at $x = 0$ and between which values it moves.
+explicacion:
+  es: $\cos 0 = 1$, $\cos \frac{\pi}{2} = 0$ y $\cos \pi = -1$; oscila entre $-1$ y $1$ con periodo $2\pi$.
+    Es la gráfica A. Son las [[funciones-seno-y-coseno|funciones seno y coseno]].
+  en: $\cos 0 = 1$, $\cos \frac{\pi}{2} = 0$ and $\cos \pi = -1$; it oscillates between $-1$ and $1$ with
+    period $2\pi$. It is graph A. They are the [[funciones-seno-y-coseno|sine and cosine functions]].

@@ -1,0 +1,120 @@
+tipo: test
+dificultad: media
+conceptos:
+- transformaciones-de-funciones
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = 1 - \operatorname{sen} x$?
+  en: Which is the graph of $f(x) = 1 - \sin x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre 0 y 2 que vale 1 en el origen y 2 en π/2.
+        en: Wave between 0 and 2 that is 1 at the origin and 2 at π/2.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -2
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: 1 + sen(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $1 + \operatorname{sen} x$; en $x = \frac{\pi}{2}$ vale $2$, y $f(\frac{\pi}{2}) = 0$.'
+    en: 'No: it is $1 + \sin x$; at $x = \frac{\pi}{2}$ it is $2$, and $f(\frac{\pi}{2}) = 0$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre −1 y 1 que pasa por el origen bajando.
+        en: Wave between −1 and 1 that goes down through the origin.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -2
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: -sen(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: es $-\operatorname{sen} x$; le falta subir $1$.'
+    en: 'No: it is $-\sin x$; it still has to move up $1$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre 0 y 2 que vale 0 en el origen y 2 en π.
+        en: Wave between 0 and 2 that is 0 at the origin and 2 at π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -2
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: 1 - cos(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: vale $0$ en $x = 0$, y $f(0) = 1 - 0 = 1$.'
+    en: 'No: it is $0$ at $x = 0$, and $f(0) = 1 - 0 = 1$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Onda entre 0 y 2 que vale 1 en el origen, 0 en π/2 y 2 en 3π/2.
+        en: Wave between 0 and 2 that is 1 at the origin, 0 at π/2 and 2 at 3π/2.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -2
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: 1 - sen(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: vale $1$ en $x = 0$, $0$ en $x = \frac{\pi}{2}$ y $2$ en $x = \frac{3\pi}{2}$.'
+    en: 'Yes: it is $1$ at $x = 0$, $0$ at $x = \frac{\pi}{2}$ and $2$ at $x = \frac{3\pi}{2}$.'
+pistas:
+- es: 'Da valores: $x = 0$, $x = \frac{\pi}{2}$ y $x = \frac{3\pi}{2}$.'
+  en: 'Try some values: $x = 0$, $x = \frac{\pi}{2}$ and $x = \frac{3\pi}{2}$.'
+explicacion:
+  es: '$-\operatorname{sen} x$ es el seno reflejado en el eje $X$, y el $1$ lo sube una unidad: $f(0)
+    = 1$, $f(\frac{\pi}{2}) = 0$ y $f(\frac{3\pi}{2}) = 2$. Es la gráfica D. Son las [[transformaciones-de-funciones|transformaciones
+    de funciones]].'
+  en: '$-\sin x$ is the sine reflected in the $X$ axis, and the $1$ moves it up one unit: $f(0) = 1$,
+    $f(\frac{\pi}{2}) = 0$ and $f(\frac{3\pi}{2}) = 2$. It is graph D. They are [[transformaciones-de-funciones|transformations
+    of functions]].'

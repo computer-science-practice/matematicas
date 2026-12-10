@@ -1,0 +1,119 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-seno-y-coseno
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = \operatorname{sen} x$?
+  en: Which is the graph of $f(x) = \sin x$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Onda que vale 1 en el origen, 0 en π/2 y −1 en π.
+        en: Wave that is 1 at the origin, 0 at π/2 and −1 at π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: cos(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: vale $1$ en $x = 0$; es la del coseno.'
+    en: 'No: it is $1$ at $x = 0$; it is the cosine graph.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Onda que pasa por el origen bajando, llega a −1 en π/2 y a 1 en 3π/2.
+        en: Wave that goes down through the origin, reaches −1 at π/2 and 1 at 3π/2.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: -sen(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: en $x = \frac{\pi}{2}$ vale $-1$, y $\operatorname{sen} \frac{\pi}{2} = 1$.'
+    en: 'No: at $x = \frac{\pi}{2}$ it is $-1$, and $\sin \frac{\pi}{2} = 1$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Onda que pasa por el origen subiendo, llega a 1 en π/2, vuelve a 0 en π y baja a −1 en 3π/2.
+        en: Wave that goes up through the origin, reaches 1 at π/2, returns to 0 at π and falls to −1
+          at 3π/2.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: sen(x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: vale $0$ en $x = 0$, $1$ en $x = \frac{\pi}{2}$ y $-1$ en $x = \frac{3\pi}{2}$.'
+    en: 'Yes: it is $0$ at $x = 0$, $1$ at $x = \frac{\pi}{2}$ and $-1$ at $x = \frac{3\pi}{2}$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Onda que pasa por el origen subiendo y llega a 1 en π/4, con periodo π.
+        en: Wave that goes up through the origin and reaches 1 at π/4, with period π.
+      x:
+      - -3.141592653589793
+      - 6.283185307179586
+      y:
+      - -3
+      - 3
+      paso:
+      - 1.5707963267948966
+      - 1
+      curvas:
+      - f: sen(2x)
+      radianes: true
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: se repite cada $\pi$; el seno se repite cada $2\pi$.'
+    en: 'No: it repeats every $\pi$; the sine repeats every $2\pi$.'
+pistas:
+- es: Mira cuánto vale en $x = 0$ y en $x = \frac{\pi}{2}$.
+  en: Look at its value at $x = 0$ and at $x = \frac{\pi}{2}$.
+explicacion:
+  es: $\operatorname{sen} 0 = 0$, $\operatorname{sen} \frac{\pi}{2} = 1$, $\operatorname{sen} \pi = 0$
+    y $\operatorname{sen} \frac{3\pi}{2} = -1$, y se repite cada $2\pi$. Es la gráfica C. Son las [[funciones-seno-y-coseno|funciones
+    seno y coseno]].
+  en: $\sin 0 = 0$, $\sin \frac{\pi}{2} = 1$, $\sin \pi = 0$ and $\sin \frac{3\pi}{2} = -1$, and it repeats
+    every $2\pi$. It is graph C. They are the [[funciones-seno-y-coseno|sine and cosine functions]].

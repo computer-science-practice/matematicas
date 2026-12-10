@@ -18,11 +18,32 @@ Web: https://computer-science-practice.github.io/matematicas/
 | Examen final | Diez preguntas al azar de los temas que elijas. |
 | Recursos | Vídeos, libros abiertos y herramientas externas. |
 
-Doce temas en tres bloques: números y álgebra (números, ecuaciones e inecuaciones, sistemas de
-ecuaciones, polinomios y matrices), funciones (funciones, funciones polinómicas, trigonometría,
-exponenciales y logaritmos) y cálculo (límites y continuidad, derivadas e integrales).
-
 Todo está en español y en inglés. El español es la versión de referencia.
+
+## Temario
+
+Doce temas en tres bloques:
+
+**Números y álgebra**
+
+1. [Números](https://computer-science-practice.github.io/matematicas/temario/tema-1/)
+2. [Ecuaciones e inecuaciones](https://computer-science-practice.github.io/matematicas/temario/tema-2/)
+3. [Sistemas de ecuaciones](https://computer-science-practice.github.io/matematicas/temario/tema-3/)
+4. [Polinomios](https://computer-science-practice.github.io/matematicas/temario/tema-4/)
+5. [Matrices](https://computer-science-practice.github.io/matematicas/temario/tema-5/)
+
+**Funciones**
+
+6. [Funciones](https://computer-science-practice.github.io/matematicas/temario/tema-6/)
+7. [Funciones polinómicas](https://computer-science-practice.github.io/matematicas/temario/tema-7/)
+8. [Trigonometría](https://computer-science-practice.github.io/matematicas/temario/tema-8/)
+9. [Exponenciales y logaritmos](https://computer-science-practice.github.io/matematicas/temario/tema-9/)
+
+**Cálculo**
+
+10. [Límites y continuidad](https://computer-science-practice.github.io/matematicas/temario/tema-10/)
+11. [Derivadas](https://computer-science-practice.github.io/matematicas/temario/tema-11/)
+12. [Integrales](https://computer-science-practice.github.io/matematicas/temario/tema-12/)
 
 ## Estructura
 
@@ -36,16 +57,6 @@ astro.config.mjs         ← configuración de la asignatura
 Las fórmulas se escriben en LaTeX entre dólares (`$x^2$`, o `$$ … $$` en un bloque aparte).
 La configuración común, el encabezado, el pie, las fórmulas y el despliegue vienen del
 repositorio compartido [toolkit](https://github.com/computer-science-practice/toolkit).
-
-## Trabajar en local
-
-Requiere Node.js 22.23 o posterior.
-
-```sh
-npm install
-npm run dev       # servidor local con recarga automática
-npm run build     # compila la web en dist/
-```
 
 ## Despliegue
 

@@ -17,12 +17,32 @@ Website: https://computer-science-practice.github.io/matematicas/en/
 | Final exam | Ten random questions from the topics you choose. |
 | Resources | Videos, open books and external tools. |
 
-Twelve topics in three blocks: numbers and algebra (numbers, equations and inequalities, systems
-of equations, polynomials and matrices), functions (functions, polynomial functions,
-trigonometry, exponentials and logarithms) and calculus (limits and continuity, derivatives and
-integrals).
-
 Everything is available in Spanish and English. Spanish is the reference version.
+
+## Syllabus
+
+Twelve topics in three blocks:
+
+**Numbers and algebra**
+
+1. [Numbers](https://computer-science-practice.github.io/matematicas/en/temario/tema-1/)
+2. [Equations and inequalities](https://computer-science-practice.github.io/matematicas/en/temario/tema-2/)
+3. [Systems of equations](https://computer-science-practice.github.io/matematicas/en/temario/tema-3/)
+4. [Polynomials](https://computer-science-practice.github.io/matematicas/en/temario/tema-4/)
+5. [Matrices](https://computer-science-practice.github.io/matematicas/en/temario/tema-5/)
+
+**Functions**
+
+6. [Functions](https://computer-science-practice.github.io/matematicas/en/temario/tema-6/)
+7. [Polynomial functions](https://computer-science-practice.github.io/matematicas/en/temario/tema-7/)
+8. [Trigonometry](https://computer-science-practice.github.io/matematicas/en/temario/tema-8/)
+9. [Exponentials and logarithms](https://computer-science-practice.github.io/matematicas/en/temario/tema-9/)
+
+**Calculus**
+
+10. [Limits and continuity](https://computer-science-practice.github.io/matematicas/en/temario/tema-10/)
+11. [Derivatives](https://computer-science-practice.github.io/matematicas/en/temario/tema-11/)
+12. [Integrals](https://computer-science-practice.github.io/matematicas/en/temario/tema-12/)
 
 ## Structure
 
@@ -36,16 +56,6 @@ astro.config.mjs         ← course configuration
 Formulas are written in LaTeX between dollar signs (`$x^2$`, or `$$ … $$` as a separate block).
 The shared configuration, header, footer, formulas and deployment come from the shared
 [toolkit](https://github.com/computer-science-practice/toolkit) repository.
-
-## Working locally
-
-Requires Node.js 22.23 or later.
-
-```sh
-npm install
-npm run dev       # local server with live reload
-npm run build     # builds the site into dist/
-```
 
 ## Deployment
 

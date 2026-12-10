@@ -1,0 +1,63 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-inyectiva
+- funcion-sobreyectiva
+- funcion-biyectiva
+enunciado:
+  es: ¿Cómo es la función $f\colon [0, +\infty) \to [0, +\infty)$, $f(x) = x^2$?
+  en: What kind of function is $f\colon [0, +\infty) \to [0, +\infty)$, $f(x) = x^2$?
+opciones:
+- texto:
+    es: Biyectiva
+    en: Bijective
+  correcta: true
+  porque:
+    es: 'Sí. Es [[funcion-inyectiva|inyectiva]]: si $x_1, x_2 \ge 0$ y $x_1^2 = x_2^2$, entonces $x_1
+      = x_2$. Es [[funcion-sobreyectiva|sobreyectiva]]: dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple
+      $f(x) = y$.'
+    en: 'Yes. It is [[funcion-inyectiva|injective]]: if $x_1, x_2 \ge 0$ and $x_1^2 = x_2^2$, then $x_1
+      = x_2$. It is [[funcion-sobreyectiva|surjective]]: given $y \ge 0$, the value $x = \sqrt{y}$ satisfies
+      $f(x) = y$.'
+- texto:
+    es: Inyectiva, pero no sobreyectiva
+    en: Injective, but not surjective
+  porque:
+    es: 'No. Es [[funcion-inyectiva|inyectiva]]: si $x_1, x_2 \ge 0$ y $x_1^2 = x_2^2$, entonces $x_1
+      = x_2$. Es [[funcion-sobreyectiva|sobreyectiva]]: dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple
+      $f(x) = y$.'
+    en: 'No. It is [[funcion-inyectiva|injective]]: if $x_1, x_2 \ge 0$ and $x_1^2 = x_2^2$, then $x_1
+      = x_2$. It is [[funcion-sobreyectiva|surjective]]: given $y \ge 0$, the value $x = \sqrt{y}$ satisfies
+      $f(x) = y$.'
+- texto:
+    es: Sobreyectiva, pero no inyectiva
+    en: Surjective, but not injective
+  porque:
+    es: 'No. Es [[funcion-inyectiva|inyectiva]]: si $x_1, x_2 \ge 0$ y $x_1^2 = x_2^2$, entonces $x_1
+      = x_2$. Es [[funcion-sobreyectiva|sobreyectiva]]: dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple
+      $f(x) = y$.'
+    en: 'No. It is [[funcion-inyectiva|injective]]: if $x_1, x_2 \ge 0$ and $x_1^2 = x_2^2$, then $x_1
+      = x_2$. It is [[funcion-sobreyectiva|surjective]]: given $y \ge 0$, the value $x = \sqrt{y}$ satisfies
+      $f(x) = y$.'
+- texto:
+    es: Ni inyectiva ni sobreyectiva
+    en: Neither injective nor surjective
+  porque:
+    es: 'No. Es [[funcion-inyectiva|inyectiva]]: si $x_1, x_2 \ge 0$ y $x_1^2 = x_2^2$, entonces $x_1
+      = x_2$. Es [[funcion-sobreyectiva|sobreyectiva]]: dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple
+      $f(x) = y$.'
+    en: 'No. It is [[funcion-inyectiva|injective]]: if $x_1, x_2 \ge 0$ and $x_1^2 = x_2^2$, then $x_1
+      = x_2$. It is [[funcion-sobreyectiva|surjective]]: given $y \ge 0$, the value $x = \sqrt{y}$ satisfies
+      $f(x) = y$.'
+pistas:
+- es: Busca dos valores con la misma imagen y un valor de llegada sin antiimagen.
+  en: Look for two values with the same image and a codomain value with no preimage.
+- es: Para ser sobreyectiva, el recorrido tiene que ser todo el conjunto de llegada.
+  en: To be surjective, the range must be the whole codomain.
+explicacion:
+  es: 'Es [[funcion-inyectiva|inyectiva]]: si $x_1, x_2 \ge 0$ y $x_1^2 = x_2^2$, entonces $x_1 = x_2$.
+    Es [[funcion-sobreyectiva|sobreyectiva]]: dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple $f(x) = y$.
+    Por tanto es [[funcion-biyectiva|biyectiva]].'
+  en: 'It is [[funcion-inyectiva|injective]]: if $x_1, x_2 \ge 0$ and $x_1^2 = x_2^2$, then $x_1 = x_2$.
+    It is [[funcion-sobreyectiva|surjective]]: given $y \ge 0$, the value $x = \sqrt{y}$ satisfies $f(x)
+    = y$. Therefore it is [[funcion-biyectiva|bijective]].'

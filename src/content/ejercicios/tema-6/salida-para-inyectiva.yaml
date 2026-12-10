@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-inyectiva
+- funcion-sobreyectiva
+enunciado:
+  es: La función $f\colon [a, +\infty) \to \mathbb{R}$, $f(x) = (x + 5)^2$, es inyectiva solo si $a$ es
+    mayor o igual que cierto número. ¿Cuál es el menor valor posible de $a$?
+  en: The function $f\colon [a, +\infty) \to \mathbb{R}$, $f(x) = (x + 5)^2$, is injective only if $a$
+    is greater than or equal to a certain number. What is the smallest possible value of $a$?
+respuesta:
+  valor: '-5'
+pistas:
+- es: Los valores con la misma imagen son simétricos respecto del vértice de la parábola.
+  en: The values with the same image are symmetric about the vertex of the parabola.
+- es: $f(-5 + t) = f(-5 - t) = t^2$.
+  en: $f(-5 + t) = f(-5 - t) = t^2$.
+explicacion:
+  es: 'La parábola tiene el vértice en $x = -5$, y $f(-5 + t) = f(-5 - t)$: dos valores a la misma distancia
+    del vértice tienen la misma imagen. Si $a < -5$, el tramo $[a, +\infty)$ contiene parejas así y $f$
+    no es [[funcion-inyectiva|inyectiva]]; si $a \ge -5$, $f$ solo crece y sí lo es. El menor valor es
+    $a = -5$.'
+  en: 'The parabola has its vertex at $x = -5$, and $f(-5 + t) = f(-5 - t)$: two values at the same distance
+    from the vertex have the same image. If $a < -5$, the stretch $[a, +\infty)$ contains such pairs and
+    $f$ is not [[funcion-inyectiva|injective]]; if $a \ge -5$, $f$ only increases and it is. The smallest
+    value is $a = -5$.'

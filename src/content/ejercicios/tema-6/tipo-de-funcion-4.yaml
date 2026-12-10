@@ -1,0 +1,53 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-inyectiva
+- funcion-sobreyectiva
+- funcion-biyectiva
+enunciado:
+  es: ¿Cómo es la función $f\colon \mathbb{R} \to [0, +\infty)$, $f(x) = x^2$?
+  en: What kind of function is $f\colon \mathbb{R} \to [0, +\infty)$, $f(x) = x^2$?
+opciones:
+- texto:
+    es: Biyectiva
+    en: Bijective
+  porque:
+    es: 'No. No es [[funcion-inyectiva|inyectiva]]: $f(2) = f(-2) = 4$. Es [[funcion-sobreyectiva|sobreyectiva]]:
+      dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple $f(x) = y$.'
+    en: 'No. It is not [[funcion-inyectiva|injective]]: $f(2) = f(-2) = 4$. It is [[funcion-sobreyectiva|surjective]]:
+      given $y \ge 0$, the value $x = \sqrt{y}$ satisfies $f(x) = y$.'
+- texto:
+    es: Inyectiva, pero no sobreyectiva
+    en: Injective, but not surjective
+  porque:
+    es: 'No. No es [[funcion-inyectiva|inyectiva]]: $f(2) = f(-2) = 4$. Es [[funcion-sobreyectiva|sobreyectiva]]:
+      dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple $f(x) = y$.'
+    en: 'No. It is not [[funcion-inyectiva|injective]]: $f(2) = f(-2) = 4$. It is [[funcion-sobreyectiva|surjective]]:
+      given $y \ge 0$, the value $x = \sqrt{y}$ satisfies $f(x) = y$.'
+- texto:
+    es: Sobreyectiva, pero no inyectiva
+    en: Surjective, but not injective
+  correcta: true
+  porque:
+    es: 'Sí. No es [[funcion-inyectiva|inyectiva]]: $f(2) = f(-2) = 4$. Es [[funcion-sobreyectiva|sobreyectiva]]:
+      dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple $f(x) = y$.'
+    en: 'Yes. It is not [[funcion-inyectiva|injective]]: $f(2) = f(-2) = 4$. It is [[funcion-sobreyectiva|surjective]]:
+      given $y \ge 0$, the value $x = \sqrt{y}$ satisfies $f(x) = y$.'
+- texto:
+    es: Ni inyectiva ni sobreyectiva
+    en: Neither injective nor surjective
+  porque:
+    es: 'No. No es [[funcion-inyectiva|inyectiva]]: $f(2) = f(-2) = 4$. Es [[funcion-sobreyectiva|sobreyectiva]]:
+      dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple $f(x) = y$.'
+    en: 'No. It is not [[funcion-inyectiva|injective]]: $f(2) = f(-2) = 4$. It is [[funcion-sobreyectiva|surjective]]:
+      given $y \ge 0$, the value $x = \sqrt{y}$ satisfies $f(x) = y$.'
+pistas:
+- es: Busca dos valores con la misma imagen y un valor de llegada sin antiimagen.
+  en: Look for two values with the same image and a codomain value with no preimage.
+- es: Para ser sobreyectiva, el recorrido tiene que ser todo el conjunto de llegada.
+  en: To be surjective, the range must be the whole codomain.
+explicacion:
+  es: 'No es [[funcion-inyectiva|inyectiva]]: $f(2) = f(-2) = 4$. Es [[funcion-sobreyectiva|sobreyectiva]]:
+    dado $y \ge 0$, el valor $x = \sqrt{y}$ cumple $f(x) = y$. Por tanto no es [[funcion-biyectiva|biyectiva]].'
+  en: 'It is not [[funcion-inyectiva|injective]]: $f(2) = f(-2) = 4$. It is [[funcion-sobreyectiva|surjective]]:
+    given $y \ge 0$, the value $x = \sqrt{y}$ satisfies $f(x) = y$. Therefore it is not [[funcion-biyectiva|bijective]].'

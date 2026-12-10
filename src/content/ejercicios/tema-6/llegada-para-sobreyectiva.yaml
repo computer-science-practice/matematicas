@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-inyectiva
+- funcion-sobreyectiva
+enunciado:
+  es: La función $f\colon \mathbb{R} \to [k, +\infty)$, $f(x) = x^2 - 4x + 7$, es sobreyectiva. ¿Cuánto
+    vale $k$?
+  en: The function $f\colon \mathbb{R} \to [k, +\infty)$, $f(x) = x^2 - 4x + 7$, is surjective. What is
+    the value of $k$?
+respuesta:
+  valor: '3'
+pistas:
+- es: Para que sea sobreyectiva, el conjunto de llegada tiene que ser el recorrido.
+  en: For it to be surjective, the codomain must be the range.
+- es: 'Completa el cuadrado: $x^2 - 4x + 7 = (x - 2)^2 + 3$.'
+  en: 'Complete the square: $x^2 - 4x + 7 = (x - 2)^2 + 3$.'
+explicacion:
+  es: Como $x^2 - 4x + 7 = (x - 2)^2 + 3$ y $(x - 2)^2$ toma todos los valores de $[0, +\infty)$, el recorrido
+    es $[3, +\infty)$. La función es [[funcion-sobreyectiva|sobreyectiva]] si el conjunto de llegada es
+    justo ese, así que $k = 3$.
+  en: Since $x^2 - 4x + 7 = (x - 2)^2 + 3$ and $(x - 2)^2$ takes every value in $[0, +\infty)$, the range
+    is $[3, +\infty)$. The function is [[funcion-sobreyectiva|surjective]] if the codomain is exactly
+    that, so $k = 3$.

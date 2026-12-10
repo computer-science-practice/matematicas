@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} x + 4 \ge 1 \\ 2x \le 10 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} x + 4 \ge 1 \\ 2x \le 10 \end{cases}$'
+respuesta:
+  intervalo: '[-3; 5]'
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: $x + 4 \ge 1$ da $x \ge -3$, es decir, $[-3, +\infty)$.
+  en: $x + 4 \ge 1$ gives $x \ge -3$, that is, $[-3, +\infty)$.
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $x + 4 \ge 1$ da $x \ge -3$, es decir, $[-3, +\infty)$ y $2x \le 10$ da $x \le 5$, es decir,
+    $(-\infty, 5]$. La intersección es $[-3, 5]$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $x + 4 \ge 1$ gives $x \ge -3$, that is, $[-3, +\infty)$ and $2x \le 10$ gives $x \le 5$, that is,
+    $(-\infty, 5]$. The intersection is $[-3, 5]$.'

@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'En una granja hay gallinas y conejos: $35$ cabezas y $94$ patas. ¿Cuántas gallinas y cuántos conejos
+    hay? Responde $(x, y)$ = (gallinas, conejos).'
+  en: 'A farm has hens and rabbits: $35$ heads and $94$ legs. How many hens and how many rabbits are there?
+    Answer $(x, y)$ = (hens, rabbits).'
+respuesta:
+  punto:
+  - '23'
+  - '12'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Llama $x$ al número de gallinas e $y$ al de conejos. Cada animal tiene una cabeza; las gallinas,
+    $2$ patas, y los conejos, $4$.
+  en: Let $x$ be the number of hens and $y$ the number of rabbits. Each animal has one head; hens have
+    $2$ legs and rabbits $4$.
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ al número de gallinas e $y$ al de conejos. Cada animal tiene una cabeza; las gallinas,
+    $2$ patas, y los conejos, $4$. Queda el sistema $\begin{cases} x + y = 35 \\ 2x + 4y = 94 \end{cases}$.
+    Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $x = -y
+    + 35$. Se sustituye en la segunda: $2(-y + 35) + 4y = 94$, que da $y = 12$. Volviendo a la expresión
+    despejada, $x = 23$. La solución es $(x, y) = (23, 12)$.'
+  en: 'Let $x$ be the number of hens and $y$ the number of rabbits. Each animal has one head; hens have
+    $2$ legs and rabbits $4$. This gives the system $\begin{cases} x + y = 35 \\ 2x + 4y = 94 \end{cases}$.
+    By the [[metodo-de-sustitucion|substitution method]]: from the first equation, $x = -y + 35$. Substitute
+    into the second: $2(-y + 35) + 4y = 94$, which gives $y = 12$. Going back to the rearranged equation,
+    $x = 23$. The solution is $(x, y) = (23, 12)$.'

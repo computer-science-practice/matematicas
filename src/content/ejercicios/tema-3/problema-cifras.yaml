@@ -1,0 +1,42 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-gauss
+enunciado:
+  es: Un número de tres cifras cumple que sus cifras suman $17$, la cifra de las centenas es la suma de
+    las otras dos menos $1$, y la de las unidades es el doble de la de las decenas. Si llamamos $x$, $y$,
+    $z$ a las cifras de centenas, decenas y unidades, ¿cuánto vale cada una? Responde $(x, y, z)$.
+  en: A three-digit number has digits adding up to $17$, its hundreds digit is the sum of the other two
+    minus $1$, and its units digit is twice its tens digit. Calling the hundreds, tens and units digits
+    $x$, $y$, $z$, what is each? Answer $(x, y, z)$.
+respuesta:
+  punto:
+  - '8'
+  - '3'
+  - '6'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - E_1$. Queda $\begin{cases} x + y + z =
+    17 \\ -2y - 2z = -18 \\ 2y - z = 0 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - E_1$. You get $\begin{cases} x + y + z = 17 \\ -2y - 2z
+    = -18 \\ 2y - z = 0 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - E_1$. Queda $\begin{cases} x + y + z = 17 \\ -2y - 2z = -18 \\ 2y - z = 0 \end{cases}$. Para eliminar
+    la $y$ por debajo de la ecuación 2: $E_3 + E_2$. Queda $\begin{cases} x + y + z = 17 \\ -2y - 2z =
+    -18 \\ -3z = -18 \end{cases}$. De abajo arriba: $z = 6$, después $y = 3$ y, en la primera, $x = 8$.
+    Solución: $(x, y, z) = (8, 3, 6)$. Se plantea el [[sistema-de-ecuaciones|sistema]] $\begin{cases}
+    x + y + z = 17 \\ x - y - z = -1 \\ 2y - z = 0 \end{cases}$ con una incógnita por cada cantidad.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - E_1$. You get
+    $\begin{cases} x + y + z = 17 \\ -2y - 2z = -18 \\ 2y - z = 0 \end{cases}$. To remove $y$ below equation
+    2: $E_3 + E_2$. You get $\begin{cases} x + y + z = 17 \\ -2y - 2z = -18 \\ -3z = -18 \end{cases}$.
+    From the bottom up: $z = 6$, then $y = 3$ and, in the first equation, $x = 8$. Solution: $(x, y, z)
+    = (8, 3, 6)$. The [[sistema-de-ecuaciones|system]] $\begin{cases} x + y + z = 17 \\ x - y - z = -1
+    \\ 2y - z = 0 \end{cases}$ is set up with one unknown per quantity.'

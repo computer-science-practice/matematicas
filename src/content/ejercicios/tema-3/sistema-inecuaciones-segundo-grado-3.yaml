@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} x^2 - x - 6 > 0 \\ x < 5 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} x^2 - x - 6 > 0 \\ x < 5 \end{cases}$'
+respuesta:
+  intervalo: (-inf; -2) U (3; 5)
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: '$x^2 - x - 6 > 0$ tiene raíces $-2$ y $3$ y se cumple fuera de ellas: $(-\infty, -2) \cup (3, +\infty)$.'
+  en: '$x^2 - x - 6 > 0$ has roots $-2$ and $3$ and holds outside them: $(-\infty, -2) \cup (3, +\infty)$.'
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $x^2 - x - 6 > 0$ tiene raíces $-2$ y $3$ y se cumple fuera de ellas: $(-\infty, -2) \cup (3,
+    +\infty)$ y $x < 5$ da $x < 5$, es decir, $(-\infty, 5)$. La intersección es $(-\infty, -2) \cup (3,
+    5)$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $x^2 - x - 6 > 0$ has roots $-2$ and $3$ and holds outside them: $(-\infty, -2) \cup (3, +\infty)$
+    and $x < 5$ gives $x < 5$, that is, $(-\infty, 5)$. The intersection is $(-\infty, -2) \cup (3, 5)$.'

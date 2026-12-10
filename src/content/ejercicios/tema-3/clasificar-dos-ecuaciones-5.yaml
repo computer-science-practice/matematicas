@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: 'Clasifica el sistema: $\begin{cases} -x + 3y = 2 \\ 2x - 6y = -4 \end{cases}$'
+  en: 'Classify the system: $\begin{cases} -x + 3y = 2 \\ 2x - 6y = -4 \end{cases}$'
+opciones:
+- texto:
+    es: Compatible determinado
+    en: Consistent with a unique solution
+  porque:
+    es: Tendría una única solución.
+    en: It would have a unique solution.
+- texto:
+    es: Compatible indeterminado
+    en: Consistent with infinitely many solutions
+  correcta: true
+  porque:
+    es: Tendría infinitas soluciones.
+    en: It would have infinitely many solutions.
+- texto:
+    es: Incompatible
+    en: Inconsistent
+  porque:
+    es: Tendría ninguna solución.
+    en: It would have no solutions.
+pistas:
+- es: 'Intenta eliminar una incógnita: ¿aparece una ecuación normal, $0 = 0$ o $0 = a$ con $a \ne 0$?'
+  en: 'Try to eliminate an unknown: do you get an ordinary equation, $0 = 0$ or $0 = a$ with $a \ne 0$?'
+explicacion:
+  es: 'La segunda es la primera multiplicada por $-2$: es la misma recta. El sistema es compatible indeterminado:
+    tiene infinitas soluciones ([[clasificacion-de-sistemas|clasificación de sistemas]]).'
+  en: 'The second is the first one times $-2$: it is the same line. The system is consistent with infinitely
+    many solutions: it has infinitely many solutions ([[clasificacion-de-sistemas|classifying systems]]).'

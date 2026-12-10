@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 2x - y = 3 \\ 2x + 3y = 11 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 2x - y = 3 \\ 2x + 3y = 11 \end{cases}$'
+respuesta:
+  punto:
+  - 5/2
+  - '2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Multiplica las ecuaciones para que la $x$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $x$ has opposite coefficients, and add them.
+- es: 'Se multiplica la segunda por $-1$ para que la $x$ tenga coeficientes opuestos: $2x - y = 3$ y $-2x
+    - 3y = -11$. Al sumar, la $x$ desaparece: $-4y = -8$, así que $y = 2$.'
+  en: 'Multiply the second by $-1$ so that $x$ has opposite coefficients: $2x - y = 3$ and $-2x - 3y =
+    -11$. Adding, $x$ disappears: $-4y = -8$, so $y = 2$.'
+explicacion:
+  es: 'Por el [[metodo-de-reduccion|método de reducción]]: se multiplica la segunda por $-1$ para que
+    la $x$ tenga coeficientes opuestos: $2x - y = 3$ y $-2x - 3y = -11$. Al sumar, la $x$ desaparece:
+    $-4y = -8$, así que $y = 2$. Sustituyendo en cualquiera de las dos, $x = \dfrac{5}{2}$. La solución
+    es $(x, y) = (\dfrac{5}{2}, 2)$.'
+  en: 'By the [[metodo-de-reduccion|elimination method]]: multiply the second by $-1$ so that $x$ has
+    opposite coefficients: $2x - y = 3$ and $-2x - 3y = -11$. Adding, $x$ disappears: $-4y = -8$, so $y
+    = 2$. Substituting into either equation, $x = \dfrac{5}{2}$. The solution is $(x, y) = (\dfrac{5}{2},
+    2)$.'

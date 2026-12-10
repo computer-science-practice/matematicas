@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 7x + 3y = -1 \\ 2x + 5y = -11 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 7x + 3y = -1 \\ 2x + 5y = -11 \end{cases}$'
+respuesta:
+  punto:
+  - 28/29
+  - -75/29
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Multiplica las ecuaciones para que la $x$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $x$ has opposite coefficients, and add them.
+- es: 'Se multiplica la primera por $2$ y la segunda por $-7$ para que la $x$ tenga coeficientes opuestos:
+    $14x + 6y = -2$ y $-14x - 35y = 77$. Al sumar, la $x$ desaparece: $-29y = 75$, así que $y = -\dfrac{75}{29}$.'
+  en: 'Multiply the first by $2$ and the second by $-7$ so that $x$ has opposite coefficients: $14x +
+    6y = -2$ and $-14x - 35y = 77$. Adding, $x$ disappears: $-29y = 75$, so $y = -\dfrac{75}{29}$.'
+explicacion:
+  es: 'Por el [[metodo-de-reduccion|método de reducción]]: se multiplica la primera por $2$ y la segunda
+    por $-7$ para que la $x$ tenga coeficientes opuestos: $14x + 6y = -2$ y $-14x - 35y = 77$. Al sumar,
+    la $x$ desaparece: $-29y = 75$, así que $y = -\dfrac{75}{29}$. Sustituyendo en cualquiera de las dos,
+    $x = \dfrac{28}{29}$. La solución es $(x, y) = (\dfrac{28}{29}, -\dfrac{75}{29})$.'
+  en: 'By the [[metodo-de-reduccion|elimination method]]: multiply the first by $2$ and the second by
+    $-7$ so that $x$ has opposite coefficients: $14x + 6y = -2$ and $-14x - 35y = 77$. Adding, $x$ disappears:
+    $-29y = 75$, so $y = -\dfrac{75}{29}$. Substituting into either equation, $x = \dfrac{28}{29}$. The
+    solution is $(x, y) = (\dfrac{28}{29}, -\dfrac{75}{29})$.'

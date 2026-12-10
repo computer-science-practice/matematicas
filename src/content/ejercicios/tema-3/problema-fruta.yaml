@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: $2$ kg de manzanas y $3$ kg de naranjas cuestan $9$ €, y $4$ kg de manzanas y $1$ kg de naranjas,
+    $8$ €. ¿Cuánto cuesta el kg de cada fruta? Responde $(x, y)$ = (manzanas, naranjas).
+  en: $2$ kg of apples and $3$ kg of oranges cost $9$ €, and $4$ kg of apples and $1$ kg of oranges, $8$
+    €. How much is a kg of each fruit? Answer $(x, y)$ = (apples, oranges).
+respuesta:
+  punto:
+  - 3/2
+  - '2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Llama $x$ al precio del kg de manzanas e $y$ al de naranjas.
+  en: Let $x$ be the price per kg of apples and $y$ that of oranges.
+- es: Despeja $y$ en la segunda ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the second equation for $y$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ al precio del kg de manzanas e $y$ al de naranjas. Queda el sistema $\begin{cases} 2x
+    + 3y = 9 \\ 4x + y = 8 \end{cases}$. Por el [[metodo-de-sustitucion|método de sustitución]]: de la
+    segunda ecuación se despeja $y = -4x + 8$. Se sustituye en la primera: $3(-4x + 8) + 2x = 9$, que
+    da $x = \dfrac{3}{2}$. Volviendo a la expresión despejada, $y = 2$. La solución es $(x, y) = (\dfrac{3}{2},
+    2)$.'
+  en: 'Let $x$ be the price per kg of apples and $y$ that of oranges. This gives the system $\begin{cases}
+    2x + 3y = 9 \\ 4x + y = 8 \end{cases}$. By the [[metodo-de-sustitucion|substitution method]]: from
+    the second equation, $y = -4x + 8$. Substitute into the first: $3(-4x + 8) + 2x = 9$, which gives
+    $x = \dfrac{3}{2}$. Going back to the rearranged equation, $y = 2$. The solution is $(x, y) = (\dfrac{3}{2},
+    2)$.'

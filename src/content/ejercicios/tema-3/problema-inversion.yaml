@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-gauss
+enunciado:
+  es: Se invierten $10\,000$ € en tres fondos que rinden un $2\,\%$, un $3\,\%$ y un $5\,\%$ al año. En
+    total se ganan $380$ € al año, y en el del $5\,\%$ se invierte lo mismo que en los otros dos juntos.
+    ¿Cuánto se invierte en cada uno? Responde (2 %, 3 %, 5 %).
+  en: $10\,000$ € is invested in three funds that return $2\,\%$, $3\,\%$ and $5\,\%$ a year. The total
+    return is $380$ € a year, and the amount in the $5\,\%$ fund equals the other two together. How much
+    goes into each? Answer (2 %, 3 %, 5 %).
+respuesta:
+  punto:
+  - '2000'
+  - '3000'
+  - '5000'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - 2E_1$ y $E_3 - E_1$. Queda $\begin{cases}
+    x + y + z = 10000 \\ y + 3z = 18000 \\ -2z = -10000 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - 2E_1$ and $E_3 - E_1$. You get $\begin{cases} x + y + z
+    = 10000 \\ y + 3z = 18000 \\ -2z = -10000 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - 2E_1$ y $E_3 - E_1$. Queda $\begin{cases} x + y + z = 10000 \\ y + 3z = 18000 \\ -2z = -10000 \end{cases}$.
+    De abajo arriba: $z = 5000$, después $y = 3000$ y, en la primera, $x = 2000$. Solución: $(x, y, z)
+    = (2000, 3000, 5000)$. Se plantea el [[sistema-de-ecuaciones|sistema]] $\begin{cases} x + y + z =
+    10000 \\ 2x + 3y + 5z = 38000 \\ x + y - z = 0 \end{cases}$ con una incógnita por cada cantidad.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - 2E_1$ and $E_3
+    - E_1$. You get $\begin{cases} x + y + z = 10000 \\ y + 3z = 18000 \\ -2z = -10000 \end{cases}$. From
+    the bottom up: $z = 5000$, then $y = 3000$ and, in the first equation, $x = 2000$. Solution: $(x,
+    y, z) = (2000, 3000, 5000)$. The [[sistema-de-ecuaciones|system]] $\begin{cases} x + y + z = 10000
+    \\ 2x + 3y + 5z = 38000 \\ x + y - z = 0 \end{cases}$ is set up with one unknown per quantity.'

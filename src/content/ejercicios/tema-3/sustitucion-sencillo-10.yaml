@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} -x + 3y = 5 \\ 2x + y = 4 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} -x + 3y = 5 \\ 2x + y = 4 \end{cases}$'
+respuesta:
+  punto:
+  - '1'
+  - '2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $-1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $-1$, and substitute into the other.
+- es: De la primera ecuación se despeja $x = 3y - 5$.
+  en: From the first equation, $x = 3y - 5$.
+explicacion:
+  es: 'Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $x =
+    3y - 5$. Se sustituye en la segunda: $2(3y - 5) + y = 4$, que da $y = 2$. Volviendo a la expresión
+    despejada, $x = 1$. La solución es $(x, y) = (1, 2)$.'
+  en: 'By the [[metodo-de-sustitucion|substitution method]]: from the first equation, $x = 3y - 5$. Substitute
+    into the second: $2(3y - 5) + y = 4$, which gives $y = 2$. Going back to the rearranged equation,
+    $x = 1$. The solution is $(x, y) = (1, 2)$.'

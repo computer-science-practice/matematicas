@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 7x + 2y = 16 \\ 3x - 5y = 1 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 7x + 2y = 16 \\ 3x - 5y = 1 \end{cases}$'
+respuesta:
+  punto:
+  - '2'
+  - '1'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Multiplica las ecuaciones para que la $y$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $y$ has opposite coefficients, and add them.
+- es: 'Se multiplica la primera por $5$ y la segunda por $2$ para que la $y$ tenga coeficientes opuestos:
+    $35x + 10y = 80$ y $6x - 10y = 2$. Al sumar, la $y$ desaparece: $41x = 82$, así que $x = 2$.'
+  en: 'Multiply the first by $5$ and the second by $2$ so that $y$ has opposite coefficients: $35x + 10y
+    = 80$ and $6x - 10y = 2$. Adding, $y$ disappears: $41x = 82$, so $x = 2$.'
+explicacion:
+  es: 'Por el [[metodo-de-reduccion|método de reducción]]: se multiplica la primera por $5$ y la segunda
+    por $2$ para que la $y$ tenga coeficientes opuestos: $35x + 10y = 80$ y $6x - 10y = 2$. Al sumar,
+    la $y$ desaparece: $41x = 82$, así que $x = 2$. Sustituyendo en cualquiera de las dos, $y = 1$. La
+    solución es $(x, y) = (2, 1)$.'
+  en: 'By the [[metodo-de-reduccion|elimination method]]: multiply the first by $5$ and the second by
+    $2$ so that $y$ has opposite coefficients: $35x + 10y = 80$ and $6x - 10y = 2$. Adding, $y$ disappears:
+    $41x = 82$, so $x = 2$. Substituting into either equation, $y = 1$. The solution is $(x, y) = (2,
+    1)$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} -x^2 + 16 \ge 0 \\ x + 1 > 0 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} -x^2 + 16 \ge 0 \\ x + 1 > 0 \end{cases}$'
+respuesta:
+  intervalo: (-1; 4]
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: '$-x^2 + 16 \ge 0$ tiene raíces $-4$ y $4$ y se cumple entre ellas: $[-4, 4]$.'
+  en: '$-x^2 + 16 \ge 0$ has roots $-4$ and $4$ and holds between them: $[-4, 4]$.'
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $-x^2 + 16 \ge 0$ tiene raíces $-4$ y $4$ y se cumple entre ellas: $[-4, 4]$ y $x + 1 > 0$
+    da $x > -1$, es decir, $(-1, +\infty)$. La intersección es $(-1, 4]$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $-x^2 + 16 \ge 0$ has roots $-4$ and $4$ and holds between them: $[-4, 4]$ and $x + 1 > 0$ gives $x
+    > -1$, that is, $(-1, +\infty)$. The intersection is $(-1, 4]$.'

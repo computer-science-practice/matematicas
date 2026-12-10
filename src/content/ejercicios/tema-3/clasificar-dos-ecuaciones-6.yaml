@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: 'Clasifica el sistema: $\begin{cases} 2x + 5y = 1 \\ 2x - 5y = 1 \end{cases}$'
+  en: 'Classify the system: $\begin{cases} 2x + 5y = 1 \\ 2x - 5y = 1 \end{cases}$'
+opciones:
+- texto:
+    es: Compatible determinado
+    en: Consistent with a unique solution
+  correcta: true
+  porque:
+    es: Tendría una única solución.
+    en: It would have a unique solution.
+- texto:
+    es: Compatible indeterminado
+    en: Consistent with infinitely many solutions
+  porque:
+    es: Tendría infinitas soluciones.
+    en: It would have infinitely many solutions.
+- texto:
+    es: Incompatible
+    en: Inconsistent
+  porque:
+    es: Tendría ninguna solución.
+    en: It would have no solutions.
+pistas:
+- es: 'Intenta eliminar una incógnita: ¿aparece una ecuación normal, $0 = 0$ o $0 = a$ con $a \ne 0$?'
+  en: 'Try to eliminate an unknown: do you get an ordinary equation, $0 = 0$ or $0 = a$ with $a \ne 0$?'
+explicacion:
+  es: 'Al sumarlas queda $4x = 2$: una única $x$ y, con ella, una única $y$. El sistema es compatible
+    determinado: tiene una única solución ([[clasificacion-de-sistemas|clasificación de sistemas]]).'
+  en: 'Adding them gives $4x = 2$: a single $x$ and, with it, a single $y$. The system is consistent with
+    a unique solution: it has a unique solution ([[clasificacion-de-sistemas|classifying systems]]).'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} -2x < 6 \\ x^2 - 2x - 8 \le 0 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} -2x < 6 \\ x^2 - 2x - 8 \le 0 \end{cases}$'
+respuesta:
+  intervalo: '[-2; 4]'
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: $-2x < 6$ da $x > -3$, es decir, $(-3, +\infty)$.
+  en: $-2x < 6$ gives $x > -3$, that is, $(-3, +\infty)$.
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $-2x < 6$ da $x > -3$, es decir, $(-3, +\infty)$ y $x^2 - 2x - 8 \le 0$ tiene raíces $-2$ y
+    $4$ y se cumple entre ellas: $[-2, 4]$. La intersección es $[-2, 4]$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $-2x < 6$ gives $x > -3$, that is, $(-3, +\infty)$ and $x^2 - 2x - 8 \le 0$ has roots $-2$ and $4$
+    and holds between them: $[-2, 4]$. The intersection is $[-2, 4]$.'

@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-gauss
+- sistema-de-ecuaciones
+enunciado:
+  es: 'Resuelve por el método de Gauss: $\begin{cases} x + y - z = 0 \\ x - 2y + z = 3 \\ 2x + y + 2z
+    = 11 \end{cases}$'
+  en: 'Solve by Gaussian elimination: $\begin{cases} x + y - z = 0 \\ x - 2y + z = 3 \\ 2x + y + 2z =
+    11 \end{cases}$'
+respuesta:
+  punto:
+  - '2'
+  - '1'
+  - '3'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - E_1$ y $E_3 - 2E_1$. Queda $\begin{cases}
+    x + y - z = 0 \\ -3y + 2z = 3 \\ -y + 4z = 11 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - E_1$ and $E_3 - 2E_1$. You get $\begin{cases} x + y - z
+    = 0 \\ -3y + 2z = 3 \\ -y + 4z = 11 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - E_1$ y $E_3 - 2E_1$. Queda $\begin{cases} x + y - z = 0 \\ -3y + 2z = 3 \\ -y + 4z = 11 \end{cases}$.
+    Para eliminar la $y$ por debajo de la ecuación 2: $3E_3 - E_2$. Queda $\begin{cases} x + y - z = 0
+    \\ -3y + 2z = 3 \\ 10z = 30 \end{cases}$. De abajo arriba: $z = 3$, después $y = 1$ y, en la primera,
+    $x = 2$. Solución: $(x, y, z) = (2, 1, 3)$.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - E_1$ and $E_3
+    - 2E_1$. You get $\begin{cases} x + y - z = 0 \\ -3y + 2z = 3 \\ -y + 4z = 11 \end{cases}$. To remove
+    $y$ below equation 2: $3E_3 - E_2$. You get $\begin{cases} x + y - z = 0 \\ -3y + 2z = 3 \\ 10z =
+    30 \end{cases}$. From the bottom up: $z = 3$, then $y = 1$ and, in the first equation, $x = 2$. Solution:
+    $(x, y, z) = (2, 1, 3)$.'

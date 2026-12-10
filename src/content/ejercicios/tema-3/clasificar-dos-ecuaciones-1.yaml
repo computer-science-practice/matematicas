@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: 'Clasifica el sistema: $\begin{cases} x + y = 3 \\ x + y = 7 \end{cases}$'
+  en: 'Classify the system: $\begin{cases} x + y = 3 \\ x + y = 7 \end{cases}$'
+opciones:
+- texto:
+    es: Compatible determinado
+    en: Consistent with a unique solution
+  porque:
+    es: Tendría una única solución.
+    en: It would have a unique solution.
+- texto:
+    es: Compatible indeterminado
+    en: Consistent with infinitely many solutions
+  porque:
+    es: Tendría infinitas soluciones.
+    en: It would have infinitely many solutions.
+- texto:
+    es: Incompatible
+    en: Inconsistent
+  correcta: true
+  porque:
+    es: Tendría ninguna solución.
+    en: It would have no solutions.
+pistas:
+- es: 'Intenta eliminar una incógnita: ¿aparece una ecuación normal, $0 = 0$ o $0 = a$ con $a \ne 0$?'
+  en: 'Try to eliminate an unknown: do you get an ordinary equation, $0 = 0$ or $0 = a$ with $a \ne 0$?'
+explicacion:
+  es: 'Los primeros miembros son iguales y los segundos no: $x + y$ no puede valer $3$ y $7$ a la vez.
+    Son rectas paralelas. El sistema es incompatible: tiene ninguna solución ([[clasificacion-de-sistemas|clasificación
+    de sistemas]]).'
+  en: 'The left-hand sides are equal and the right-hand sides are not: $x + y$ cannot be $3$ and $7$ at
+    once. They are parallel lines. The system is inconsistent: it has no solutions ([[clasificacion-de-sistemas|classifying
+    systems]]).'

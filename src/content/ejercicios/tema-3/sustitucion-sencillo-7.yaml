@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} x - y = -1 \\ 2x + 3y = 13 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} x - y = -1 \\ 2x + 3y = 13 \end{cases}$'
+respuesta:
+  punto:
+  - '2'
+  - '3'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+- es: De la primera ecuación se despeja $x = y - 1$.
+  en: From the first equation, $x = y - 1$.
+explicacion:
+  es: 'Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $x =
+    y - 1$. Se sustituye en la segunda: $2(y - 1) + 3y = 13$, que da $y = 3$. Volviendo a la expresión
+    despejada, $x = 2$. La solución es $(x, y) = (2, 3)$.'
+  en: 'By the [[metodo-de-sustitucion|substitution method]]: from the first equation, $x = y - 1$. Substitute
+    into the second: $2(y - 1) + 3y = 13$, which gives $y = 3$. Going back to the rearranged equation,
+    $x = 2$. The solution is $(x, y) = (2, 3)$.'

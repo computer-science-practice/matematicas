@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-gauss
+- clasificacion-de-sistemas
+enunciado:
+  es: ¿Para qué valor de $m$ es compatible el sistema $\begin{cases} x + 2y + z = 4 \\ 3x - y + 2z = 3
+    \\ 7x + 5z = m \end{cases}$? (Para ese valor tiene infinitas soluciones.)
+  en: For what value of $m$ is the system $\begin{cases} x + 2y + z = 4 \\ 3x - y + 2z = 3 \\ 7x + 5z
+    = m \end{cases}$ consistent? (For that value it has infinitely many solutions.)
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: Busca una combinación de las dos primeras ecuaciones que dé los coeficientes de la tercera.
+  en: Look for a combination of the first two equations that gives the coefficients of the third.
+- es: Prueba con $E_1 + 2E_2$.
+  en: Try $E_1 + 2E_2$.
+explicacion:
+  es: Los coeficientes de la tercera son los de $E_1 + 2E_2$, que vale $7x + 5z = 10$. Al restar, el [[metodo-de-gauss|método
+    de Gauss]] deja $0 = m - 10$. Si $m = 10$, la tercera sobra y el sistema es [[clasificacion-de-sistemas|compatible
+    indeterminado]]; si no, es incompatible.
+  en: The coefficients of the third are those of $E_1 + 2E_2$, which is $7x + 5z = 10$. Subtracting, [[metodo-de-gauss|Gaussian
+    elimination]] leaves $0 = m - 10$. If $m = 10$, the third is redundant and the system is [[clasificacion-de-sistemas|consistent
+    with infinitely many solutions]]; otherwise it is inconsistent.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} 2x \ge -4 \\ x + 3 < 5 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} 2x \ge -4 \\ x + 3 < 5 \end{cases}$'
+respuesta:
+  intervalo: '[-2; 2)'
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: $2x \ge -4$ da $x \ge -2$, es decir, $[-2, +\infty)$.
+  en: $2x \ge -4$ gives $x \ge -2$, that is, $[-2, +\infty)$.
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $2x \ge -4$ da $x \ge -2$, es decir, $[-2, +\infty)$ y $x + 3 < 5$ da $x < 2$, es decir, $(-\infty,
+    2)$. La intersección es $[-2, 2)$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $2x \ge -4$ gives $x \ge -2$, that is, $[-2, +\infty)$ and $x + 3 < 5$ gives $x < 2$, that is, $(-\infty,
+    2)$. The intersection is $[-2, 2)$.'

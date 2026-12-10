@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: ¿Para qué valor de $m$ el sistema $\begin{cases} 2x - y = 3 \\ 8x - 4y = m \end{cases}$ tiene infinitas
+    soluciones? (Para cualquier otro valor es incompatible.)
+  en: For what value of $m$ does the system $\begin{cases} 2x - y = 3 \\ 8x - 4y = m \end{cases}$ have
+    infinitely many solutions? (For any other value it is inconsistent.)
+respuesta:
+  valor: '12'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: Los coeficientes de la segunda ecuación son los de la primera multiplicados por $4$.
+  en: The coefficients of the second equation are those of the first times $4$.
+- es: Para que las dos digan lo mismo, el término independiente también tiene que estar multiplicado por
+    ese número.
+  en: For both to say the same thing, the constant term must be multiplied by that number too.
+explicacion:
+  es: La segunda tiene los coeficientes de la primera por $4$. Si $m = 4 \cdot 3 = 12$, es la misma ecuación
+    y el sistema es [[clasificacion-de-sistemas|compatible indeterminado]]; si no, al restar $4$ veces
+    la primera sale $0 = m - 12$, una contradicción, y es incompatible.
+  en: The second has the coefficients of the first times $4$. If $m = 4 \cdot 3 = 12$, it is the same
+    equation and the system is [[clasificacion-de-sistemas|consistent with infinitely many solutions]];
+    otherwise, subtracting $4$ times the first gives $0 = m - 12$, a contradiction, and it is inconsistent.

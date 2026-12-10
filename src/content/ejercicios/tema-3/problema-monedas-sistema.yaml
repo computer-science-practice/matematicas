@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Tengo $14$ monedas de $1$ y de $2$ euros, en total $23$ euros. ¿Cuántas tengo de cada tipo? Responde
+    $(x, y)$ = (1 €, 2 €).
+  en: I have $14$ coins worth $1$ and $2$ euros, $23$ euros in total. How many of each do I have? Answer
+    $(x, y)$ = (1 €, 2 €).
+respuesta:
+  punto:
+  - '5'
+  - '9'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Llama $x$ a las de $1$ euro e $y$ a las de $2$.
+  en: Let $x$ be the $1$-euro coins and $y$ the $2$-euro ones.
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ a las de $1$ euro e $y$ a las de $2$. Queda el sistema $\begin{cases} x + y = 14 \\ x
+    + 2y = 23 \end{cases}$. Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación
+    se despeja $x = -y + 14$. Se sustituye en la segunda: $(-y + 14) + 2y = 23$, que da $y = 9$. Volviendo
+    a la expresión despejada, $x = 5$. La solución es $(x, y) = (5, 9)$.'
+  en: 'Let $x$ be the $1$-euro coins and $y$ the $2$-euro ones. This gives the system $\begin{cases} x
+    + y = 14 \\ x + 2y = 23 \end{cases}$. By the [[metodo-de-sustitucion|substitution method]]: from the
+    first equation, $x = -y + 14$. Substitute into the second: $(-y + 14) + 2y = 23$, which gives $y =
+    9$. Going back to the rearranged equation, $x = 5$. The solution is $(x, y) = (5, 9)$.'

@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- clasificacion-de-sistemas
+- sistema-de-ecuaciones
+enunciado:
+  es: El sistema $\begin{cases} x - 3y = 1 \\ -2x + 6y = -2 \end{cases}$ tiene infinitas soluciones. Tomando
+    $y = t$ como parámetro, escribe las soluciones $(x, y)$ en función de $t$.
+  en: The system $\begin{cases} x - 3y = 1 \\ -2x + 6y = -2 \end{cases}$ has infinitely many solutions.
+    Taking $y = t$ as the parameter, write the solutions $(x, y)$ in terms of $t$.
+respuesta:
+  punto:
+  - 3t + 1
+  - t
+variables:
+- t
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'La segunda ecuación es la primera multiplicada por $-2$: solo cuenta una.'
+  en: 'The second equation is the first one times $-2$: only one counts.'
+- es: En $x - 3y = 1$, pon $y = t$ y despeja $x$.
+  en: In $x - 3y = 1$, put $y = t$ and solve for $x$.
+explicacion:
+  es: 'Es un sistema [[clasificacion-de-sistemas|compatible indeterminado]]: la segunda ecuación es la
+    primera por $-2$. Con $y = t$, de $x - 3y = 1$ sale $x = 3t + 1$. Las soluciones son $(3t + 1, t)$
+    para cualquier número $t$.'
+  en: 'It is a [[clasificacion-de-sistemas|consistent system with infinitely many solutions]]: the second
+    equation is the first times $-2$. With $y = t$, $x - 3y = 1$ gives $x = 3t + 1$. The solutions are
+    $(3t + 1, t)$ for any number $t$.'

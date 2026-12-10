@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} x + 3 = 2(y - 1) \\ 4x + y = 7 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} x + 3 = 2(y - 1) \\ 4x + y = 7 \end{cases}$'
+respuesta:
+  punto:
+  - '1'
+  - '3'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Ordena primero el sistema: quita denominadores y paréntesis, y deja las incógnitas a la izquierda.'
+  en: 'Tidy up the system first: clear denominators and brackets, and leave the unknowns on the left.'
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'La primera ordenada: $x - 2y = -5$. Por el [[metodo-de-sustitucion|método de sustitución]]: de
+    la primera ecuación se despeja $x = 2y - 5$. Se sustituye en la segunda: $4(2y - 5) + y = 7$, que
+    da $y = 3$. Volviendo a la expresión despejada, $x = 1$. La solución es $(x, y) = (1, 3)$.'
+  en: 'The first rearranged: $x - 2y = -5$. By the [[metodo-de-sustitucion|substitution method]]: from
+    the first equation, $x = 2y - 5$. Substitute into the second: $4(2y - 5) + y = 7$, which gives $y
+    = 3$. Going back to the rearranged equation, $x = 1$. The solution is $(x, y) = (1, 3)$.'

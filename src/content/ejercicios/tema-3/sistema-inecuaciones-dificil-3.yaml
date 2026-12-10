@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} x - 3 > 0 \\ x^2 - x - 2 < 0 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} x - 3 > 0 \\ x^2 - x - 2 < 0 \end{cases}$'
+respuesta:
+  intervalo: ∅
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: $x - 3 > 0$ da $x > 3$, es decir, $(3, +\infty)$.
+  en: $x - 3 > 0$ gives $x > 3$, that is, $(3, +\infty)$.
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $x - 3 > 0$ da $x > 3$, es decir, $(3, +\infty)$ y $x^2 - x - 2 < 0$ tiene raíces $-1$ y $2$
+    y se cumple entre ellas: $(-1, 2)$. No tienen ningún número en común: el sistema no tiene solución.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $x - 3 > 0$ gives $x > 3$, that is, $(3, +\infty)$ and $x^2 - x - 2 < 0$ has roots $-1$ and $2$ and
+    holds between them: $(-1, 2)$. They have no number in common: the system has no solution.'

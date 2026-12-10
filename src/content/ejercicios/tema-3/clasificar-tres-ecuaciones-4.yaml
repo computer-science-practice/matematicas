@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: 'Clasifica el sistema: $\begin{cases} 2x - y + z = 1 \\ 4x - 2y + 2z = 3 \\ x + y + z = 2 \end{cases}$'
+  en: 'Classify the system: $\begin{cases} 2x - y + z = 1 \\ 4x - 2y + 2z = 3 \\ x + y + z = 2 \end{cases}$'
+opciones:
+- texto:
+    es: Compatible determinado
+    en: Consistent with a unique solution
+  porque:
+    es: Tendría una única solución.
+    en: It would have a unique solution.
+- texto:
+    es: Compatible indeterminado
+    en: Consistent with infinitely many solutions
+  porque:
+    es: Tendría infinitas soluciones.
+    en: It would have infinitely many solutions.
+- texto:
+    es: Incompatible
+    en: Inconsistent
+  correcta: true
+  porque:
+    es: Tendría ninguna solución.
+    en: It would have no solutions.
+pistas:
+- es: 'Intenta eliminar una incógnita: ¿aparece una ecuación normal, $0 = 0$ o $0 = a$ con $a \ne 0$?'
+  en: 'Try to eliminate an unknown: do you get an ordinary equation, $0 = 0$ or $0 = a$ with $a \ne 0$?'
+explicacion:
+  es: 'La segunda ecuación tiene los coeficientes de la primera multiplicados por $2$, pero el término
+    independiente no: $2 \cdot 1 \ne 3$. El sistema es incompatible: tiene ninguna solución ([[clasificacion-de-sistemas|clasificación
+    de sistemas]]).'
+  en: 'The second equation has the coefficients of the first times $2$, but not the constant term: $2
+    \cdot 1 \ne 3$. The system is inconsistent: it has no solutions ([[clasificacion-de-sistemas|classifying
+    systems]]).'

@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} \dfrac{x}{3} - \dfrac{y}{4} = 1 \\[2mm] \dfrac{x}{2} + \dfrac{y}{2}
+    = 5 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} \dfrac{x}{3} - \dfrac{y}{4} = 1 \\[2mm] \dfrac{x}{2} + \dfrac{y}{2}
+    = 5 \end{cases}$'
+respuesta:
+  punto:
+  - '6'
+  - '4'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Ordena primero el sistema: quita denominadores y paréntesis, y deja las incógnitas a la izquierda.'
+  en: 'Tidy up the system first: clear denominators and brackets, and leave the unknowns on the left.'
+- es: Despeja $x$ en la segunda ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the second equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'La primera por $12$: $4x - 3y = 12$; la segunda por $2$: $x + y = 10$. Por el [[metodo-de-sustitucion|método
+    de sustitución]]: de la segunda ecuación se despeja $x = -y + 10$. Se sustituye en la primera: $4(-y
+    + 10) - 3y = 12$, que da $y = 4$. Volviendo a la expresión despejada, $x = 6$. La solución es $(x,
+    y) = (6, 4)$.'
+  en: 'The first times $12$: $4x - 3y = 12$; the second times $2$: $x + y = 10$. By the [[metodo-de-sustitucion|substitution
+    method]]: from the second equation, $x = -y + 10$. Substitute into the first: $4(-y + 10) - 3y = 12$,
+    which gives $y = 4$. Going back to the rearranged equation, $x = 6$. The solution is $(x, y) = (6,
+    4)$.'

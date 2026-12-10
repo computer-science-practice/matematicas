@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-gauss
+enunciado:
+  es: La suma de tres números es $14$. El primero es el doble del segundo, y el tercero es la suma de
+    los otros dos menos $4$. ¿Cuáles son? Responde (primero, segundo, tercero).
+  en: Three numbers add up to $14$. The first is twice the second, and the third is the sum of the other
+    two minus $4$. What are they? Answer (first, second, third).
+respuesta:
+  punto:
+  - '6'
+  - '3'
+  - '5'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - E_1$ y $E_3 - E_1$. Queda $\begin{cases}
+    x + y + z = 14 \\ -3y - z = -14 \\ -2z = -10 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - E_1$ and $E_3 - E_1$. You get $\begin{cases} x + y + z =
+    14 \\ -3y - z = -14 \\ -2z = -10 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - E_1$ y $E_3 - E_1$. Queda $\begin{cases} x + y + z = 14 \\ -3y - z = -14 \\ -2z = -10 \end{cases}$.
+    De abajo arriba: $z = 5$, después $y = 3$ y, en la primera, $x = 6$. Solución: $(x, y, z) = (6, 3,
+    5)$. Se plantea el [[sistema-de-ecuaciones|sistema]] $\begin{cases} x + y + z = 14 \\ x - 2y = 0 \\
+    x + y - z = 4 \end{cases}$ con una incógnita por cada cantidad.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - E_1$ and $E_3
+    - E_1$. You get $\begin{cases} x + y + z = 14 \\ -3y - z = -14 \\ -2z = -10 \end{cases}$. From the
+    bottom up: $z = 5$, then $y = 3$ and, in the first equation, $x = 6$. Solution: $(x, y, z) = (6, 3,
+    5)$. The [[sistema-de-ecuaciones|system]] $\begin{cases} x + y + z = 14 \\ x - 2y = 0 \\ x + y - z
+    = 4 \end{cases}$ is set up with one unknown per quantity.'

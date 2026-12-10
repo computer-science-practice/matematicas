@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} x \ge 0 \\ 3x \le 12 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} x \ge 0 \\ 3x \le 12 \end{cases}$'
+respuesta:
+  intervalo: '[0; 4]'
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: $x \ge 0$ da $x \ge 0$, es decir, $[0, +\infty)$.
+  en: $x \ge 0$ gives $x \ge 0$, that is, $[0, +\infty)$.
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $x \ge 0$ da $x \ge 0$, es decir, $[0, +\infty)$ y $3x \le 12$ da $x \le 4$, es decir, $(-\infty,
+    4]$. La intersección es $[0, 4]$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $x \ge 0$ gives $x \ge 0$, that is, $[0, +\infty)$ and $3x \le 12$ gives $x \le 4$, that is, $(-\infty,
+    4]$. The intersection is $[0, 4]$.'

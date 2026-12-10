@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} x^2 - 4 \ge 0 \\ x^2 - 6x + 5 \le 0 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} x^2 - 4 \ge 0 \\ x^2 - 6x + 5 \le 0 \end{cases}$'
+respuesta:
+  intervalo: '[2; 5]'
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: '$x^2 - 4 \ge 0$ tiene raíces $-2$ y $2$ y se cumple fuera de ellas: $(-\infty, -2] \cup [2, +\infty)$.'
+  en: '$x^2 - 4 \ge 0$ has roots $-2$ and $2$ and holds outside them: $(-\infty, -2] \cup [2, +\infty)$.'
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $x^2 - 4 \ge 0$ tiene raíces $-2$ y $2$ y se cumple fuera de ellas: $(-\infty, -2] \cup [2,
+    +\infty)$ y $x^2 - 6x + 5 \le 0$ tiene raíces $1$ y $5$ y se cumple entre ellas: $[1, 5]$. La intersección
+    es $[2, 5]$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $x^2 - 4 \ge 0$ has roots $-2$ and $2$ and holds outside them: $(-\infty, -2] \cup [2, +\infty)$ and
+    $x^2 - 6x + 5 \le 0$ has roots $1$ and $5$ and holds between them: $[1, 5]$. The intersection is $[2,
+    5]$.'

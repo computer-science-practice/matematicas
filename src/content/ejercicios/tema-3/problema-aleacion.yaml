@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Se funden dos lingotes de plata, uno de ley $0{,}7$ (un $70\,\%$ de plata) y otro de ley $0{,}9$,
+    para obtener $5$ kg de ley $0{,}82$. ¿Cuántos kg de cada uno se usan? Responde $(x, y)$ = (ley 0,7,
+    ley 0,9).
+  en: Two silver bars are melted together, one $0{,}7$ fine ($70\,\%$ silver) and the other $0{,}9$ fine,
+    to get $5$ kg of $0{,}82$ fineness. How many kg of each are used? Answer $(x, y)$ = (0.7 fine, 0.9
+    fine).
+respuesta:
+  punto:
+  - '2'
+  - '3'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Llama $x$ e $y$ a los kg de cada lingote: $x + y = 5$ y $0{,}7x + 0{,}9y = 0{,}82 \cdot 5 = 4{,}1$,
+    que por $10$ es $7x + 9y = 41$.'
+  en: 'Let $x$ and $y$ be the kg of each bar: $x + y = 5$ and $0{,}7x + 0{,}9y = 0{,}82 \cdot 5 = 4{,}1$,
+    which times $10$ is $7x + 9y = 41$.'
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ e $y$ a los kg de cada lingote: $x + y = 5$ y $0{,}7x + 0{,}9y = 0{,}82 \cdot 5 = 4{,}1$,
+    que por $10$ es $7x + 9y = 41$. Queda $\begin{cases} x + y = 5 \\ 7x + 9y = 41 \end{cases}$. Por el
+    [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $x = -y + 5$. Se
+    sustituye en la segunda: $7(-y + 5) + 9y = 41$, que da $y = 3$. Volviendo a la expresión despejada,
+    $x = 2$. La solución es $(x, y) = (2, 3)$.'
+  en: 'Let $x$ and $y$ be the kg of each bar: $x + y = 5$ and $0{,}7x + 0{,}9y = 0{,}82 \cdot 5 = 4{,}1$,
+    which times $10$ is $7x + 9y = 41$. This gives $\begin{cases} x + y = 5 \\ 7x + 9y = 41 \end{cases}$.
+    By the [[metodo-de-sustitucion|substitution method]]: from the first equation, $x = -y + 5$. Substitute
+    into the second: $7(-y + 5) + 9y = 41$, which gives $y = 3$. Going back to the rearranged equation,
+    $x = 2$. The solution is $(x, y) = (2, 3)$.'

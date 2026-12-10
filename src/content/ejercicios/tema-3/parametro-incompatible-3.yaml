@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: ¿Para qué valor de $m$ el sistema $\begin{cases} 3x + y = 2 \\ -6x - 2y = m \end{cases}$ tiene infinitas
+    soluciones? (Para cualquier otro valor es incompatible.)
+  en: For what value of $m$ does the system $\begin{cases} 3x + y = 2 \\ -6x - 2y = m \end{cases}$ have
+    infinitely many solutions? (For any other value it is inconsistent.)
+respuesta:
+  valor: '-4'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: Los coeficientes de la segunda ecuación son los de la primera multiplicados por $-2$.
+  en: The coefficients of the second equation are those of the first times $-2$.
+- es: Para que las dos digan lo mismo, el término independiente también tiene que estar multiplicado por
+    ese número.
+  en: For both to say the same thing, the constant term must be multiplied by that number too.
+explicacion:
+  es: La segunda tiene los coeficientes de la primera por $-2$. Si $m = -2 \cdot 2 = -4$, es la misma
+    ecuación y el sistema es [[clasificacion-de-sistemas|compatible indeterminado]]; si no, al restar
+    $-2$ veces la primera sale $0 = m - (-4)$, una contradicción, y es incompatible.
+  en: The second has the coefficients of the first times $-2$. If $m = -2 \cdot 2 = -4$, it is the same
+    equation and the system is [[clasificacion-de-sistemas|consistent with infinitely many solutions]];
+    otherwise, subtracting $-2$ times the first gives $0 = m - (-4)$, a contradiction, and it is inconsistent.

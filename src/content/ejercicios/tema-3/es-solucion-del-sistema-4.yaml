@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+enunciado:
+  es: ¿Cuál de estos pares $(x, y)$ es solución del sistema $\begin{cases} x + 4y = 6 \\ 2x - y = 3 \end{cases}$?
+  en: Which of these pairs $(x, y)$ is a solution of the system $\begin{cases} x + 4y = 6 \\ 2x - y =
+    3 \end{cases}$?
+opciones:
+- texto:
+    es: El par $(2, 1)$
+    en: The pair $(2, 1)$
+  correcta: true
+  porque:
+    es: 'Primera: $6 = 6$; segunda: $3 = 3$.'
+    en: 'First: $6 = 6$; second: $3 = 3$.'
+- texto:
+    es: El par $(6, 0)$
+    en: The pair $(6, 0)$
+  porque:
+    es: 'Primera: $6 = 6$; segunda: $12 \ne 3$.'
+    en: 'First: $6 = 6$; second: $12 \ne 3$.'
+- texto:
+    es: El par $(1, 1)$
+    en: The pair $(1, 1)$
+  porque:
+    es: 'Primera: $5 \ne 6$; segunda: $1 \ne 3$.'
+    en: 'First: $5 \ne 6$; second: $1 \ne 3$.'
+pistas:
+- es: 'Sustituye cada par en las dos ecuaciones: tiene que cumplir las dos a la vez.'
+  en: 'Substitute each pair into both equations: it has to satisfy both at once.'
+explicacion:
+  es: Una solución de un [[sistema-de-ecuaciones|sistema]] hace ciertas todas las ecuaciones a la vez.
+    Solo $(2, 1)$ cumple las dos; un par que cumple solo una no sirve.
+  en: A solution of a [[sistema-de-ecuaciones|system]] makes every equation true at once. Only $(2, 1)$
+    satisfies both; a pair that satisfies just one is no good.

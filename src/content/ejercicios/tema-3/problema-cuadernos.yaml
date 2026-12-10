@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Un cuaderno y un bolígrafo cuestan juntos $3{,}20$ €, y el cuaderno cuesta $2$ € más que el bolígrafo.
+    ¿Cuánto cuesta cada uno? Responde $(x, y)$ = (cuaderno, bolígrafo).
+  en: A notebook and a pen cost $3{,}20$ € together, and the notebook costs $2$ € more than the pen. How
+    much does each cost? Answer $(x, y)$ = (notebook, pen).
+respuesta:
+  punto:
+  - 13/5
+  - 3/5
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Llama $x$ al precio del cuaderno e $y$ al del bolígrafo.
+  en: Let $x$ be the price of the notebook and $y$ that of the pen.
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ al precio del cuaderno e $y$ al del bolígrafo. Queda el sistema $\begin{cases} x + y
+    = \frac{16}{5} \\ x - y = 2 \end{cases}$. Por el [[metodo-de-sustitucion|método de sustitución]]:
+    de la primera ecuación se despeja $x = -y + \frac{16}{5}$. Se sustituye en la segunda: $(-y + \frac{16}{5})
+    - y = 2$, que da $y = \dfrac{3}{5}$. Volviendo a la expresión despejada, $x = \dfrac{13}{5}$. La solución
+    es $(x, y) = (\dfrac{13}{5}, \dfrac{3}{5})$.'
+  en: 'Let $x$ be the price of the notebook and $y$ that of the pen. This gives the system $\begin{cases}
+    x + y = \frac{16}{5} \\ x - y = 2 \end{cases}$. By the [[metodo-de-sustitucion|substitution method]]:
+    from the first equation, $x = -y + \frac{16}{5}$. Substitute into the second: $(-y + \frac{16}{5})
+    - y = 2$, which gives $y = \dfrac{3}{5}$. Going back to the rearranged equation, $x = \dfrac{13}{5}$.
+    The solution is $(x, y) = (\dfrac{13}{5}, \dfrac{3}{5})$.'

@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Una empresa paga $1200$ € a cada técnico y $900$ € a cada ayudante. Tiene $15$ empleados y paga
+    en total $15\,600$ € al mes. ¿Cuántos técnicos y cuántos ayudantes tiene? Responde $(x, y)$ = (técnicos,
+    ayudantes).
+  en: A company pays $1200$ € to each technician and $900$ € to each assistant. It has $15$ employees
+    and pays $15\,600$ € a month in total. How many technicians and how many assistants does it have?
+    Answer $(x, y)$ = (technicians, assistants).
+respuesta:
+  punto:
+  - '7'
+  - '8'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Llama $x$ a los técnicos e $y$ a los ayudantes: $x + y = 15$ y $1200x + 900y = 15\,600$, que dividida
+    entre $300$ es $4x + 3y = 52$.'
+  en: 'Let $x$ be the technicians and $y$ the assistants: $x + y = 15$ and $1200x + 900y = 15\,600$, which
+    divided by $300$ is $4x + 3y = 52$.'
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ a los técnicos e $y$ a los ayudantes: $x + y = 15$ y $1200x + 900y = 15\,600$, que dividida
+    entre $300$ es $4x + 3y = 52$. Queda $\begin{cases} x + y = 15 \\ 4x + 3y = 52 \end{cases}$. Por el
+    [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $x = -y + 15$.
+    Se sustituye en la segunda: $4(-y + 15) + 3y = 52$, que da $y = 8$. Volviendo a la expresión despejada,
+    $x = 7$. La solución es $(x, y) = (7, 8)$.'
+  en: 'Let $x$ be the technicians and $y$ the assistants: $x + y = 15$ and $1200x + 900y = 15\,600$, which
+    divided by $300$ is $4x + 3y = 52$. This gives $\begin{cases} x + y = 15 \\ 4x + 3y = 52 \end{cases}$.
+    By the [[metodo-de-sustitucion|substitution method]]: from the first equation, $x = -y + 15$. Substitute
+    into the second: $4(-y + 15) + 3y = 52$, which gives $y = 8$. Going back to the rearranged equation,
+    $x = 7$. The solution is $(x, y) = (7, 8)$.'

@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 4x - 3y = -6 \\ 6x + 5y = 10 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 4x - 3y = -6 \\ 6x + 5y = 10 \end{cases}$'
+respuesta:
+  punto:
+  - '0'
+  - '2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Multiplica las ecuaciones para que la $x$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $x$ has opposite coefficients, and add them.
+- es: 'Se multiplica la primera por $3$ y la segunda por $-2$ para que la $x$ tenga coeficientes opuestos:
+    $12x - 9y = -18$ y $-12x - 10y = -20$. Al sumar, la $x$ desaparece: $-19y = -38$, así que $y = 2$.'
+  en: 'Multiply the first by $3$ and the second by $-2$ so that $x$ has opposite coefficients: $12x -
+    9y = -18$ and $-12x - 10y = -20$. Adding, $x$ disappears: $-19y = -38$, so $y = 2$.'
+explicacion:
+  es: 'Por el [[metodo-de-reduccion|método de reducción]]: se multiplica la primera por $3$ y la segunda
+    por $-2$ para que la $x$ tenga coeficientes opuestos: $12x - 9y = -18$ y $-12x - 10y = -20$. Al sumar,
+    la $x$ desaparece: $-19y = -38$, así que $y = 2$. Sustituyendo en cualquiera de las dos, $x = 0$.
+    La solución es $(x, y) = (0, 2)$.'
+  en: 'By the [[metodo-de-reduccion|elimination method]]: multiply the first by $3$ and the second by
+    $-2$ so that $x$ has opposite coefficients: $12x - 9y = -18$ and $-12x - 10y = -20$. Adding, $x$ disappears:
+    $-19y = -38$, so $y = 2$. Substituting into either equation, $x = 0$. The solution is $(x, y) = (0,
+    2)$.'

@@ -1,0 +1,43 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-gauss
+enunciado:
+  es: Una dieta combina tres alimentos A, B y C. Por cada $100$ g, aportan $2$, $1$ y $3$ unidades de
+    proteína, $1$, $2$ y $1$ de grasa y $3$, $1$ y $2$ de hidratos. Se quieren $10$ de proteína, $9$ de
+    grasa y $11$ de hidratos. ¿Cuántos cientos de gramos de cada alimento hacen falta? Responde (A, B,
+    C).
+  en: A diet combines three foods A, B and C. Per $100$ g, they provide $2$, $1$ and $3$ units of protein,
+    $1$, $2$ and $1$ of fat and $3$, $1$ and $2$ of carbohydrate. You want $10$ of protein, $9$ of fat
+    and $11$ of carbohydrate. How many hundreds of grams of each food are needed? Answer (A, B, C).
+respuesta:
+  punto:
+  - '2'
+  - '3'
+  - '1'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $2E_2 - E_1$ y $2E_3 - 3E_1$. Queda $\begin{cases}
+    2x + y + 3z = 10 \\ 3y - z = 8 \\ -y - 5z = -8 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $2E_2 - E_1$ and $2E_3 - 3E_1$. You get $\begin{cases} 2x + y +
+    3z = 10 \\ 3y - z = 8 \\ -y - 5z = -8 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $2E_2
+    - E_1$ y $2E_3 - 3E_1$. Queda $\begin{cases} 2x + y + 3z = 10 \\ 3y - z = 8 \\ -y - 5z = -8 \end{cases}$.
+    Para eliminar la $y$ por debajo de la ecuación 2: $3E_3 + E_2$. Queda $\begin{cases} 2x + y + 3z =
+    10 \\ 3y - z = 8 \\ -16z = -16 \end{cases}$. De abajo arriba: $z = 1$, después $y = 3$ y, en la primera,
+    $x = 2$. Solución: $(x, y, z) = (2, 3, 1)$. Se plantea el [[sistema-de-ecuaciones|sistema]] $\begin{cases}
+    2x + y + 3z = 10 \\ x + 2y + z = 9 \\ 3x + y + 2z = 11 \end{cases}$ con una incógnita por cada cantidad.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $2E_2 - E_1$ and $2E_3
+    - 3E_1$. You get $\begin{cases} 2x + y + 3z = 10 \\ 3y - z = 8 \\ -y - 5z = -8 \end{cases}$. To remove
+    $y$ below equation 2: $3E_3 + E_2$. You get $\begin{cases} 2x + y + 3z = 10 \\ 3y - z = 8 \\ -16z
+    = -16 \end{cases}$. From the bottom up: $z = 1$, then $y = 3$ and, in the first equation, $x = 2$.
+    Solution: $(x, y, z) = (2, 3, 1)$. The [[sistema-de-ecuaciones|system]] $\begin{cases} 2x + y + 3z
+    = 10 \\ x + 2y + z = 9 \\ 3x + y + 2z = 11 \end{cases}$ is set up with one unknown per quantity.'

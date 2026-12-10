@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Se mezcla café de $8$ €/kg con café de $12$ €/kg para obtener $20$ kg a $9$ €/kg. ¿Cuántos kg de
+    cada uno se usan? Responde $(x, y)$ = (8 €/kg, 12 €/kg).
+  en: Coffee at $8$ €/kg is mixed with coffee at $12$ €/kg to get $20$ kg at $9$ €/kg. How many kg of
+    each are used? Answer $(x, y)$ = (8 €/kg, 12 €/kg).
+respuesta:
+  punto:
+  - '15'
+  - '5'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Llama $x$ a los kg del barato e $y$ a los del caro. Los kilos suman $20$ y el dinero, $20 \cdot
+    9 = 180$ euros.
+  en: Let $x$ be the kg of the cheap one and $y$ of the expensive one. The kilos add up to $20$ and the
+    money to $20 \cdot 9 = 180$ euros.
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ a los kg del barato e $y$ a los del caro. Los kilos suman $20$ y el dinero, $20 \cdot
+    9 = 180$ euros. Queda el sistema $\begin{cases} x + y = 20 \\ 8x + 12y = 180 \end{cases}$. Por el
+    [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $x = -y + 20$.
+    Se sustituye en la segunda: $8(-y + 20) + 12y = 180$, que da $y = 5$. Volviendo a la expresión despejada,
+    $x = 15$. La solución es $(x, y) = (15, 5)$.'
+  en: 'Let $x$ be the kg of the cheap one and $y$ of the expensive one. The kilos add up to $20$ and the
+    money to $20 \cdot 9 = 180$ euros. This gives the system $\begin{cases} x + y = 20 \\ 8x + 12y = 180
+    \end{cases}$. By the [[metodo-de-sustitucion|substitution method]]: from the first equation, $x =
+    -y + 20$. Substitute into the second: $8(-y + 20) + 12y = 180$, which gives $y = 5$. Going back to
+    the rearranged equation, $x = 15$. The solution is $(x, y) = (15, 5)$.'

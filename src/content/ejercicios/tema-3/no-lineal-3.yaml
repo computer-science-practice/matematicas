@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+- ecuacion-de-segundo-grado
+enunciado:
+  es: En el sistema $\begin{cases} x - y = 2 \\ x^2 - y^2 = 16 \end{cases}$, ¿qué valores puede tomar
+    $x$?
+  en: In the system $\begin{cases} x - y = 2 \\ x^2 - y^2 = 16 \end{cases}$, what values can $x$ take?
+respuesta:
+  soluciones:
+  - '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: El sistema no es lineal, pero el método de sustitución sigue funcionando.
+  en: The system is not linear, but the substitution method still works.
+- es: 'Con $y = x - 2$: $x^2 - (x - 2)^2 = 16$, es decir, $4x - 4 = 16$, de primer grado.'
+  en: 'With $y = x - 2$: $x^2 - (x - 2)^2 = 16$, that is, $4x - 4 = 16$, a linear equation.'
+explicacion:
+  es: 'Por [[metodo-de-sustitucion|sustitución]]: con $y = x - 2$: $x^2 - (x - 2)^2 = 16$, es decir, $4x
+    - 4 = 16$, de primer grado. Así que $x = 5$.'
+  en: 'By [[metodo-de-sustitucion|substitution]]: with $y = x - 2$: $x^2 - (x - 2)^2 = 16$, that is, $4x
+    - 4 = 16$, a linear equation. So $x = 5$.'

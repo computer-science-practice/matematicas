@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 3x + 4y = 10 \\ 5x - 6y = 4 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 3x + 4y = 10 \\ 5x - 6y = 4 \end{cases}$'
+respuesta:
+  punto:
+  - '2'
+  - '1'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Multiplica las ecuaciones para que la $y$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $y$ has opposite coefficients, and add them.
+- es: 'Se multiplica la primera por $3$ y la segunda por $2$ para que la $y$ tenga coeficientes opuestos:
+    $9x + 12y = 30$ y $10x - 12y = 8$. Al sumar, la $y$ desaparece: $19x = 38$, así que $x = 2$.'
+  en: 'Multiply the first by $3$ and the second by $2$ so that $y$ has opposite coefficients: $9x + 12y
+    = 30$ and $10x - 12y = 8$. Adding, $y$ disappears: $19x = 38$, so $x = 2$.'
+explicacion:
+  es: 'Por el [[metodo-de-reduccion|método de reducción]]: se multiplica la primera por $3$ y la segunda
+    por $2$ para que la $y$ tenga coeficientes opuestos: $9x + 12y = 30$ y $10x - 12y = 8$. Al sumar,
+    la $y$ desaparece: $19x = 38$, así que $x = 2$. Sustituyendo en cualquiera de las dos, $y = 1$. La
+    solución es $(x, y) = (2, 1)$.'
+  en: 'By the [[metodo-de-reduccion|elimination method]]: multiply the first by $3$ and the second by
+    $2$ so that $y$ has opposite coefficients: $9x + 12y = 30$ and $10x - 12y = 8$. Adding, $y$ disappears:
+    $19x = 38$, so $x = 2$. Substituting into either equation, $y = 1$. The solution is $(x, y) = (2,
+    1)$.'

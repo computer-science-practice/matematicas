@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 3x + y = 1 \\ -2x + 4y = 18 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 3x + y = 1 \\ -2x + 4y = 18 \end{cases}$'
+respuesta:
+  punto:
+  - '-1'
+  - '4'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Despeja $y$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $y$, which has coefficient $1$, and substitute into the other.
+- es: De la primera ecuación se despeja $y = -3x + 1$.
+  en: From the first equation, $y = -3x + 1$.
+explicacion:
+  es: 'Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $y =
+    -3x + 1$. Se sustituye en la segunda: $4(-3x + 1) - 2x = 18$, que da $x = -1$. Volviendo a la expresión
+    despejada, $y = 4$. La solución es $(x, y) = (-1, 4)$.'
+  en: 'By the [[metodo-de-sustitucion|substitution method]]: from the first equation, $y = -3x + 1$. Substitute
+    into the second: $4(-3x + 1) - 2x = 18$, which gives $x = -1$. Going back to the rearranged equation,
+    $y = 4$. The solution is $(x, y) = (-1, 4)$.'

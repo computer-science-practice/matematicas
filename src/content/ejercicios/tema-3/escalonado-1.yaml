@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-gauss
+enunciado:
+  es: 'Resuelve el sistema escalonado: $\begin{cases} x + y + z = 6 \\ y - z = 1 \\ 2z = 4 \end{cases}$'
+  en: 'Solve the system in echelon form: $\begin{cases} x + y + z = 6 \\ y - z = 1 \\ 2z = 4 \end{cases}$'
+respuesta:
+  punto:
+  - '1'
+  - '3'
+  - '2'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Ya está escalonado: empieza por la última ecuación, que solo tiene $z$.'
+  en: 'It is already in echelon form: start with the last equation, which only has $z$.'
+explicacion:
+  es: 'Un sistema escalonado ([[metodo-de-gauss|método de Gauss]]) se resuelve de abajo arriba: de la
+    tercera, $z = 2$; en la segunda, $y = 3$; en la primera, $x = 1$. Solución: $(x, y, z) = (1, 3, 2)$.'
+  en: 'A system in echelon form ([[metodo-de-gauss|Gaussian elimination]]) is solved from the bottom up:
+    from the third, $z = 2$; in the second, $y = 3$; in the first, $x = 1$. Solution: $(x, y, z) = (1,
+    3, 2)$.'

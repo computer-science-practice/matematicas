@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} \dfrac{2x - y}{3} = 1 \\[2mm] \dfrac{x + y}{4} = 2 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} \dfrac{2x - y}{3} = 1 \\[2mm] \dfrac{x + y}{4} = 2 \end{cases}$'
+respuesta:
+  punto:
+  - 11/3
+  - 13/3
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Ordena primero el sistema: quita denominadores y paréntesis, y deja las incógnitas a la izquierda.'
+  en: 'Tidy up the system first: clear denominators and brackets, and leave the unknowns on the left.'
+- es: Despeja $y$ en la primera ecuación, donde tiene coeficiente $-1$, y sustitúyela en la otra.
+  en: Solve the first equation for $y$, which has coefficient $-1$, and substitute into the other.
+explicacion:
+  es: 'Quitando denominadores: $2x - y = 3$ y $x + y = 8$. Por el [[metodo-de-sustitucion|método de sustitución]]:
+    de la primera ecuación se despeja $y = 2x - 3$. Se sustituye en la segunda: $(2x - 3) + x = 8$, que
+    da $x = \dfrac{11}{3}$. Volviendo a la expresión despejada, $y = \dfrac{13}{3}$. La solución es $(x,
+    y) = (\dfrac{11}{3}, \dfrac{13}{3})$.'
+  en: 'Clearing denominators: $2x - y = 3$ and $x + y = 8$. By the [[metodo-de-sustitucion|substitution
+    method]]: from the first equation, $y = 2x - 3$. Substitute into the second: $(2x - 3) + x = 8$, which
+    gives $x = \dfrac{11}{3}$. Going back to the rearranged equation, $y = \dfrac{13}{3}$. The solution
+    is $(x, y) = (\dfrac{11}{3}, \dfrac{13}{3})$.'

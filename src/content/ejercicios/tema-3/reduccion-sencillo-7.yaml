@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} x + 5y = 9 \\ -x + 2y = 5 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} x + 5y = 9 \\ -x + 2y = 5 \end{cases}$'
+respuesta:
+  punto:
+  - '-1'
+  - '2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Multiplica las ecuaciones para que la $x$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $x$ has opposite coefficients, and add them.
+- es: 'Al sumar, la $x$ desaparece: $7y = 14$, así que $y = 2$.'
+  en: 'Adding, $x$ disappears: $7y = 14$, so $y = 2$.'
+explicacion:
+  es: 'Por el [[metodo-de-reduccion|método de reducción]]: al sumar, la $x$ desaparece: $7y = 14$, así
+    que $y = 2$. Sustituyendo en cualquiera de las dos, $x = -1$. La solución es $(x, y) = (-1, 2)$.'
+  en: 'By the [[metodo-de-reduccion|elimination method]]: adding, $x$ disappears: $7y = 14$, so $y = 2$.
+    Substituting into either equation, $x = -1$. The solution is $(x, y) = (-1, 2)$.'

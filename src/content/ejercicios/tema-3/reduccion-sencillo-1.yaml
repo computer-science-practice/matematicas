@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 2x + 3y = 12 \\ 4x - 3y = 6 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 2x + 3y = 12 \\ 4x - 3y = 6 \end{cases}$'
+respuesta:
+  punto:
+  - '3'
+  - '2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Multiplica las ecuaciones para que la $y$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $y$ has opposite coefficients, and add them.
+- es: 'Al sumar, la $y$ desaparece: $6x = 18$, así que $x = 3$.'
+  en: 'Adding, $y$ disappears: $6x = 18$, so $x = 3$.'
+explicacion:
+  es: 'Por el [[metodo-de-reduccion|método de reducción]]: al sumar, la $y$ desaparece: $6x = 18$, así
+    que $x = 3$. Sustituyendo en cualquiera de las dos, $y = 2$. La solución es $(x, y) = (3, 2)$.'
+  en: 'By the [[metodo-de-reduccion|elimination method]]: adding, $y$ disappears: $6x = 18$, so $x = 3$.
+    Substituting into either equation, $y = 2$. The solution is $(x, y) = (3, 2)$.'

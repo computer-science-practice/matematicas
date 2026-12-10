@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} x \ge -2 \\ x^2 + 2x - 3 \ge 0 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} x \ge -2 \\ x^2 + 2x - 3 \ge 0 \end{cases}$'
+respuesta:
+  intervalo: '[1; inf)'
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: $x \ge -2$ da $x \ge -2$, es decir, $[-2, +\infty)$.
+  en: $x \ge -2$ gives $x \ge -2$, that is, $[-2, +\infty)$.
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $x \ge -2$ da $x \ge -2$, es decir, $[-2, +\infty)$ y $x^2 + 2x - 3 \ge 0$ tiene raíces $-3$
+    y $1$ y se cumple fuera de ellas: $(-\infty, -3] \cup [1, +\infty)$. La intersección es $[1, +\infty)$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $x \ge -2$ gives $x \ge -2$, that is, $[-2, +\infty)$ and $x^2 + 2x - 3 \ge 0$ has roots $-3$ and
+    $1$ and holds outside them: $(-\infty, -3] \cup [1, +\infty)$. The intersection is $[1, +\infty)$.'

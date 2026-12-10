@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Dos números suman $47$ y su diferencia es $13$. ¿Cuáles son? Escribe primero el mayor. Responde
+    $(x, y)$ = (mayor, menor).
+  en: Two numbers add up to $47$ and their difference is $13$. What are they? Write the larger first.
+    Answer $(x, y)$ = (larger, smaller).
+respuesta:
+  punto:
+  - '30'
+  - '17'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Llama $x$ al mayor e $y$ al menor.
+  en: Let $x$ be the larger and $y$ the smaller.
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ al mayor e $y$ al menor. Queda el sistema $\begin{cases} x + y = 47 \\ x - y = 13 \end{cases}$.
+    Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $x = -y
+    + 47$. Se sustituye en la segunda: $(-y + 47) - y = 13$, que da $y = 17$. Volviendo a la expresión
+    despejada, $x = 30$. La solución es $(x, y) = (30, 17)$.'
+  en: 'Let $x$ be the larger and $y$ the smaller. This gives the system $\begin{cases} x + y = 47 \\ x
+    - y = 13 \end{cases}$. By the [[metodo-de-sustitucion|substitution method]]: from the first equation,
+    $x = -y + 47$. Substitute into the second: $(-y + 47) - y = 13$, which gives $y = 17$. Going back
+    to the rearranged equation, $x = 30$. The solution is $(x, y) = (30, 17)$.'

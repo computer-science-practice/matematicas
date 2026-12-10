@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: 'Clasifica el sistema: $\begin{cases} x - y + 2z = 1 \\ 2x + y + z = 5 \\ x + 2y - z = 4 \end{cases}$'
+  en: 'Classify the system: $\begin{cases} x - y + 2z = 1 \\ 2x + y + z = 5 \\ x + 2y - z = 4 \end{cases}$'
+opciones:
+- texto:
+    es: Compatible determinado
+    en: Consistent with a unique solution
+  porque:
+    es: Tendría una única solución.
+    en: It would have a unique solution.
+- texto:
+    es: Compatible indeterminado
+    en: Consistent with infinitely many solutions
+  correcta: true
+  porque:
+    es: Tendría infinitas soluciones.
+    en: It would have infinitely many solutions.
+- texto:
+    es: Incompatible
+    en: Inconsistent
+  porque:
+    es: Tendría ninguna solución.
+    en: It would have no solutions.
+pistas:
+- es: 'Intenta eliminar una incógnita: ¿aparece una ecuación normal, $0 = 0$ o $0 = a$ con $a \ne 0$?'
+  en: 'Try to eliminate an unknown: do you get an ordinary equation, $0 = 0$ or $0 = a$ with $a \ne 0$?'
+explicacion:
+  es: 'La tercera es la segunda menos la primera: al escalonar aparece $0 = 0$ y quedan dos ecuaciones
+    para tres incógnitas. El sistema es compatible indeterminado: tiene infinitas soluciones ([[clasificacion-de-sistemas|clasificación
+    de sistemas]]).'
+  en: 'The third is the second minus the first: in echelon form $0 = 0$ appears and two equations are
+    left for three unknowns. The system is consistent with infinitely many solutions: it has infinitely
+    many solutions ([[clasificacion-de-sistemas|classifying systems]]).'

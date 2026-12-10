@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-gauss
+enunciado:
+  es: Entre tres hermanos suman $34$ años. El mayor tiene $4$ años más que el mediano, y el mediano el
+    doble que el pequeño. ¿Qué edad tiene cada uno? Responde (mayor, mediano, pequeño).
+  en: Three siblings are $34$ years old altogether. The eldest is $4$ years older than the middle one,
+    and the middle one is twice as old as the youngest. How old is each? Answer (eldest, middle, youngest).
+respuesta:
+  punto:
+  - '16'
+  - '12'
+  - '6'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - E_1$. Queda $\begin{cases} x + y + z =
+    34 \\ -2y - z = -30 \\ y - 2z = 0 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - E_1$. You get $\begin{cases} x + y + z = 34 \\ -2y - z =
+    -30 \\ y - 2z = 0 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - E_1$. Queda $\begin{cases} x + y + z = 34 \\ -2y - z = -30 \\ y - 2z = 0 \end{cases}$. Para eliminar
+    la $y$ por debajo de la ecuación 2: $2E_3 + E_2$. Queda $\begin{cases} x + y + z = 34 \\ -2y - z =
+    -30 \\ -5z = -30 \end{cases}$. De abajo arriba: $z = 6$, después $y = 12$ y, en la primera, $x = 16$.
+    Solución: $(x, y, z) = (16, 12, 6)$. Se plantea el [[sistema-de-ecuaciones|sistema]] $\begin{cases}
+    x + y + z = 34 \\ x - y = 4 \\ y - 2z = 0 \end{cases}$ con una incógnita por cada cantidad.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - E_1$. You get
+    $\begin{cases} x + y + z = 34 \\ -2y - z = -30 \\ y - 2z = 0 \end{cases}$. To remove $y$ below equation
+    2: $2E_3 + E_2$. You get $\begin{cases} x + y + z = 34 \\ -2y - z = -30 \\ -5z = -30 \end{cases}$.
+    From the bottom up: $z = 6$, then $y = 12$ and, in the first equation, $x = 16$. Solution: $(x, y,
+    z) = (16, 12, 6)$. The [[sistema-de-ecuaciones|system]] $\begin{cases} x + y + z = 34 \\ x - y = 4
+    \\ y - 2z = 0 \end{cases}$ is set up with one unknown per quantity.'

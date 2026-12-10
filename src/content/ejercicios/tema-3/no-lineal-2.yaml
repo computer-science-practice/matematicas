@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+- ecuacion-de-segundo-grado
+enunciado:
+  es: En el sistema $\begin{cases} y = x + 1 \\ x^2 + y^2 = 25 \end{cases}$, ¿qué valores puede tomar
+    $x$?
+  en: In the system $\begin{cases} y = x + 1 \\ x^2 + y^2 = 25 \end{cases}$, what values can $x$ take?
+respuesta:
+  soluciones:
+  - '-4'
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: El sistema no es lineal, pero el método de sustitución sigue funcionando.
+  en: The system is not linear, but the substitution method still works.
+- es: 'Sustituyendo $y = x + 1$: $x^2 + (x + 1)^2 = 25$, es decir, $2x^2 + 2x - 24 = 0$.'
+  en: 'Substituting $y = x + 1$: $x^2 + (x + 1)^2 = 25$, that is, $2x^2 + 2x - 24 = 0$.'
+explicacion:
+  es: 'Por [[metodo-de-sustitucion|sustitución]]: sustituyendo $y = x + 1$: $x^2 + (x + 1)^2 = 25$, es
+    decir, $2x^2 + 2x - 24 = 0$. Con la fórmula de [[ecuacion-de-segundo-grado|segundo grado]], $x = \dfrac{-2
+    \pm \sqrt{196}}{4} = \dfrac{-2 \pm 14}{4}$: $x$ puede valer $-4$ o $3$.'
+  en: 'By [[metodo-de-sustitucion|substitution]]: substituting $y = x + 1$: $x^2 + (x + 1)^2 = 25$, that
+    is, $2x^2 + 2x - 24 = 0$. With the [[ecuacion-de-segundo-grado|quadratic]] formula, $x = \dfrac{-2
+    \pm \sqrt{196}}{4} = \dfrac{-2 \pm 14}{4}$: $x$ can be $-4$ or $3$.'

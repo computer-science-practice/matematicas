@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: 'Clasifica el sistema: $\begin{cases} 3x + 6y = 9 \\ x + 2y = 4 \end{cases}$'
+  en: 'Classify the system: $\begin{cases} 3x + 6y = 9 \\ x + 2y = 4 \end{cases}$'
+opciones:
+- texto:
+    es: Compatible determinado
+    en: Consistent with a unique solution
+  porque:
+    es: Tendría una única solución.
+    en: It would have a unique solution.
+- texto:
+    es: Compatible indeterminado
+    en: Consistent with infinitely many solutions
+  porque:
+    es: Tendría infinitas soluciones.
+    en: It would have infinitely many solutions.
+- texto:
+    es: Incompatible
+    en: Inconsistent
+  correcta: true
+  porque:
+    es: Tendría ninguna solución.
+    en: It would have no solutions.
+pistas:
+- es: 'Intenta eliminar una incógnita: ¿aparece una ecuación normal, $0 = 0$ o $0 = a$ con $a \ne 0$?'
+  en: 'Try to eliminate an unknown: do you get an ordinary equation, $0 = 0$ or $0 = a$ with $a \ne 0$?'
+explicacion:
+  es: 'Si se divide la primera entre $3$, queda $x + 2y = 3$, y la segunda dice $x + 2y = 4$: contradicción.
+    El sistema es incompatible: tiene ninguna solución ([[clasificacion-de-sistemas|clasificación de sistemas]]).'
+  en: 'Dividing the first by $3$ gives $x + 2y = 3$, and the second says $x + 2y = 4$: a contradiction.
+    The system is inconsistent: it has no solutions ([[clasificacion-de-sistemas|classifying systems]]).'

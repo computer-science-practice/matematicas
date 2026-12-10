@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- clasificacion-de-sistemas
+enunciado:
+  es: 'Clasifica el sistema: $\begin{cases} x + 2y - z = 1 \\ 2x + y + z = 4 \\ 3x + 3y = 7 \end{cases}$'
+  en: 'Classify the system: $\begin{cases} x + 2y - z = 1 \\ 2x + y + z = 4 \\ 3x + 3y = 7 \end{cases}$'
+opciones:
+- texto:
+    es: Compatible determinado
+    en: Consistent with a unique solution
+  porque:
+    es: Tendría una única solución.
+    en: It would have a unique solution.
+- texto:
+    es: Compatible indeterminado
+    en: Consistent with infinitely many solutions
+  porque:
+    es: Tendría infinitas soluciones.
+    en: It would have infinitely many solutions.
+- texto:
+    es: Incompatible
+    en: Inconsistent
+  correcta: true
+  porque:
+    es: Tendría ninguna solución.
+    en: It would have no solutions.
+pistas:
+- es: 'Intenta eliminar una incógnita: ¿aparece una ecuación normal, $0 = 0$ o $0 = a$ con $a \ne 0$?'
+  en: 'Try to eliminate an unknown: do you get an ordinary equation, $0 = 0$ or $0 = a$ with $a \ne 0$?'
+explicacion:
+  es: 'La suma de las dos primeras es $3x + 3y = 5$, y la tercera dice $3x + 3y = 7$: al restar sale $0
+    = 2$. El sistema es incompatible: tiene ninguna solución ([[clasificacion-de-sistemas|clasificación
+    de sistemas]]).'
+  en: 'The sum of the first two is $3x + 3y = 5$, and the third says $3x + 3y = 7$: subtracting gives
+    $0 = 2$. The system is inconsistent: it has no solutions ([[clasificacion-de-sistemas|classifying
+    systems]]).'

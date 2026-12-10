@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-gauss
+enunciado:
+  es: En un circuito, las intensidades $x$, $y$, $z$ (en amperios) cumplen $x = y + z$, $2x + 3y = 12$
+    y $3y - 6z = 0$. ¿Cuánto vale cada una? Responde $(x, y, z)$.
+  en: In a circuit, the currents $x$, $y$, $z$ (in amps) satisfy $x = y + z$, $2x + 3y = 12$ and $3y -
+    6z = 0$. What is each one? Answer $(x, y, z)$.
+respuesta:
+  punto:
+  - '3'
+  - '2'
+  - '1'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - 2E_1$. Queda $\begin{cases} x - y - z
+    = 0 \\ 5y + 2z = 12 \\ 3y - 6z = 0 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - 2E_1$. You get $\begin{cases} x - y - z = 0 \\ 5y + 2z =
+    12 \\ 3y - 6z = 0 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - 2E_1$. Queda $\begin{cases} x - y - z = 0 \\ 5y + 2z = 12 \\ 3y - 6z = 0 \end{cases}$. Para eliminar
+    la $y$ por debajo de la ecuación 2: $5E_3 - 3E_2$. Queda $\begin{cases} x - y - z = 0 \\ 5y + 2z =
+    12 \\ -36z = -36 \end{cases}$. De abajo arriba: $z = 1$, después $y = 2$ y, en la primera, $x = 3$.
+    Solución: $(x, y, z) = (3, 2, 1)$. Se plantea el [[sistema-de-ecuaciones|sistema]] $\begin{cases}
+    x - y - z = 0 \\ 2x + 3y = 12 \\ 3y - 6z = 0 \end{cases}$ con una incógnita por cada cantidad.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - 2E_1$. You
+    get $\begin{cases} x - y - z = 0 \\ 5y + 2z = 12 \\ 3y - 6z = 0 \end{cases}$. To remove $y$ below
+    equation 2: $5E_3 - 3E_2$. You get $\begin{cases} x - y - z = 0 \\ 5y + 2z = 12 \\ -36z = -36 \end{cases}$.
+    From the bottom up: $z = 1$, then $y = 2$ and, in the first equation, $x = 3$. Solution: $(x, y, z)
+    = (3, 2, 1)$. The [[sistema-de-ecuaciones|system]] $\begin{cases} x - y - z = 0 \\ 2x + 3y = 12 \\
+    3y - 6z = 0 \end{cases}$ is set up with one unknown per quantity.'

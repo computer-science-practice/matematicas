@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Una barca recorre $30$ km río abajo en $2$ horas y vuelve río arriba en $3$ horas. ¿Cuál es la velocidad
+    de la barca en agua quieta y la de la corriente, en km/h? Responde $(x, y)$ = (barca, corriente).
+  en: A boat travels $30$ km downstream in $2$ hours and returns upstream in $3$ hours. What is the speed
+    of the boat in still water and that of the current, in km/h? Answer $(x, y)$ = (boat, current).
+respuesta:
+  punto:
+  - 25/2
+  - 5/2
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Llama $x$ a la velocidad de la barca e $y$ a la de la corriente: río abajo van $x + y = 15$ km/h
+    y río arriba $x - y = 10$ km/h.'
+  en: 'Let $x$ be the boat’s speed and $y$ the current’s: downstream it goes $x + y = 15$ km/h and upstream
+    $x - y = 10$ km/h.'
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ a la velocidad de la barca e $y$ a la de la corriente: río abajo van $x + y = 15$ km/h
+    y río arriba $x - y = 10$ km/h. Queda el sistema $\begin{cases} x + y = 15 \\ x - y = 10 \end{cases}$.
+    Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $x = -y
+    + 15$. Se sustituye en la segunda: $(-y + 15) - y = 10$, que da $y = \dfrac{5}{2}$. Volviendo a la
+    expresión despejada, $x = \dfrac{25}{2}$. La solución es $(x, y) = (\dfrac{25}{2}, \dfrac{5}{2})$.'
+  en: 'Let $x$ be the boat’s speed and $y$ the current’s: downstream it goes $x + y = 15$ km/h and upstream
+    $x - y = 10$ km/h. This gives the system $\begin{cases} x + y = 15 \\ x - y = 10 \end{cases}$. By
+    the [[metodo-de-sustitucion|substitution method]]: from the first equation, $x = -y + 15$. Substitute
+    into the second: $(-y + 15) - y = 10$, which gives $y = \dfrac{5}{2}$. Going back to the rearranged
+    equation, $x = \dfrac{25}{2}$. The solution is $(x, y) = (\dfrac{25}{2}, \dfrac{5}{2})$.'

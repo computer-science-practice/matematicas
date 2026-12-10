@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-gauss
+- sistema-de-ecuaciones
+enunciado:
+  es: 'Resuelve por el método de Gauss: $\begin{cases} 4x - 2y + z = 2 \\ 2x + 3y - 2z = 0 \\ 3x + y +
+    z = \frac{9}{2} \end{cases}$'
+  en: 'Solve by Gaussian elimination: $\begin{cases} 4x - 2y + z = 2 \\ 2x + 3y - 2z = 0 \\ 3x + y + z
+    = \frac{9}{2} \end{cases}$'
+respuesta:
+  punto:
+  - 1/2
+  - '1'
+  - '2'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $2E_2 - E_1$ y $4E_3 - 3E_1$. Queda $\begin{cases}
+    4x - 2y + z = 2 \\ 8y - 5z = -2 \\ 10y + z = 12 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $2E_2 - E_1$ and $4E_3 - 3E_1$. You get $\begin{cases} 4x - 2y
+    + z = 2 \\ 8y - 5z = -2 \\ 10y + z = 12 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $2E_2
+    - E_1$ y $4E_3 - 3E_1$. Queda $\begin{cases} 4x - 2y + z = 2 \\ 8y - 5z = -2 \\ 10y + z = 12 \end{cases}$.
+    Para eliminar la $y$ por debajo de la ecuación 2: $4E_3 - 5E_2$. Queda $\begin{cases} 4x - 2y + z
+    = 2 \\ 8y - 5z = -2 \\ 29z = 58 \end{cases}$. De abajo arriba: $z = 2$, después $y = 1$ y, en la primera,
+    $x = \dfrac{1}{2}$. Solución: $(x, y, z) = (\dfrac{1}{2}, 1, 2)$.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $2E_2 - E_1$ and $4E_3
+    - 3E_1$. You get $\begin{cases} 4x - 2y + z = 2 \\ 8y - 5z = -2 \\ 10y + z = 12 \end{cases}$. To remove
+    $y$ below equation 2: $4E_3 - 5E_2$. You get $\begin{cases} 4x - 2y + z = 2 \\ 8y - 5z = -2 \\ 29z
+    = 58 \end{cases}$. From the bottom up: $z = 2$, then $y = 1$ and, in the first equation, $x = \dfrac{1}{2}$.
+    Solution: $(x, y, z) = (\dfrac{1}{2}, 1, 2)$.'

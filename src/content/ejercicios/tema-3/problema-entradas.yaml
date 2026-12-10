@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: En un cine, $3$ entradas de adulto y $2$ infantiles cuestan $34$ euros, y $2$ de adulto y $4$ infantiles,
+    $36$ euros. ¿Cuánto cuesta cada tipo de entrada? Responde $(x, y)$ = (adulto, infantil).
+  en: At a cinema, $3$ adult tickets and $2$ child tickets cost $34$ euros, and $2$ adult and $4$ child
+    tickets cost $36$ euros. How much is each type of ticket? Answer $(x, y)$ = (adult, child).
+respuesta:
+  punto:
+  - '8'
+  - '5'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Llama $x$ al precio de la entrada de adulto e $y$ al de la infantil.
+  en: Let $x$ be the price of an adult ticket and $y$ that of a child ticket.
+- es: Multiplica las ecuaciones para que la $y$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $y$ has opposite coefficients, and add them.
+explicacion:
+  es: 'Llama $x$ al precio de la entrada de adulto e $y$ al de la infantil. Queda el sistema $\begin{cases}
+    3x + 2y = 34 \\ 2x + 4y = 36 \end{cases}$. Por el [[metodo-de-reduccion|método de reducción]]: se
+    multiplica la primera por $2$ y la segunda por $-1$ para que la $y$ tenga coeficientes opuestos: $6x
+    + 4y = 68$ y $-2x - 4y = -36$. Al sumar, la $y$ desaparece: $4x = 32$, así que $x = 8$. Sustituyendo
+    en cualquiera de las dos, $y = 5$. La solución es $(x, y) = (8, 5)$.'
+  en: 'Let $x$ be the price of an adult ticket and $y$ that of a child ticket. This gives the system $\begin{cases}
+    3x + 2y = 34 \\ 2x + 4y = 36 \end{cases}$. By the [[metodo-de-reduccion|elimination method]]: multiply
+    the first by $2$ and the second by $-1$ so that $y$ has opposite coefficients: $6x + 4y = 68$ and
+    $-2x - 4y = -36$. Adding, $y$ disappears: $4x = 32$, so $x = 8$. Substituting into either equation,
+    $y = 5$. The solution is $(x, y) = (8, 5)$.'

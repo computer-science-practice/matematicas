@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Si al numerador de una fracción se le suma $1$, vale $\dfrac{1}{2}$; si al denominador se le suma
+    $2$, vale $\dfrac{1}{3}$. ¿Cuáles son el numerador y el denominador? Responde $(x, y)$ = (numerador,
+    denominador).
+  en: Adding $1$ to the numerator of a fraction makes it $\dfrac{1}{2}$; adding $2$ to the denominator
+    makes it $\dfrac{1}{3}$. What are the numerator and the denominator? Answer $(x, y)$ = (numerator,
+    denominator).
+respuesta:
+  punto:
+  - '4'
+  - '10'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Con numerador $x$ y denominador $y$: $\dfrac{x + 1}{y} = \dfrac{1}{2}$ da $2x - y = -2$, y $\dfrac{x}{y
+    + 2} = \dfrac{1}{3}$ da $3x - y = 2$.'
+  en: 'With numerator $x$ and denominator $y$: $\dfrac{x + 1}{y} = \dfrac{1}{2}$ gives $2x - y = -2$,
+    and $\dfrac{x}{y + 2} = \dfrac{1}{3}$ gives $3x - y = 2$.'
+- es: Despeja $y$ en la primera ecuación, donde tiene coeficiente $-1$, y sustitúyela en la otra.
+  en: Solve the first equation for $y$, which has coefficient $-1$, and substitute into the other.
+explicacion:
+  es: 'Con numerador $x$ y denominador $y$: $\dfrac{x + 1}{y} = \dfrac{1}{2}$ da $2x - y = -2$, y $\dfrac{x}{y
+    + 2} = \dfrac{1}{3}$ da $3x - y = 2$. Queda $\begin{cases} 2x - y = -2 \\ 3x - y = 2 \end{cases}$.
+    Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación se despeja $y = 2x
+    + 2$. Se sustituye en la segunda: $-(2x + 2) + 3x = 2$, que da $x = 4$. Volviendo a la expresión despejada,
+    $y = 10$. La solución es $(x, y) = (4, 10)$.'
+  en: 'With numerator $x$ and denominator $y$: $\dfrac{x + 1}{y} = \dfrac{1}{2}$ gives $2x - y = -2$,
+    and $\dfrac{x}{y + 2} = \dfrac{1}{3}$ gives $3x - y = 2$. This gives $\begin{cases} 2x - y = -2 \\
+    3x - y = 2 \end{cases}$. By the [[metodo-de-sustitucion|substitution method]]: from the first equation,
+    $y = 2x + 2$. Substitute into the second: $-(2x + 2) + 3x = 2$, which gives $x = 4$. Going back to
+    the rearranged equation, $y = 10$. The solution is $(x, y) = (4, 10)$.'

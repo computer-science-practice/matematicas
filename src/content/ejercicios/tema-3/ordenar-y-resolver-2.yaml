@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} \dfrac{x + 1}{2} = y \\[2mm] 3x - 2y = 5 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} \dfrac{x + 1}{2} = y \\[2mm] 3x - 2y = 5 \end{cases}$'
+respuesta:
+  punto:
+  - '3'
+  - '2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Ordena primero el sistema: quita denominadores y paréntesis, y deja las incógnitas a la izquierda.'
+  en: 'Tidy up the system first: clear denominators and brackets, and leave the unknowns on the left.'
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'La primera, por $2$ y ordenada: $x - 2y = -1$. Por el [[metodo-de-sustitucion|método de sustitución]]:
+    de la primera ecuación se despeja $x = 2y - 1$. Se sustituye en la segunda: $3(2y - 1) - 2y = 5$,
+    que da $y = 2$. Volviendo a la expresión despejada, $x = 3$. La solución es $(x, y) = (3, 2)$.'
+  en: 'The first, times $2$ and rearranged: $x - 2y = -1$. By the [[metodo-de-sustitucion|substitution
+    method]]: from the first equation, $x = 2y - 1$. Substitute into the second: $3(2y - 1) - 2y = 5$,
+    which gives $y = 2$. Going back to the rearranged equation, $x = 3$. The solution is $(x, y) = (3,
+    2)$.'

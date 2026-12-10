@@ -1,0 +1,42 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-gauss
+enunciado:
+  es: En una hucha hay $20$ monedas de $10$, $20$ y $50$ céntimos, que suman $4{,}40$ euros. Hay el doble
+    de monedas de $10$ que de $50$. ¿Cuántas hay de cada tipo? Responde (10 cts, 20 cts, 50 cts).
+  en: A money box holds $20$ coins of $10$, $20$ and $50$ cents, adding up to $4{,}40$ euros. There are
+    twice as many $10$-cent coins as $50$-cent coins. How many of each are there? Answer (10 c, 20 c,
+    50 c).
+respuesta:
+  punto:
+  - '8'
+  - '8'
+  - '4'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - 10E_1$ y $E_3 - E_1$. Queda $\begin{cases}
+    x + y + z = 20 \\ 10y + 40z = 240 \\ -y - 3z = -20 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - 10E_1$ and $E_3 - E_1$. You get $\begin{cases} x + y + z
+    = 20 \\ 10y + 40z = 240 \\ -y - 3z = -20 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - 10E_1$ y $E_3 - E_1$. Queda $\begin{cases} x + y + z = 20 \\ 10y + 40z = 240 \\ -y - 3z = -20 \end{cases}$.
+    Para eliminar la $y$ por debajo de la ecuación 2: $10E_3 + E_2$. Queda $\begin{cases} x + y + z =
+    20 \\ 10y + 40z = 240 \\ 10z = 40 \end{cases}$. De abajo arriba: $z = 4$, después $y = 8$ y, en la
+    primera, $x = 8$. Solución: $(x, y, z) = (8, 8, 4)$. Se plantea el [[sistema-de-ecuaciones|sistema]]
+    $\begin{cases} x + y + z = 20 \\ 10x + 20y + 50z = 440 \\ x - 2z = 0 \end{cases}$ con una incógnita
+    por cada cantidad.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - 10E_1$ and
+    $E_3 - E_1$. You get $\begin{cases} x + y + z = 20 \\ 10y + 40z = 240 \\ -y - 3z = -20 \end{cases}$.
+    To remove $y$ below equation 2: $10E_3 + E_2$. You get $\begin{cases} x + y + z = 20 \\ 10y + 40z
+    = 240 \\ 10z = 40 \end{cases}$. From the bottom up: $z = 4$, then $y = 8$ and, in the first equation,
+    $x = 8$. Solution: $(x, y, z) = (8, 8, 4)$. The [[sistema-de-ecuaciones|system]] $\begin{cases} x
+    + y + z = 20 \\ 10x + 20y + 50z = 440 \\ x - 2z = 0 \end{cases}$ is set up with one unknown per quantity.'

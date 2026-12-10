@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Un examen tiene $20$ preguntas. Cada acierto suma $3$ puntos y cada fallo resta $1$. Ana las contesta
+    todas y saca $40$ puntos. ¿Cuántas acierta y cuántas falla? Responde $(x, y)$ = (aciertos, fallos).
+  en: A test has $20$ questions. Each right answer adds $3$ points and each wrong one subtracts $1$. Ana
+    answers them all and scores $40$ points. How many does she get right and how many wrong? Answer $(x,
+    y)$ = (right, wrong).
+respuesta:
+  punto:
+  - '15'
+  - '5'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Llama $x$ a los aciertos e $y$ a los fallos.
+  en: Let $x$ be the right answers and $y$ the wrong ones.
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ a los aciertos e $y$ a los fallos. Queda el sistema $\begin{cases} x + y = 20 \\ 3x -
+    y = 40 \end{cases}$. Por el [[metodo-de-sustitucion|método de sustitución]]: de la primera ecuación
+    se despeja $x = -y + 20$. Se sustituye en la segunda: $3(-y + 20) - y = 40$, que da $y = 5$. Volviendo
+    a la expresión despejada, $x = 15$. La solución es $(x, y) = (15, 5)$.'
+  en: 'Let $x$ be the right answers and $y$ the wrong ones. This gives the system $\begin{cases} x + y
+    = 20 \\ 3x - y = 40 \end{cases}$. By the [[metodo-de-sustitucion|substitution method]]: from the first
+    equation, $x = -y + 20$. Substitute into the second: $3(-y + 20) - y = 40$, which gives $y = 5$. Going
+    back to the rearranged equation, $x = 15$. The solution is $(x, y) = (15, 5)$.'

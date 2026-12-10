@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+enunciado:
+  es: ¿Cuál de estos pares $(x, y)$ es solución del sistema $\begin{cases} 2x + y = 7 \\ x - 3y = -7 \end{cases}$?
+  en: Which of these pairs $(x, y)$ is a solution of the system $\begin{cases} 2x + y = 7 \\ x - 3y =
+    -7 \end{cases}$?
+opciones:
+- texto:
+    es: El par $(2, 3)$
+    en: The pair $(2, 3)$
+  correcta: true
+  porque:
+    es: 'Primera: $7 = 7$; segunda: $-7 = -7$.'
+    en: 'First: $7 = 7$; second: $-7 = -7$.'
+- texto:
+    es: El par $(3, 1)$
+    en: The pair $(3, 1)$
+  porque:
+    es: 'Primera: $7 = 7$; segunda: $0 \ne -7$.'
+    en: 'First: $7 = 7$; second: $0 \ne -7$.'
+- texto:
+    es: El par $(1, 5)$
+    en: The pair $(1, 5)$
+  porque:
+    es: 'Primera: $7 = 7$; segunda: $-14 \ne -7$.'
+    en: 'First: $7 = 7$; second: $-14 \ne -7$.'
+pistas:
+- es: 'Sustituye cada par en las dos ecuaciones: tiene que cumplir las dos a la vez.'
+  en: 'Substitute each pair into both equations: it has to satisfy both at once.'
+explicacion:
+  es: Una solución de un [[sistema-de-ecuaciones|sistema]] hace ciertas todas las ecuaciones a la vez.
+    Solo $(2, 3)$ cumple las dos; un par que cumple solo una no sirve.
+  en: A solution of a [[sistema-de-ecuaciones|system]] makes every equation true at once. Only $(2, 3)$
+    satisfies both; a pair that satisfies just one is no good.

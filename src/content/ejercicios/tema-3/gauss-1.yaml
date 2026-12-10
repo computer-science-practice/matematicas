@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-gauss
+- sistema-de-ecuaciones
+enunciado:
+  es: 'Resuelve por el método de Gauss: $\begin{cases} x + y + z = 6 \\ 2x - y + z = 3 \\ x + 2y - z =
+    2 \end{cases}$'
+  en: 'Solve by Gaussian elimination: $\begin{cases} x + y + z = 6 \\ 2x - y + z = 3 \\ x + 2y - z = 2
+    \end{cases}$'
+respuesta:
+  punto:
+  - '1'
+  - '2'
+  - '3'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - 2E_1$ y $E_3 - E_1$. Queda $\begin{cases}
+    x + y + z = 6 \\ -3y - z = -9 \\ y - 2z = -4 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - 2E_1$ and $E_3 - E_1$. You get $\begin{cases} x + y + z
+    = 6 \\ -3y - z = -9 \\ y - 2z = -4 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - 2E_1$ y $E_3 - E_1$. Queda $\begin{cases} x + y + z = 6 \\ -3y - z = -9 \\ y - 2z = -4 \end{cases}$.
+    Para eliminar la $y$ por debajo de la ecuación 2: $3E_3 + E_2$. Queda $\begin{cases} x + y + z = 6
+    \\ -3y - z = -9 \\ -7z = -21 \end{cases}$. De abajo arriba: $z = 3$, después $y = 2$ y, en la primera,
+    $x = 1$. Solución: $(x, y, z) = (1, 2, 3)$.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - 2E_1$ and $E_3
+    - E_1$. You get $\begin{cases} x + y + z = 6 \\ -3y - z = -9 \\ y - 2z = -4 \end{cases}$. To remove
+    $y$ below equation 2: $3E_3 + E_2$. You get $\begin{cases} x + y + z = 6 \\ -3y - z = -9 \\ -7z =
+    -21 \end{cases}$. From the bottom up: $z = 3$, then $y = 2$ and, in the first equation, $x = 1$. Solution:
+    $(x, y, z) = (1, 2, 3)$.'

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-de-ecuaciones
+enunciado:
+  es: ¿Cuál de estos pares $(x, y)$ es solución del sistema $\begin{cases} x + y = 5 \\ x - y = 1 \end{cases}$?
+  en: Which of these pairs $(x, y)$ is a solution of the system $\begin{cases} x + y = 5 \\ x - y = 1
+    \end{cases}$?
+opciones:
+- texto:
+    es: El par $(3, 2)$
+    en: The pair $(3, 2)$
+  correcta: true
+  porque:
+    es: 'Primera: $5 = 5$; segunda: $1 = 1$.'
+    en: 'First: $5 = 5$; second: $1 = 1$.'
+- texto:
+    es: El par $(2, 3)$
+    en: The pair $(2, 3)$
+  porque:
+    es: 'Primera: $5 = 5$; segunda: $-1 \ne 1$.'
+    en: 'First: $5 = 5$; second: $-1 \ne 1$.'
+- texto:
+    es: El par $(4, 1)$
+    en: The pair $(4, 1)$
+  porque:
+    es: 'Primera: $5 = 5$; segunda: $3 \ne 1$.'
+    en: 'First: $5 = 5$; second: $3 \ne 1$.'
+pistas:
+- es: 'Sustituye cada par en las dos ecuaciones: tiene que cumplir las dos a la vez.'
+  en: 'Substitute each pair into both equations: it has to satisfy both at once.'
+explicacion:
+  es: Una solución de un [[sistema-de-ecuaciones|sistema]] hace ciertas todas las ecuaciones a la vez.
+    Solo $(3, 2)$ cumple las dos; un par que cumple solo una no sirve.
+  en: A solution of a [[sistema-de-ecuaciones|system]] makes every equation true at once. Only $(3, 2)$
+    satisfies both; a pair that satisfies just one is no good.

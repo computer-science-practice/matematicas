@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-gauss
+- sistema-de-ecuaciones
+enunciado:
+  es: 'Resuelve por el método de Gauss: $\begin{cases} 2x + 2y - z = \frac{5}{3} \\ 3x - y + 2z = -\frac{25}{3}
+    \\ x + 3y + z = \frac{22}{3} \end{cases}$'
+  en: 'Solve by Gaussian elimination: $\begin{cases} 2x + 2y - z = \frac{5}{3} \\ 3x - y + 2z = -\frac{25}{3}
+    \\ x + 3y + z = \frac{22}{3} \end{cases}$'
+respuesta:
+  punto:
+  - '-2'
+  - '3'
+  - 1/3
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $2E_2 - 3E_1$ y $2E_3 - E_1$. Queda $\begin{cases}
+    2x + 2y - z = \frac{5}{3} \\ -8y + 7z = -\frac{65}{3} \\ 4y + 3z = 13 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $2E_2 - 3E_1$ and $2E_3 - E_1$. You get $\begin{cases} 2x + 2y
+    - z = \frac{5}{3} \\ -8y + 7z = -\frac{65}{3} \\ 4y + 3z = 13 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $2E_2
+    - 3E_1$ y $2E_3 - E_1$. Queda $\begin{cases} 2x + 2y - z = \frac{5}{3} \\ -8y + 7z = -\frac{65}{3}
+    \\ 4y + 3z = 13 \end{cases}$. Para eliminar la $y$ por debajo de la ecuación 2: $2E_3 + E_2$. Queda
+    $\begin{cases} 2x + 2y - z = \frac{5}{3} \\ -8y + 7z = -\frac{65}{3} \\ 13z = \frac{13}{3} \end{cases}$.
+    De abajo arriba: $z = \dfrac{1}{3}$, después $y = 3$ y, en la primera, $x = -2$. Solución: $(x, y,
+    z) = (-2, 3, \dfrac{1}{3})$.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $2E_2 - 3E_1$ and
+    $2E_3 - E_1$. You get $\begin{cases} 2x + 2y - z = \frac{5}{3} \\ -8y + 7z = -\frac{65}{3} \\ 4y +
+    3z = 13 \end{cases}$. To remove $y$ below equation 2: $2E_3 + E_2$. You get $\begin{cases} 2x + 2y
+    - z = \frac{5}{3} \\ -8y + 7z = -\frac{65}{3} \\ 13z = \frac{13}{3} \end{cases}$. From the bottom
+    up: $z = \dfrac{1}{3}$, then $y = 3$ and, in the first equation, $x = -2$. Solution: $(x, y, z) =
+    (-2, 3, \dfrac{1}{3})$.'

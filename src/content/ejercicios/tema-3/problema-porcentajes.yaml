@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: Una tienda vende dos productos. Si sube un $10\,\%$ el primero y un $20\,\%$ el segundo, comprar
+    uno de cada cuesta $34$ €; sin subidas costaba $30$ €. ¿Cuánto costaba cada uno antes de la subida?
+    Responde $(x, y)$ = (primero, segundo).
+  en: A shop sells two products. If the first goes up $10\,\%$ and the second $20\,\%$, buying one of
+    each costs $34$ €; before the rise it cost $30$ €. How much did each cost before the rise? Answer
+    $(x, y)$ = (first, second).
+respuesta:
+  punto:
+  - '20'
+  - '10'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Llama $x$ e $y$ a los precios: $x + y = 30$ y $1{,}1x + 1{,}2y = 34$, que por $10$ es $11x + 12y
+    = 340$.'
+  en: 'Let $x$ and $y$ be the prices: $x + y = 30$ and $1{,}1x + 1{,}2y = 34$, which times $10$ is $11x
+    + 12y = 340$.'
+- es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ e $y$ a los precios: $x + y = 30$ y $1{,}1x + 1{,}2y = 34$, que por $10$ es $11x + 12y
+    = 340$. Queda $\begin{cases} x + y = 30 \\ 11x + 12y = 340 \end{cases}$. Por el [[metodo-de-sustitucion|método
+    de sustitución]]: de la primera ecuación se despeja $x = -y + 30$. Se sustituye en la segunda: $11(-y
+    + 30) + 12y = 340$, que da $y = 10$. Volviendo a la expresión despejada, $x = 20$. La solución es
+    $(x, y) = (20, 10)$.'
+  en: 'Let $x$ and $y$ be the prices: $x + y = 30$ and $1{,}1x + 1{,}2y = 34$, which times $10$ is $11x
+    + 12y = 340$. This gives $\begin{cases} x + y = 30 \\ 11x + 12y = 340 \end{cases}$. By the [[metodo-de-sustitucion|substitution
+    method]]: from the first equation, $x = -y + 30$. Substitute into the second: $11(-y + 30) + 12y =
+    340$, which gives $y = 10$. Going back to the rearranged equation, $x = 20$. The solution is $(x,
+    y) = (20, 10)$.'

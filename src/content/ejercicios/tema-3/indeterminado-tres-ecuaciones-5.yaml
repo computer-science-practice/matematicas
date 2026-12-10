@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-gauss
+- clasificacion-de-sistemas
+enunciado:
+  es: El sistema $\begin{cases} x + y + 2z = 4 \\ x + 2y + 3z = 7 \\ 2x + 3y + 5z = 11 \end{cases}$ es
+    compatible indeterminado. Tomando $z = t$ como parámetro, escribe las soluciones $(x, y, z)$ en función
+    de $t$.
+  en: The system $\begin{cases} x + y + 2z = 4 \\ x + 2y + 3z = 7 \\ 2x + 3y + 5z = 11 \end{cases}$ is
+    consistent with infinitely many solutions. Taking $z = t$ as the parameter, write the solutions $(x,
+    y, z)$ in terms of $t$.
+respuesta:
+  punto:
+  - -t + 1
+  - -t + 3
+  - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Una de las ecuaciones sobra: es combinación de las otras dos. Quédate con las dos primeras.'
+  en: 'One of the equations is redundant: it is a combination of the other two. Keep the first two.'
+- es: Pon $z = t$, pasa los términos con $t$ a la derecha y resuelve el sistema en $x$ e $y$.
+  en: Put $z = t$, move the terms with $t$ to the right and solve the system in $x$ and $y$.
+explicacion:
+  es: 'La tercera ecuación es $E_1 + E_2$, así que sobra ([[clasificacion-de-sistemas|compatible indeterminado]]).
+    Con $z = t$, las dos primeras forman un sistema en $x$ e $y$ cuya solución es $x = -t + 1$, $y = -t
+    + 3$. Soluciones: $(-t + 1, -t + 3, t)$ para cualquier $t$ ([[metodo-de-gauss|método de Gauss]]).'
+  en: 'The third equation is $E_1 + E_2$, so it is redundant ([[clasificacion-de-sistemas|infinitely many
+    solutions]]). With $z = t$, the first two form a system in $x$ and $y$ whose solution is $x = -t +
+    1$, $y = -t + 3$. Solutions: $(-t + 1, -t + 3, t)$ for any $t$ ([[metodo-de-gauss|Gaussian elimination]]).'

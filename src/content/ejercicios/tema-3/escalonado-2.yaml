@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-gauss
+enunciado:
+  es: 'Resuelve el sistema escalonado: $\begin{cases} 2x - y + z = 3 \\ 3y + z = 7 \\ -z = -1 \end{cases}$'
+  en: 'Solve the system in echelon form: $\begin{cases} 2x - y + z = 3 \\ 3y + z = 7 \\ -z = -1 \end{cases}$'
+respuesta:
+  punto:
+  - '2'
+  - '2'
+  - '1'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Ya está escalonado: empieza por la última ecuación, que solo tiene $z$.'
+  en: 'It is already in echelon form: start with the last equation, which only has $z$.'
+explicacion:
+  es: 'Un sistema escalonado ([[metodo-de-gauss|método de Gauss]]) se resuelve de abajo arriba: de la
+    tercera, $z = 1$; en la segunda, $y = 2$; en la primera, $x = 2$. Solución: $(x, y, z) = (2, 2, 1)$.'
+  en: 'A system in echelon form ([[metodo-de-gauss|Gaussian elimination]]) is solved from the bottom up:
+    from the third, $z = 1$; in the second, $y = 2$; in the first, $x = 2$. Solution: $(x, y, z) = (2,
+    2, 1)$.'

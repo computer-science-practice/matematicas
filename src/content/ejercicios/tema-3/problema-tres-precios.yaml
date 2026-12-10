@@ -1,0 +1,43 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-gauss
+enunciado:
+  es: En una tienda, $1$ camiseta, $2$ pantalones y $1$ gorra cuestan $75$ €; $2$ camisetas y $1$ pantalón,
+    $55$ €; y $1$ camiseta, $1$ pantalón y $3$ gorras, $70$ €. ¿Cuánto cuesta cada prenda? Responde (camiseta,
+    pantalón, gorra).
+  en: In a shop, $1$ T-shirt, $2$ pairs of trousers and $1$ cap cost $75$ €; $2$ T-shirts and $1$ pair
+    of trousers, $55$ €; and $1$ T-shirt, $1$ pair of trousers and $3$ caps, $70$ €. How much is each
+    item? Answer (T-shirt, trousers, cap).
+respuesta:
+  punto:
+  - '15'
+  - '25'
+  - '10'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Usa la primera ecuación para eliminar la $x$ de las otras dos; después, la segunda para eliminar
+    la $y$ de la tercera.
+  en: Use the first equation to remove $x$ from the other two; then use the second to remove $y$ from
+    the third.
+- es: 'Para eliminar la $x$ por debajo de la ecuación 1: $E_2 - 2E_1$ y $E_3 - E_1$. Queda $\begin{cases}
+    x + 2y + z = 75 \\ -3y - 2z = -95 \\ -y + 2z = -5 \end{cases}$.'
+  en: 'To remove $x$ below equation 1: $E_2 - 2E_1$ and $E_3 - E_1$. You get $\begin{cases} x + 2y + z
+    = 75 \\ -3y - 2z = -95 \\ -y + 2z = -5 \end{cases}$.'
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]. Para eliminar la $x$ por debajo de la ecuación 1: $E_2
+    - 2E_1$ y $E_3 - E_1$. Queda $\begin{cases} x + 2y + z = 75 \\ -3y - 2z = -95 \\ -y + 2z = -5 \end{cases}$.
+    Para eliminar la $y$ por debajo de la ecuación 2: $3E_3 - E_2$. Queda $\begin{cases} x + 2y + z =
+    75 \\ -3y - 2z = -95 \\ 8z = 80 \end{cases}$. De abajo arriba: $z = 10$, después $y = 25$ y, en la
+    primera, $x = 15$. Solución: $(x, y, z) = (15, 25, 10)$. Se plantea el [[sistema-de-ecuaciones|sistema]]
+    $\begin{cases} x + 2y + z = 75 \\ 2x + y = 55 \\ x + y + 3z = 70 \end{cases}$ con una incógnita por
+    cada cantidad.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]. To remove $x$ below equation 1: $E_2 - 2E_1$ and $E_3
+    - E_1$. You get $\begin{cases} x + 2y + z = 75 \\ -3y - 2z = -95 \\ -y + 2z = -5 \end{cases}$. To
+    remove $y$ below equation 2: $3E_3 - E_2$. You get $\begin{cases} x + 2y + z = 75 \\ -3y - 2z = -95
+    \\ 8z = 80 \end{cases}$. From the bottom up: $z = 10$, then $y = 25$ and, in the first equation, $x
+    = 15$. Solution: $(x, y, z) = (15, 25, 10)$. The [[sistema-de-ecuaciones|system]] $\begin{cases} x
+    + 2y + z = 75 \\ 2x + y = 55 \\ x + y + 3z = 70 \end{cases}$ is set up with one unknown per quantity.'

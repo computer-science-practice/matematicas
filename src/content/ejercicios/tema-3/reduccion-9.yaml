@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-reduccion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 9x + 4y = 1 \\ 6x + 5y = 10 \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 9x + 4y = 1 \\ 6x + 5y = 10 \end{cases}$'
+respuesta:
+  punto:
+  - -5/3
+  - '4'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Multiplica las ecuaciones para que la $x$ tenga coeficientes opuestos y súmalas.
+  en: Multiply the equations so that $x$ has opposite coefficients, and add them.
+- es: 'Se multiplica la primera por $2$ y la segunda por $-3$ para que la $x$ tenga coeficientes opuestos:
+    $18x + 8y = 2$ y $-18x - 15y = -30$. Al sumar, la $x$ desaparece: $-7y = -28$, así que $y = 4$.'
+  en: 'Multiply the first by $2$ and the second by $-3$ so that $x$ has opposite coefficients: $18x +
+    8y = 2$ and $-18x - 15y = -30$. Adding, $x$ disappears: $-7y = -28$, so $y = 4$.'
+explicacion:
+  es: 'Por el [[metodo-de-reduccion|método de reducción]]: se multiplica la primera por $2$ y la segunda
+    por $-3$ para que la $x$ tenga coeficientes opuestos: $18x + 8y = 2$ y $-18x - 15y = -30$. Al sumar,
+    la $x$ desaparece: $-7y = -28$, así que $y = 4$. Sustituyendo en cualquiera de las dos, $x = -\dfrac{5}{3}$.
+    La solución es $(x, y) = (-\dfrac{5}{3}, 4)$.'
+  en: 'By the [[metodo-de-reduccion|elimination method]]: multiply the first by $2$ and the second by
+    $-3$ so that $x$ has opposite coefficients: $18x + 8y = 2$ and $-18x - 15y = -30$. Adding, $x$ disappears:
+    $-7y = -28$, so $y = 4$. Substituting into either equation, $x = -\dfrac{5}{3}$. The solution is $(x,
+    y) = (-\dfrac{5}{3}, 4)$.'

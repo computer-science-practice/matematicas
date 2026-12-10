@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: El perímetro de un rectángulo mide $46$ cm y la base mide $5$ cm más que la altura. ¿Cuánto miden
+    la base y la altura? Responde $(x, y)$ = (base, altura).
+  en: The perimeter of a rectangle is $46$ cm and the base is $5$ cm longer than the height. How long
+    are the base and the height? Answer $(x, y)$ = (base, height).
+respuesta:
+  punto:
+  - '14'
+  - '9'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Llama $x$ a la base e $y$ a la altura: $2x + 2y = 46$ y $x - y = 5$.'
+  en: 'Let $x$ be the base and $y$ the height: $2x + 2y = 46$ and $x - y = 5$.'
+- es: Despeja $x$ en la segunda ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the second equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Llama $x$ a la base e $y$ a la altura: $2x + 2y = 46$ y $x - y = 5$. Queda el sistema $\begin{cases}
+    2x + 2y = 46 \\ x - y = 5 \end{cases}$. Por el [[metodo-de-sustitucion|método de sustitución]]: de
+    la segunda ecuación se despeja $x = y + 5$. Se sustituye en la primera: $2(y + 5) + 2y = 46$, que
+    da $y = 9$. Volviendo a la expresión despejada, $x = 14$. La solución es $(x, y) = (14, 9)$.'
+  en: 'Let $x$ be the base and $y$ the height: $2x + 2y = 46$ and $x - y = 5$. This gives the system $\begin{cases}
+    2x + 2y = 46 \\ x - y = 5 \end{cases}$. By the [[metodo-de-sustitucion|substitution method]]: from
+    the second equation, $x = y + 5$. Substitute into the first: $2(y + 5) + 2y = 46$, which gives $y
+    = 9$. Going back to the rearranged equation, $x = 14$. The solution is $(x, y) = (14, 9)$.'

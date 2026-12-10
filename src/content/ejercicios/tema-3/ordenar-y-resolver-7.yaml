@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-ecuaciones
+- metodo-de-sustitucion
+enunciado:
+  es: 'Resuelve el sistema: $\begin{cases} 5x - 2 = 3y + 4 \\ x + y = 2 - y \end{cases}$'
+  en: 'Solve the system: $\begin{cases} 5x - 2 = 3y + 4 \\ x + y = 2 - y \end{cases}$'
+respuesta:
+  punto:
+  - 18/13
+  - 4/13
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: 'Ordena primero el sistema: quita denominadores y paréntesis, y deja las incógnitas a la izquierda.'
+  en: 'Tidy up the system first: clear denominators and brackets, and leave the unknowns on the left.'
+- es: Despeja $x$ en la segunda ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
+  en: Solve the second equation for $x$, which has coefficient $1$, and substitute into the other.
+explicacion:
+  es: 'Se ordenan: $5x - 3y = 6$ y $x + 2y = 2$. Por el [[metodo-de-sustitucion|método de sustitución]]:
+    de la segunda ecuación se despeja $x = -2y + 2$. Se sustituye en la primera: $5(-2y + 2) - 3y = 6$,
+    que da $y = \dfrac{4}{13}$. Volviendo a la expresión despejada, $x = \dfrac{18}{13}$. La solución
+    es $(x, y) = (\dfrac{18}{13}, \dfrac{4}{13})$.'
+  en: 'Rearrange them: $5x - 3y = 6$ and $x + 2y = 2$. By the [[metodo-de-sustitucion|substitution method]]:
+    from the second equation, $x = -2y + 2$. Substitute into the first: $5(-2y + 2) - 3y = 6$, which gives
+    $y = \dfrac{4}{13}$. Going back to the rearranged equation, $x = \dfrac{18}{13}$. The solution is
+    $(x, y) = (\dfrac{18}{13}, \dfrac{4}{13})$.'

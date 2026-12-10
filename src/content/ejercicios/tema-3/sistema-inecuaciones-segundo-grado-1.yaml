@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-inecuaciones
+- inecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve el sistema de inecuaciones: $\begin{cases} 3x - 2 < x + 6 \\ x^2 - 4x \le 0 \end{cases}$'
+  en: 'Solve the system of inequalities: $\begin{cases} 3x - 2 < x + 6 \\ x^2 - 4x \le 0 \end{cases}$'
+respuesta:
+  intervalo: '[0; 4)'
+pistas:
+- es: Resuelve cada inecuación por separado y quédate con los números que cumplen todas.
+  en: Solve each inequality on its own and keep the numbers that satisfy all of them.
+- es: $3x - 2 < x + 6$ da $x < 4$, es decir, $(-\infty, 4)$.
+  en: $3x - 2 < x + 6$ gives $x < 4$, that is, $(-\infty, 4)$.
+explicacion:
+  es: 'En un [[sistema-de-inecuaciones|sistema de inecuaciones]] se resuelve cada una y se toma la parte
+    común: $3x - 2 < x + 6$ da $x < 4$, es decir, $(-\infty, 4)$ y $x^2 - 4x \le 0$ tiene raíces $0$ y
+    $4$ y se cumple entre ellas: $[0, 4]$. La intersección es $[0, 4)$.'
+  en: 'In a [[sistema-de-inecuaciones|system of inequalities]], solve each one and take the common part:
+    $3x - 2 < x + 6$ gives $x < 4$, that is, $(-\infty, 4)$ and $x^2 - 4x \le 0$ has roots $0$ and $4$
+    and holds between them: $[0, 4]$. The intersection is $[0, 4)$.'

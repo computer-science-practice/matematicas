@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: Calcula $\log_4 \dfrac{1}{16}$ sin calculadora.
+  en: Find $\log_4 \dfrac{1}{16}$ without a calculator.
+respuesta:
+  valor: '-2'
+pistas:
+- es: 'El logaritmo es el exponente: ¿a qué hay que elevar la base para obtener el número?'
+  en: 'The logarithm is the exponent: what power of the base gives the number?'
+explicacion:
+  es: $\log_4 \dfrac{1}{16} = -2$ porque $4^{-2} = \dfrac{1}{16}$ ([[logaritmo]]).
+  en: $\log_4 \dfrac{1}{16} = -2$ because $4^{-2} = \dfrac{1}{16}$ ([[logaritmo|logarithm]]).

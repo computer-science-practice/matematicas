@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Si $\log 2 = p$, escribe $\log 0{,}4$ en función de $p$.
+  en: If $\log 2 = p$, write $\log 0{,}4$ in terms of $p$.
+respuesta:
+  valor: 2p - 1
+variables:
+- p
+etiqueta:
+  es: $\log 0{,}4 =$
+  en: $\log 0.4 =$
+pistas:
+- es: Escribe el número como producto o cociente de potencias de $2$ y de $10$, y usa que $\log 10 = 1$.
+  en: Write the number as a product or quotient of powers of $2$ and $10$, and use $\log 10 = 1$.
+explicacion:
+  es: $0{,}4 = \dfrac{4}{10}$, así que $\log 0{,}4 = \log 2^2 - \log 10 = 2p - 1$ ([[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]]).
+  en: $0.4 = \dfrac{4}{10}$, so $\log 0.4 = \log 2^2 - \log 10 = 2p - 1$ ([[propiedades-de-los-logaritmos|properties
+    of logarithms]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Una población de $100$ bacterias se duplica cada $3$ horas. ¿Cuántas habrá a las $12$ horas?
+  en: A population of $100$ bacteria doubles every $3$ hours. How many will there be after $12$ hours?
+respuesta:
+  valor: '1600'
+pistas:
+- es: Una cantidad que se multiplica por $a$ en cada unidad de tiempo vale $C_0 \cdot a^t$.
+  en: A quantity multiplied by $a$ in each unit of time is worth $C_0 \cdot a^t$.
+explicacion:
+  es: '$N(t) = 100 \cdot 2^{t/3}$: en $12$ horas se duplica $4$ veces, $N(12) = 100 \cdot 2^4 = 1600$.
+    Ver [[funcion-exponencial|función exponencial]].'
+  en: '$N(t) = 100 \cdot 2^{t/3}$: in $12$ hours it doubles $4$ times, $N(12) = 100 \cdot 2^4 = 1600$.
+    See [[funcion-exponencial|exponential function]].'

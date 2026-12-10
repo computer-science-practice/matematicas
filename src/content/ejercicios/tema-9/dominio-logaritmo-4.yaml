@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-logaritmica
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \log_2(-x)$.
+  en: Find the domain of $f(x) = \log_2(-x)$.
+respuesta:
+  intervalo: (-inf; 0)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: El argumento de un logaritmo tiene que ser positivo.
+  en: The argument of a logarithm must be positive.
+explicacion:
+  es: Hace falta $-x > 0$, así que $\operatorname{Dom} f = (-\infty, 0)$ ([[funcion-logaritmica|función
+    logarítmica]]).
+  en: You need $-x > 0$, so $\operatorname{Dom} f = (-\infty, 0)$ ([[funcion-logaritmica|logarithmic function]]).

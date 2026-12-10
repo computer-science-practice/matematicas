@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-logaritmica
+enunciado:
+  es: Resuelve $\ln(x - 1) = 0$.
+  en: Solve $\ln(x - 1) = 0$.
+respuesta:
+  soluciones:
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $\log_a A = c$ significa $A = a^c$. Comprueba que los argumentos salen positivos.
+  en: $\log_a A = c$ means $A = a^c$. Check that the arguments come out positive.
+explicacion:
+  es: Por la definición de logaritmo, $x - 1 = e^0 = 1$, así que $x = 2$ ([[ecuacion-logaritmica|ecuación
+    logarítmica]]).
+  en: By the definition of logarithm, $x - 1 = e^0 = 1$, so $x = 2$ ([[ecuacion-logaritmica|logarithmic
+    equation]]).

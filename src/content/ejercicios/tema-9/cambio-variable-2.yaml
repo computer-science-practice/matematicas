@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $9^x - 12 \cdot 3^x + 27 = 0$.
+  en: Solve $9^x - 12 \cdot 3^x + 27 = 0$.
+respuesta:
+  soluciones:
+  - '1'
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todo en función de una misma potencia, llámala $t$ y resuelve la ecuación en $t$. Descarta
+    los valores de $t$ que no sean positivos.
+  en: Write everything in terms of the same power, call it $t$ and solve the equation in $t$. Discard
+    values of $t$ that are not positive.
+explicacion:
+  es: 'Con $t = 3^x$: $t^2 - 12t + 27 = 0$, de donde $t = 3$ y $t = 9$, es decir, $x = 1$ y $x = 2$. Ver
+    [[ecuacion-exponencial|ecuación exponencial]].'
+  en: 'With $t = 3^x$: $t^2 - 12t + 27 = 0$, which gives $t = 3$ and $t = 9$, that is, $x = 1$ and $x
+    = 2$. See [[ecuacion-exponencial|exponential equation]].'

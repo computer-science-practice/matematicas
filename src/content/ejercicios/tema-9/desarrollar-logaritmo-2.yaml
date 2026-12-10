@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: ¿Cuál es el desarrollo de $\ln\left(x^2 \sqrt{y}\right)$ (con $x, y > 0$)?
+  en: What is the expansion of $\ln\left(x^2 \sqrt{y}\right)$ (with $x, y > 0$)?
+opciones:
+- texto:
+    es: La expresión $2\ln x + \dfrac{1}{2}\ln y$
+    en: The expression $2\ln x + \dfrac{1}{2}\ln y$
+  correcta: true
+  porque:
+    es: '$\sqrt{y} = y^{1/2}$; el logaritmo del producto es la suma: $2\ln x + \dfrac{1}{2}\ln y$.'
+    en: '$\sqrt{y} = y^{1/2}$; the log of a product is the sum: $2\ln x + \dfrac{1}{2}\ln y$.'
+- texto:
+    es: La expresión $2\ln x \cdot \dfrac{1}{2}\ln y$
+    en: The expression $2\ln x \cdot \dfrac{1}{2}\ln y$
+  porque:
+    es: 'No: $\sqrt{y} = y^{1/2}$; el logaritmo del producto es la suma: $2\ln x + \dfrac{1}{2}\ln y$.'
+    en: 'No: $\sqrt{y} = y^{1/2}$; the log of a product is the sum: $2\ln x + \dfrac{1}{2}\ln y$.'
+- texto:
+    es: La expresión $\ln x^2 + \sqrt{\ln y}$
+    en: The expression $\ln x^2 + \sqrt{\ln y}$
+  porque:
+    es: 'No: $\sqrt{y} = y^{1/2}$; el logaritmo del producto es la suma: $2\ln x + \dfrac{1}{2}\ln y$.'
+    en: 'No: $\sqrt{y} = y^{1/2}$; the log of a product is the sum: $2\ln x + \dfrac{1}{2}\ln y$.'
+- texto:
+    es: La expresión $2\ln x - \dfrac{1}{2}\ln y$
+    en: The expression $2\ln x - \dfrac{1}{2}\ln y$
+  porque:
+    es: 'No: $\sqrt{y} = y^{1/2}$; el logaritmo del producto es la suma: $2\ln x + \dfrac{1}{2}\ln y$.'
+    en: 'No: $\sqrt{y} = y^{1/2}$; the log of a product is the sum: $2\ln x + \dfrac{1}{2}\ln y$.'
+pistas:
+- es: El logaritmo de un producto es una suma, el de un cociente una resta, y los exponentes bajan multiplicando.
+  en: The log of a product is a sum, the log of a quotient a difference, and exponents come down as factors.
+explicacion:
+  es: '$\sqrt{y} = y^{1/2}$; el logaritmo del producto es la suma: $2\ln x + \dfrac{1}{2}\ln y$. No hay
+    ninguna propiedad para el logaritmo de una suma ni para dividir logaritmos. Ver [[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]].'
+  en: '$\sqrt{y} = y^{1/2}$; the log of a product is the sum: $2\ln x + \dfrac{1}{2}\ln y$. There is no
+    property for the log of a sum or for dividing logarithms. See [[propiedades-de-los-logaritmos|properties
+    of logarithms]].'

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: Calcula $\log_5 125$ sin calculadora.
+  en: Find $\log_5 125$ without a calculator.
+respuesta:
+  valor: '3'
+pistas:
+- es: 'El logaritmo es el exponente: ¿a qué hay que elevar la base para obtener el número?'
+  en: 'The logarithm is the exponent: what power of the base gives the number?'
+explicacion:
+  es: $\log_5 125 = 3$ porque $5^3 = 125$ ([[logaritmo]]).
+  en: $\log_5 125 = 3$ because $5^3 = 125$ ([[logaritmo|logarithm]]).

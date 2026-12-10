@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\ln\left(e^2 \sqrt{e}\right)$ sin calculadora.
+  en: Find $\ln\left(e^2 \sqrt{e}\right)$ without a calculator.
+respuesta:
+  valor: 5/2
+pistas:
+- es: Usa las propiedades para dejar un solo logaritmo de un número sencillo.
+  en: Use the properties to leave a single logarithm of a simple number.
+explicacion:
+  es: $\ln\left(e^2 \sqrt{e}\right) = \ln e^2 + \ln e^{1/2} = 2 + \dfrac{1}{2} = \dfrac{5}{2}$ ([[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]]).
+  en: $\ln\left(e^2 \sqrt{e}\right) = \ln e^2 + \ln e^{1/2} = 2 + \dfrac{1}{2} = \dfrac{5}{2}$ ([[propiedades-de-los-logaritmos|properties
+    of logarithms]]).

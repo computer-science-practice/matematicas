@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $\left(\dfrac{1}{2}\right)^x = 8$.
+  en: Solve $\left(\dfrac{1}{2}\right)^x = 8$.
+respuesta:
+  soluciones:
+  - '-3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe los dos miembros como potencias de la misma base e iguala los exponentes.
+  en: Write both sides as powers of the same base and set the exponents equal.
+explicacion:
+  es: 'Se igualan bases: $\left(\dfrac{1}{2}\right)^x = 2^{-x}$ y $8 = 2^3$, así que $-x = 3$ y $x = -3$
+    ([[ecuacion-exponencial|ecuación exponencial]]).'
+  en: 'Make the bases equal: $\left(\dfrac{1}{2}\right)^x = 2^{-x}$ and $8 = 2^3$, so $-x = 3$ and $x
+    = -3$ ([[ecuacion-exponencial|exponential equation]]).'

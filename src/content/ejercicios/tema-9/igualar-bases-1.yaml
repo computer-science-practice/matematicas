@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $3^{x - 2} = 81$.
+  en: Solve $3^{x - 2} = 81$.
+respuesta:
+  soluciones:
+  - '6'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe los dos miembros como potencias de la misma base e iguala los exponentes.
+  en: Write both sides as powers of the same base and set the exponents equal.
+explicacion:
+  es: 'Se igualan bases: $81 = 3^4$, así que $x - 2 = 4$ y $x = 6$ ([[ecuacion-exponencial|ecuación exponencial]]).'
+  en: 'Make the bases equal: $81 = 3^4$, so $x - 2 = 4$ and $x = 6$ ([[ecuacion-exponencial|exponential
+    equation]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: El nivel de un sonido en decibelios es $L = 10\log \dfrac{I}{I_0}$. Si la intensidad $I$ se multiplica
+    por $1000$, ¿cuántos decibelios sube el nivel?
+  en: The level of a sound in decibels is $L = 10\log \dfrac{I}{I_0}$. If the intensity $I$ is multiplied
+    by $1000$, by how many decibels does the level go up?
+respuesta:
+  valor: '30'
+pistas:
+- es: Plantea la ecuación con el dato que se pide, aísla la potencia y toma logaritmos.
+  en: Set up the equation with the given value, isolate the power and take logarithms.
+explicacion:
+  es: '$10\log \dfrac{1000I}{I_0} = 10\left(\log 1000 + \log \dfrac{I}{I_0}\right) = 30 + L$: sube $30$
+    dB. Ver [[ecuacion-exponencial|ecuación exponencial]].'
+  en: '$10\log \dfrac{1000I}{I_0} = 10\left(\log 1000 + \log \dfrac{I}{I_0}\right) = 30 + L$: it goes
+    up $30$ dB. See [[ecuacion-exponencial|exponential equation]].'

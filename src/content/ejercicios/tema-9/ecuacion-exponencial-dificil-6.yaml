@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $9^x - 2 \cdot 3^x - 3 = 0$.
+  en: Solve $9^x - 2 \cdot 3^x - 3 = 0$.
+respuesta:
+  soluciones:
+  - '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todas las potencias con la misma base; si hay potencias de $a^x$ y de $(a^x)^2$, usa $t
+    = a^x$; si las bases no se pueden igualar, toma logaritmos.
+  en: Write all the powers with the same base; if there are powers of $a^x$ and $(a^x)^2$, use $t = a^x$;
+    if the bases cannot be made equal, take logarithms.
+explicacion:
+  es: 'Con $t = 3^x$: $t^2 - 2t - 3 = 0$, de donde $t = 3$ y $t = -1$. Como $3^x > 0$, solo vale $t =
+    3$: $x = 1$. Ver [[ecuacion-exponencial|ecuación exponencial]].'
+  en: 'With $t = 3^x$: $t^2 - 2t - 3 = 0$, which gives $t = 3$ and $t = -1$. Since $3^x > 0$, only $t
+    = 3$ is valid: $x = 1$. See [[ecuacion-exponencial|exponential equation]].'

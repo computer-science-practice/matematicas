@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: La gráfica de $f(x) = a^x$ pasa por $\left(3, \dfrac{1}{8}\right)$. ¿Cuánto vale $a$?
+  en: The graph of $f(x) = a^x$ passes through $\left(3, \dfrac{1}{8}\right)$. What is $a$?
+respuesta:
+  valor: 1/2
+pistas:
+- es: 'Sustituye el punto: $a$ elevado a la abscisa tiene que dar la ordenada.'
+  en: 'Substitute the point: $a$ raised to the $x$-coordinate must give the $y$-coordinate.'
+explicacion:
+  es: $a^3 = \dfrac{1}{8}$, así que $a = \dfrac{1}{2}$ ([[funcion-exponencial|función exponencial]]).
+  en: $a^3 = \dfrac{1}{8}$, so $a = \dfrac{1}{2}$ ([[funcion-exponencial|exponential function]]).

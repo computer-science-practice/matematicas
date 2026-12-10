@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: ¿Cómo es la función $f(x) = 1{,}2^x$?
+  en: What is the function $f(x) = 1.2^x$ like?
+opciones:
+- texto:
+    es: Creciente
+    en: Increasing
+  correcta: true
+  porque:
+    es: Lo es si la base es mayor que $1$.
+    en: It is if the base is greater than $1$.
+- texto:
+    es: Decreciente
+    en: Decreasing
+  porque:
+    es: Lo es si la base está entre $0$ y $1$.
+    en: It is if the base is between $0$ and $1$.
+- texto:
+    es: Constante
+    en: Constant
+  porque:
+    es: Solo lo sería con base $1$, que no se admite.
+    en: It would only be with base $1$, which is not allowed.
+pistas:
+- es: 'Mira la base: si es mayor que $1$, la exponencial crece; si está entre $0$ y $1$, decrece.'
+  en: 'Look at the base: if it is greater than $1$, the exponential increases; if it is between $0$ and
+    $1$, it decreases.'
+explicacion:
+  es: Es creciente porque la base, $1{,}2$, es mayor que $1$ ([[funcion-exponencial|función exponencial]]).
+  en: It is increasing because the base, $1.2$, is greater than $1$ ([[funcion-exponencial|exponential
+    function]]).

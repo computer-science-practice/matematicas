@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: Halla $x$ si $\log_5 x = 0$.
+  en: Find $x$ if $\log_5 x = 0$.
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $\log_a x = y$ significa $a^y = x$.
+  en: $\log_a x = y$ means $a^y = x$.
+explicacion:
+  es: Por la definición de [[logaritmo]], $x = 5^0 = 1$.
+  en: By the definition of [[logaritmo|logarithm]], $x = 5^0 = 1$.

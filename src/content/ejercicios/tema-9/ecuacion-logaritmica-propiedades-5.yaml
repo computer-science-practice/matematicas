@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-logaritmica
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $\log_6 x + \log_6(x + 5) = 2$.
+  en: Solve $\log_6 x + \log_6(x + 5) = 2$.
+respuesta:
+  soluciones:
+  - '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: '$\log_6[x(x + 5)] = 2$, así que $x^2 + 5x = 36$, con soluciones $4$ y $-9$. Con $x = -9$ no existe
+    $\log_6 x$: solo vale $x = 4$. Ver [[ecuacion-logaritmica|ecuación logarítmica]].'
+  en: '$\log_6[x(x + 5)] = 2$, so $x^2 + 5x = 36$, with solutions $4$ and $-9$. With $x = -9$, $\log_6
+    x$ does not exist: only $x = 4$ is valid. See [[ecuacion-logaritmica|logarithmic equation]].'

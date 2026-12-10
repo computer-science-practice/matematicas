@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Un coche de $15\,000$ € pierde un $20\,\%$ de su valor cada año. ¿Cuántos euros valdrá a los $2$
+    años?
+  en: A €$15\,000$ car loses $20\,\%$ of its value every year. How many euros will it be worth after $2$
+    years?
+respuesta:
+  valor: '9600'
+pistas:
+- es: Perder un $20\,\%$ es multiplicar por $0{,}8$ cada año.
+  en: Losing $20\,\%$ means multiplying by $0.8$ every year.
+explicacion:
+  es: $V(t) = 15\,000 \cdot 0{,}8^t$, así que $V(2) = 15\,000 \cdot 0{,}64 = 9600$ € ([[funcion-exponencial|decrecimiento
+    exponencial]]).
+  en: $V(t) = 15\,000 \cdot 0.8^t$, so $V(2) = 15\,000 \cdot 0.64 = €9600$ ([[funcion-exponencial|exponential
+    decay]]).

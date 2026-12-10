@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-logaritmica
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $(\log x)^2 - 3\log x + 2 = 0$.
+  en: Solve $(\log x)^2 - 3\log x + 2 = 0$.
+respuesta:
+  soluciones:
+  - '10'
+  - '100'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: 'Con $t = \log x$: $t^2 - 3t + 2 = 0$, de donde $t = 1$ y $t = 2$. Así, $x = 10$ y $x = 100$. Ver
+    [[ecuacion-logaritmica|ecuación logarítmica]].'
+  en: 'With $t = \log x$: $t^2 - 3t + 2 = 0$, which gives $t = 1$ and $t = 2$. So $x = 10$ and $x = 100$.
+    See [[ecuacion-logaritmica|logarithmic equation]].'

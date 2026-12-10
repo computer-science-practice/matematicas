@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-logaritmica
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $\log_2(x + 3) + \log_2(x - 3) = 4$.
+  en: Solve $\log_2(x + 3) + \log_2(x - 3) = 4$.
+respuesta:
+  soluciones:
+  - '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: '$\log_2[(x + 3)(x - 3)] = 4$, así que $x^2 - 9 = 16$ y $x = \pm 5$. Con $x = -5$ los argumentos
+    son negativos: solo vale $x = 5$. Ver [[ecuacion-logaritmica|ecuación logarítmica]].'
+  en: '$\log_2[(x + 3)(x - 3)] = 4$, so $x^2 - 9 = 16$ and $x = \pm 5$. With $x = -5$ the arguments are
+    negative: only $x = 5$ is valid. See [[ecuacion-logaritmica|logarithmic equation]].'

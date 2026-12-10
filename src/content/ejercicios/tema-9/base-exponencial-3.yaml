@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: La gráfica de $f(x) = a^x$ pasa por $\left(\dfrac{1}{2}, 5\right)$. ¿Cuánto vale $a$?
+  en: The graph of $f(x) = a^x$ passes through $\left(\dfrac{1}{2}, 5\right)$. What is $a$?
+respuesta:
+  valor: '25'
+pistas:
+- es: 'Sustituye el punto: $a$ elevado a la abscisa tiene que dar la ordenada.'
+  en: 'Substitute the point: $a$ raised to the $x$-coordinate must give the $y$-coordinate.'
+explicacion:
+  es: $a^{1/2} = \sqrt{a} = 5$, así que $a = 25$ ([[funcion-exponencial|función exponencial]]).
+  en: $a^{1/2} = \sqrt{a} = 5$, so $a = 25$ ([[funcion-exponencial|exponential function]]).

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: ¿Cuál de estos logaritmos existe?
+  en: Which of these logarithms exists?
+opciones:
+- texto:
+    es: El logaritmo $\log_2 \dfrac{1}{4}$
+    en: The logarithm $\log_2 \dfrac{1}{4}$
+  correcta: true
+  porque:
+    es: 'Sí: vale $-2$, porque $2^{-2} = \dfrac{1}{4}$.'
+    en: 'Yes: it is $-2$, because $2^{-2} = \dfrac{1}{4}$.'
+- texto:
+    es: El logaritmo $\log_3(-9)$
+    en: The logarithm $\log_3(-9)$
+  porque:
+    es: 'No: ninguna potencia de $3$ es negativa.'
+    en: 'No: no power of $3$ is negative.'
+- texto:
+    es: El logaritmo $\log 0$
+    en: The logarithm $\log 0$
+  porque:
+    es: 'No: ninguna potencia de $10$ vale $0$.'
+    en: 'No: no power of $10$ is $0$.'
+pistas:
+- es: Solo existe el logaritmo de números positivos.
+  en: Only positive numbers have a logarithm.
+explicacion:
+  es: 'Como $a^y$ siempre es positivo, solo existe el [[logaritmo]] de números positivos. $\dfrac{1}{4}$
+    lo es, aunque sea menor que $1$: su logaritmo es negativo, pero existe.'
+  en: 'Since $a^y$ is always positive, only positive numbers have a [[logaritmo|logarithm]]. $\dfrac{1}{4}$
+    is positive, even though it is less than $1$: its logarithm is negative, but it exists.'

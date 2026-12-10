@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-logaritmica
+- inecuacion
+enunciado:
+  es: Resuelve $\ln(x - 1) < 0$.
+  en: Solve $\ln(x - 1) < 0$.
+respuesta:
+  intervalo: (1; 2)
+etiqueta:
+  es: $x \in$
+  en: $x \in$
+pistas:
+- es: Escribe los dos miembros con la misma base (o el mismo logaritmo) y mira si la función es creciente
+    o decreciente.
+  en: Write both sides with the same base (or the same logarithm) and check whether the function is increasing
+    or decreasing.
+explicacion:
+  es: 'Hace falta $x - 1 > 0$ para que exista y, como $\ln$ es creciente y $\ln 1 = 0$, $x - 1 < 1$: $1
+    < x < 2$. La solución es $(1, 2)$ ([[inecuacion]]).'
+  en: 'You need $x - 1 > 0$ for it to exist and, since $\ln$ is increasing and $\ln 1 = 0$, $x - 1 < 1$:
+    $1 < x < 2$. The solution is $(1, 2)$ ([[inecuacion|inequality]]).'

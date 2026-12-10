@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-logaritmica
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \ln \dfrac{x}{x - 3}$.
+  en: Find the domain of $f(x) = \ln \dfrac{x}{x - 3}$.
+respuesta:
+  intervalo: (-inf; 0) U (3; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: 'El argumento del logaritmo tiene que ser positivo: resuelve esa inecuación.'
+  en: 'The argument of the logarithm must be positive: solve that inequality.'
+explicacion:
+  es: Hace falta $\dfrac{x}{x - 3} > 0$, que se cumple en $(-\infty, 0) \cup (3, +\infty)$ ([[funcion-logaritmica|función
+    logarítmica]]).
+  en: You need $\dfrac{x}{x - 3} > 0$, which holds on $(-\infty, 0) \cup (3, +\infty)$ ([[funcion-logaritmica|logarithmic
+    function]]).

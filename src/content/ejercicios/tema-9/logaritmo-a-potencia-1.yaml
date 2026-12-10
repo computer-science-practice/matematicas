@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: Halla $x$ si $\log_x 81 = 4$.
+  en: Find $x$ if $\log_x 81 = 4$.
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $\log_a x = y$ significa $a^y = x$.
+  en: $\log_a x = y$ means $a^y = x$.
+explicacion:
+  es: Por la definición de [[logaritmo]], $x^4 = 81$ y la base es positiva, así que $x = 3$.
+  en: By the definition of [[logaritmo|logarithm]], $x^4 = 81$ and the base is positive, so $x = 3$.

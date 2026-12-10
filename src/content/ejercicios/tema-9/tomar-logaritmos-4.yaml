@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $10^x = 3$.
+  en: Solve $10^x = 3$.
+respuesta:
+  soluciones:
+  - log(3)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Toma logaritmos en los dos miembros y baja el exponente.
+  en: Take logarithms of both sides and bring the exponent down.
+explicacion:
+  es: 'Tomando logaritmos: el logaritmo decimal deshace la potencia de base $10$, de donde $x = \log 3
+    \approx 0{,}477$ ([[ecuacion-exponencial|ecuación exponencial]]).'
+  en: 'Taking logarithms: the common logarithm undoes the power with base $10$, which gives $x = \log
+    3 \approx 0.477$ ([[ecuacion-exponencial|exponential equation]]).'

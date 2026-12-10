@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $5^{2x} = \dfrac{1}{125}$.
+  en: Solve $5^{2x} = \dfrac{1}{125}$.
+respuesta:
+  soluciones:
+  - -3/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe los dos miembros como potencias de la misma base e iguala los exponentes.
+  en: Write both sides as powers of the same base and set the exponents equal.
+explicacion:
+  es: 'Se igualan bases: $\dfrac{1}{125} = 5^{-3}$, así que $2x = -3$ y $x = -\dfrac{3}{2}$ ([[ecuacion-exponencial|ecuación
+    exponencial]]).'
+  en: 'Make the bases equal: $\dfrac{1}{125} = 5^{-3}$, so $2x = -3$ and $x = -\dfrac{3}{2}$ ([[ecuacion-exponencial|exponential
+    equation]]).'

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: ¿Cómo es la función $f(x) = 2^{-x}$?
+  en: What is the function $f(x) = 2^{-x}$ like?
+opciones:
+- texto:
+    es: Creciente
+    en: Increasing
+  porque:
+    es: Lo es si la base es mayor que $1$.
+    en: It is if the base is greater than $1$.
+- texto:
+    es: Decreciente
+    en: Decreasing
+  correcta: true
+  porque:
+    es: Lo es si la base está entre $0$ y $1$.
+    en: It is if the base is between $0$ and $1$.
+- texto:
+    es: Constante
+    en: Constant
+  porque:
+    es: Solo lo sería con base $1$, que no se admite.
+    en: It would only be with base $1$, which is not allowed.
+pistas:
+- es: 'Mira la base: si es mayor que $1$, la exponencial crece; si está entre $0$ y $1$, decrece.'
+  en: 'Look at the base: if it is greater than $1$, the exponential increases; if it is between $0$ and
+    $1$, it decreases.'
+explicacion:
+  es: Es decreciente porque $2^{-x} = \left(\dfrac{1}{2}\right)^x$, de base entre $0$ y $1$ ([[funcion-exponencial|función
+    exponencial]]).
+  en: It is decreasing because $2^{-x} = \left(\dfrac{1}{2}\right)^x$, with base between $0$ and $1$ ([[funcion-exponencial|exponential
+    function]]).

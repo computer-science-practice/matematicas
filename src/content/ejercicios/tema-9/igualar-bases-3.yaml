@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $4^x = 32$.
+  en: Solve $4^x = 32$.
+respuesta:
+  soluciones:
+  - 5/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe los dos miembros como potencias de la misma base e iguala los exponentes.
+  en: Write both sides as powers of the same base and set the exponents equal.
+explicacion:
+  es: 'Se igualan bases: $4^x = 2^{2x}$ y $32 = 2^5$, así que $2x = 5$ y $x = \dfrac{5}{2}$ ([[ecuacion-exponencial|ecuación
+    exponencial]]).'
+  en: 'Make the bases equal: $4^x = 2^{2x}$ and $32 = 2^5$, so $2x = 5$ and $x = \dfrac{5}{2}$ ([[ecuacion-exponencial|exponential
+    equation]]).'

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: La gráfica de $f(x) = a^x$ pasa por $(2, 49)$. ¿Cuánto vale $a$?
+  en: The graph of $f(x) = a^x$ passes through $(2, 49)$. What is $a$?
+respuesta:
+  valor: '7'
+pistas:
+- es: 'Sustituye el punto: $a$ elevado a la abscisa tiene que dar la ordenada.'
+  en: 'Substitute the point: $a$ raised to the $x$-coordinate must give the $y$-coordinate.'
+explicacion:
+  es: $a^2 = 49$ y, como $a > 0$, $a = 7$ ([[funcion-exponencial|función exponencial]]).
+  en: $a^2 = 49$ and, since $a > 0$, $a = 7$ ([[funcion-exponencial|exponential function]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\log_2 40 - \log_2 5$ sin calculadora.
+  en: Find $\log_2 40 - \log_2 5$ without a calculator.
+respuesta:
+  valor: '3'
+pistas:
+- es: 'Junta los logaritmos en uno solo: la suma es el logaritmo del producto, la resta el del cociente,
+    y un número delante pasa a exponente.'
+  en: 'Combine the logarithms into one: a sum is the log of the product, a difference the log of the quotient,
+    and a number in front becomes an exponent.'
+explicacion:
+  es: $\log_2 \dfrac{40}{5} = \log_2 8 = 3$ ([[propiedades-de-los-logaritmos|propiedades de los logaritmos]]).
+  en: $\log_2 \dfrac{40}{5} = \log_2 8 = 3$ ([[propiedades-de-los-logaritmos|properties of logarithms]]).

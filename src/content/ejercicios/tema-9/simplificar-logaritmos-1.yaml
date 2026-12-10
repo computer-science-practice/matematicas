@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\log_2 24 - \log_2 3$ sin calculadora.
+  en: Find $\log_2 24 - \log_2 3$ without a calculator.
+respuesta:
+  valor: '3'
+pistas:
+- es: Usa las propiedades para dejar un solo logaritmo de un número sencillo.
+  en: Use the properties to leave a single logarithm of a simple number.
+explicacion:
+  es: $\log_2 24 - \log_2 3 = \log_2 \dfrac{24}{3} = \log_2 8 = 3$ ([[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]]).
+  en: $\log_2 24 - \log_2 3 = \log_2 \dfrac{24}{3} = \log_2 8 = 3$ ([[propiedades-de-los-logaritmos|properties
+    of logarithms]]).

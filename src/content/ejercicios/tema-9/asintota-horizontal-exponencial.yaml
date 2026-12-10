@@ -1,0 +1,36 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-exponencial
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Qué asíntota horizontal tiene $f(x) = 3 - 2^{-x}$, y por qué lado se acerca a ella?
+  en: What horizontal asymptote does $f(x) = 3 - 2^{-x}$ have, and from which side does it approach it?
+opciones:
+- texto:
+    es: La recta $y = 3$, cuando $x$ crece hacia la derecha
+    en: The line $y = 3$, as $x$ grows to the right
+  correcta: true
+  porque:
+    es: 'Sí: $2^{-x}$ se acerca a $0$ al crecer $x$, así que $f(x)$ se acerca a $3$.'
+    en: 'Yes: $2^{-x}$ approaches $0$ as $x$ grows, so $f(x)$ approaches $3$.'
+- texto:
+    es: La recta $y = 3$, cuando $x$ se va hacia la izquierda
+    en: The line $y = 3$, as $x$ goes to the left
+  porque:
+    es: Hacia la izquierda $2^{-x}$ crece sin límite y $f(x)$ baja sin límite.
+    en: To the left $2^{-x}$ grows without bound and $f(x)$ goes down without bound.
+- texto:
+    es: El eje $X$, $y = 0$
+    en: The $X$ axis, $y = 0$
+  porque:
+    es: 'La gráfica se ha movido: la asíntota de $-2^{-x}$ es $y = 0$, pero al sumar $3$ pasa a $y = 3$.'
+    en: 'The graph has moved: the asymptote of $-2^{-x}$ is $y = 0$, but adding $3$ moves it to $y = 3$.'
+pistas:
+- es: $2^{-x} = \left(\dfrac{1}{2}\right)^x$ es decreciente y se acerca a $0$ por la derecha.
+  en: $2^{-x} = \left(\dfrac{1}{2}\right)^x$ is decreasing and approaches $0$ on the right.
+explicacion:
+  es: $2^{-x} = \left(\dfrac{1}{2}\right)^x$ se acerca a $0$ cuando $x$ crece, así que $f(x) = 3 - 2^{-x}$
+    se acerca a $3$ por debajo ([[transformaciones-de-funciones|transformaciones]]).
+  en: $2^{-x} = \left(\dfrac{1}{2}\right)^x$ approaches $0$ as $x$ grows, so $f(x) = 3 - 2^{-x}$ approaches
+    $3$ from below ([[transformaciones-de-funciones|transformations]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-e
+- logaritmo
+enunciado:
+  es: Calcula $\ln \dfrac{1}{e}$ sin calculadora.
+  en: Find $\ln \dfrac{1}{e}$ without a calculator.
+respuesta:
+  valor: '-1'
+pistas:
+- es: '$\ln$ es el logaritmo en base $e$: $\ln x = y$ significa $e^y = x$.'
+  en: '$\ln$ is the logarithm to base $e$: $\ln x = y$ means $e^y = x$.'
+explicacion:
+  es: 'El [[logaritmo]] neperiano tiene base $e$ ([[numero-e|número $e$]]): $\dfrac{1}{e} = e^{-1}$, así
+    que $\ln \dfrac{1}{e} = -1$.'
+  en: 'The natural [[logaritmo|logarithm]] has base $e$ ([[numero-e|the number $e$]]): $\dfrac{1}{e} =
+    e^{-1}$, so $\ln \dfrac{1}{e} = -1$.'

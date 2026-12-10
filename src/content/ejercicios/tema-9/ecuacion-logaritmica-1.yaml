@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-logaritmica
+enunciado:
+  es: Resuelve $\log_3(2x + 1) = 2$.
+  en: Solve $\log_3(2x + 1) = 2$.
+respuesta:
+  soluciones:
+  - '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $\log_a A = c$ significa $A = a^c$. Comprueba que los argumentos salen positivos.
+  en: $\log_a A = c$ means $A = a^c$. Check that the arguments come out positive.
+explicacion:
+  es: Por la definición de logaritmo, $2x + 1 = 3^2 = 9$, así que $x = 4$ (y $2 \cdot 4 + 1 = 9 > 0$)
+    ([[ecuacion-logaritmica|ecuación logarítmica]]).
+  en: By the definition of logarithm, $2x + 1 = 3^2 = 9$, so $x = 4$ (and $2 \cdot 4 + 1 = 9 > 0$) ([[ecuacion-logaritmica|logarithmic
+    equation]]).

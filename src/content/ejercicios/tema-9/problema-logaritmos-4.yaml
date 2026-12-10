@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- numero-e
+- ecuacion-exponencial
+enunciado:
+  es: Al cargarse, la tensión de un condensador es $V(t) = 12\left(1 - e^{-t/2}\right)$ voltios, con $t$
+    en segundos. ¿En cuántos segundos llega a $9$ V? Da el valor exacto.
+  en: While charging, the voltage of a capacitor is $V(t) = 12\left(1 - e^{-t/2}\right)$ volts, with $t$
+    in seconds. After how many seconds does it reach $9$ V? Give the exact value.
+respuesta:
+  valor: 2ln(4)
+pistas:
+- es: Plantea la ecuación con el dato que se pide, aísla la potencia y toma logaritmos.
+  en: Set up the equation with the given value, isolate the power and take logarithms.
+explicacion:
+  es: $1 - e^{-t/2} = \dfrac{3}{4} \Rightarrow e^{-t/2} = \dfrac{1}{4} \Rightarrow -\dfrac{t}{2} = \ln
+    \dfrac{1}{4} = -\ln 4 \Rightarrow t = 2\ln 4 \approx 2{,}77$ s. Ver [[ecuacion-exponencial|ecuación
+    exponencial]].
+  en: $1 - e^{-t/2} = \dfrac{3}{4} \Rightarrow e^{-t/2} = \dfrac{1}{4} \Rightarrow -\dfrac{t}{2} = \ln
+    \dfrac{1}{4} = -\ln 4 \Rightarrow t = 2\ln 4 \approx 2.77$ s. See [[ecuacion-exponencial|exponential
+    equation]].

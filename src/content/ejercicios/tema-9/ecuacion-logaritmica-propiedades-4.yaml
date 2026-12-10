@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-logaritmica
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $2\log x = \log(5x - 6)$.
+  en: Solve $2\log x = \log(5x - 6)$.
+respuesta:
+  soluciones:
+  - '2'
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: $\log x^2 = \log(5x - 6)$, así que $x^2 - 5x + 6 = 0$, con soluciones $2$ y $3$. Las dos dan argumentos
+    positivos ($5 \cdot 2 - 6 = 4$ y $5 \cdot 3 - 6 = 9$), así que valen las dos. Ver [[ecuacion-logaritmica|ecuación
+    logarítmica]].
+  en: $\log x^2 = \log(5x - 6)$, so $x^2 - 5x + 6 = 0$, with solutions $2$ and $3$. Both give positive
+    arguments ($5 \cdot 2 - 6 = 4$ and $5 \cdot 3 - 6 = 9$), so both are valid. See [[ecuacion-logaritmica|logarithmic
+    equation]].

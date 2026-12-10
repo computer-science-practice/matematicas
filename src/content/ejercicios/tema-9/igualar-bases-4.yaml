@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $2^{x^2} = 16$.
+  en: Solve $2^{x^2} = 16$.
+respuesta:
+  soluciones:
+  - '-2'
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe los dos miembros como potencias de la misma base e iguala los exponentes.
+  en: Write both sides as powers of the same base and set the exponents equal.
+explicacion:
+  es: 'Se igualan bases: $16 = 2^4$, así que $x^2 = 4$ y $x = \pm 2$ ([[ecuacion-exponencial|ecuación
+    exponencial]]).'
+  en: 'Make the bases equal: $16 = 2^4$, so $x^2 = 4$ and $x = \pm 2$ ([[ecuacion-exponencial|exponential
+    equation]]).'

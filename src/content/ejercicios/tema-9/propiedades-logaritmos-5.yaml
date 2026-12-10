@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\log_5 100 - 2 \log_5 2$ sin calculadora.
+  en: Find $\log_5 100 - 2 \log_5 2$ without a calculator.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Junta los logaritmos en uno solo: la suma es el logaritmo del producto, la resta el del cociente,
+    y un número delante pasa a exponente.'
+  en: 'Combine the logarithms into one: a sum is the log of the product, a difference the log of the quotient,
+    and a number in front becomes an exponent.'
+explicacion:
+  es: $\log_5 100 - \log_5 4 = \log_5 25 = 2$ ([[propiedades-de-los-logaritmos|propiedades de los logaritmos]]).
+  en: $\log_5 100 - \log_5 4 = \log_5 25 = 2$ ([[propiedades-de-los-logaritmos|properties of logarithms]]).

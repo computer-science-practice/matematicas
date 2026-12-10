@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: ¿A qué es igual $\dfrac{1}{2}\log_2 x + 3$ (con $x, y, z > 0$)?
+  en: What is $\dfrac{1}{2}\log_2 x + 3$ equal to (with $x, y, z > 0$)?
+opciones:
+- texto:
+    es: La expresión $\log_2\left(8\sqrt{x}\right)$
+    en: The expression $\log_2\left(8\sqrt{x}\right)$
+  correcta: true
+  porque:
+    es: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ y $3 = \log_2 8$, así que queda $\log_2\left(8\sqrt{x}\right)$.
+    en: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ and $3 = \log_2 8$, so it becomes $\log_2\left(8\sqrt{x}\right)$.
+- texto:
+    es: La expresión $\log_2\left(\sqrt{x} + 8\right)$
+    en: The expression $\log_2\left(\sqrt{x} + 8\right)$
+  porque:
+    es: 'No: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ y $3 = \log_2 8$, así que queda $\log_2\left(8\sqrt{x}\right)$.'
+    en: 'No: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ and $3 = \log_2 8$, so it becomes $\log_2\left(8\sqrt{x}\right)$.'
+- texto:
+    es: La expresión $\log_2\left(3\sqrt{x}\right)$
+    en: The expression $\log_2\left(3\sqrt{x}\right)$
+  porque:
+    es: 'No: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ y $3 = \log_2 8$, así que queda $\log_2\left(8\sqrt{x}\right)$.'
+    en: 'No: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ and $3 = \log_2 8$, so it becomes $\log_2\left(8\sqrt{x}\right)$.'
+- texto:
+    es: La expresión $\log_2\left(\dfrac{x}{2} + 3\right)$
+    en: The expression $\log_2\left(\dfrac{x}{2} + 3\right)$
+  porque:
+    es: 'No: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ y $3 = \log_2 8$, así que queda $\log_2\left(8\sqrt{x}\right)$.'
+    en: 'No: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ and $3 = \log_2 8$, so it becomes $\log_2\left(8\sqrt{x}\right)$.'
+pistas:
+- es: Un número delante de un logaritmo pasa a exponente; la suma es el logaritmo del producto y la resta,
+    el del cociente. Un número suelto también es un logaritmo.
+  en: A number in front of a logarithm becomes an exponent; a sum is the log of the product and a difference,
+    the log of the quotient. A lone number is also a logarithm.
+explicacion:
+  es: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ y $3 = \log_2 8$, así que queda $\log_2\left(8\sqrt{x}\right)$.
+    Ver [[propiedades-de-los-logaritmos|propiedades de los logaritmos]].
+  en: $\dfrac{1}{2}\log_2 x = \log_2 \sqrt{x}$ and $3 = \log_2 8$, so it becomes $\log_2\left(8\sqrt{x}\right)$.
+    See [[propiedades-de-los-logaritmos|properties of logarithms]].

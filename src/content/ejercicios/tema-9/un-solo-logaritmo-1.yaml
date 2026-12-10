@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: ¿A qué es igual $2\ln x - \ln y$ (con $x, y, z > 0$)?
+  en: What is $2\ln x - \ln y$ equal to (with $x, y, z > 0$)?
+opciones:
+- texto:
+    es: La expresión $\ln \dfrac{x^2}{y}$
+    en: The expression $\ln \dfrac{x^2}{y}$
+  correcta: true
+  porque:
+    es: '$2\ln x = \ln x^2$, y la resta es el logaritmo del cociente: $\ln \dfrac{x^2}{y}$.'
+    en: '$2\ln x = \ln x^2$, and the difference is the log of the quotient: $\ln \dfrac{x^2}{y}$.'
+- texto:
+    es: La expresión $\ln \dfrac{2x}{y}$
+    en: The expression $\ln \dfrac{2x}{y}$
+  porque:
+    es: 'No: $2\ln x = \ln x^2$, y la resta es el logaritmo del cociente: $\ln \dfrac{x^2}{y}$.'
+    en: 'No: $2\ln x = \ln x^2$, and the difference is the log of the quotient: $\ln \dfrac{x^2}{y}$.'
+- texto:
+    es: La expresión $\ln(x^2 - y)$
+    en: The expression $\ln(x^2 - y)$
+  porque:
+    es: 'No: $2\ln x = \ln x^2$, y la resta es el logaritmo del cociente: $\ln \dfrac{x^2}{y}$.'
+    en: 'No: $2\ln x = \ln x^2$, and the difference is the log of the quotient: $\ln \dfrac{x^2}{y}$.'
+- texto:
+    es: La expresión $2\ln \dfrac{x}{y}$
+    en: The expression $2\ln \dfrac{x}{y}$
+  porque:
+    es: 'No: $2\ln x = \ln x^2$, y la resta es el logaritmo del cociente: $\ln \dfrac{x^2}{y}$.'
+    en: 'No: $2\ln x = \ln x^2$, and the difference is the log of the quotient: $\ln \dfrac{x^2}{y}$.'
+pistas:
+- es: Un número delante de un logaritmo pasa a exponente; la suma es el logaritmo del producto y la resta,
+    el del cociente. Un número suelto también es un logaritmo.
+  en: A number in front of a logarithm becomes an exponent; a sum is the log of the product and a difference,
+    the log of the quotient. A lone number is also a logarithm.
+explicacion:
+  es: '$2\ln x = \ln x^2$, y la resta es el logaritmo del cociente: $\ln \dfrac{x^2}{y}$. Ver [[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]].'
+  en: '$2\ln x = \ln x^2$, and the difference is the log of the quotient: $\ln \dfrac{x^2}{y}$. See [[propiedades-de-los-logaritmos|properties
+    of logarithms]].'

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-logaritmica
+enunciado:
+  es: ¿Por qué punto pasan todas las funciones $f(x) = \log_a x$?
+  en: Which point do all the functions $f(x) = \log_a x$ pass through?
+opciones:
+- texto:
+    es: Por el punto $(1, 0)$
+    en: Through the point $(1, 0)$
+  correcta: true
+  porque:
+    es: 'Sí: $\log_a 1 = 0$ en cualquier base.'
+    en: 'Yes: $\log_a 1 = 0$ in any base.'
+- texto:
+    es: Por el punto $(0, 1)$
+    en: Through the point $(0, 1)$
+  porque:
+    es: Ese es el de las exponenciales; $\log_a 0$ no existe.
+    en: That is the one of exponentials; $\log_a 0$ does not exist.
+- texto:
+    es: Por el punto $(0, 0)$
+    en: Through the point $(0, 0)$
+  porque:
+    es: 'No: $\log_a 0$ no existe.'
+    en: 'No: $\log_a 0$ does not exist.'
+pistas:
+- es: ¿Cuánto vale el logaritmo de $1$ en cualquier base?
+  en: What is the logarithm of $1$ in any base?
+explicacion:
+  es: 'Como $a^0 = 1$, $\log_a 1 = 0$: todas las [[funcion-logaritmica|funciones logarítmicas]] pasan
+    por $(1, 0)$.'
+  en: 'Since $a^0 = 1$, $\log_a 1 = 0$: every [[funcion-logaritmica|logarithmic function]] passes through
+    $(1, 0)$.'

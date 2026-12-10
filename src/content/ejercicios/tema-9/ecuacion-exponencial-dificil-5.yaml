@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $5^x \cdot 25^{x - 1} = 125$.
+  en: Solve $5^x \cdot 25^{x - 1} = 125$.
+respuesta:
+  soluciones:
+  - 5/3
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todas las potencias con la misma base; si hay potencias de $a^x$ y de $(a^x)^2$, usa $t
+    = a^x$; si las bases no se pueden igualar, toma logaritmos.
+  en: Write all the powers with the same base; if there are powers of $a^x$ and $(a^x)^2$, use $t = a^x$;
+    if the bases cannot be made equal, take logarithms.
+explicacion:
+  es: 'Todo en base $5$: $5^x \cdot 5^{2x - 2} = 5^{3x - 2} = 5^3$, así que $3x - 2 = 3$ y $x = \dfrac{5}{3}$.
+    Ver [[ecuacion-exponencial|ecuación exponencial]].'
+  en: 'Everything in base $5$: $5^x \cdot 5^{2x - 2} = 5^{3x - 2} = 5^3$, so $3x - 2 = 3$ and $x = \dfrac{5}{3}$.
+    See [[ecuacion-exponencial|exponential equation]].'

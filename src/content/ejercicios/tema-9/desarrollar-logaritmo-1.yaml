@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: ¿Cuál es el desarrollo de $\log \dfrac{x^3}{y}$ (con $x, y > 0$)?
+  en: What is the expansion of $\log \dfrac{x^3}{y}$ (with $x, y > 0$)?
+opciones:
+- texto:
+    es: La expresión $3\log x - \log y$
+    en: The expression $3\log x - \log y$
+  correcta: true
+  porque:
+    es: 'El logaritmo del cociente es la resta, y el exponente baja multiplicando: $3\log x - \log y$.'
+    en: 'The log of a quotient is the difference, and the exponent comes down as a factor: $3\log x -
+      \log y$.'
+- texto:
+    es: La expresión $\dfrac{3\log x}{\log y}$
+    en: The expression $\dfrac{3\log x}{\log y}$
+  porque:
+    es: 'No: el logaritmo del cociente es la resta, y el exponente baja multiplicando: $3\log x - \log
+      y$.'
+    en: 'No: the log of a quotient is the difference, and the exponent comes down as a factor: $3\log
+      x - \log y$.'
+- texto:
+    es: La expresión $3\log x + \log y$
+    en: The expression $3\log x + \log y$
+  porque:
+    es: 'No: el logaritmo del cociente es la resta, y el exponente baja multiplicando: $3\log x - \log
+      y$.'
+    en: 'No: the log of a quotient is the difference, and the exponent comes down as a factor: $3\log
+      x - \log y$.'
+- texto:
+    es: La expresión $\log 3x - \log y$
+    en: The expression $\log 3x - \log y$
+  porque:
+    es: 'No: el logaritmo del cociente es la resta, y el exponente baja multiplicando: $3\log x - \log
+      y$.'
+    en: 'No: the log of a quotient is the difference, and the exponent comes down as a factor: $3\log
+      x - \log y$.'
+pistas:
+- es: El logaritmo de un producto es una suma, el de un cociente una resta, y los exponentes bajan multiplicando.
+  en: The log of a product is a sum, the log of a quotient a difference, and exponents come down as factors.
+explicacion:
+  es: 'El logaritmo del cociente es la resta, y el exponente baja multiplicando: $3\log x - \log y$. No
+    hay ninguna propiedad para el logaritmo de una suma ni para dividir logaritmos. Ver [[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]].'
+  en: 'The log of a quotient is the difference, and the exponent comes down as a factor: $3\log x - \log
+    y$. There is no property for the log of a sum or for dividing logarithms. See [[propiedades-de-los-logaritmos|properties
+    of logarithms]].'

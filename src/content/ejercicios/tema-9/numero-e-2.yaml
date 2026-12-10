@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-e
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\ln e^4 - \ln e$ sin calculadora.
+  en: Find $\ln e^4 - \ln e$ without a calculator.
+respuesta:
+  valor: '3'
+pistas:
+- es: '$\ln$ y la exponencial de base $e$ se deshacen la una a la otra: $\ln e^x = x$ y $e^{\ln x} = x$.'
+  en: '$\ln$ and the exponential with base $e$ undo each other: $\ln e^x = x$ and $e^{\ln x} = x$.'
+explicacion:
+  es: $\ln e^4 - \ln e = 4 - 1 = 3$ ([[numero-e|número $e$]]).
+  en: $\ln e^4 - \ln e = 4 - 1 = 3$ ([[numero-e|the number $e$]]).

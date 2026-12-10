@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\log_8 32$ sin calculadora, pasando a otra base.
+  en: Find $\log_8 32$ without a calculator, by changing to another base.
+respuesta:
+  valor: 5/3
+pistas:
+- es: '$\log_a x = \dfrac{\log_b x}{\log_b a}$ con cualquier base $b$: elige una en la que los dos números
+    sean potencias sencillas.'
+  en: '$\log_a x = \dfrac{\log_b x}{\log_b a}$ for any base $b$: choose one in which both numbers are
+    simple powers.'
+explicacion:
+  es: $\log_8 32 = \dfrac{\log_2 32}{\log_2 8} = \dfrac{5}{3}$ ([[propiedades-de-los-logaritmos|cambio
+    de base]]).
+  en: $\log_8 32 = \dfrac{\log_2 32}{\log_2 8} = \dfrac{5}{3}$ ([[propiedades-de-los-logaritmos|change
+    of base]]).

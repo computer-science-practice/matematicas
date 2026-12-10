@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Un isótopo pierde la mitad de su masa cada $8$ días. Si hay $64$ g, ¿cuántos gramos quedarán a los
+    $24$ días?
+  en: An isotope loses half its mass every $8$ days. If there are $64$ g, how many grams will be left
+    after $24$ days?
+respuesta:
+  valor: '8'
+pistas:
+- es: Una cantidad que se multiplica por $a$ en cada unidad de tiempo vale $C_0 \cdot a^t$.
+  en: A quantity multiplied by $a$ in each unit of time is worth $C_0 \cdot a^t$.
+explicacion:
+  es: $m(t) = 64 \cdot \left(\dfrac{1}{2}\right)^{t/8}$, así que $m(24) = 64 \cdot \left(\dfrac{1}{2}\right)^3
+    = 8$ g. Ver [[funcion-exponencial|función exponencial]].
+  en: $m(t) = 64 \cdot \left(\dfrac{1}{2}\right)^{t/8}$, so $m(24) = 64 \cdot \left(\dfrac{1}{2}\right)^3
+    = 8$ g. See [[funcion-exponencial|exponential function]].

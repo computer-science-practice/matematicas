@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\log_6 4 + \log_6 9$ sin calculadora.
+  en: Find $\log_6 4 + \log_6 9$ without a calculator.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Junta los logaritmos en uno solo: la suma es el logaritmo del producto, la resta el del cociente,
+    y un número delante pasa a exponente.'
+  en: 'Combine the logarithms into one: a sum is the log of the product, a difference the log of the quotient,
+    and a number in front becomes an exponent.'
+explicacion:
+  es: $\log_6 (4 \cdot 9) = \log_6 36 = 2$ ([[propiedades-de-los-logaritmos|propiedades de los logaritmos]]).
+  en: $\log_6 (4 \cdot 9) = \log_6 36 = 2$ ([[propiedades-de-los-logaritmos|properties of logarithms]]).

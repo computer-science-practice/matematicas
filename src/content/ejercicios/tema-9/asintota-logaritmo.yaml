@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-logaritmica
+enunciado:
+  es: ¿Qué asíntota tiene la gráfica de $f(x) = \log x$?
+  en: What asymptote does the graph of $f(x) = \log x$ have?
+opciones:
+- texto:
+    es: Una vertical, el eje $Y$
+    en: A vertical one, the $Y$ axis
+  correcta: true
+  porque:
+    es: 'Sí: al acercarse $x$ a $0$, el logaritmo se va a $-\infty$.'
+    en: 'Yes: as $x$ approaches $0$, the logarithm goes to $-\infty$.'
+- texto:
+    es: Una horizontal, el eje $X$
+    en: A horizontal one, the $X$ axis
+  porque:
+    es: 'No: esa es la de la exponencial $10^x$.'
+    en: 'No: that is the asymptote of the exponential $10^x$.'
+- texto:
+    es: No tiene ninguna asíntota
+    en: It has no asymptote
+  porque:
+    es: 'Sí tiene: el eje $Y$.'
+    en: 'It does: the $Y$ axis.'
+pistas:
+- es: 'El logaritmo es la inversa de la exponencial: su gráfica es la simétrica respecto de $y = x$.'
+  en: 'The logarithm is the inverse of the exponential: its graph is the mirror image about $y = x$.'
+explicacion:
+  es: La [[funcion-logaritmica|función logarítmica]] es la simétrica de la exponencial respecto de $y
+    = x$, así que la asíntota horizontal de la exponencial (el eje $X$) pasa a ser vertical (el eje $Y$).
+  en: The [[funcion-logaritmica|logarithmic function]] is the mirror image of the exponential about $y
+    = x$, so the horizontal asymptote of the exponential (the $X$ axis) becomes vertical (the $Y$ axis).

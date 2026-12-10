@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-logaritmica
+- dominio
+- inecuacion-de-segundo-grado
+enunciado:
+  es: Halla el dominio de $f(x) = \log(4 - x^2)$.
+  en: Find the domain of $f(x) = \log(4 - x^2)$.
+respuesta:
+  intervalo: (-2; 2)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: 'El argumento del logaritmo tiene que ser positivo: resuelve esa inecuación.'
+  en: 'The argument of the logarithm must be positive: solve that inequality.'
+explicacion:
+  es: Hace falta $4 - x^2 > 0$, que se cumple en $(-2, 2)$ ([[funcion-logaritmica|función logarítmica]]).
+  en: You need $4 - x^2 > 0$, which holds on $(-2, 2)$ ([[funcion-logaritmica|logarithmic function]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-logaritmica
+- dominio
+- inecuacion-de-segundo-grado
+enunciado:
+  es: Halla el dominio de $f(x) = \ln(x^2 - 1)$.
+  en: Find the domain of $f(x) = \ln(x^2 - 1)$.
+respuesta:
+  intervalo: (-inf; -1) U (1; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: 'El argumento del logaritmo tiene que ser positivo: resuelve esa inecuación.'
+  en: 'The argument of the logarithm must be positive: solve that inequality.'
+explicacion:
+  es: Hace falta $x^2 - 1 > 0$, que se cumple en $(-\infty, -1) \cup (1, +\infty)$ ([[funcion-logaritmica|función
+    logarítmica]]).
+  en: You need $x^2 - 1 > 0$, which holds on $(-\infty, -1) \cup (1, +\infty)$ ([[funcion-logaritmica|logarithmic
+    function]]).

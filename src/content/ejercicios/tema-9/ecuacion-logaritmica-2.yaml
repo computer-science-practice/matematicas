@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-logaritmica
+enunciado:
+  es: Resuelve $\log(x + 5) = 2$.
+  en: Solve $\log(x + 5) = 2$.
+respuesta:
+  soluciones:
+  - '95'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $\log_a A = c$ significa $A = a^c$. Comprueba que los argumentos salen positivos.
+  en: $\log_a A = c$ means $A = a^c$. Check that the arguments come out positive.
+explicacion:
+  es: Por la definición de logaritmo, $x + 5 = 10^2 = 100$, así que $x = 95$ ([[ecuacion-logaritmica|ecuación
+    logarítmica]]).
+  en: By the definition of logarithm, $x + 5 = 10^2 = 100$, so $x = 95$ ([[ecuacion-logaritmica|logarithmic
+    equation]]).

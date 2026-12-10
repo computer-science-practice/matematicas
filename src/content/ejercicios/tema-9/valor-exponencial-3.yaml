@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Con $f(x) = \left(\dfrac{1}{2}\right)^x$, calcula $f\left(-3\right)$.
+  en: With $f(x) = \left(\dfrac{1}{2}\right)^x$, find $f\left(-3\right)$.
+respuesta:
+  valor: '8'
+pistas:
+- es: 'Usa las propiedades de las potencias: un exponente negativo da el inverso y uno fraccionario, una
+    raíz.'
+  en: 'Use the properties of powers: a negative exponent gives the reciprocal and a fractional one, a
+    root.'
+explicacion:
+  es: $\left(\dfrac{1}{2}\right)^{-3} = 2^3 = 8$ ([[funcion-exponencial|función exponencial]]).
+  en: $\left(\dfrac{1}{2}\right)^{-3} = 2^3 = 8$ ([[funcion-exponencial|exponential function]]).

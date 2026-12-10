@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $4^x - 2^{x + 3} + 12 = 0$.
+  en: Solve $4^x - 2^{x + 3} + 12 = 0$.
+respuesta:
+  soluciones:
+  - '1'
+  - ln(6)/ln(2)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todas las potencias con la misma base; si hay potencias de $a^x$ y de $(a^x)^2$, usa $t
+    = a^x$; si las bases no se pueden igualar, toma logaritmos.
+  en: Write all the powers with the same base; if there are powers of $a^x$ and $(a^x)^2$, use $t = a^x$;
+    if the bases cannot be made equal, take logarithms.
+explicacion:
+  es: 'Con $t = 2^x$ ($4^x = t^2$ y $2^{x + 3} = 8t$): $t^2 - 8t + 12 = 0$, de donde $t = 2$ y $t = 6$.
+    Así, $x = 1$ y $x = \log_2 6 = \dfrac{\ln 6}{\ln 2} \approx 2{,}585$. Ver [[ecuacion-exponencial|ecuación
+    exponencial]].'
+  en: 'With $t = 2^x$ ($4^x = t^2$ and $2^{x + 3} = 8t$): $t^2 - 8t + 12 = 0$, which gives $t = 2$ and
+    $t = 6$. So $x = 1$ and $x = \log_2 6 = \dfrac{\ln 6}{\ln 2} \approx 2.585$. See [[ecuacion-exponencial|exponential
+    equation]].'

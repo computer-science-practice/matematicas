@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Un cultivo empieza con $200$ bacterias y su número se triplica cada hora. ¿Cuántas habrá a las $4$
+    horas?
+  en: A culture starts with $200$ bacteria and their number triples every hour. How many will there be
+    after $4$ hours?
+respuesta:
+  valor: '16200'
+pistas:
+- es: 'Cada hora se multiplica por $3$: $N(t) = 200 \cdot 3^t$.'
+  en: 'Every hour it is multiplied by $3$: $N(t) = 200 \cdot 3^t$.'
+explicacion:
+  es: $N(4) = 200 \cdot 3^4 = 200 \cdot 81 = 16\,200$ bacterias ([[funcion-exponencial|crecimiento exponencial]]).
+  en: $N(4) = 200 \cdot 3^4 = 200 \cdot 81 = 16\,200$ bacteria ([[funcion-exponencial|exponential growth]]).

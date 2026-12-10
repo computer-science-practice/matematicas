@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $2^{2x} - 2^x - 2 = 0$.
+  en: Solve $2^{2x} - 2^x - 2 = 0$.
+respuesta:
+  soluciones:
+  - '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todo en función de una misma potencia, llámala $t$ y resuelve la ecuación en $t$. Descarta
+    los valores de $t$ que no sean positivos.
+  en: Write everything in terms of the same power, call it $t$ and solve the equation in $t$. Discard
+    values of $t$ that are not positive.
+explicacion:
+  es: 'Con $t = 2^x$: $t^2 - t - 2 = 0$, de donde $t = 2$ y $t = -1$. Como $2^x$ siempre es positivo,
+    $t = -1$ se descarta, y $2^x = 2$ da $x = 1$. Ver [[ecuacion-exponencial|ecuación exponencial]].'
+  en: 'With $t = 2^x$: $t^2 - t - 2 = 0$, which gives $t = 2$ and $t = -1$. Since $2^x$ is always positive,
+    $t = -1$ is discarded, and $2^x = 2$ gives $x = 1$. See [[ecuacion-exponencial|exponential equation]].'

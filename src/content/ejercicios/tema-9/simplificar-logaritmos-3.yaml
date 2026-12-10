@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\log_3 54 - \log_3 2$ sin calculadora.
+  en: Find $\log_3 54 - \log_3 2$ without a calculator.
+respuesta:
+  valor: '3'
+pistas:
+- es: Usa las propiedades para dejar un solo logaritmo de un número sencillo.
+  en: Use the properties to leave a single logarithm of a simple number.
+explicacion:
+  es: $\log_3 54 - \log_3 2 = \log_3 27 = 3$ ([[propiedades-de-los-logaritmos|propiedades de los logaritmos]]).
+  en: $\log_3 54 - \log_3 2 = \log_3 27 = 3$ ([[propiedades-de-los-logaritmos|properties of logarithms]]).

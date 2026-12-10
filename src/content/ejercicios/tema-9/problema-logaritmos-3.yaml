@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Se invierten $2000$ € al $6\,\%$ de interés compuesto anual. ¿Cuántos años tardan en convertirse
+    en $3000$ €? Da el valor exacto.
+  en: You invest €$2000$ at $6\,\%$ annual compound interest. How many years does it take to become €$3000$?
+    Give the exact value.
+respuesta:
+  valor: ln(1.5)/ln(1.06)
+pistas:
+- es: Plantea la ecuación con el dato que se pide, aísla la potencia y toma logaritmos.
+  en: Set up the equation with the given value, isolate the power and take logarithms.
+explicacion:
+  es: $2000 \cdot 1{,}06^t = 3000 \Rightarrow 1{,}06^t = 1{,}5 \Rightarrow t = \dfrac{\ln 1{,}5}{\ln 1{,}06}
+    \approx 6{,}96$ años. Ver [[ecuacion-exponencial|ecuación exponencial]].
+  en: $2000 \cdot 1.06^t = 3000 \Rightarrow 1.06^t = 1.5 \Rightarrow t = \dfrac{\ln 1.5}{\ln 1.06} \approx
+    6.96$ years. See [[ecuacion-exponencial|exponential equation]].

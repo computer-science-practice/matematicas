@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Con $f(x) = 9^x$, calcula $f\left(-\dfrac{1}{2}\right)$.
+  en: With $f(x) = 9^x$, find $f\left(-\dfrac{1}{2}\right)$.
+respuesta:
+  valor: 1/3
+pistas:
+- es: 'Usa las propiedades de las potencias: un exponente negativo da el inverso y uno fraccionario, una
+    raíz.'
+  en: 'Use the properties of powers: a negative exponent gives the reciprocal and a fractional one, a
+    root.'
+explicacion:
+  es: $9^{-1/2} = \dfrac{1}{\sqrt{9}} = \dfrac{1}{3}$ ([[funcion-exponencial|función exponencial]]).
+  en: $9^{-1/2} = \dfrac{1}{\sqrt{9}} = \dfrac{1}{3}$ ([[funcion-exponencial|exponential function]]).

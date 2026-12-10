@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Una sustancia pierde la mitad de su masa cada $10$ años. ¿Cuántos años tardará en quedar solo el
+    $10\,\%$? Da el valor exacto.
+  en: A substance loses half its mass every $10$ years. How many years will it take until only $10\,\%$
+    is left? Give the exact value.
+respuesta:
+  valor: 10ln(10)/ln(2)
+pistas:
+- es: Plantea la ecuación con el dato que se pide, aísla la potencia y toma logaritmos.
+  en: Set up the equation with the given value, isolate the power and take logarithms.
+explicacion:
+  es: 'Hay que resolver $\left(\dfrac{1}{2}\right)^{t/10} = 0{,}1$: tomando logaritmos, $\dfrac{t}{10}\ln
+    \dfrac{1}{2} = \ln 0{,}1$, así que $t = \dfrac{10\ln 10}{\ln 2} \approx 33{,}2$ años. Ver [[ecuacion-exponencial|ecuación
+    exponencial]].'
+  en: 'Solve $\left(\dfrac{1}{2}\right)^{t/10} = 0.1$: taking logarithms, $\dfrac{t}{10}\ln \dfrac{1}{2}
+    = \ln 0.1$, so $t = \dfrac{10\ln 10}{\ln 2} \approx 33.2$ years. See [[ecuacion-exponencial|exponential
+    equation]].'

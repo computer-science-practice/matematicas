@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-logaritmica
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $\log(x + 2) + \log(x - 1) = 1$.
+  en: Solve $\log(x + 2) + \log(x - 1) = 1$.
+respuesta:
+  soluciones:
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: '$\log[(x + 2)(x - 1)] = 1$, así que $x^2 + x - 2 = 10$, con soluciones $3$ y $-4$. Con $x = -4$
+    los argumentos son negativos: solo vale $x = 3$. Ver [[ecuacion-logaritmica|ecuación logarítmica]].'
+  en: '$\log[(x + 2)(x - 1)] = 1$, so $x^2 + x - 2 = 10$, with solutions $3$ and $-4$. With $x = -4$ the
+    arguments are negative: only $x = 3$ is valid. See [[ecuacion-logaritmica|logarithmic equation]].'

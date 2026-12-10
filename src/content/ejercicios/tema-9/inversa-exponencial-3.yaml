@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-logaritmica
+- funcion-inversa
+enunciado:
+  es: Halla la función inversa de $f(x) = 3e^x$.
+  en: Find the inverse function of $f(x) = 3e^x$.
+respuesta:
+  valor: ln(x/3)
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: 'Escribe $y = f(x)$ y despeja $x$: el logaritmo deshace la exponencial y al revés.'
+  en: 'Write $y = f(x)$ and solve for $x$: the logarithm undoes the exponential and vice versa.'
+explicacion:
+  es: $y = 3e^x \Rightarrow e^x = \dfrac{y}{3} \Rightarrow x = \ln \dfrac{y}{3}$. Así, $f^{-1}(x) = \ln
+    \dfrac{x}{3}$ ([[funcion-inversa|función inversa]]).
+  en: $y = 3e^x \Rightarrow e^x = \dfrac{y}{3} \Rightarrow x = \ln \dfrac{y}{3}$. So $f^{-1}(x) = \ln
+    \dfrac{x}{3}$ ([[funcion-inversa|inverse function]]).

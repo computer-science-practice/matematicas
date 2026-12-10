@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $2^x = 3^{x - 1}$.
+  en: Solve $2^x = 3^{x - 1}$.
+respuesta:
+  soluciones:
+  - ln(3)/(ln(3) - ln(2))
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todas las potencias con la misma base; si hay potencias de $a^x$ y de $(a^x)^2$, usa $t
+    = a^x$; si las bases no se pueden igualar, toma logaritmos.
+  en: Write all the powers with the same base; if there are powers of $a^x$ and $(a^x)^2$, use $t = a^x$;
+    if the bases cannot be made equal, take logarithms.
+explicacion:
+  es: 'Tomando logaritmos: $x\ln 2 = (x - 1)\ln 3$, así que $x(\ln 3 - \ln 2) = \ln 3$ y $x = \dfrac{\ln
+    3}{\ln 3 - \ln 2} \approx 2{,}710$. Ver [[ecuacion-exponencial|ecuación exponencial]].'
+  en: 'Taking logarithms: $x\ln 2 = (x - 1)\ln 3$, so $x(\ln 3 - \ln 2) = \ln 3$ and $x = \dfrac{\ln 3}{\ln
+    3 - \ln 2} \approx 2.710$. See [[ecuacion-exponencial|exponential equation]].'

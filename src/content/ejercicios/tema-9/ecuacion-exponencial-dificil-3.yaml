@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $e^{2x} - 4e^x + 3 = 0$.
+  en: Solve $e^{2x} - 4e^x + 3 = 0$.
+respuesta:
+  soluciones:
+  - '0'
+  - ln(3)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todas las potencias con la misma base; si hay potencias de $a^x$ y de $(a^x)^2$, usa $t
+    = a^x$; si las bases no se pueden igualar, toma logaritmos.
+  en: Write all the powers with the same base; if there are powers of $a^x$ and $(a^x)^2$, use $t = a^x$;
+    if the bases cannot be made equal, take logarithms.
+explicacion:
+  es: 'Con $t = e^x$: $t^2 - 4t + 3 = 0$, de donde $t = 1$ y $t = 3$. Así, $x = \ln 1 = 0$ y $x = \ln
+    3$. Ver [[ecuacion-exponencial|ecuación exponencial]].'
+  en: 'With $t = e^x$: $t^2 - 4t + 3 = 0$, which gives $t = 1$ and $t = 3$. So $x = \ln 1 = 0$ and $x
+    = \ln 3$. See [[ecuacion-exponencial|exponential equation]].'

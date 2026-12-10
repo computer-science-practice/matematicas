@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\log_9 27$ sin calculadora, pasando a otra base.
+  en: Find $\log_9 27$ without a calculator, by changing to another base.
+respuesta:
+  valor: 3/2
+pistas:
+- es: '$\log_a x = \dfrac{\log_b x}{\log_b a}$ con cualquier base $b$: elige una en la que los dos números
+    sean potencias sencillas.'
+  en: '$\log_a x = \dfrac{\log_b x}{\log_b a}$ for any base $b$: choose one in which both numbers are
+    simple powers.'
+explicacion:
+  es: $\log_9 27 = \dfrac{\log_3 27}{\log_3 9} = \dfrac{3}{2}$ ([[propiedades-de-los-logaritmos|cambio
+    de base]]).
+  en: $\log_9 27 = \dfrac{\log_3 27}{\log_3 9} = \dfrac{3}{2}$ ([[propiedades-de-los-logaritmos|change
+    of base]]).

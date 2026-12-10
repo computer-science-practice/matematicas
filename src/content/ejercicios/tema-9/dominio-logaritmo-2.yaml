@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-logaritmica
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \log(5 - 2x)$.
+  en: Find the domain of $f(x) = \log(5 - 2x)$.
+respuesta:
+  intervalo: (-inf; 5/2)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: El argumento de un logaritmo tiene que ser positivo.
+  en: The argument of a logarithm must be positive.
+explicacion:
+  es: Hace falta $5 - 2x > 0$, así que $\operatorname{Dom} f = (-\infty, \frac{5}{2})$ ([[funcion-logaritmica|función
+    logarítmica]]).
+  en: You need $5 - 2x > 0$, so $\operatorname{Dom} f = (-\infty, \frac{5}{2})$ ([[funcion-logaritmica|logarithmic
+    function]]).

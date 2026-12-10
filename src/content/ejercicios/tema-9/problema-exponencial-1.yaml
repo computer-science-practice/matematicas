@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Se invierten $5000$ € al $4\,\%$ de interés compuesto anual. ¿Cuántos euros habrá a los $3$ años?
+  en: You invest €$5000$ at $4\,\%$ annual compound interest. How many euros will there be after $3$ years?
+respuesta:
+  valor: '5624.32'
+pistas:
+- es: Una cantidad que se multiplica por $a$ en cada unidad de tiempo vale $C_0 \cdot a^t$.
+  en: A quantity multiplied by $a$ in each unit of time is worth $C_0 \cdot a^t$.
+explicacion:
+  es: $C(t) = 5000 \cdot 1{,}04^t$, así que $C(3) = 5000 \cdot 1{,}04^3 = 5624{,}32$ €. Ver [[funcion-exponencial|función
+    exponencial]].
+  en: $C(t) = 5000 \cdot 1.04^t$, so $C(3) = 5000 \cdot 1.04^3 = €5624.32$. See [[funcion-exponencial|exponential
+    function]].

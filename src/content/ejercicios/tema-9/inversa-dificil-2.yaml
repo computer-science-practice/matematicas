@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-inversa
+- funcion-logaritmica
+enunciado:
+  es: Halla la función inversa de $f(x) = \ln(2x - 1)$.
+  en: Find the inverse function of $f(x) = \ln(2x - 1)$.
+respuesta:
+  valor: (e^x + 1)/2
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: Intercambia $x$ e $y$ en $y = f(x)$ y despeja $y$.
+  en: Swap $x$ and $y$ in $y = f(x)$ and solve for $y$.
+explicacion:
+  es: 'Con $x = f(y)$: $2y - 1 = e^x$, así que $y = \dfrac{e^x + 1}{2}$. Así, $f^{-1}(x) = \dfrac{e^x
+    + 1}{2}$ ([[funcion-inversa|función inversa]]).'
+  en: 'With $x = f(y)$: $2y - 1 = e^x$, so $y = \dfrac{e^x + 1}{2}$. So $f^{-1}(x) = \dfrac{e^x + 1}{2}$
+    ([[funcion-inversa|inverse function]]).'

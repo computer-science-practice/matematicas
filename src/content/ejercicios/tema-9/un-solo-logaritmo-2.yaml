@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: ¿A qué es igual $\log x + \log y + 1$ (con $x, y, z > 0$)?
+  en: What is $\log x + \log y + 1$ equal to (with $x, y, z > 0$)?
+opciones:
+- texto:
+    es: La expresión $\log(10xy)$
+    en: The expression $\log(10xy)$
+  correcta: true
+  porque:
+    es: $1 = \log 10$, así que la suma es $\log x + \log y + \log 10 = \log(10xy)$.
+    en: $1 = \log 10$, so the sum is $\log x + \log y + \log 10 = \log(10xy)$.
+- texto:
+    es: La expresión $\log(xy + 1)$
+    en: The expression $\log(xy + 1)$
+  porque:
+    es: 'No: $1 = \log 10$, así que la suma es $\log x + \log y + \log 10 = \log(10xy)$.'
+    en: 'No: $1 = \log 10$, so the sum is $\log x + \log y + \log 10 = \log(10xy)$.'
+- texto:
+    es: La expresión $\log(xy + 10)$
+    en: The expression $\log(xy + 10)$
+  porque:
+    es: 'No: $1 = \log 10$, así que la suma es $\log x + \log y + \log 10 = \log(10xy)$.'
+    en: 'No: $1 = \log 10$, so the sum is $\log x + \log y + \log 10 = \log(10xy)$.'
+- texto:
+    es: La expresión $\log(x + y + 10)$
+    en: The expression $\log(x + y + 10)$
+  porque:
+    es: 'No: $1 = \log 10$, así que la suma es $\log x + \log y + \log 10 = \log(10xy)$.'
+    en: 'No: $1 = \log 10$, so the sum is $\log x + \log y + \log 10 = \log(10xy)$.'
+pistas:
+- es: Un número delante de un logaritmo pasa a exponente; la suma es el logaritmo del producto y la resta,
+    el del cociente. Un número suelto también es un logaritmo.
+  en: A number in front of a logarithm becomes an exponent; a sum is the log of the product and a difference,
+    the log of the quotient. A lone number is also a logarithm.
+explicacion:
+  es: $1 = \log 10$, así que la suma es $\log x + \log y + \log 10 = \log(10xy)$. Ver [[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]].
+  en: $1 = \log 10$, so the sum is $\log x + \log y + \log 10 = \log(10xy)$. See [[propiedades-de-los-logaritmos|properties
+    of logarithms]].

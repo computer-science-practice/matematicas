@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-logaritmica
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \ln(2x + 7)$.
+  en: Find the domain of $f(x) = \ln(2x + 7)$.
+respuesta:
+  intervalo: (-7/2; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: El argumento de un logaritmo tiene que ser positivo.
+  en: The argument of a logarithm must be positive.
+explicacion:
+  es: Hace falta $2x + 7 > 0$, así que $\operatorname{Dom} f = (-\frac{7}{2}, +\infty)$ ([[funcion-logaritmica|función
+    logarítmica]]).
+  en: You need $2x + 7 > 0$, so $\operatorname{Dom} f = (-\frac{7}{2}, +\infty)$ ([[funcion-logaritmica|logarithmic
+    function]]).

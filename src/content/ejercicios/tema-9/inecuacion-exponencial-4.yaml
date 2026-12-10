@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-logaritmica
+- inecuacion
+enunciado:
+  es: Resuelve $\log x \ge 2$.
+  en: Solve $\log x \ge 2$.
+respuesta:
+  intervalo: '[100; inf)'
+etiqueta:
+  es: $x \in$
+  en: $x \in$
+pistas:
+- es: Escribe los dos miembros con la misma base (o el mismo logaritmo) y mira si la función es creciente
+    o decreciente.
+  en: Write both sides with the same base (or the same logarithm) and check whether the function is increasing
+    or decreasing.
+explicacion:
+  es: $2 = \log 100$ y $\log$ es creciente; por eso, $x \ge 100$. La solución es $[100, +\infty)$ ([[inecuacion]]).
+  en: $2 = \log 100$ and $\log$ is increasing, so $x \ge 100$. The solution is $[100, +\infty)$ ([[inecuacion|inequality]]).

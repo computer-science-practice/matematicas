@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Si $\log 2 = p$, escribe $\log 12{,}5$ en función de $p$.
+  en: If $\log 2 = p$, write $\log 12{,}5$ in terms of $p$.
+respuesta:
+  valor: 2 - 3p
+variables:
+- p
+etiqueta:
+  es: $\log 12{,}5 =$
+  en: $\log 12.5 =$
+pistas:
+- es: Escribe el número como producto o cociente de potencias de $2$ y de $10$, y usa que $\log 10 = 1$.
+  en: Write the number as a product or quotient of powers of $2$ and $10$, and use $\log 10 = 1$.
+explicacion:
+  es: $12{,}5 = \dfrac{100}{8}$, así que $\log 12{,}5 = \log 100 - \log 2^3 = 2 - 3p$ ([[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]]).
+  en: $12.5 = \dfrac{100}{8}$, so $\log 12.5 = \log 100 - \log 2^3 = 2 - 3p$ ([[propiedades-de-los-logaritmos|properties
+    of logarithms]]).

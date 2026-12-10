@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-logaritmica
+enunciado:
+  es: Resuelve $\log_2(x^2 - 1) = 3$.
+  en: Solve $\log_2(x^2 - 1) = 3$.
+respuesta:
+  soluciones:
+  - '-3'
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $\log_a A = c$ significa $A = a^c$. Comprueba que los argumentos salen positivos.
+  en: $\log_a A = c$ means $A = a^c$. Check that the arguments come out positive.
+explicacion:
+  es: Por la definición de logaritmo, $x^2 - 1 = 2^3 = 8$, así que $x^2 = 9$ y $x = \pm 3$; las dos valen,
+    porque el argumento es $8 > 0$ ([[ecuacion-logaritmica|ecuación logarítmica]]).
+  en: By the definition of logarithm, $x^2 - 1 = 2^3 = 8$, so $x^2 = 9$ and $x = \pm 3$; both are valid,
+    because the argument is $8 > 0$ ([[ecuacion-logaritmica|logarithmic equation]]).

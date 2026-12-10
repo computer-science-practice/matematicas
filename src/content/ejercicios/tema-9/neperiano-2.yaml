@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-e
+- logaritmo
+enunciado:
+  es: Calcula $e^{\ln 4}$ sin calculadora.
+  en: Find $e^{\ln 4}$ without a calculator.
+respuesta:
+  valor: '4'
+pistas:
+- es: '$\ln$ es el logaritmo en base $e$: $\ln x = y$ significa $e^y = x$.'
+  en: '$\ln$ is the logarithm to base $e$: $\ln x = y$ means $e^y = x$.'
+explicacion:
+  es: 'El [[logaritmo]] neperiano tiene base $e$ ([[numero-e|número $e$]]): como el logaritmo y la potencia
+    de la misma base se anulan, $e^{\ln 4} = 4$.'
+  en: 'The natural [[logaritmo|logarithm]] has base $e$ ([[numero-e|the number $e$]]): since the logarithm
+    and the power of the same base cancel out, $e^{\ln 4} = 4$.'

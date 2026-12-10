@@ -1,0 +1,51 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: ¿A qué es igual $3\ln x - 2\ln y - \ln z$ (con $x, y, z > 0$)?
+  en: What is $3\ln x - 2\ln y - \ln z$ equal to (with $x, y, z > 0$)?
+opciones:
+- texto:
+    es: La expresión $\ln \dfrac{x^3}{y^2 z}$
+    en: The expression $\ln \dfrac{x^3}{y^2 z}$
+  correcta: true
+  porque:
+    es: 'Los coeficientes pasan a exponentes y lo que se resta va al denominador: $\ln \dfrac{x^3}{y^2
+      z}$.'
+    en: 'The coefficients become exponents and whatever is subtracted goes to the denominator: $\ln \dfrac{x^3}{y^2
+      z}$.'
+- texto:
+    es: La expresión $\ln \dfrac{x^3 z}{y^2}$
+    en: The expression $\ln \dfrac{x^3 z}{y^2}$
+  porque:
+    es: 'No: los coeficientes pasan a exponentes y lo que se resta va al denominador: $\ln \dfrac{x^3}{y^2
+      z}$.'
+    en: 'No: the coefficients become exponents and whatever is subtracted goes to the denominator: $\ln
+      \dfrac{x^3}{y^2 z}$.'
+- texto:
+    es: La expresión $\ln(x^3 - y^2 - z)$
+    en: The expression $\ln(x^3 - y^2 - z)$
+  porque:
+    es: 'No: los coeficientes pasan a exponentes y lo que se resta va al denominador: $\ln \dfrac{x^3}{y^2
+      z}$.'
+    en: 'No: the coefficients become exponents and whatever is subtracted goes to the denominator: $\ln
+      \dfrac{x^3}{y^2 z}$.'
+- texto:
+    es: La expresión $\ln \dfrac{3x}{2yz}$
+    en: The expression $\ln \dfrac{3x}{2yz}$
+  porque:
+    es: 'No: los coeficientes pasan a exponentes y lo que se resta va al denominador: $\ln \dfrac{x^3}{y^2
+      z}$.'
+    en: 'No: the coefficients become exponents and whatever is subtracted goes to the denominator: $\ln
+      \dfrac{x^3}{y^2 z}$.'
+pistas:
+- es: Un número delante de un logaritmo pasa a exponente; la suma es el logaritmo del producto y la resta,
+    el del cociente. Un número suelto también es un logaritmo.
+  en: A number in front of a logarithm becomes an exponent; a sum is the log of the product and a difference,
+    the log of the quotient. A lone number is also a logarithm.
+explicacion:
+  es: 'Los coeficientes pasan a exponentes y lo que se resta va al denominador: $\ln \dfrac{x^3}{y^2 z}$.
+    Ver [[propiedades-de-los-logaritmos|propiedades de los logaritmos]].'
+  en: 'The coefficients become exponents and whatever is subtracted goes to the denominator: $\ln \dfrac{x^3}{y^2
+    z}$. See [[propiedades-de-los-logaritmos|properties of logarithms]].'

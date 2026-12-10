@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-logaritmica
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $\ln x - \ln(x - 2) = \ln 3$.
+  en: Solve $\ln x - \ln(x - 2) = \ln 3$.
+respuesta:
+  soluciones:
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: $\ln \dfrac{x}{x - 2} = \ln 3$, así que $x = 3(x - 2)$ y $x = 3$, que cumple $x > 2$. Ver [[ecuacion-logaritmica|ecuación
+    logarítmica]].
+  en: $\ln \dfrac{x}{x - 2} = \ln 3$, so $x = 3(x - 2)$ and $x = 3$, which satisfies $x > 2$. See [[ecuacion-logaritmica|logarithmic
+    equation]].

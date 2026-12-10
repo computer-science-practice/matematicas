@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-logaritmica
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{\ln x}$.
+  en: Find the domain of $f(x) = \sqrt{\ln x}$.
+respuesta:
+  intervalo: '[1; inf)'
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: 'Junta todas las condiciones: argumentos de logaritmos positivos, radicandos no negativos y denominadores
+    distintos de $0$.'
+  en: 'Combine all the conditions: positive arguments of logarithms, non-negative radicands and non-zero
+    denominators.'
+explicacion:
+  es: Hace falta $x > 0$ para el logaritmo y $\ln x \ge 0$ para la raíz, es decir, $x \ge 1$. Así, $\operatorname{Dom}
+    f = [1, +\infty)$ ([[dominio]]).
+  en: You need $x > 0$ for the logarithm and $\ln x \ge 0$ for the root, that is, $x \ge 1$. So $\operatorname{Dom}
+    f = [1, +\infty)$ ([[dominio|domain]]).

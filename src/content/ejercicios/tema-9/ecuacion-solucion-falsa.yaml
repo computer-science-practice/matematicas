@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-logaritmica
+enunciado:
+  es: Resuelve $\ln(x - 2) + \ln(x - 5) = \ln 4$.
+  en: Solve $\ln(x - 2) + \ln(x - 5) = \ln 4$.
+respuesta:
+  soluciones:
+  - '6'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: '$(x - 2)(x - 5) = 4$, es decir, $x^2 - 7x + 6 = 0$, con soluciones $1$ y $6$. Con $x = 1$ los dos
+    argumentos son negativos, aunque su producto sea $4$: solo vale $x = 6$ ([[ecuacion-logaritmica|ecuación
+    logarítmica]]).'
+  en: '$(x - 2)(x - 5) = 4$, that is, $x^2 - 7x + 6 = 0$, with solutions $1$ and $6$. With $x = 1$ both
+    arguments are negative, even though their product is $4$: only $x = 6$ is valid ([[ecuacion-logaritmica|logarithmic
+    equation]]).'

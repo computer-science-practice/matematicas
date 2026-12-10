@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+- numero-e
+enunciado:
+  es: Una ciudad tiene $N(t) = 2000 e^{0{,}03t}$ habitantes, con $t$ en años. ¿Cuántos tendrá a los $10$
+    años? Da el valor exacto.
+  en: A town has $N(t) = 2000 e^{0.03t}$ inhabitants, with $t$ in years. How many will it have after $10$
+    years? Give the exact value.
+respuesta:
+  valor: 2000e^0.3
+pistas:
+- es: Una cantidad que se multiplica por $a$ en cada unidad de tiempo vale $C_0 \cdot a^t$.
+  en: A quantity multiplied by $a$ in each unit of time is worth $C_0 \cdot a^t$.
+explicacion:
+  es: $N(10) = 2000 e^{0{,}3} \approx 2699{,}7$ habitantes. Ver [[funcion-exponencial|función exponencial]].
+  en: $N(10) = 2000 e^{0.3} \approx 2699.7$ inhabitants. See [[funcion-exponencial|exponential function]].

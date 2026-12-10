@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: Halla $x$ si $\log_2 x = -3$.
+  en: Find $x$ if $\log_2 x = -3$.
+respuesta:
+  valor: 1/8
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $\log_a x = y$ significa $a^y = x$.
+  en: $\log_a x = y$ means $a^y = x$.
+explicacion:
+  es: Por la definición de [[logaritmo]], $x = 2^{-3} = \dfrac{1}{8}$.
+  en: By the definition of [[logaritmo|logarithm]], $x = 2^{-3} = \dfrac{1}{8}$.

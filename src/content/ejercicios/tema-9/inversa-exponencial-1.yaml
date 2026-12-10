@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-logaritmica
+- funcion-inversa
+enunciado:
+  es: Halla la función inversa de $f(x) = 2^x + 1$.
+  en: Find the inverse function of $f(x) = 2^x + 1$.
+respuesta:
+  valor: ln(x - 1)/ln(2)
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: 'Escribe $y = f(x)$ y despeja $x$: el logaritmo deshace la exponencial y al revés.'
+  en: 'Write $y = f(x)$ and solve for $x$: the logarithm undoes the exponential and vice versa.'
+explicacion:
+  es: $y = 2^x + 1 \Rightarrow 2^x = y - 1 \Rightarrow x = \log_2(y - 1)$. Así, $f^{-1}(x) = \log_2(x
+    - 1)$ ([[funcion-inversa|función inversa]]).
+  en: $y = 2^x + 1 \Rightarrow 2^x = y - 1 \Rightarrow x = \log_2(y - 1)$. So $f^{-1}(x) = \log_2(x -
+    1)$ ([[funcion-inversa|inverse function]]).

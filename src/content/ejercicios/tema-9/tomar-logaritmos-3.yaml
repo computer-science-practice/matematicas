@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $e^x = 5$.
+  en: Solve $e^x = 5$.
+respuesta:
+  soluciones:
+  - ln(5)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Toma logaritmos en los dos miembros y baja el exponente.
+  en: Take logarithms of both sides and bring the exponent down.
+explicacion:
+  es: 'Tomando logaritmos: el neperiano deshace la potencia de base $e$, de donde $x = \ln 5 \approx 1{,}609$
+    ([[ecuacion-exponencial|ecuación exponencial]]).'
+  en: 'Taking logarithms: the natural logarithm undoes the power with base $e$, which gives $x = \ln 5
+    \approx 1.609$ ([[ecuacion-exponencial|exponential equation]]).'

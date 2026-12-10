@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: ¿Cuál de estos logaritmos no existe?
+  en: Which of these logarithms does not exist?
+opciones:
+- texto:
+    es: El logaritmo $\ln(-e)$
+    en: The logarithm $\ln(-e)$
+  correcta: true
+  porque:
+    es: 'No existe: $e^y$ nunca es negativo.'
+    en: 'It does not exist: $e^y$ is never negative.'
+- texto:
+    es: El logaritmo $\log 0{,}5$
+    en: The logarithm $\log 0.5$
+  porque:
+    es: 'Existe: $0{,}5$ es positivo (su logaritmo es negativo).'
+    en: 'It exists: $0.5$ is positive (its logarithm is negative).'
+- texto:
+    es: El logaritmo $\log_5 1$
+    en: The logarithm $\log_5 1$
+  porque:
+    es: Existe y vale $0$.
+    en: It exists and is $0$.
+pistas:
+- es: Solo existe el logaritmo de números positivos.
+  en: Only positive numbers have a logarithm.
+explicacion:
+  es: El [[logaritmo]] solo existe para números positivos, y $-e$ es negativo.
+  en: The [[logaritmo|logarithm]] only exists for positive numbers, and $-e$ is negative.

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-e
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $e^{2\ln 3}$ sin calculadora.
+  en: Find $e^{2\ln 3}$ without a calculator.
+respuesta:
+  valor: '9'
+pistas:
+- es: '$\ln$ y la exponencial de base $e$ se deshacen la una a la otra: $\ln e^x = x$ y $e^{\ln x} = x$.'
+  en: '$\ln$ and the exponential with base $e$ undo each other: $\ln e^x = x$ and $e^{\ln x} = x$.'
+explicacion:
+  es: $e^{2\ln 3} = e^{\ln 3^2} = e^{\ln 9} = 9$ ([[numero-e|número $e$]]).
+  en: $e^{2\ln 3} = e^{\ln 3^2} = e^{\ln 9} = 9$ ([[numero-e|the number $e$]]).

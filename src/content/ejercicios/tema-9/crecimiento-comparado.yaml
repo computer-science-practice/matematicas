@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-exponencial
+- funcion-polinomica
+enunciado:
+  es: Para valores de $x$ muy grandes, ¿qué función es mayor?
+  en: For very large values of $x$, which function is larger?
+opciones:
+- texto:
+    es: La función $1{,}1^x$
+    en: The function $1.1^x$
+  correcta: true
+  porque:
+    es: 'Sí: una exponencial de base mayor que $1$ acaba superando a cualquier polinomio, aunque al principio
+      vaya por detrás.'
+    en: 'Yes: an exponential with base greater than $1$ ends up beating any polynomial, even if it starts
+      behind.'
+- texto:
+    es: La función $x^5$
+    en: The function $x^5$
+  porque:
+    es: Al principio es mayor (en $x = 10$, $10^5$ frente a $1{,}1^{10} \approx 2{,}6$), pero la exponencial
+      acaba superándola.
+    en: It is larger at first (at $x = 10$, $10^5$ against $1.1^{10} \approx 2.6$), but the exponential
+      ends up overtaking it.
+- texto:
+    es: Las dos crecen igual
+    en: Both grow equally
+  porque:
+    es: 'No: la exponencial crece mucho más deprisa a la larga.'
+    en: 'No: in the long run the exponential grows much faster.'
+pistas:
+- es: 'Piensa en lo que pasa al sumar $1$ a $x$: la exponencial se multiplica por $1{,}1$; el polinomio,
+    por un número que se acerca a $1$.'
+  en: 'Think about what happens when $x$ increases by $1$: the exponential is multiplied by $1.1$; the
+    polynomial by a number that gets closer and closer to $1$.'
+explicacion:
+  es: 'Una [[funcion-exponencial|exponencial]] de base mayor que $1$ crece más que cualquier [[funcion-polinomica|polinomio]]:
+    aunque $x^5$ va por delante durante mucho tiempo, $1{,}1^x$ acaba superándola.'
+  en: 'An [[funcion-exponencial|exponential]] with base greater than $1$ grows faster than any [[funcion-polinomica|polynomial]]:
+    although $x^5$ is ahead for a long time, $1.1^x$ ends up overtaking it.'

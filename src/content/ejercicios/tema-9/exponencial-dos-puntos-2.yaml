@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Halla la función $f(x) = k \cdot a^x$ que pasa por $(0, 5)$ y $(1, 15)$.
+  en: Find the function $f(x) = k \cdot a^x$ through $(0, 5)$ and $(1, 15)$.
+respuesta:
+  valor: 5*3^x
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: 'Sustituye los dos puntos: salen dos ecuaciones. Si una tiene $x = 0$, da $k$ directamente; si no,
+    divide una entre otra.'
+  en: 'Substitute the two points: you get two equations. If one has $x = 0$, it gives $k$ directly; otherwise
+    divide one by the other.'
+explicacion:
+  es: '$f(0) = k = 5$ y $f(1) = 5a = 15$, así que $a = 3$: $f(x) = 5 \cdot 3^x$ ([[funcion-exponencial|función
+    exponencial]]).'
+  en: '$f(0) = k = 5$ and $f(1) = 5a = 15$, so $a = 3$: $f(x) = 5 \cdot 3^x$ ([[funcion-exponencial|exponential
+    function]]).'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $2^x = 10$.
+  en: Solve $2^x = 10$.
+respuesta:
+  soluciones:
+  - ln(10)/ln(2)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Toma logaritmos en los dos miembros y baja el exponente.
+  en: Take logarithms of both sides and bring the exponent down.
+explicacion:
+  es: 'Tomando logaritmos: $x \ln 2 = \ln 10$, de donde $x = \dfrac{\ln 10}{\ln 2} \approx 3{,}322$ ([[ecuacion-exponencial|ecuación
+    exponencial]]).'
+  en: 'Taking logarithms: $x \ln 2 = \ln 10$, which gives $x = \dfrac{\ln 10}{\ln 2} \approx 3.322$ ([[ecuacion-exponencial|exponential
+    equation]]).'

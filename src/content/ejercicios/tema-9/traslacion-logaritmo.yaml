@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-logaritmica
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Cómo se obtiene la gráfica de $f(x) = \ln(x + 4)$ a partir de la de $\ln x$?
+  en: How is the graph of $f(x) = \ln(x + 4)$ obtained from that of $\ln x$?
+opciones:
+- texto:
+    es: Se mueve $4$ unidades a la izquierda
+    en: It moves $4$ units to the left
+  correcta: true
+  porque:
+    es: 'Sí: $x + 4 = x - (-4)$.'
+    en: 'Yes: $x + 4 = x - (-4)$.'
+- texto:
+    es: Se mueve $4$ unidades a la derecha
+    en: It moves $4$ units to the right
+  porque:
+    es: Eso sería $\ln(x - 4)$.
+    en: That would be $\ln(x - 4)$.
+- texto:
+    es: Sube $4$ unidades
+    en: It moves up $4$ units
+  porque:
+    es: Eso sería $\ln x + 4$.
+    en: That would be $\ln x + 4$.
+pistas:
+- es: $f(x - h)$ mueve la gráfica $h$ unidades a la derecha.
+  en: $f(x - h)$ moves the graph $h$ units to the right.
+explicacion:
+  es: '$\ln(x + 4) = \ln(x - (-4))$: la gráfica va $4$ unidades a la izquierda ([[transformaciones-de-funciones|traslaciones]]),
+    y la asíntota vertical pasa a ser $x = -4$.'
+  en: '$\ln(x + 4) = \ln(x - (-4))$: the graph moves $4$ units to the left ([[transformaciones-de-funciones|translations]]),
+    and the vertical asymptote becomes $x = -4$.'

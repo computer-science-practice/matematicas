@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-exponencial
+- inecuacion
+enunciado:
+  es: Resuelve $2^x > 8$.
+  en: Solve $2^x > 8$.
+respuesta:
+  intervalo: (3; inf)
+etiqueta:
+  es: $x \in$
+  en: $x \in$
+pistas:
+- es: Escribe los dos miembros con la misma base (o el mismo logaritmo) y mira si la función es creciente
+    o decreciente.
+  en: Write both sides with the same base (or the same logarithm) and check whether the function is increasing
+    or decreasing.
+explicacion:
+  es: $8 = 2^3$ y $2^x$ es creciente; por eso, $x > 3$. La solución es $(3, +\infty)$ ([[inecuacion]]).
+  en: $8 = 2^3$ and $2^x$ is increasing, so $x > 3$. The solution is $(3, +\infty)$ ([[inecuacion|inequality]]).

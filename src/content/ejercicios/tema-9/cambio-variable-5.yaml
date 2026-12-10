@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $2^{x + 1} + 2^x = 24$.
+  en: Solve $2^{x + 1} + 2^x = 24$.
+respuesta:
+  soluciones:
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todo en función de una misma potencia, llámala $t$ y resuelve la ecuación en $t$. Descarta
+    los valores de $t$ que no sean positivos.
+  en: Write everything in terms of the same power, call it $t$ and solve the equation in $t$. Discard
+    values of $t$ that are not positive.
+explicacion:
+  es: Como $2^{x + 1} = 2 \cdot 2^x$, con $t = 2^x$ queda $2t + t = 24$, así que $t = 8$ y $x = 3$. Ver
+    [[ecuacion-exponencial|ecuación exponencial]].
+  en: Since $2^{x + 1} = 2 \cdot 2^x$, with $t = 2^x$ you get $2t + t = 24$, so $t = 8$ and $x = 3$. See
+    [[ecuacion-exponencial|exponential equation]].

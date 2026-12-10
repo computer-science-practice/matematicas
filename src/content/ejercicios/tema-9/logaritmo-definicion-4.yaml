@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: Calcula $\log_7 1$ sin calculadora.
+  en: Find $\log_7 1$ without a calculator.
+respuesta:
+  valor: '0'
+pistas:
+- es: 'El logaritmo es el exponente: ¿a qué hay que elevar la base para obtener el número?'
+  en: 'The logarithm is the exponent: what power of the base gives the number?'
+explicacion:
+  es: $\log_7 1 = 0$ porque $7^0 = 1$ ([[logaritmo]]).
+  en: $\log_7 1 = 0$ because $7^0 = 1$ ([[logaritmo|logarithm]]).

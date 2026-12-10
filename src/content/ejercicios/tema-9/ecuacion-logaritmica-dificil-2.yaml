@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-logaritmica
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $\log x + \log(x + 21) = 2$.
+  en: Solve $\log x + \log(x + 21) = 2$.
+respuesta:
+  soluciones:
+  - '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: $x(x + 21) = 100$, es decir, $x^2 + 21x - 100 = 0$, con soluciones $4$ y $-25$. Solo vale $x = 4$.
+    Ver [[ecuacion-logaritmica|ecuación logarítmica]].
+  en: $x(x + 21) = 100$, that is, $x^2 + 21x - 100 = 0$, with solutions $4$ and $-25$. Only $x = 4$ is
+    valid. See [[ecuacion-logaritmica|logarithmic equation]].

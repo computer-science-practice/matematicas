@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+enunciado:
+  es: Resuelve $5^{2x} - 6 \cdot 5^x + 5 = 0$.
+  en: Solve $5^{2x} - 6 \cdot 5^x + 5 = 0$.
+respuesta:
+  soluciones:
+  - '0'
+  - '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe todo en función de una misma potencia, llámala $t$ y resuelve la ecuación en $t$. Descarta
+    los valores de $t$ que no sean positivos.
+  en: Write everything in terms of the same power, call it $t$ and solve the equation in $t$. Discard
+    values of $t$ that are not positive.
+explicacion:
+  es: 'Con $t = 5^x$: $t^2 - 6t + 5 = 0$, de donde $t = 1$ y $t = 5$, es decir, $x = 0$ y $x = 1$. Ver
+    [[ecuacion-exponencial|ecuación exponencial]].'
+  en: 'With $t = 5^x$: $t^2 - 6t + 5 = 0$, which gives $t = 1$ and $t = 5$, that is, $x = 0$ and $x =
+    1$. See [[ecuacion-exponencial|exponential equation]].'

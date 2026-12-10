@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\log 4 + 2\log 5$ sin calculadora.
+  en: Find $\log 4 + 2\log 5$ without a calculator.
+respuesta:
+  valor: '2'
+pistas:
+- es: Usa las propiedades para dejar un solo logaritmo de un número sencillo.
+  en: Use the properties to leave a single logarithm of a simple number.
+explicacion:
+  es: $\log 4 + 2\log 5 = \log 4 + \log 25 = \log 100 = 2$ ([[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]]).
+  en: $\log 4 + 2\log 5 = \log 4 + \log 25 = \log 100 = 2$ ([[propiedades-de-los-logaritmos|properties
+    of logarithms]]).

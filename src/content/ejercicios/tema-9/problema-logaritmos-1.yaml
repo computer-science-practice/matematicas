@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- numero-e
+- ecuacion-exponencial
+enunciado:
+  es: Un cultivo crece según $N(t) = 300 e^{kt}$, con $t$ en horas, y pasa de $300$ a $1200$ bacterias
+    en $4$ horas. ¿Cuánto vale $k$? Da el valor exacto.
+  en: A culture grows as $N(t) = 300 e^{kt}$, with $t$ in hours, and goes from $300$ to $1200$ bacteria
+    in $4$ hours. What is $k$? Give the exact value.
+respuesta:
+  valor: ln(4)/4
+pistas:
+- es: Plantea la ecuación con el dato que se pide, aísla la potencia y toma logaritmos.
+  en: Set up the equation with the given value, isolate the power and take logarithms.
+explicacion:
+  es: $300e^{4k} = 1200 \Rightarrow e^{4k} = 4 \Rightarrow 4k = \ln 4 \Rightarrow k = \dfrac{\ln 4}{4}
+    = \dfrac{\ln 2}{2} \approx 0{,}347$. Ver [[ecuacion-exponencial|ecuación exponencial]].
+  en: $300e^{4k} = 1200 \Rightarrow e^{4k} = 4 \Rightarrow 4k = \ln 4 \Rightarrow k = \dfrac{\ln 4}{4}
+    = \dfrac{\ln 2}{2} \approx 0.347$. See [[ecuacion-exponencial|exponential equation]].

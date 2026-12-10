@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-exponencial
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $7^x = 50$.
+  en: Solve $7^x = 50$.
+respuesta:
+  soluciones:
+  - ln(50)/ln(7)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Toma logaritmos en los dos miembros y baja el exponente.
+  en: Take logarithms of both sides and bring the exponent down.
+explicacion:
+  es: 'Tomando logaritmos: $x \ln 7 = \ln 50$, de donde $x = \dfrac{\ln 50}{\ln 7} \approx 2{,}010$ ([[ecuacion-exponencial|ecuación
+    exponencial]]).'
+  en: 'Taking logarithms: $x \ln 7 = \ln 50$, which gives $x = \dfrac{\ln 50}{\ln 7} \approx 2.010$ ([[ecuacion-exponencial|exponential
+    equation]]).'

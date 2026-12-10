@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- logaritmo
+enunciado:
+  es: Calcula $\log_6 216$ sin calculadora.
+  en: Find $\log_6 216$ without a calculator.
+respuesta:
+  valor: '3'
+pistas:
+- es: 'El logaritmo es el exponente: ¿a qué hay que elevar la base para obtener el número?'
+  en: 'The logarithm is the exponent: what power of the base gives the number?'
+explicacion:
+  es: $\log_6 216 = 3$ porque $6^3 = 216$ ([[logaritmo]]).
+  en: $\log_6 216 = 3$ because $6^3 = 216$ ([[logaritmo|logarithm]]).

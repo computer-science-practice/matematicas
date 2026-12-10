@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-logaritmica
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Resuelve $2\ln x = \ln(x + 2) + \ln 3$.
+  en: Solve $2\ln x = \ln(x + 2) + \ln 3$.
+respuesta:
+  soluciones:
+  - (3 + raiz(33))/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos con sus propiedades, quítalos y comprueba cada solución en la ecuación original.
+  en: Combine the logarithms using their properties, remove them and check each solution in the original
+    equation.
+explicacion:
+  es: '$\ln x^2 = \ln[3(x + 2)]$, así que $x^2 - 3x - 6 = 0$ y $x = \dfrac{3 \pm \sqrt{33}}{2}$. La solución
+    negativa no vale ($\ln x$ no existiría): $x = \dfrac{3 + \sqrt{33}}{2} \approx 4{,}372$. Ver [[ecuacion-logaritmica|ecuación
+    logarítmica]].'
+  en: '$\ln x^2 = \ln[3(x + 2)]$, so $x^2 - 3x - 6 = 0$ and $x = \dfrac{3 \pm \sqrt{33}}{2}$. The negative
+    solution is not valid ($\ln x$ would not exist): $x = \dfrac{3 + \sqrt{33}}{2} \approx 4.372$. See
+    [[ecuacion-logaritmica|logarithmic equation]].'

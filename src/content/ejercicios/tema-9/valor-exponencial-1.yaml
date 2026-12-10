@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Con $f(x) = 4^x$, calcula $f\left(\dfrac{1}{2}\right)$.
+  en: With $f(x) = 4^x$, find $f\left(\dfrac{1}{2}\right)$.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Usa las propiedades de las potencias: un exponente negativo da el inverso y uno fraccionario, una
+    raíz.'
+  en: 'Use the properties of powers: a negative exponent gives the reciprocal and a fractional one, a
+    root.'
+explicacion:
+  es: $4^{1/2} = \sqrt{4} = 2$ ([[funcion-exponencial|función exponencial]]).
+  en: $4^{1/2} = \sqrt{4} = 2$ ([[funcion-exponencial|exponential function]]).

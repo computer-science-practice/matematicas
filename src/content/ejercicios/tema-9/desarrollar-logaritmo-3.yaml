@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: ¿Cuál es el desarrollo de $\log_2 \dfrac{8}{x}$ (con $x, y > 0$)?
+  en: What is the expansion of $\log_2 \dfrac{8}{x}$ (with $x, y > 0$)?
+opciones:
+- texto:
+    es: La expresión $3 - \log_2 x$
+    en: The expression $3 - \log_2 x$
+  correcta: true
+  porque:
+    es: $\log_2 8 - \log_2 x = 3 - \log_2 x$.
+    en: $\log_2 8 - \log_2 x = 3 - \log_2 x$.
+- texto:
+    es: La expresión $\dfrac{3}{\log_2 x}$
+    en: The expression $\dfrac{3}{\log_2 x}$
+  porque:
+    es: 'No: $\log_2 8 - \log_2 x = 3 - \log_2 x$.'
+    en: 'No: $\log_2 8 - \log_2 x = 3 - \log_2 x$.'
+- texto:
+    es: La expresión $8 - \log_2 x$
+    en: The expression $8 - \log_2 x$
+  porque:
+    es: 'No: $\log_2 8 - \log_2 x = 3 - \log_2 x$.'
+    en: 'No: $\log_2 8 - \log_2 x = 3 - \log_2 x$.'
+- texto:
+    es: La expresión $3\log_2 x$
+    en: The expression $3\log_2 x$
+  porque:
+    es: 'No: $\log_2 8 - \log_2 x = 3 - \log_2 x$.'
+    en: 'No: $\log_2 8 - \log_2 x = 3 - \log_2 x$.'
+pistas:
+- es: El logaritmo de un producto es una suma, el de un cociente una resta, y los exponentes bajan multiplicando.
+  en: The log of a product is a sum, the log of a quotient a difference, and exponents come down as factors.
+explicacion:
+  es: $\log_2 8 - \log_2 x = 3 - \log_2 x$. No hay ninguna propiedad para el logaritmo de una suma ni
+    para dividir logaritmos. Ver [[propiedades-de-los-logaritmos|propiedades de los logaritmos]].
+  en: $\log_2 8 - \log_2 x = 3 - \log_2 x$. There is no property for the log of a sum or for dividing
+    logarithms. See [[propiedades-de-los-logaritmos|properties of logarithms]].

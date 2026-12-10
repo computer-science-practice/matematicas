@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-exponencial
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Qué asíntota horizontal tiene $f(x) = 2^x + 3$?
+  en: What horizontal asymptote does $f(x) = 2^x + 3$ have?
+opciones:
+- texto:
+    es: La recta $y = 3$
+    en: The line $y = 3$
+  correcta: true
+  porque:
+    es: 'Sí: la gráfica de $2^x$ sube $3$ unidades, y su asíntota con ella.'
+    en: 'Yes: the graph of $2^x$ moves up $3$ units, and so does its asymptote.'
+- texto:
+    es: El eje $X$, $y = 0$
+    en: The $X$ axis, $y = 0$
+  porque:
+    es: Esa es la de $2^x$; al sumar $3$ se mueve.
+    en: That is the one of $2^x$; adding $3$ moves it.
+- texto:
+    es: La recta $x = 3$
+    en: The line $x = 3$
+  porque:
+    es: Es vertical; la de una exponencial es horizontal.
+    en: It is vertical; an exponential has a horizontal one.
+pistas:
+- es: $f(x) + k$ sube la gráfica $k$ unidades.
+  en: $f(x) + k$ moves the graph up $k$ units.
+explicacion:
+  es: '$2^x + 3$ es la gráfica de $2^x$ subida $3$ unidades ([[transformaciones-de-funciones|traslaciones]]):
+    su asíntota pasa de $y = 0$ a $y = 3$, y su recorrido, a $(3, +\infty)$.'
+  en: '$2^x + 3$ is the graph of $2^x$ moved up $3$ units ([[transformaciones-de-funciones|translations]]):
+    its asymptote moves from $y = 0$ to $y = 3$, and its range to $(3, +\infty)$.'

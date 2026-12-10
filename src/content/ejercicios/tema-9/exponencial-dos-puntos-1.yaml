@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Halla la función $f(x) = k \cdot a^x$ que pasa por $(0, 3)$ y $(2, 12)$.
+  en: Find the function $f(x) = k \cdot a^x$ through $(0, 3)$ and $(2, 12)$.
+respuesta:
+  valor: 3*2^x
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: 'Sustituye los dos puntos: salen dos ecuaciones. Si una tiene $x = 0$, da $k$ directamente; si no,
+    divide una entre otra.'
+  en: 'Substitute the two points: you get two equations. If one has $x = 0$, it gives $k$ directly; otherwise
+    divide one by the other.'
+explicacion:
+  es: '$f(0) = k = 3$ y $f(2) = 3a^2 = 12$, así que $a^2 = 4$ y $a = 2$: $f(x) = 3 \cdot 2^x$ ([[funcion-exponencial|función
+    exponencial]]).'
+  en: '$f(0) = k = 3$ and $f(2) = 3a^2 = 12$, so $a^2 = 4$ and $a = 2$: $f(x) = 3 \cdot 2^x$ ([[funcion-exponencial|exponential
+    function]]).'

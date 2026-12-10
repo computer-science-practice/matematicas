@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Halla la función $f(x) = k \cdot a^x$ que pasa por $(1, 10)$ y $(2, 5)$.
+  en: Find the function $f(x) = k \cdot a^x$ through $(1, 10)$ and $(2, 5)$.
+respuesta:
+  valor: 20*(1/2)^x
+variables:
+- x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+pistas:
+- es: 'Sustituye los dos puntos: salen dos ecuaciones. Si una tiene $x = 0$, da $k$ directamente; si no,
+    divide una entre otra.'
+  en: 'Substitute the two points: you get two equations. If one has $x = 0$, it gives $k$ directly; otherwise
+    divide one by the other.'
+explicacion:
+  es: '$ka = 10$ y $ka^2 = 5$; al dividir, $a = \dfrac{1}{2}$, y entonces $k = 20$: $f(x) = 20 \cdot \left(\dfrac{1}{2}\right)^x$
+    ([[funcion-exponencial|función exponencial]]).'
+  en: '$ka = 10$ and $ka^2 = 5$; dividing, $a = \dfrac{1}{2}$, and then $k = 20$: $f(x) = 20 \cdot \left(\dfrac{1}{2}\right)^x$
+    ([[funcion-exponencial|exponential function]]).'

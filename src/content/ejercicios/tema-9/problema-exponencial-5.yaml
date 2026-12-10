@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-exponencial
+- ecuacion-exponencial
+enunciado:
+  es: ¿Cuántos años tarda en triplicarse un capital al $5\,\%$ de interés compuesto anual? Da el valor
+    exacto.
+  en: How many years does it take for capital to triple at $5\,\%$ annual compound interest? Give the
+    exact value.
+respuesta:
+  valor: ln(3)/ln(1.05)
+pistas:
+- es: Una cantidad que se multiplica por $a$ en cada unidad de tiempo vale $C_0 \cdot a^t$.
+  en: A quantity multiplied by $a$ in each unit of time is worth $C_0 \cdot a^t$.
+explicacion:
+  es: 'Hay que resolver $1{,}05^t = 3$: tomando logaritmos, $t = \dfrac{\ln 3}{\ln 1{,}05} \approx 22{,}5$
+    años. Ver [[funcion-exponencial|función exponencial]].'
+  en: 'Solve $1.05^t = 3$: taking logarithms, $t = \dfrac{\ln 3}{\ln 1.05} \approx 22.5$ years. See [[funcion-exponencial|exponential
+    function]].'

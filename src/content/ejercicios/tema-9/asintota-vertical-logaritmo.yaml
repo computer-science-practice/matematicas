@@ -1,0 +1,36 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-logaritmica
+- transformaciones-de-funciones
+enunciado:
+  es: ¿Qué asíntota vertical tiene $f(x) = \ln(x + 2) - 1$?
+  en: What vertical asymptote does $f(x) = \ln(x + 2) - 1$ have?
+opciones:
+- texto:
+    es: La recta $x = -2$
+    en: The line $x = -2$
+  correcta: true
+  porque:
+    es: 'Sí: es la de $\ln x$ movida $2$ a la izquierda.'
+    en: 'Yes: it is that of $\ln x$ moved $2$ to the left.'
+- texto:
+    es: La recta $x = 2$
+    en: The line $x = 2$
+  porque:
+    es: $\ln(x + 2)$ se mueve a la izquierda, no a la derecha.
+    en: $\ln(x + 2)$ moves to the left, not to the right.
+- texto:
+    es: La recta $x = -1$
+    en: The line $x = -1$
+  porque:
+    es: Restar $1$ mueve la gráfica en vertical; la asíntota vertical no cambia.
+    en: Subtracting $1$ moves the graph vertically; the vertical asymptote does not change.
+pistas:
+- es: La asíntota vertical está donde el argumento del logaritmo vale $0$.
+  en: The vertical asymptote is where the argument of the logarithm is $0$.
+explicacion:
+  es: 'El argumento $x + 2$ se anula en $x = -2$: es la asíntota de $\ln x$ movida $2$ a la izquierda.
+    El $-1$ solo baja la gráfica ([[funcion-logaritmica|función logarítmica]]).'
+  en: 'The argument $x + 2$ is zero at $x = -2$: it is the asymptote of $\ln x$ moved $2$ to the left.
+    The $-1$ only moves the graph down ([[funcion-logaritmica|logarithmic function]]).'

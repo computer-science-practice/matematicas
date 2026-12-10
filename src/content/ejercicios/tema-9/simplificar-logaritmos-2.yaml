@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-logaritmos
+enunciado:
+  es: Calcula $\dfrac{1}{2}\log 10\,000$ sin calculadora.
+  en: Find $\dfrac{1}{2}\log 10\,000$ without a calculator.
+respuesta:
+  valor: '2'
+pistas:
+- es: Usa las propiedades para dejar un solo logaritmo de un número sencillo.
+  en: Use the properties to leave a single logarithm of a simple number.
+explicacion:
+  es: $\dfrac{1}{2}\log 10\,000 = \log \sqrt{10\,000} = \log 100 = 2$ ([[propiedades-de-los-logaritmos|propiedades
+    de los logaritmos]]).
+  en: $\dfrac{1}{2}\log 10\,000 = \log \sqrt{10\,000} = \log 100 = 2$ ([[propiedades-de-los-logaritmos|properties
+    of logarithms]]).

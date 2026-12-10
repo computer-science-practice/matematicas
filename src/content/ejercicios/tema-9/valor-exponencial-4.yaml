@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-exponencial
+enunciado:
+  es: Con $f(x) = 10^x$, calcula $f\left(-2\right)$.
+  en: With $f(x) = 10^x$, find $f\left(-2\right)$.
+respuesta:
+  valor: 1/100
+pistas:
+- es: 'Usa las propiedades de las potencias: un exponente negativo da el inverso y uno fraccionario, una
+    raíz.'
+  en: 'Use the properties of powers: a negative exponent gives the reciprocal and a fractional one, a
+    root.'
+explicacion:
+  es: $10^{-2} = \dfrac{1}{10^2} = \dfrac{1}{100}$ ([[funcion-exponencial|función exponencial]]).
+  en: $10^{-2} = \dfrac{1}{10^2} = \dfrac{1}{100}$ ([[funcion-exponencial|exponential function]]).

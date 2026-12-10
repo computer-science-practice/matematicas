@@ -1,0 +1,13 @@
+nombre: { es: "Truncamiento", en: "Truncation" }
+tipo: metodo
+definicion:
+  es: 'Aproximar un número cortándolo en un orden (décimas, centésimas…) y quitando todas las cifras que siguen, sin mirarlas. En un número positivo da siempre una aproximación por defecto, con un error menor que una unidad del último orden.'
+  en: 'Approximating a number by cutting it at a place (tenths, hundredths…) and removing all the following digits without looking at them. For a positive number it always gives an approximation from below, with an error smaller than one unit of the last place.'
+ejemplo:
+  es: '$3{,}4762$ truncado a las centésimas es $3{,}47$, aunque la cifra siguiente sea un $6$.'
+  en: '$3{,}4762$ truncated to hundredths is $3{,}47$, even though the next digit is a $6$.'
+alias: { es: ["truncar", "truncado", "truncamientos", "aproximación por truncamiento", "aproximación por defecto", "aproximación por exceso"], en: ["truncate", "truncated", "approximation by truncation", "approximation from below", "approximation from above"] }
+relacionados: [redondeo, error-de-una-aproximacion]
+errores:
+  - es: 'Confundir truncar con redondear: al truncar, la última cifra nunca sube.'
+    en: 'Confusing truncating with rounding: when truncating, the last digit never goes up.'

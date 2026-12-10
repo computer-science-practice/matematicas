@@ -6,6 +6,7 @@ export default defineSubject({
 	exerciseTypes: {
 		matematica: './src/components/exercises/MathAnswer.astro',
 	},
+	figures: './src/math/figuras.js',
 	calculator: true,
 	parts: [
 		{ label: { es: 'Números y álgebra', en: 'Numbers and algebra' }, topics: [1, 2, 3, 4, 5] },

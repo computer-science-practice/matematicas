@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo
+- recta-real
+enunciado:
+  es: Escribe como intervalo o unión de intervalos el conjunto de los números reales que están en $[-2,
+    5)$ pero no en $(1, 3]$.
+  en: Write as an interval or a union of intervals the set of real numbers that are in $[-2, 5)$ but not
+    in $(1, 3]$.
+respuesta:
+  intervalo: '[-2; 1] U (3; 5)'
+pistas:
+- es: Dibuja los dos intervalos en la recta real y borra del primero lo que tapa el segundo.
+  en: Draw both intervals on the real line and rub out of the first what the second covers.
+- es: 'Queda un trozo a cada lado de $(1, 3]$. Mira bien qué pasa con el $1$ y con el $3$: ¿están en $(1,
+    3]$?'
+  en: 'One piece is left on each side of $(1, 3]$. Look carefully at $1$ and $3$: are they in $(1, 3]$?'
+explicacion:
+  es: 'Al quitar $(1, 3]$ de $[-2, 5)$ quedan dos trozos. A la izquierda, de $-2$ a $1$: el $1$ no está
+    en $(1, 3]$, así que no se quita y se queda, $[-2, 1]$. A la derecha, de $3$ a $5$: el $3$ sí está
+    en $(1, 3]$ y se quita, $(3, 5)$. El resultado es $[-2, 1] \cup (3, 5)$. Los extremos que salen del
+    intervalo que se quita cambian de tipo: lo que allí era paréntesis aquí es corchete, y al revés.'
+  en: 'Removing $(1, 3]$ from $[-2, 5)$ leaves two pieces. On the left, from $-2$ to $1$: $1$ is not in
+    $(1, 3]$, so it is not removed and stays, $[-2, 1]$. On the right, from $3$ to $5$: $3$ is in $(1,
+    3]$ and is removed, $(3, 5)$. The result is $[-2, 1] \cup (3, 5)$. The endpoints coming from the removed
+    interval switch type: a parenthesis there is a bracket here, and the other way round.'

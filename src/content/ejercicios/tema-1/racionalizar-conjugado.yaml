@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- racionalizar
+- identidades-notables
+enunciado:
+  es: 'Racionaliza y simplifica: $\dfrac{4}{\sqrt{5} - 1}$'
+  en: 'Rationalise and simplify: $\dfrac{4}{\sqrt{5} - 1}$'
+respuesta:
+  valor: raiz(5) + 1
+forma: radical
+pistas:
+- es: Multiplicar solo por $\sqrt{5}$ no quita la raíz de abajo. ¿Qué expresión, multiplicada por $\sqrt{5}
+    - 1$, da un número sin raíces?
+  en: Multiplying by $\sqrt{5}$ alone does not clear the root below. What expression, multiplied by $\sqrt{5}
+    - 1$, gives a number with no roots?
+- es: 'Multiplica arriba y abajo por $\sqrt{5} + 1$: abajo queda una suma por diferencia, $(\sqrt{5})^2
+    - 1^2$.'
+  en: 'Multiply top and bottom by $\sqrt{5} + 1$: the bottom becomes a sum times a difference, $(\sqrt{5})^2
+    - 1^2$.'
+explicacion:
+  es: 'Con una suma o resta de raíces en el denominador, se multiplica por el conjugado, $\sqrt{5} + 1$,
+    para usar la [[identidades-notables|identidad]] $(a - b)(a + b) = a^2 - b^2$: $\dfrac{4(\sqrt{5} +
+    1)}{(\sqrt{5} - 1)(\sqrt{5} + 1)} = \dfrac{4(\sqrt{5} + 1)}{5 - 1} = \sqrt{5} + 1$.'
+  en: 'With a sum or difference of roots in the denominator, multiply by the conjugate, $\sqrt{5} + 1$,
+    to use the [[identidades-notables|identity]] $(a - b)(a + b) = a^2 - b^2$: $\dfrac{4(\sqrt{5} + 1)}{(\sqrt{5}
+    - 1)(\sqrt{5} + 1)} = \dfrac{4(\sqrt{5} + 1)}{5 - 1} = \sqrt{5} + 1$.'

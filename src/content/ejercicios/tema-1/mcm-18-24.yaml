@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- minimo-comun-multiplo
+enunciado:
+  es: Calcula el mínimo común múltiplo de $18$ y $24$.
+  en: Find the least common multiple of $18$ and $24$.
+respuesta:
+  valor: '72'
+pistas:
+- es: Descompón los dos números en factores primos.
+  en: Break both numbers down into prime factors.
+- es: $18 = 2 \cdot 3^2$ y $24 = 2^3 \cdot 3$. Ahora se toman todos los factores, comunes y no comunes,
+    con el mayor exponente.
+  en: $18 = 2 \cdot 3^2$ and $24 = 2^3 \cdot 3$. Now take every factor, common or not, with the largest
+    exponent.
+explicacion:
+  es: '$18 = 2 \cdot 3^2$ y $24 = 2^3 \cdot 3$. El [[minimo-comun-multiplo|mínimo común múltiplo]] lleva
+    todos los factores con el mayor exponente: $2^3 \cdot 3^2 = 72$. Comprobación: $72 = 18 \cdot 4 =
+    24 \cdot 3$.'
+  en: '$18 = 2 \cdot 3^2$ and $24 = 2^3 \cdot 3$. The [[minimo-comun-multiplo|least common multiple]]
+    takes every factor with the largest exponent: $2^3 \cdot 3^2 = 72$. Check: $72 = 18 \cdot 4 = 24 \cdot
+    3$.'

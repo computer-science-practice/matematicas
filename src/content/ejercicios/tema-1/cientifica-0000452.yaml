@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Escribe $0{,}0000452$ en notación científica.
+  en: Write $0{,}0000452$ in scientific notation.
+respuesta:
+  valor: 4,52·10^-5
+forma: cientifica
+pistas:
+- es: ¿Cuántos lugares hay que mover la coma para que quede una sola cifra distinta de cero delante?
+  en: How many places must the decimal comma move so that a single non-zero digit is left in front?
+- es: 'La coma se mueve $5$ lugares a la derecha: $4{,}52$. Moverla a la derecha hace el exponente negativo.'
+  en: 'The comma moves $5$ places to the right: $4{,}52$. Moving it right makes the exponent negative.'
+explicacion:
+  es: 'En [[notacion-cientifica|notación científica]] queda una sola cifra distinta de cero antes de la
+    coma: $4{,}52$. Para llegar ahí la coma se ha movido $5$ lugares a la derecha, así que el número es
+    $4{,}52 \cdot 10^{-5}$.'
+  en: 'In [[notacion-cientifica|scientific notation]] there is a single non-zero digit before the comma:
+    $4{,}52$. To get there the comma moved $5$ places to the right, so the number is $4{,}52 \cdot 10^{-5}$.'

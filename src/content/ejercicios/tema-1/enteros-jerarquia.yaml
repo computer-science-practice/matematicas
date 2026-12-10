@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- jerarquia-de-operaciones
+- regla-de-los-signos
+enunciado:
+  es: 'Calcula: $12 : (-3) + 2 \cdot (5 - 3^2) - (-4)$'
+  en: 'Work out: $12 : (-3) + 2 \cdot (5 - 3^2) - (-4)$'
+respuesta:
+  valor: '-8'
+pistas:
+- es: Empieza por lo de dentro del paréntesis, y ahí, por la potencia.
+  en: Start inside the brackets, and there, with the power.
+- es: '$5 - 3^2 = 5 - 9 = -4$. Después, la división y el producto: $12 : (-3) = -4$ y $2 \cdot (-4) =
+    -8$.'
+  en: '$5 - 3^2 = 5 - 9 = -4$. Then the division and the product: $12 : (-3) = -4$ and $2 \cdot (-4) =
+    -8$.'
+explicacion:
+  es: 'Paréntesis primero, y dentro, la potencia: $5 - 3^2 = -4$. Luego divisiones y productos: $12 :
+    (-3) = -4$ y $2 \cdot (-4) = -8$. Por último, sumas y restas: $-4 - 8 - (-4) = -4 - 8 + 4 = -8$. Restar
+    un negativo es sumar ([[regla-de-los-signos|regla de los signos]]).'
+  en: 'Brackets first, and inside them, the power: $5 - 3^2 = -4$. Then divisions and products: $12 :
+    (-3) = -4$ and $2 \cdot (-4) = -8$. Finally, additions and subtractions: $-4 - 8 - (-4) = -4 - 8 +
+    4 = -8$. Subtracting a negative is adding ([[regla-de-los-signos|rule of signs]]).'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz
+enunciado:
+  es: 'Simplifica: $\sqrt{75} - \sqrt{12} + \sqrt{27}$'
+  en: 'Simplify: $\sqrt{75} - \sqrt{12} + \sqrt{27}$'
+respuesta:
+  valor: 6raiz(3)
+forma: radical
+pistas:
+- es: Las tres raíces parecen distintas. ¿Tienen sus radicandos algún factor en común?
+  en: The three roots look different. Do their radicands share a factor?
+- es: '$75 = 25 \cdot 3$, $12 = 4 \cdot 3$ y $27 = 9 \cdot 3$: saca de cada raíz el cuadrado perfecto.'
+  en: '$75 = 25 \cdot 3$, $12 = 4 \cdot 3$ and $27 = 9 \cdot 3$: take the perfect square out of each root.'
+explicacion:
+  es: 'Se saca de cada [[raiz]] el factor que es un cuadrado: $\sqrt{75} = 5\sqrt{3}$, $\sqrt{12} = 2\sqrt{3}$
+    y $\sqrt{27} = 3\sqrt{3}$. Ya son raíces semejantes y se suman como monomios: $5\sqrt{3} - 2\sqrt{3}
+    + 3\sqrt{3} = 6\sqrt{3}$. Ojo: $\sqrt{75} - \sqrt{12}$ no es $\sqrt{63}$.'
+  en: 'Take the square factor out of each [[raiz|root]]: $\sqrt{75} = 5\sqrt{3}$, $\sqrt{12} = 2\sqrt{3}$
+    and $\sqrt{27} = 3\sqrt{3}$. Now they are like roots and add up like monomials: $5\sqrt{3} - 2\sqrt{3}
+    + 3\sqrt{3} = 6\sqrt{3}$. Careful: $\sqrt{75} - \sqrt{12}$ is not $\sqrt{63}$.'

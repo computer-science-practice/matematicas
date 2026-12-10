@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- identidades-notables
+- raiz
+enunciado:
+  es: 'Calcula y simplifica: $(\sqrt{7} + \sqrt{2})(\sqrt{7} - \sqrt{2}) - (\sqrt{2} + 1)^2$'
+  en: 'Work out and simplify: $(\sqrt{7} + \sqrt{2})(\sqrt{7} - \sqrt{2}) - (\sqrt{2} + 1)^2$'
+respuesta:
+  valor: 2 - 2raiz(2)
+forma: radical
+pistas:
+- es: 'No hace falta multiplicar término a término: los dos productos tienen una forma conocida.'
+  en: 'There is no need to multiply term by term: both products have a familiar shape.'
+- es: El primero es una suma por diferencia, $a^2 - b^2$; el segundo, el cuadrado de una suma, $a^2 +
+    2ab + b^2$.
+  en: The first is a sum times a difference, $a^2 - b^2$; the second, the square of a sum, $a^2 + 2ab
+    + b^2$.
+explicacion:
+  es: 'Con las [[identidades-notables|identidades notables]]: $(\sqrt{7} + \sqrt{2})(\sqrt{7} - \sqrt{2})
+    = 7 - 2 = 5$ y $(\sqrt{2} + 1)^2 = 2 + 2\sqrt{2} + 1 = 3 + 2\sqrt{2}$. Al restar, el paréntesis cambia
+    el signo de todo: $5 - (3 + 2\sqrt{2}) = 2 - 2\sqrt{2}$.'
+  en: 'With the [[identidades-notables|special products]]: $(\sqrt{7} + \sqrt{2})(\sqrt{7} - \sqrt{2})
+    = 7 - 2 = 5$ and $(\sqrt{2} + 1)^2 = 2 + 2\sqrt{2} + 1 = 3 + 2\sqrt{2}$. When subtracting, the bracket
+    changes the sign of everything: $5 - (3 + 2\sqrt{2}) = 2 - 2\sqrt{2}$.'

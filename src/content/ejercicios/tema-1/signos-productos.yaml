@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-los-signos
+- numero-entero
+enunciado:
+  es: 'Calcula: $(-3) \cdot (+4) - (-2) \cdot (-5)$'
+  en: 'Work out: $(-3) \cdot (+4) - (-2) \cdot (-5)$'
+respuesta:
+  valor: '-22'
+pistas:
+- es: ¿Qué se hace antes, los productos o la resta?
+  en: What comes first, the products or the subtraction?
+- es: $(-3) \cdot (+4) = -12$ y $(-2) \cdot (-5) = +10$. Queda $-12 - (+10)$.
+  en: $(-3) \cdot (+4) = -12$ and $(-2) \cdot (-5) = +10$. You are left with $-12 - (+10)$.
+explicacion:
+  es: 'Primero los productos, con la [[regla-de-los-signos|regla de los signos]]: $(-3) \cdot (+4) = -12$
+    (signos distintos, negativo) y $(-2) \cdot (-5) = +10$ (iguales, positivo). Después, $-12 - 10 = -22$.'
+  en: 'Products first, with the [[regla-de-los-signos|rule of signs]]: $(-3) \cdot (+4) = -12$ (different
+    signs, negative) and $(-2) \cdot (-5) = +10$ (same signs, positive). Then $-12 - 10 = -22$.'

@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-fracciones
+- jerarquia-de-operaciones
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\dfrac{2}{3} - \dfrac{5}{6} \cdot \dfrac{4}{5}
+    + \dfrac{1}{2}$'
+  en: 'Work out and give the result as an irreducible fraction: $\dfrac{2}{3} - \dfrac{5}{6} \cdot \dfrac{4}{5}
+    + \dfrac{1}{2}$'
+respuesta:
+  valor: 1/2
+forma: fraccion
+pistas:
+- es: 'No todo se hace de izquierda a derecha: ¿qué operación va primero?'
+  en: 'Not everything goes left to right: which operation comes first?'
+- es: 'Primero el producto: $\dfrac{5}{6} \cdot \dfrac{4}{5} = \dfrac{20}{30} = \dfrac{2}{3}$.'
+  en: 'The product first: $\dfrac{5}{6} \cdot \dfrac{4}{5} = \dfrac{20}{30} = \dfrac{2}{3}$.'
+explicacion:
+  es: 'Por la [[jerarquia-de-operaciones|jerarquía de las operaciones]], el producto va antes que la suma
+    y la resta: $\dfrac{5}{6} \cdot \dfrac{4}{5} = \dfrac{2}{3}$. Queda $\dfrac{2}{3} - \dfrac{2}{3} +
+    \dfrac{1}{2} = \dfrac{1}{2}$. Si se resta primero, $\left(\dfrac{2}{3} - \dfrac{5}{6}\right) \cdot
+    \dfrac{4}{5}$, sale otro número: es el error que hay que evitar.'
+  en: 'By the [[jerarquia-de-operaciones|order of operations]], the product comes before addition and
+    subtraction: $\dfrac{5}{6} \cdot \dfrac{4}{5} = \dfrac{2}{3}$. That leaves $\dfrac{2}{3} - \dfrac{2}{3}
+    + \dfrac{1}{2} = \dfrac{1}{2}$. Subtracting first, $\left(\dfrac{2}{3} - \dfrac{5}{6}\right) \cdot
+    \dfrac{4}{5}$, gives a different number: that is the mistake to avoid.'

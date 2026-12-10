@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- maximo-comun-divisor
+enunciado:
+  es: Calcula el máximo común divisor de $36$ y $60$.
+  en: Find the greatest common divisor of $36$ and $60$.
+respuesta:
+  valor: '12'
+pistas:
+- es: ¿Qué factores primos tienen los dos números?
+  en: Which prime factors do both numbers have?
+- es: $36 = 2^2 \cdot 3^2$ y $60 = 2^2 \cdot 3 \cdot 5$. Quédate con los factores comunes, con el menor
+    exponente.
+  en: $36 = 2^2 \cdot 3^2$ and $60 = 2^2 \cdot 3 \cdot 5$. Keep the common factors, with the smallest
+    exponent.
+explicacion:
+  es: 'Se descomponen los dos: $36 = 2^2 \cdot 3^2$ y $60 = 2^2 \cdot 3 \cdot 5$. El [[maximo-comun-divisor|máximo
+    común divisor]] es el producto de los factores comunes con el menor exponente: $2^2 \cdot 3 = 12$.'
+  en: 'Factorise both: $36 = 2^2 \cdot 3^2$ and $60 = 2^2 \cdot 3 \cdot 5$. The [[maximo-comun-divisor|greatest
+    common divisor]] is the product of the common factors with the smallest exponent: $2^2 \cdot 3 = 12$.'

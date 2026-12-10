@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- fraccion-irreducible
+enunciado:
+  es: Simplifica $\dfrac{84}{126}$ hasta la fracción irreducible.
+  en: Simplify $\dfrac{84}{126}$ to its lowest terms.
+respuesta:
+  valor: 2/3
+forma: fraccion
+pistas:
+- es: Busca un número que divida a la vez al numerador y al denominador, y repite hasta que no quede ninguno.
+  en: Look for a number that divides both the numerator and the denominator, and repeat until there are
+    none left.
+- es: Puedes dividir de una vez entre el máximo común divisor de $84$ y $126$, que es $42$.
+  en: You can divide in one go by the greatest common divisor of $84$ and $126$, which is $42$.
+explicacion:
+  es: '$\operatorname{mcd}(84, 126) = 42$, y al dividir los dos entre $42$ queda $\dfrac{2}{3}$, que ya
+    es [[fraccion-irreducible|irreducible]]. También vale por pasos: $\dfrac{84}{126} = \dfrac{42}{63}
+    = \dfrac{14}{21} = \dfrac{2}{3}$.'
+  en: '$\gcd(84, 126) = 42$, and dividing both by $42$ gives $\dfrac{2}{3}$, which is already [[fraccion-irreducible|irreducible]].
+    Step by step also works: $\dfrac{84}{126} = \dfrac{42}{63} = \dfrac{14}{21} = \dfrac{2}{3}$.'

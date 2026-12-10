@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidades-notables
+enunciado:
+  es: 'Desarrolla: $(2x - 3)^2$'
+  en: 'Expand: $(2x - 3)^2$'
+respuesta:
+  valor: 4x^2 - 12x + 9
+variables:
+- x
+forma: expandida
+pistas:
+- es: 'Elevar al cuadrado no es elevar cada término por separado: $(2x - 3)^2 = (2x - 3)(2x - 3)$.'
+  en: 'Squaring is not squaring each term on its own: $(2x - 3)^2 = (2x - 3)(2x - 3)$.'
+- es: 'Es el cuadrado de una diferencia: $(a - b)^2 = a^2 - 2ab + b^2$, con $a = 2x$ y $b = 3$.'
+  en: 'It is the square of a difference: $(a - b)^2 = a^2 - 2ab + b^2$, with $a = 2x$ and $b = 3$.'
+explicacion:
+  es: 'Con la [[identidades-notables|identidad notable]] $(a - b)^2 = a^2 - 2ab + b^2$, siendo $a = 2x$
+    y $b = 3$: $(2x)^2 - 2 \cdot 2x \cdot 3 + 3^2 = 4x^2 - 12x + 9$. El error típico es olvidar el doble
+    producto y escribir $4x^2 - 9$ o $4x^2 + 9$.'
+  en: 'With the [[identidades-notables|special product]] $(a - b)^2 = a^2 - 2ab + b^2$, where $a = 2x$
+    and $b = 3$: $(2x)^2 - 2 \cdot 2x \cdot 3 + 3^2 = 4x^2 - 12x + 9$. The typical mistake is to forget
+    the double product and write $4x^2 - 9$ or $4x^2 + 9$.'

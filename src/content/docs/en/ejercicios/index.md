@@ -6,4 +6,11 @@ sidebar:
 tableOfContents: false
 ---
 
-The interactive exercises will come once the lessons are published.
+Interactive exercises, each linked to the concepts it practises. They are checked instantly, by
+the value of the answer and not by how it is written.
+
+## Numbers and algebra
+
+1. [Numbers](tema-1/) · [exam](tema-1/examen/)
+
+The exercises for the other topics are coming soon.

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo
+enunciado:
+  es: Escribe como intervalo el conjunto de los números reales $x$ que cumplen $-2 < x \le 5$.
+  en: Write as an interval the set of real numbers $x$ such that $-2 < x \le 5$.
+respuesta:
+  intervalo: (-2; 5]
+pistas:
+- es: ¿Cuál de los dos extremos está incluido en el conjunto?
+  en: Which of the two endpoints belongs to the set?
+- es: El $-2$ no está (la desigualdad es estricta) y el $5$ sí. Un extremo que no está va con paréntesis
+    y uno que está, con corchete.
+  en: $-2$ is not in it (the inequality is strict) and $5$ is. An endpoint that is left out takes a parenthesis;
+    one that is included takes a bracket.
+explicacion:
+  es: 'El [[intervalo]] va de $-2$ a $5$. El $-2$ no está, porque $x$ tiene que ser mayor que él: paréntesis.
+    El $5$ sí está ($x \le 5$): corchete. Queda $(-2, 5]$.'
+  en: 'The [[intervalo|interval]] runs from $-2$ to $5$. $-2$ is not included, because $x$ must be greater
+    than it: parenthesis. $5$ is included ($x \le 5$): bracket. The answer is $(-2, 5]$.'

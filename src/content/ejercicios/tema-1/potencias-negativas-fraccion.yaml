@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- potencia
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\left(\dfrac{2}{3}\right)^{-2} \cdot \left(\dfrac{3}{2}\right)^{-1}$'
+  en: 'Work out and give the result as an irreducible fraction: $\left(\dfrac{2}{3}\right)^{-2} \cdot
+    \left(\dfrac{3}{2}\right)^{-1}$'
+respuesta:
+  valor: 3/2
+forma: fraccion
+pistas:
+- es: ¿Qué le hace un exponente negativo a una fracción?
+  en: What does a negative exponent do to a fraction?
+- es: 'Un exponente negativo da la vuelta a la fracción: $\left(\dfrac{2}{3}\right)^{-2} = \left(\dfrac{3}{2}\right)^{2}$.'
+  en: 'A negative exponent turns the fraction upside down: $\left(\dfrac{2}{3}\right)^{-2} = \left(\dfrac{3}{2}\right)^{2}$.'
+explicacion:
+  es: 'Con exponente negativo se invierte la base ([[potencia]]): $\left(\dfrac{2}{3}\right)^{-2} = \left(\dfrac{3}{2}\right)^{2}$.
+    Las dos potencias quedan con base $\dfrac{3}{2}$, y los exponentes se suman: $\left(\dfrac{3}{2}\right)^{2
+    + (-1)} = \dfrac{3}{2}$.'
+  en: 'A negative exponent inverts the base ([[potencia|power]]): $\left(\dfrac{2}{3}\right)^{-2} = \left(\dfrac{3}{2}\right)^{2}$.
+    Both powers now have base $\dfrac{3}{2}$, and the exponents add up: $\left(\dfrac{3}{2}\right)^{2
+    + (-1)} = \dfrac{3}{2}$.'

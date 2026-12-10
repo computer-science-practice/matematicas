@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} 2x + 1 & \text{si } x < 1 \\ x^2 - 3 & \text{si } x \ge 1 \end{cases}$,
+    calcula $f(1)$.
+  en: With $f(x) = \begin{cases} 2x + 1 & \text{if } x < 1 \\ x^2 - 3 & \text{if } x \ge 1 \end{cases}$,
+    find $f(1)$.
+respuesta:
+  valor: '-2'
+pistas:
+- es: Primero mira en qué trozo está el valor de $x$ (cuidado con los extremos).
+  en: First check which piece the value of $x$ is in (careful with the endpoints).
+explicacion:
+  es: 'Como $x = 1$ cumple $x \ge 1$, se usa $x^2 - 3$: $f(1) = -2$ ([[funcion-definida-a-trozos|función
+    definida a trozos]]).'
+  en: 'Since $x = 1$ satisfies $x \ge 1$, use $x^2 - 3$: $f(1) = -2$ ([[funcion-definida-a-trozos|piecewise
+    function]]).'

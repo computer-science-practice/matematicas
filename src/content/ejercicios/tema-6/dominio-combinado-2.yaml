@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{x}{\sqrt{x + 2}}$.
+  en: Find the domain of $f(x) = \dfrac{x}{\sqrt{x + 2}}$.
+respuesta:
+  intervalo: (-2; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Escribe todas las condiciones (raíces y denominadores) y quédate con los $x$ que las cumplen todas
+    a la vez.
+  en: Write down all the conditions (roots and denominators) and keep the $x$ that satisfy all of them
+    at once.
+explicacion:
+  es: 'Hace falta $x + 2 \ge 0$ para la raíz y, como está en el denominador, además $\sqrt{x + 2} \ne
+    0$: en total, $x + 2 > 0$. Por tanto, $\operatorname{Dom} f = (-2, +\infty)$ ([[dominio]]).'
+  en: 'You need $x + 2 \ge 0$ for the root and, since it is in the denominator, also $\sqrt{x + 2} \ne
+    0$: altogether, $x + 2 > 0$. Therefore, $\operatorname{Dom} f = (-2, +\infty)$ ([[dominio|domain]]).'

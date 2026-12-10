@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-funciones
+enunciado:
+  es: Con $f(x) = x^2 - 1$ y $g(x) = x + 1$, calcula $(f - g)(x)$ y simplifícala.
+  en: With $f(x) = x^2 - 1$ and $g(x) = x + 1$, find $(f - g)(x)$ and simplify it.
+respuesta:
+  valor: x^2 - x - 2
+variables:
+- x
+forma: expandida
+pistas:
+- es: '$(f - g)(x) = f(x) - g(x)$: se opera con las fórmulas.'
+  en: '$(f - g)(x) = f(x) - g(x)$: work with the formulas.'
+explicacion:
+  es: 'Las [[operaciones-con-funciones|operaciones con funciones]] se hacen punto a punto: $(f - g)(x)
+    = (x^2 - 1) - (x + 1) = x^2 - x - 2$.'
+  en: '[[operaciones-con-funciones|Operations with functions]] are done point by point: $(f - g)(x) =
+    (x^2 - 1) - (x + 1) = x^2 - x - 2$.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{5}{x^2 - 2x}$.
+  en: Find the domain of $f(x) = \dfrac{5}{x^2 - 2x}$.
+respuesta:
+  intervalo: (-inf; 0) U (0; 2) U (2; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Resuelve la ecuación «denominador $= 0$» y quita sus soluciones.
+  en: Solve the equation "denominator $= 0$" and remove its solutions.
+explicacion:
+  es: 'El denominador se anula si $x^2 - 2x = 0$: $x = 0$ y $x = 2$. Por tanto, $\operatorname{Dom} f
+    = \mathbb{R} \setminus \{0, 2\} = (-\infty, 0) \cup (0, 2) \cup (2, +\infty)$ ([[dominio]]).'
+  en: 'The denominator is zero when $x^2 - 2x = 0$: $x = 0$ and $x = 2$. Therefore, $\operatorname{Dom}
+    f = \mathbb{R} \setminus \{0, 2\} = (-\infty, 0) \cup (0, 2) \cup (2, +\infty)$ ([[dominio|domain]]).'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion
+enunciado:
+  es: Una tarifa de móvil cuesta $C(x) = 8 + 0{,}05x$ euros al mes, con $x$ los minutos hablados. ¿Cuántos
+    minutos se han hablado si la factura es de $14{,}50$ €?
+  en: A phone plan costs $C(x) = 8 + 0.05x$ euros a month, with $x$ the minutes used. How many minutes
+    were used if the bill is €$14.50$?
+respuesta:
+  valor: '130'
+etiqueta:
+  es: $x =$ (min)
+  en: $x =$ (min)
+pistas:
+- es: 'Es una antiimagen: iguala la función al valor que te dan y resuelve.'
+  en: 'It is a preimage: set the function equal to the given value and solve.'
+explicacion:
+  es: $8 + 0{,}05x = 14{,}5$ da $0{,}05x = 6{,}5$, así que $x = 130$ minutos. Es buscar la antiimagen
+    de un valor de la [[funcion|función]]; el contexto obliga a quedarse con valores positivos.
+  en: $8 + 0.05x = 14.5$ gives $0.05x = 6.5$, so $x = 130$ minutes. It means finding the preimage of a
+    value of the [[funcion|function]]; the context only allows positive values.

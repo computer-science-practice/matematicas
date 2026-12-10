@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = 3x + 2$ y $g(x) = \dfrac{6}{x}$, calcula $f(g(2))$.
+  en: With $f(x) = 3x + 2$ and $g(x) = \dfrac{6}{x}$, find $f(g(2))$.
+respuesta:
+  valor: '11'
+pistas:
+- es: Calcula primero lo de dentro y aplica la otra función al resultado.
+  en: First work out the inner part and apply the other function to the result.
+explicacion:
+  es: 'De dentro afuera ([[composicion-de-funciones|composición]]): $g(2) = 3$ y $f(3) = 11$.'
+  en: 'From the inside out ([[composicion-de-funciones|composition]]): $g(2) = 3$ and $f(3) = 11$.'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} 2x + 1 & \text{si } x < 1 \\ x^2 - 3 & \text{si } x \ge 1 \end{cases}$,
+    ¿para qué valores de $x$ es $f(x) = 6$?
+  en: With $f(x) = \begin{cases} 2x + 1 & \text{if } x < 1 \\ x^2 - 3 & \text{if } x \ge 1 \end{cases}$,
+    for which values of $x$ is $f(x) = 6$?
+respuesta:
+  soluciones:
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Resuelve la ecuación en cada trozo y quédate solo con las soluciones que caen en su trozo.
+  en: Solve the equation in each piece and keep only the solutions that fall in that piece.
+explicacion:
+  es: 'En cada trozo de la [[funcion-definida-a-trozos|función definida a trozos]]: $2x + 1 = 6$ da $x
+    = \dfrac{5}{2}$, pero $\dfrac{5}{2}$ no cumple $x < 1$; $x^2 - 3 = 6$ da $x = -3$ y $x = 3$, pero
+    $-3$ no cumple $x \ge 1$. Soluciones: $x = 3$.'
+  en: 'In each piece of the [[funcion-definida-a-trozos|piecewise function]]: $2x + 1 = 6$ gives $x =
+    \dfrac{5}{2}$, but $\dfrac{5}{2}$ does not satisfy $x < 1$; $x^2 - 3 = 6$ gives $x = -3$ and $x =
+    3$, but $-3$ does not satisfy $x \ge 1$. Solutions: $x = 3$.'

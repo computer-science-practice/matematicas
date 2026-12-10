@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-funciones
+- dominio
+enunciado:
+  es: Con $f(x) = \sqrt{x + 4}$ y $g(x) = x$, halla el dominio de $\dfrac{f}{g}$.
+  en: With $f(x) = \sqrt{x + 4}$ and $g(x) = x$, find the domain of $\dfrac{f}{g}$.
+respuesta:
+  intervalo: '[-4; 0) U (0; inf)'
+etiqueta:
+  es: $\operatorname{Dom} \dfrac{f}{g} =$
+  en: $\operatorname{Dom} \dfrac{f}{g} =$
+pistas:
+- es: El dominio de un cociente es la intersección de los dominios, quitando donde se anula el denominador.
+  en: The domain of a quotient is the intersection of the domains, removing where the denominator is zero.
+explicacion:
+  es: $\operatorname{Dom} f = [-4, +\infty)$ y hay que quitar donde $g(x) = 0$, es decir, $x = 0$. Queda
+    $[-4, 0) \cup (0, +\infty)$ ([[operaciones-con-funciones|operaciones con funciones]] y [[dominio]]).
+  en: $\operatorname{Dom} f = [-4, +\infty)$ and you must remove where $g(x) = 0$, that is, $x = 0$. You
+    get $[-4, 0) \cup (0, +\infty)$ ([[operaciones-con-funciones|operations with functions]] and [[dominio|domain]]).

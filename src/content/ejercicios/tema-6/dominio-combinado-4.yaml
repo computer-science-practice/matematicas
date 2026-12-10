@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{6 - 2x} + \sqrt{x + 1}$.
+  en: Find the domain of $f(x) = \sqrt{6 - 2x} + \sqrt{x + 1}$.
+respuesta:
+  intervalo: '[-1; 3]'
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Escribe todas las condiciones (raíces y denominadores) y quédate con los $x$ que las cumplen todas
+    a la vez.
+  en: Write down all the conditions (roots and denominators) and keep the $x$ that satisfy all of them
+    at once.
+explicacion:
+  es: 'Hacen falta las dos: $6 - 2x \ge 0$ ($x \le 3$) y $x + 1 \ge 0$ ($x \ge -1$). Por tanto, $\operatorname{Dom}
+    f = [-1, 3]$ ([[dominio]]).'
+  en: 'You need both: $6 - 2x \ge 0$ ($x \le 3$) and $x + 1 \ge 0$ ($x \ge -1$). Therefore, $\operatorname{Dom}
+    f = [-1, 3]$ ([[dominio|domain]]).'

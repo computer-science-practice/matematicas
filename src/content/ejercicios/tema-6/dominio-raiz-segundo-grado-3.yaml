@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{x^2 - 3x - 10}$.
+  en: Find the domain of $f(x) = \sqrt{x^2 - 3x - 10}$.
+respuesta:
+  intervalo: (-inf; -2] U [5; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: 'El radicando tiene que ser mayor o igual que $0$: resuelve la inecuación de segundo grado.'
+  en: 'The radicand must be greater than or equal to $0$: solve the quadratic inequality.'
+explicacion:
+  es: 'Hace falta $x^2 - 3x - 10 \ge 0$, una inecuación de segundo grado: sus raíces son $-2$ y $5$ y
+    se cumple fuera de las raíces (incluidas). Por tanto, $\operatorname{Dom} f = (-\infty, -2] \cup [5,
+    +\infty)$ ([[dominio]]).'
+  en: 'You need $x^2 - 3x - 10 \ge 0$, a quadratic inequality: its roots are $-2$ and $5$ and it holds
+    outside the roots (included). Therefore, $\operatorname{Dom} f = (-\infty, -2] \cup [5, +\infty)$
+    ([[dominio|domain]]).'

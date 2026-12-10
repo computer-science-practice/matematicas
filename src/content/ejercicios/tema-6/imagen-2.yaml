@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: Con $f(x) = \dfrac{x + 4}{x - 1}$, calcula $f(3)$.
+  en: With $f(x) = \dfrac{x + 4}{x - 1}$, find $f(3)$.
+respuesta:
+  valor: 7/2
+pistas:
+- es: Sustituye $x$ por $3$ en la fórmula.
+  en: Replace $x$ by $3$ in the formula.
+explicacion:
+  es: 'La imagen de $3$ es el valor de la [[funcion|función]] en ese punto: $f(3) = \dfrac{7}{2}$.'
+  en: 'The image of $3$ is the value of the [[funcion|function]] at that point: $f(3) = \dfrac{7}{2}$.'

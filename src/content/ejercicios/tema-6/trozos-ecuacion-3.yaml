@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} -x - 1 & \text{si } x < -1 \\ x^2 - 1 & \text{si } -1 \le x \le 2 \\ 5
+    - x & \text{si } x > 2 \end{cases}$, resuelve $f(x) = 0$.
+  en: With $f(x) = \begin{cases} -x - 1 & \text{if } x < -1 \\ x^2 - 1 & \text{if } -1 \le x \le 2 \\
+    5 - x & \text{if } x > 2 \end{cases}$, solve $f(x) = 0$.
+respuesta:
+  soluciones:
+  - '-1'
+  - '1'
+  - '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Resuelve la ecuación en cada trozo y descarta las soluciones que no están en su trozo.
+  en: Solve the equation in each piece and discard the solutions that are not in that piece.
+explicacion:
+  es: 'Trozo a trozo ([[funcion-definida-a-trozos|función definida a trozos]]): $-x - 1 = 0$ da $x = -1$,
+    pero $-1$ no cumple $x < -1$; $x^2 - 1 = 0$ da $x = -1$ y $x = 1$; $5 - x = 0$ da $x = 5$. Soluciones:
+    $x = -1$, $x = 1$ y $x = 5$.'
+  en: 'Piece by piece ([[funcion-definida-a-trozos|piecewise function]]): $-x - 1 = 0$ gives $x = -1$,
+    but $-1$ does not satisfy $x < -1$; $x^2 - 1 = 0$ gives $x = -1$ and $x = 1$; $5 - x = 0$ gives $x
+    = 5$. Solutions: $x = -1$, $x = 1$ and $x = 5$.'

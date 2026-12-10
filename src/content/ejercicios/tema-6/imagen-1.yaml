@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: Con $f(x) = 2x^2 - 3x + 1$, calcula $f(-2)$.
+  en: With $f(x) = 2x^2 - 3x + 1$, find $f(-2)$.
+respuesta:
+  valor: '15'
+pistas:
+- es: Sustituye $x$ por $(-2)$ en la fórmula.
+  en: Replace $x$ by $(-2)$ in the formula.
+explicacion:
+  es: 'La imagen de $-2$ es el valor de la [[funcion|función]] en ese punto: $f(-2) = 15$.'
+  en: 'The image of $-2$ is the value of the [[funcion|function]] at that point: $f(-2) = 15$.'

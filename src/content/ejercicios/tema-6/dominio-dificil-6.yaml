@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{\dfrac{2 - x}{x}}$.
+  en: Find the domain of $f(x) = \sqrt{\dfrac{2 - x}{x}}$.
+respuesta:
+  intervalo: (0; 2]
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Escribe todas las condiciones. Para un cociente bajo una raíz, estudia el signo de numerador y denominador
+    por tramos.
+  en: Write down every condition. For a quotient under a root, study the sign of numerator and denominator
+    part by part.
+explicacion:
+  es: 'Hace falta $\dfrac{2 - x}{x} \ge 0$ con $x \ne 0$: numerador y denominador con el mismo signo,
+    o numerador $0$ ($x = 2$). Por tanto, $\operatorname{Dom} f = (0, 2]$ ([[dominio]]).'
+  en: 'You need $\dfrac{2 - x}{x} \ge 0$ with $x \ne 0$: numerator and denominator with the same sign,
+    or numerator $0$ ($x = 2$). Therefore, $\operatorname{Dom} f = (0, 2]$ ([[dominio|domain]]).'

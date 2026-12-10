@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{x - 4}$.
+  en: Find the domain of $f(x) = \sqrt{x - 4}$.
+respuesta:
+  intervalo: '[4; inf)'
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Una raíz cuadrada solo existe si el radicando es mayor o igual que $0$.
+  en: A square root only exists if the radicand is greater than or equal to $0$.
+explicacion:
+  es: Hace falta $x - 4 \ge 0$, es decir, $x \ge 4$. Por tanto, $\operatorname{Dom} f = [4, +\infty)$
+    ([[dominio]]).
+  en: You need $x - 4 \ge 0$, that is, $x \ge 4$. Therefore, $\operatorname{Dom} f = [4, +\infty)$ ([[dominio|domain]]).

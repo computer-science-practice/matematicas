@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{1}{\sqrt{5 - x}}$.
+  en: Find the domain of $f(x) = \dfrac{1}{\sqrt{5 - x}}$.
+respuesta:
+  intervalo: (-inf; 5)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Escribe todas las condiciones (raíces y denominadores) y quédate con los $x$ que las cumplen todas
+    a la vez.
+  en: Write down all the conditions (roots and denominators) and keep the $x$ that satisfy all of them
+    at once.
+explicacion:
+  es: 'La raíz pide $5 - x \ge 0$ y, al estar en el denominador, no puede ser $0$: $5 - x > 0$, es decir,
+    $x < 5$. Por tanto, $\operatorname{Dom} f = (-\infty, 5)$ ([[dominio]]).'
+  en: 'The root needs $5 - x \ge 0$ and, being in the denominator, it cannot be $0$: $5 - x > 0$, that
+    is, $x < 5$. Therefore, $\operatorname{Dom} f = (-\infty, 5)$ ([[dominio|domain]]).'

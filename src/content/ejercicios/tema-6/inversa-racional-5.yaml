@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Calcula la función inversa de $f(x) = 1 + \dfrac{2}{x}$.
+  en: Find the inverse function of $f(x) = 1 + \dfrac{2}{x}$.
+respuesta:
+  valor: 2/(x - 1)
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: Escribe $y = f(x)$, quita el denominador y agrupa los términos con $x$ en un lado para sacarla factor
+    común.
+  en: Write $y = f(x)$, clear the denominator and collect the terms with $x$ on one side to factor it
+    out.
+explicacion:
+  es: 'Se despeja $x$ en $y = 1 + \dfrac{2}{x}$: $y - 1 = \dfrac{2}{x} \Rightarrow x = \dfrac{2}{y - 1}$.
+    Cambiando los nombres, $f^{-1}(x) = \dfrac{2}{x - 1}$ ([[funcion-inversa|función inversa]]).'
+  en: 'Solve for $x$ in $y = 1 + \dfrac{2}{x}$: $y - 1 = \dfrac{2}{x} \Rightarrow x = \dfrac{2}{y - 1}$.
+    Swapping the names, $f^{-1}(x) = \dfrac{2}{x - 1}$ ([[funcion-inversa|inverse function]]).'

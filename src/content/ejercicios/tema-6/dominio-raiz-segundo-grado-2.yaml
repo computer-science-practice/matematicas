@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{-x^2 + 25}$.
+  en: Find the domain of $f(x) = \sqrt{-x^2 + 25}$.
+respuesta:
+  intervalo: '[-5; 5]'
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: 'El radicando tiene que ser mayor o igual que $0$: resuelve la inecuación de segundo grado.'
+  en: 'The radicand must be greater than or equal to $0$: solve the quadratic inequality.'
+explicacion:
+  es: 'Hace falta $-x^2 + 25 \ge 0$, una inecuación de segundo grado: sus raíces son $-5$ y $5$ y se cumple
+    entre las raíces (incluidas). Por tanto, $\operatorname{Dom} f = [-5, 5]$ ([[dominio]]).'
+  en: 'You need $-x^2 + 25 \ge 0$, a quadratic inequality: its roots are $-5$ and $5$ and it holds between
+    the roots (included). Therefore, $\operatorname{Dom} f = [-5, 5]$ ([[dominio|domain]]).'

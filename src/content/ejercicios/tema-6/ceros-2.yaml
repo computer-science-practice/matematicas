@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué valores de $x$ corta al eje $X$ la gráfica de $f(x) = 2x^2 - 18$?
+  en: At which values of $x$ does the graph of $f(x) = 2x^2 - 18$ cut the $X$ axis?
+respuesta:
+  soluciones:
+  - '-3'
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'En el eje $X$, $y = 0$: resuelve $f(x) = 0$.'
+  en: 'On the $X$ axis, $y = 0$: solve $f(x) = 0$.'
+explicacion:
+  es: 'Los cortes con el eje $X$ son los ceros de $f$ ([[cortes-con-los-ejes|cortes con los ejes]]): $2x^2
+    - 18 = 0$ da $x = -3$ y $x = 3$.'
+  en: 'The $X$-intercepts are the zeros of $f$ ([[cortes-con-los-ejes|axis intercepts]]): $2x^2 - 18 =
+    0$ gives $x = -3$ and $x = 3$.'

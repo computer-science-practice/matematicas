@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recorrido
+enunciado:
+  es: Halla el recorrido de $f(x) = 2x^2 + 8x + 3$.
+  en: Find the range of $f(x) = 2x^2 + 8x + 3$.
+respuesta:
+  intervalo: '[-5; inf)'
+etiqueta:
+  es: $\operatorname{Im} f =$
+  en: $\operatorname{Im} f =$
+pistas:
+- es: 'Saca factor común $2$ en los términos con $x$: $2(x^2 + 4x) + 3$.'
+  en: 'Take out the common factor $2$ from the terms with $x$: $2(x^2 + 4x) + 3$.'
+explicacion:
+  es: Completando el cuadrado, $2x^2 + 8x + 3 = 2(x + 2)^2 - 5$, que vale como mínimo $-5$ (en $x = -2$).
+    El [[recorrido]] es $[-5, +\infty)$.
+  en: Completing the square, $2x^2 + 8x + 3 = 2(x + 2)^2 - 5$, which is at least $-5$ (at $x = -2$). The
+    [[recorrido|range]] is $[-5, +\infty)$.

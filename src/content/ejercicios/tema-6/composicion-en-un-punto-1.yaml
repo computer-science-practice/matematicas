@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = x^2 - 1$ y $g(x) = \sqrt{x + 8}$, calcula $g(f(3))$.
+  en: With $f(x) = x^2 - 1$ and $g(x) = \sqrt{x + 8}$, find $g(f(3))$.
+respuesta:
+  valor: '4'
+pistas:
+- es: Calcula primero lo de dentro y aplica la otra función al resultado.
+  en: First work out the inner part and apply the other function to the result.
+explicacion:
+  es: 'De dentro afuera ([[composicion-de-funciones|composición]]): $f(3) = 8$ y $g(8) = 4$.'
+  en: 'From the inside out ([[composicion-de-funciones|composition]]): $f(3) = 8$ and $g(8) = 4$.'

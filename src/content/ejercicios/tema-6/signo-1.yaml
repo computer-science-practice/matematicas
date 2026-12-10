@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué valores de $x$ es positiva $f(x) = x^2 - 2x - 8$?
+  en: For which values of $x$ is $f(x) = x^2 - 2x - 8$ positive?
+respuesta:
+  intervalo: (-inf; -2) U (4; inf)
+pistas:
+- es: 'Busca primero los ceros (y los puntos donde no existe): entre ellos, el signo no cambia.'
+  en: 'First find the zeros (and the points where it does not exist): between them, the sign does not
+    change.'
+- es: Prueba un valor en cada tramo.
+  en: Try one value in each part.
+explicacion:
+  es: Los ceros de $f$ son $-2$ y $4$. Probando un valor en cada tramo, $f(x) > 0$ en $(-\infty, -2) \cup
+    (4, +\infty)$. Los [[cortes-con-los-ejes|ceros]] separan los tramos con signo constante.
+  en: The zeros of $f$ are $-2$ and $4$. Trying one value in each part, $f(x) > 0$ on $(-\infty, -2) \cup
+    (4, +\infty)$. The [[cortes-con-los-ejes|zeros]] split the line into parts with constant sign.

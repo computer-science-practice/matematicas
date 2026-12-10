@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- composicion-de-funciones
+- dominio
+enunciado:
+  es: Con $f(x) = \dfrac{1}{x - 1}$ y $g(x) = \sqrt{x}$, escribe $(g \circ f)(x)$ y halla su dominio.
+  en: With $f(x) = \dfrac{1}{x - 1}$ and $g(x) = \sqrt{x}$, write $(g \circ f)(x)$ and find its domain.
+respuesta:
+  intervalo: (1; inf)
+etiqueta:
+  es: $\operatorname{Dom}(g \circ f) =$
+  en: $\operatorname{Dom}(g \circ f) =$
+pistas:
+- es: Primero escribe la fórmula de $g(f(x))$; después busca dónde se puede calcular.
+  en: First write the formula for $g(f(x))$; then find where it can be computed.
+explicacion:
+  es: $(g \circ f)(x) = g(f(x)) = \sqrt{\dfrac{1}{x - 1}}$ ([[composicion-de-funciones|composición]]).
+    Hace falta que exista $f(x)$ ($x \ne 1$) y que $\dfrac{1}{x - 1} \ge 0$; como el numerador es positivo,
+    $x - 1 > 0$. Su [[dominio]] es $(1, +\infty)$.
+  en: $(g \circ f)(x) = g(f(x)) = \sqrt{\dfrac{1}{x - 1}}$ ([[composicion-de-funciones|composition]]).
+    You need $f(x)$ to exist ($x \ne 1$) and $\dfrac{1}{x - 1} \ge 0$; since the numerator is positive,
+    $x - 1 > 0$. Its [[dominio|domain]] is $(1, +\infty)$.

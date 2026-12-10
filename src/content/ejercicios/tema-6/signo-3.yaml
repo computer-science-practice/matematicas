@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué valores de $x$ es positiva $f(x) = x^3 - x$?
+  en: For which values of $x$ is $f(x) = x^3 - x$ positive?
+respuesta:
+  intervalo: (-1; 0) U (1; inf)
+pistas:
+- es: 'Busca primero los ceros (y los puntos donde no existe): entre ellos, el signo no cambia.'
+  en: 'First find the zeros (and the points where it does not exist): between them, the sign does not
+    change.'
+- es: Prueba un valor en cada tramo.
+  en: Try one value in each part.
+explicacion:
+  es: Los ceros de $f$ son $-1$, $0$ y $1$. Probando un valor en cada tramo, $f(x) > 0$ en $(-1, 0) \cup
+    (1, +\infty)$. Los [[cortes-con-los-ejes|ceros]] separan los tramos con signo constante.
+  en: The zeros of $f$ are $-1$, $0$ and $1$. Trying one value in each part, $f(x) > 0$ on $(-1, 0) \cup
+    (1, +\infty)$. The [[cortes-con-los-ejes|zeros]] split the line into parts with constant sign.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Calcula la función inversa de $f(x) = \dfrac{x + 4}{5}$.
+  en: Find the inverse function of $f(x) = \dfrac{x + 4}{5}$.
+respuesta:
+  valor: 5x - 4
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: Escribe $y = f(x)$, despeja $x$ y cambia los nombres de las variables.
+  en: Write $y = f(x)$, solve for $x$ and swap the names of the variables.
+explicacion:
+  es: 'De $y = \dfrac{x + 4}{5}$ se despeja $x = 5y - 4$, y al cambiar los nombres, $f^{-1}(x) = 5x -
+    4$ ([[funcion-inversa|función inversa]]). Comprobación: $f(f^{-1}(x)) = x$.'
+  en: 'From $y = \dfrac{x + 4}{5}$ solve $x = 5y - 4$, and swapping the names, $f^{-1}(x) = 5x - 4$ ([[funcion-inversa|inverse
+    function]]). Check: $f(f^{-1}(x)) = x$.'

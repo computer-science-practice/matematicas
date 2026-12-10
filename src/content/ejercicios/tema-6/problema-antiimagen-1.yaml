@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion
+enunciado:
+  es: 'Un aparcamiento cobra $2$ € por entrar y $1{,}50$ € por hora: $f(x) = 2 + 1{,}5x$. ¿Cuántas horas
+    se pueden pagar con $11$ €?'
+  en: 'A car park charges €$2$ to enter and €$1.50$ per hour: $f(x) = 2 + 1.5x$. How many hours can you
+    pay for with €$11$?'
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $x =$ (h)
+  en: $x =$ (h)
+pistas:
+- es: 'Es una antiimagen: iguala la función al valor que te dan y resuelve.'
+  en: 'It is a preimage: set the function equal to the given value and solve.'
+explicacion:
+  es: $2 + 1{,}5x = 11$ da $1{,}5x = 9$, así que $x = 6$ horas. Es buscar la antiimagen de un valor de
+    la [[funcion|función]]; el contexto obliga a quedarse con valores positivos.
+  en: $2 + 1.5x = 11$ gives $1.5x = 9$, so $x = 6$ hours. It means finding the preimage of a value of
+    the [[funcion|function]]; the context only allows positive values.

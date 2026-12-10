@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Calcula la función inversa de $f(x) = \dfrac{2x + 1}{x - 3}$.
+  en: Find the inverse function of $f(x) = \dfrac{2x + 1}{x - 3}$.
+respuesta:
+  valor: (3x + 1)/(x - 2)
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: Escribe $y = f(x)$, quita el denominador y agrupa los términos con $x$ en un lado para sacarla factor
+    común.
+  en: Write $y = f(x)$, clear the denominator and collect the terms with $x$ on one side to factor it
+    out.
+explicacion:
+  es: 'Se despeja $x$ en $y = \dfrac{2x + 1}{x - 3}$: $y(x - 3) = 2x + 1 \Rightarrow yx - 2x = 3y + 1
+    \Rightarrow x = \dfrac{3y + 1}{y - 2}$. Cambiando los nombres, $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$
+    ([[funcion-inversa|función inversa]]).'
+  en: 'Solve for $x$ in $y = \dfrac{2x + 1}{x - 3}$: $y(x - 3) = 2x + 1 \Rightarrow yx - 2x = 3y + 1 \Rightarrow
+    x = \dfrac{3y + 1}{y - 2}$. Swapping the names, $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$ ([[funcion-inversa|inverse
+    function]]).'

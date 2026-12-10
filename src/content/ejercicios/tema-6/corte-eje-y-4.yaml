@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué punto corta al eje $Y$ la gráfica de $f(x) = (x - 3)(2x + 1)$?
+  en: At which point does the graph of $f(x) = (x - 3)(2x + 1)$ cut the $Y$ axis?
+respuesta:
+  punto:
+  - '0'
+  - '-3'
+etiqueta:
+  es: Punto
+  en: Point
+pistas:
+- es: En el eje $Y$, $x = 0$.
+  en: On the $Y$ axis, $x = 0$.
+explicacion:
+  es: 'El corte con el eje $Y$ es $(0, f(0))$ ([[cortes-con-los-ejes|cortes con los ejes]]): $f(0) = -3$,
+    así que es el punto $(0, -3)$.'
+  en: 'The $Y$-intercept is $(0, f(0))$ ([[cortes-con-los-ejes|axis intercepts]]): $f(0) = -3$, so it
+    is the point $(0, -3)$.'

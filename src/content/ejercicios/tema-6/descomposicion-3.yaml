@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: La función $h(x) = \dfrac{1}{2x + 5}$ es $g \circ f$, con $f(x) = 2x + 5$. ¿Cuál es $g(x)$?
+  en: The function $h(x) = \dfrac{1}{2x + 5}$ is $g \circ f$, with $f(x) = 2x + 5$. What is $g(x)$?
+respuesta:
+  valor: 1/x
+variables:
+- x
+etiqueta:
+  es: $g(x) =$
+  en: $g(x) =$
+pistas:
+- es: En $g(f(x))$, $f$ es lo que se calcula primero (lo de dentro) y $g$ lo que se hace después con el
+    resultado.
+  en: In $g(f(x))$, $f$ is what is computed first (the inside) and $g$ is what is then done to the result.
+explicacion:
+  es: 'Lo de dentro es $f(x) = 2x + 5$ y lo de fuera, $g(x) = \dfrac{1}{x}$: $g(f(x)) = \dfrac{1}{2x +
+    5}$. Reconocer así una [[composicion-de-funciones|composición]] será clave para derivar.'
+  en: 'The inside is $f(x) = 2x + 5$ and the outside, $g(x) = \dfrac{1}{x}$: $g(f(x)) = \dfrac{1}{2x +
+    5}$. Recognising a [[composicion-de-funciones|composition]] like this will be key for differentiating.'

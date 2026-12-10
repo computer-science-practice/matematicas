@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = x^4 - 3x^2 + \dfrac{x}{2}$.
+  en: Find the domain of $f(x) = x^4 - 3x^2 + \dfrac{x}{2}$.
+respuesta:
+  intervalo: (-inf; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Quita de $\mathbb{R}$ los valores que anulan un denominador o dejan negativo un radicando de índice
+    par.
+  en: Remove from $\mathbb{R}$ the values that make a denominator zero or an even-index radicand negative.
+explicacion:
+  es: 'Es un polinomio: se puede calcular para cualquier número. Por tanto, $\operatorname{Dom} f = \mathbb{R}$
+    ([[dominio]]).'
+  en: 'It is a polynomial: it can be computed for any number. Therefore, $\operatorname{Dom} f = \mathbb{R}$
+    ([[dominio|domain]]).'

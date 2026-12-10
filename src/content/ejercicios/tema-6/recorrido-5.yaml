@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+enunciado:
+  es: Halla el recorrido de $f(x) = 2x - 1, \text{ con } x \in [0, 3]$.
+  en: Find the range of $f(x) = 2x - 1, \text{ con } x \in [0, 3]$.
+respuesta:
+  intervalo: '[-1; 5]'
+etiqueta:
+  es: $\operatorname{Im} f =$
+  en: $\operatorname{Im} f =$
+pistas:
+- es: Con un dominio limitado, mira el valor en los extremos.
+  en: With a restricted domain, look at the value at the endpoints.
+explicacion:
+  es: 'Es una recta creciente: en $[0, 3]$ va de $f(0) = -1$ a $f(3) = 5$, pasando por todos los valores
+    intermedios. El [[recorrido]] es $[-1, 5]$.'
+  en: 'It is an increasing line: on $[0, 3]$ it goes from $f(0) = -1$ to $f(3) = 5$, through every value
+    in between. The [[recorrido|range]] is $[-1, 5]$.'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-funciones
+- dominio
+enunciado:
+  es: Con $f(x) = \dfrac{1}{x}$ y $g(x) = x - 3$, halla el dominio de $\dfrac{f}{g}$.
+  en: With $f(x) = \dfrac{1}{x}$ and $g(x) = x - 3$, find the domain of $\dfrac{f}{g}$.
+respuesta:
+  intervalo: (-inf; 0) U (0; 3) U (3; inf)
+etiqueta:
+  es: $\operatorname{Dom} \dfrac{f}{g} =$
+  en: $\operatorname{Dom} \dfrac{f}{g} =$
+pistas:
+- es: El dominio de un cociente es la intersección de los dominios, quitando donde se anula el denominador.
+  en: The domain of a quotient is the intersection of the domains, removing where the denominator is zero.
+explicacion:
+  es: Hay que quitar $x = 0$ (no existe $f$) y $x = 3$ (donde $g(x) = 0$). Queda $(-\infty, 0) \cup (0,
+    3) \cup (3, +\infty)$ ([[operaciones-con-funciones|operaciones con funciones]] y [[dominio]]).
+  en: You must remove $x = 0$ (where $f$ does not exist) and $x = 3$ (where $g(x) = 0$). You get $(-\infty,
+    0) \cup (0, 3) \cup (3, +\infty)$ ([[operaciones-con-funciones|operations with functions]] and [[dominio|domain]]).

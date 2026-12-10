@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Calcula la función inversa de $f(x) = \dfrac{1}{x}$.
+  en: Find the inverse function of $f(x) = \dfrac{1}{x}$.
+respuesta:
+  valor: 1/x
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: Escribe $y = f(x)$, despeja $x$ y cambia los nombres de las variables.
+  en: Write $y = f(x)$, solve for $x$ and swap the names of the variables.
+explicacion:
+  es: 'De $y = \dfrac{1}{x}$ se despeja $x = \dfrac{1}{y}$, y al cambiar los nombres, $f^{-1}(x) = \dfrac{1}{x}$
+    ([[funcion-inversa|función inversa]]). Es su propia inversa. Comprobación: $f(f^{-1}(x)) = x$.'
+  en: 'From $y = \dfrac{1}{x}$ solve $x = \dfrac{1}{y}$, and swapping the names, $f^{-1}(x) = \dfrac{1}{x}$
+    ([[funcion-inversa|inverse function]]). It is its own inverse. Check: $f(f^{-1}(x)) = x$.'

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: ¿Qué simetría tiene $f(x) = x^2 - 3x$?
+  en: What symmetry does $f(x) = x^2 - 3x$ have?
+opciones:
+- texto:
+    es: Es par
+    en: It is even
+  porque:
+    es: 'No: $f(-x)$ no es ni $f(x)$ ni $-f(x)$.'
+    en: 'No: $f(-x)$ is neither $f(x)$ nor $-f(x)$.'
+- texto:
+    es: Es impar
+    en: It is odd
+  porque:
+    es: 'No: $f(-x)$ no es ni $f(x)$ ni $-f(x)$.'
+    en: 'No: $f(-x)$ is neither $f(x)$ nor $-f(x)$.'
+- texto:
+    es: No es par ni impar
+    en: It is neither even nor odd
+  correcta: true
+  porque:
+    es: $f(-x)$ no es ni $f(x)$ ni $-f(x)$.
+    en: $f(-x)$ is neither $f(x)$ nor $-f(x)$.
+pistas:
+- es: Calcula $f(-x)$ y compáralo con $f(x)$ y con $-f(x)$.
+  en: Compute $f(-x)$ and compare it with $f(x)$ and with $-f(x)$.
+explicacion:
+  es: $f(-x) = (-x)^2 - 3(-x) = x^2 + 3x$, así que $f(-x)$ no es ni $f(x)$ ni $-f(x)$. Es la [[simetria-de-una-funcion|simetría
+    de una función]].
+  en: $f(-x) = (-x)^2 - 3(-x) = x^2 + 3x$, so $f(-x)$ is neither $f(x)$ nor $-f(x)$. It is the [[simetria-de-una-funcion|symmetry
+    of a function]].

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: ¿Qué simetría tiene $f(x) = x^4 - 2x^2 + 5$?
+  en: What symmetry does $f(x) = x^4 - 2x^2 + 5$ have?
+opciones:
+- texto:
+    es: Es par
+    en: It is even
+  correcta: true
+  porque:
+    es: '$f(-x) = f(x)$: su gráfica es simétrica respecto del eje $Y$.'
+    en: '$f(-x) = f(x)$: its graph is symmetric about the $Y$ axis.'
+- texto:
+    es: Es impar
+    en: It is odd
+  porque:
+    es: 'No: $f(-x) = f(x)$: su gráfica es simétrica respecto del eje $Y$.'
+    en: 'No: $f(-x) = f(x)$: its graph is symmetric about the $Y$ axis.'
+- texto:
+    es: No es par ni impar
+    en: It is neither even nor odd
+  porque:
+    es: 'No: $f(-x) = f(x)$: su gráfica es simétrica respecto del eje $Y$.'
+    en: 'No: $f(-x) = f(x)$: its graph is symmetric about the $Y$ axis.'
+pistas:
+- es: Calcula $f(-x)$ y compáralo con $f(x)$ y con $-f(x)$.
+  en: Compute $f(-x)$ and compare it with $f(x)$ and with $-f(x)$.
+explicacion:
+  es: '$f(-x) = (-x)^4 - 2(-x)^2 + 5 = x^4 - 2x^2 + 5$, así que $f(-x) = f(x)$: su gráfica es simétrica
+    respecto del eje $Y$. Es la [[simetria-de-una-funcion|simetría de una función]].'
+  en: '$f(-x) = (-x)^4 - 2(-x)^2 + 5 = x^4 - 2x^2 + 5$, so $f(-x) = f(x)$: its graph is symmetric about
+    the $Y$ axis. It is the [[simetria-de-una-funcion|symmetry of a function]].'

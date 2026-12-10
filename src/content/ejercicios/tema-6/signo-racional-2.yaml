@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cortes-con-los-ejes
+- dominio
+enunciado:
+  es: ¿En qué valores de $x$ es negativa $f(x) = \dfrac{x^2 - 4}{x}$?
+  en: For which values of $x$ is $f(x) = \dfrac{x^2 - 4}{x}$ negative?
+respuesta:
+  intervalo: (-inf; -2) U (0; 2)
+pistas:
+- es: 'Busca primero los ceros (y los puntos donde no existe): entre ellos, el signo no cambia.'
+  en: 'First find the zeros (and the points where it does not exist): between them, the sign does not
+    change.'
+- es: Prueba un valor en cada tramo.
+  en: Try one value in each part.
+explicacion:
+  es: Los puntos que separan tramos son $-2$, $2$ (ceros del numerador) y $0$ (cero del denominador).
+    Probando un valor en cada tramo, $f(x) < 0$ en $(-\infty, -2) \cup (0, 2)$. Los [[cortes-con-los-ejes|ceros]]
+    separan los tramos con signo constante.
+  en: The points that separate the parts are $-2$, $2$ (zeros of the numerator) and $0$ (zero of the denominator).
+    Trying one value in each part, $f(x) < 0$ on $(-\infty, -2) \cup (0, 2)$. The [[cortes-con-los-ejes|zeros]]
+    split the line into parts with constant sign.

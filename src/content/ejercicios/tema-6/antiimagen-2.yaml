@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: Con $f(x) = x^2 - 5$, ¿qué valores de $x$ tienen imagen $4$?
+  en: With $f(x) = x^2 - 5$, which values of $x$ have image $4$?
+respuesta:
+  soluciones:
+  - '-3'
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'Busca las antiimágenes: resuelve $f(x) = 4$.'
+  en: 'Find the preimages: solve $f(x) = 4$.'
+explicacion:
+  es: 'Las antiimágenes de $4$ son las soluciones de $x^2 - 5 = 4$, es decir, de $x^2 - 9 = 0$: $x = -3$
+    y $x = 3$. Una [[funcion|función]] puede tener varias antiimágenes para un mismo valor.'
+  en: 'The preimages of $4$ are the solutions of $x^2 - 5 = 4$, that is, of $x^2 - 9 = 0$: $x = -3$ and
+    $x = 3$. A [[funcion|function]] can have several preimages for the same value.'

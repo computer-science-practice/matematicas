@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+enunciado:
+  es: Halla el recorrido de $f(x) = 3 - x^2$.
+  en: Find the range of $f(x) = 3 - x^2$.
+respuesta:
+  intervalo: (-inf; 3]
+etiqueta:
+  es: $\operatorname{Im} f =$
+  en: $\operatorname{Im} f =$
+pistas:
+- es: Si $x^2$ es como mínimo $0$, ¿cuánto puede valer como mucho $3 - x^2$?
+  en: If $x^2$ is at least $0$, what is the most $3 - x^2$ can be?
+explicacion:
+  es: $x^2 \ge 0$, así que $3 - x^2 \le 3$, y llega a $3$ en $x = 0$; por abajo no tiene límite. El [[recorrido]]
+    es $(-\infty, 3]$.
+  en: $x^2 \ge 0$, so $3 - x^2 \le 3$, reaching $3$ at $x = 0$; there is no lower limit. The [[recorrido|range]]
+    is $(-\infty, 3]$.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion
+enunciado:
+  es: El área de un cuadrado de lado $x$ cm al que se le quita una esquina cuadrada de $1$ cm de lado
+    es $A(x) = x^2 - 1$. ¿Qué lado da un área de $48$ cm²?
+  en: The area of a square of side $x$ cm with a $1$ cm square corner removed is $A(x) = x^2 - 1$. What
+    side gives an area of $48$ cm²?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $x =$ (cm)
+  en: $x =$ (cm)
+pistas:
+- es: 'Es una antiimagen: iguala la función al valor que te dan y resuelve.'
+  en: 'It is a preimage: set the function equal to the given value and solve.'
+explicacion:
+  es: '$x^2 - 1 = 48$ da $x^2 = 49$: $x = 7$ (la solución $-7$ no vale para una longitud). Es buscar la
+    antiimagen de un valor de la [[funcion|función]]; el contexto obliga a quedarse con valores positivos.'
+  en: '$x^2 - 1 = 48$ gives $x^2 = 49$: $x = 7$ (the solution $-7$ is not valid for a length). It means
+    finding the preimage of a value of the [[funcion|function]]; the context only allows positive values.'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-funciones
+- dominio
+enunciado:
+  es: Con $f(x) = \sqrt{x}$ y $g(x) = x - 2$, halla el dominio de $\dfrac{f}{g}$.
+  en: With $f(x) = \sqrt{x}$ and $g(x) = x - 2$, find the domain of $\dfrac{f}{g}$.
+respuesta:
+  intervalo: '[0; 2) U (2; inf)'
+etiqueta:
+  es: $\operatorname{Dom} \dfrac{f}{g} =$
+  en: $\operatorname{Dom} \dfrac{f}{g} =$
+pistas:
+- es: El dominio de un cociente es la intersección de los dominios, quitando donde se anula el denominador.
+  en: The domain of a quotient is the intersection of the domains, removing where the denominator is zero.
+explicacion:
+  es: $\operatorname{Dom} f = [0, +\infty)$ y hay que quitar donde $g(x) = 0$, es decir, $x = 2$. Queda
+    $[0, 2) \cup (2, +\infty)$ ([[operaciones-con-funciones|operaciones con funciones]] y [[dominio]]).
+  en: $\operatorname{Dom} f = [0, +\infty)$ and you must remove where $g(x) = 0$, that is, $x = 2$. You
+    get $[0, 2) \cup (2, +\infty)$ ([[operaciones-con-funciones|operations with functions]] and [[dominio|domain]]).

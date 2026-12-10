@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Calcula la función inversa de $f(x) = 7 - 2x$.
+  en: Find the inverse function of $f(x) = 7 - 2x$.
+respuesta:
+  valor: (7 - x)/2
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: Escribe $y = f(x)$, despeja $x$ y cambia los nombres de las variables.
+  en: Write $y = f(x)$, solve for $x$ and swap the names of the variables.
+explicacion:
+  es: 'De $y = 7 - 2x$ se despeja $x = \dfrac{7 - y}{2}$, y al cambiar los nombres, $f^{-1}(x) = \dfrac{7
+    - x}{2}$ ([[funcion-inversa|función inversa]]). Comprobación: $f(f^{-1}(x)) = x$.'
+  en: 'From $y = 7 - 2x$ solve $x = \dfrac{7 - y}{2}$, and swapping the names, $f^{-1}(x) = \dfrac{7 -
+    x}{2}$ ([[funcion-inversa|inverse function]]). Check: $f(f^{-1}(x)) = x$.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué valores de $x$ es positiva $f(x) = -x^2 + 9$?
+  en: For which values of $x$ is $f(x) = -x^2 + 9$ positive?
+respuesta:
+  intervalo: (-3; 3)
+pistas:
+- es: 'Busca primero los ceros (y los puntos donde no existe): entre ellos, el signo no cambia.'
+  en: 'First find the zeros (and the points where it does not exist): between them, the sign does not
+    change.'
+- es: Prueba un valor en cada tramo.
+  en: Try one value in each part.
+explicacion:
+  es: Los ceros de $f$ son $-3$ y $3$. Probando un valor en cada tramo, $f(x) > 0$ en $(-3, 3)$. Los [[cortes-con-los-ejes|ceros]]
+    separan los tramos con signo constante.
+  en: The zeros of $f$ are $-3$ and $3$. Trying one value in each part, $f(x) > 0$ on $(-3, 3)$. The [[cortes-con-los-ejes|zeros]]
+    split the line into parts with constant sign.

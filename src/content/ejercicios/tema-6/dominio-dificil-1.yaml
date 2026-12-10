@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{\dfrac{x - 1}{x + 2}}$.
+  en: Find the domain of $f(x) = \sqrt{\dfrac{x - 1}{x + 2}}$.
+respuesta:
+  intervalo: (-inf; -2) U [1; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Escribe todas las condiciones. Para un cociente bajo una raíz, estudia el signo de numerador y denominador
+    por tramos.
+  en: Write down every condition. For a quotient under a root, study the sign of numerator and denominator
+    part by part.
+explicacion:
+  es: Hace falta $\dfrac{x - 1}{x + 2} \ge 0$ con $x \ne -2$. El cociente es positivo cuando numerador
+    y denominador tienen el mismo signo, y vale $0$ en $x = 1$. Por tanto, $\operatorname{Dom} f = (-\infty,
+    -2) \cup [1, +\infty)$ ([[dominio]]).
+  en: You need $\dfrac{x - 1}{x + 2} \ge 0$ with $x \ne -2$. The quotient is positive when numerator and
+    denominator have the same sign, and it is $0$ at $x = 1$. Therefore, $\operatorname{Dom} f = (-\infty,
+    -2) \cup [1, +\infty)$ ([[dominio|domain]]).

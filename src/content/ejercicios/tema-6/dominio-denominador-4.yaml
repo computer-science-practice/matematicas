@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{2x - 1}{-x + 4}$.
+  en: Find the domain of $f(x) = \dfrac{2x - 1}{-x + 4}$.
+respuesta:
+  intervalo: (-inf; 4) U (4; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Un cociente no existe donde el denominador vale $0$.
+  en: A quotient does not exist where the denominator is $0$.
+explicacion:
+  es: El denominador se anula si $-x + 4 = 0$, es decir, en $x = 4$. Por tanto, $\operatorname{Dom} f
+    = \mathbb{R} \setminus \{4\} = (-\infty, 4) \cup (4, +\infty)$ ([[dominio]]).
+  en: The denominator is zero when $-x + 4 = 0$, that is, at $x = 4$. Therefore, $\operatorname{Dom} f
+    = \mathbb{R} \setminus \{4\} = (-\infty, 4) \cup (4, +\infty)$ ([[dominio|domain]]).

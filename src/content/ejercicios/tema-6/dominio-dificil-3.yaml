@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{1}{\sqrt{x^2 - 5x + 6}}$.
+  en: Find the domain of $f(x) = \dfrac{1}{\sqrt{x^2 - 5x + 6}}$.
+respuesta:
+  intervalo: (-inf; 2) U (3; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Escribe todas las condiciones. Para un cociente bajo una raíz, estudia el signo de numerador y denominador
+    por tramos.
+  en: Write down every condition. For a quotient under a root, study the sign of numerator and denominator
+    part by part.
+explicacion:
+  es: 'La raíz está en el denominador, así que su radicando tiene que ser estrictamente positivo: $x^2
+    - 5x + 6 > 0$, con raíces $2$ y $3$, se cumple fuera de ellas. Por tanto, $\operatorname{Dom} f =
+    (-\infty, 2) \cup (3, +\infty)$ ([[dominio]]).'
+  en: 'The root is in the denominator, so its radicand must be strictly positive: $x^2 - 5x + 6 > 0$,
+    with roots $2$ and $3$, holds outside them. Therefore, $\operatorname{Dom} f = (-\infty, 2) \cup (3,
+    +\infty)$ ([[dominio|domain]]).'

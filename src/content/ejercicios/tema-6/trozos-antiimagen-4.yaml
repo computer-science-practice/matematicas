@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} 5 & \text{si } x \le -2 \\ 1 - x & \text{si } -2 < x < 3 \\ x^2 & \text{si
+    } x \ge 3 \end{cases}$, ¿para qué valores de $x$ es $f(x) = 0$?
+  en: With $f(x) = \begin{cases} 5 & \text{if } x \le -2 \\ 1 - x & \text{if } -2 < x < 3 \\ x^2 & \text{if
+    } x \ge 3 \end{cases}$, for which values of $x$ is $f(x) = 0$?
+respuesta:
+  soluciones:
+  - '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Resuelve la ecuación en cada trozo y quédate solo con las soluciones que caen en su trozo.
+  en: Solve the equation in each piece and keep only the solutions that fall in that piece.
+explicacion:
+  es: 'En cada trozo de la [[funcion-definida-a-trozos|función definida a trozos]]: $5 = 0$ no tiene solución;
+    $1 - x = 0$ da $x = 1$; $x^2 = 0$ da $x = 0$, pero $0$ no cumple $x \ge 3$. Soluciones: $x = 1$.'
+  en: 'In each piece of the [[funcion-definida-a-trozos|piecewise function]]: $5 = 0$ has no solution;
+    $1 - x = 0$ gives $x = 1$; $x^2 = 0$ gives $x = 0$, but $0$ does not satisfy $x \ge 3$. Solutions:
+    $x = 1$.'

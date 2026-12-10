@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: ¿Qué simetría tiene $f(x) = \dfrac{x}{x^2 + 1}$?
+  en: What symmetry does $f(x) = \dfrac{x}{x^2 + 1}$ have?
+opciones:
+- texto:
+    es: Es par
+    en: It is even
+  porque:
+    es: 'No: $f(-x) = -f(x)$: su gráfica es simétrica respecto del origen.'
+    en: 'No: $f(-x) = -f(x)$: its graph is symmetric about the origin.'
+- texto:
+    es: Es impar
+    en: It is odd
+  correcta: true
+  porque:
+    es: '$f(-x) = -f(x)$: su gráfica es simétrica respecto del origen.'
+    en: '$f(-x) = -f(x)$: its graph is symmetric about the origin.'
+- texto:
+    es: No es par ni impar
+    en: It is neither even nor odd
+  porque:
+    es: 'No: $f(-x) = -f(x)$: su gráfica es simétrica respecto del origen.'
+    en: 'No: $f(-x) = -f(x)$: its graph is symmetric about the origin.'
+pistas:
+- es: Calcula $f(-x)$ y compáralo con $f(x)$ y con $-f(x)$.
+  en: Compute $f(-x)$ and compare it with $f(x)$ and with $-f(x)$.
+explicacion:
+  es: '$f(-x) = \dfrac{-x}{(-x)^2 + 1} = -\dfrac{x}{x^2 + 1}$, así que $f(-x) = -f(x)$: su gráfica es
+    simétrica respecto del origen. Es la [[simetria-de-una-funcion|simetría de una función]].'
+  en: '$f(-x) = \dfrac{-x}{(-x)^2 + 1} = -\dfrac{x}{x^2 + 1}$, so $f(-x) = -f(x)$: its graph is symmetric
+    about the origin. It is the [[simetria-de-una-funcion|symmetry of a function]].'

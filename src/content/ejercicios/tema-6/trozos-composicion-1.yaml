@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-definida-a-trozos
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = \begin{cases} 2x + 1 & \text{si } x < 1 \\ x^2 - 3 & \text{si } x \ge 1 \end{cases}$,
+    calcula $f(f(0))$.
+  en: With $f(x) = \begin{cases} 2x + 1 & \text{if } x < 1 \\ x^2 - 3 & \text{if } x \ge 1 \end{cases}$,
+    find $f(f(0))$.
+respuesta:
+  valor: '-2'
+pistas:
+- es: De dentro afuera, y en cada paso mira de nuevo en qué trozo cae el valor.
+  en: From the inside out, and at each step check again which piece the value falls in.
+explicacion:
+  es: 'Paso a paso, eligiendo el trozo cada vez ([[funcion-definida-a-trozos|función definida a trozos]]):
+    $f(0) = 1$ y $f(1) = -2$.'
+  en: 'Step by step, choosing the piece each time ([[funcion-definida-a-trozos|piecewise function]]):
+    $f(0) = 1$ and $f(1) = -2$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Calcula la función inversa de $f(x) = x^3 + 1$.
+  en: Find the inverse function of $f(x) = x^3 + 1$.
+respuesta:
+  valor: raiz(x - 1; 3)
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: Escribe $y = f(x)$, despeja $x$ y cambia los nombres de las variables.
+  en: Write $y = f(x)$, solve for $x$ and swap the names of the variables.
+explicacion:
+  es: 'De $y = x^3 + 1$ se despeja $x = \sqrt[3]{y - 1}$, y al cambiar los nombres, $f^{-1}(x) = \sqrt[3]{x
+    - 1}$ ([[funcion-inversa|función inversa]]). Comprobación: $f(f^{-1}(x)) = x$.'
+  en: 'From $y = x^3 + 1$ solve $x = \sqrt[3]{y - 1}$, and swapping the names, $f^{-1}(x) = \sqrt[3]{x
+    - 1}$ ([[funcion-inversa|inverse function]]). Check: $f(f^{-1}(x)) = x$.'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Calcula la función inversa de $f(x) = x^2 + 1, \text{ con } x \ge 0$.
+  en: Find the inverse function of $f(x) = x^2 + 1, \text{ with } x \ge 0$.
+respuesta:
+  valor: raiz(x - 1)
+variables:
+- x
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+pistas:
+- es: Despeja $x$ como siempre, pero fíjate en qué valores toma cada variable para elegir el signo de
+    la raíz.
+  en: Solve for $x$ as usual, but look at which values each variable takes to choose the sign of the root.
+explicacion:
+  es: $y = x^2 + 1 \Rightarrow x^2 = y - 1 \Rightarrow x = \sqrt{y - 1}$, así que $f^{-1}(x) = \sqrt{x
+    - 1}$. Se toma la raíz positiva porque $x \ge 0$; con $x^2$ en todo $\mathbb{R}$ no habría inversa,
+    porque no es inyectiva. Es la [[funcion-inversa|función inversa]].
+  en: $y = x^2 + 1 \Rightarrow x^2 = y - 1 \Rightarrow x = \sqrt{y - 1}$, so $f^{-1}(x) = \sqrt{x - 1}$.
+    Take the positive root because $x \ge 0$; with $x^2$ on all of $\mathbb{R}$ there would be no inverse,
+    since it is not one-to-one. It is the [[funcion-inversa|inverse function]].

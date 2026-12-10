@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} x^2 - 2x & \text{si } x \le 2 \\ 3x - 6 & \text{si } x > 2 \end{cases}$,
+    resuelve $f(x) = 0$.
+  en: With $f(x) = \begin{cases} x^2 - 2x & \text{if } x \le 2 \\ 3x - 6 & \text{if } x > 2 \end{cases}$,
+    solve $f(x) = 0$.
+respuesta:
+  soluciones:
+  - '0'
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Resuelve la ecuación en cada trozo y descarta las soluciones que no están en su trozo.
+  en: Solve the equation in each piece and discard the solutions that are not in that piece.
+explicacion:
+  es: 'Trozo a trozo ([[funcion-definida-a-trozos|función definida a trozos]]): $x^2 - 2x = 0$ da $x =
+    0$ y $x = 2$; $3x - 6 = 0$ da $x = 2$, pero $2$ no cumple $x > 2$. Soluciones: $x = 0$ y $x = 2$.'
+  en: 'Piece by piece ([[funcion-definida-a-trozos|piecewise function]]): $x^2 - 2x = 0$ gives $x = 0$
+    and $x = 2$; $3x - 6 = 0$ gives $x = 2$, but $2$ does not satisfy $x > 2$. Solutions: $x = 0$ and
+    $x = 2$.'

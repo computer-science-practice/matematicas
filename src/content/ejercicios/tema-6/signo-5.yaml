@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cortes-con-los-ejes
+enunciado:
+  es: ¿En qué valores de $x$ es negativa $f(x) = (x - 1)^2(x + 3)$?
+  en: For which values of $x$ is $f(x) = (x - 1)^2(x + 3)$ negative?
+respuesta:
+  intervalo: (-inf; -3)
+pistas:
+- es: 'Busca primero los ceros (y los puntos donde no existe): entre ellos, el signo no cambia.'
+  en: 'First find the zeros (and the points where it does not exist): between them, the sign does not
+    change.'
+- es: Prueba un valor en cada tramo.
+  en: Try one value in each part.
+explicacion:
+  es: Los ceros son $-3$ y $1$; $(x - 1)^2$ nunca es negativo, así que el signo lo da $x + 3$, salvo en
+    $x = 1$, donde vale $0$. Probando un valor en cada tramo, $f(x) < 0$ en $(-\infty, -3)$. Los [[cortes-con-los-ejes|ceros]]
+    separan los tramos con signo constante.
+  en: The zeros are $-3$ and $1$; $(x - 1)^2$ is never negative, so the sign comes from $x + 3$, except
+    at $x = 1$, where it is $0$. Trying one value in each part, $f(x) < 0$ on $(-\infty, -3)$. The [[cortes-con-los-ejes|zeros]]
+    split the line into parts with constant sign.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{9 - x^2} + \dfrac{1}{x}$.
+  en: Find the domain of $f(x) = \sqrt{9 - x^2} + \dfrac{1}{x}$.
+respuesta:
+  intervalo: '[-3; 0) U (0; 3]'
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Escribe todas las condiciones. Para un cociente bajo una raíz, estudia el signo de numerador y denominador
+    por tramos.
+  en: Write down every condition. For a quotient under a root, study the sign of numerator and denominator
+    part by part.
+explicacion:
+  es: Hace falta $9 - x^2 \ge 0$, es decir, $x \in [-3, 3]$, y además $x \ne 0$. Por tanto, $\operatorname{Dom}
+    f = [-3, 0) \cup (0, 3]$ ([[dominio]]).
+  en: You need $9 - x^2 \ge 0$, that is, $x \in [-3, 3]$, and also $x \ne 0$. Therefore, $\operatorname{Dom}
+    f = [-3, 0) \cup (0, 3]$ ([[dominio|domain]]).

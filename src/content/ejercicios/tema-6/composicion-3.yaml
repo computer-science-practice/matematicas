@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = x + 4$ y $g(x) = x^2 - 2x$, calcula $(g \circ f)(x)$ y simplifícala.
+  en: With $f(x) = x + 4$ and $g(x) = x^2 - 2x$, find $(g \circ f)(x)$ and simplify it.
+respuesta:
+  valor: x^2 + 6x + 8
+variables:
+- x
+forma: expandida
+pistas:
+- es: En $g \circ f$ actúa primero la de la derecha.
+  en: In $g \circ f$ the one on the right acts first.
+- es: '$(g \circ f)(x) = g(x + 4)$: en la fórmula de fuera, cambia $x$ por la de dentro, entre paréntesis.'
+  en: '$(g \circ f)(x) = g(x + 4)$: in the outer formula, replace $x$ by the inner one, in brackets.'
+explicacion:
+  es: Por la [[composicion-de-funciones|composición de funciones]], $(g \circ f)(x) = g(x + 4) = (x +
+    4)^2 - 2(x + 4) = x^2 + 6x + 8$.
+  en: By [[composicion-de-funciones|function composition]], $(g \circ f)(x) = g(x + 4) = (x + 4)^2 - 2(x
+    + 4) = x^2 + 6x + 8$.

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = 2x + a$ y $g(x) = 3x - 1$, ¿qué valor de $a$ cumple $(f \circ g)(x) = (g \circ f)(x)$?
+  en: With $f(x) = 2x + a$ and $g(x) = 3x - 1$, which value of $a$ satisfies $(f \circ g)(x) = (g \circ
+    f)(x)$?
+respuesta:
+  valor: -1/2
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Calcula las dos composiciones dejando $a$ como letra.
+  en: Work out both compositions leaving $a$ as a letter.
+- es: Iguálalas y resuelve la ecuación en $a$.
+  en: Set them equal and solve the equation in $a$.
+explicacion:
+  es: $(f \circ g)(x) = 2(3x - 1) + a = 6x - 2 + a$ y $(g \circ f)(x) = 3(2x + a) - 1 = 6x + 3a - 1$ ([[composicion-de-funciones|composición]]).
+    Igualando, $-2 + a = 3a - 1$, de donde $a = -\dfrac{1}{2}$.
+  en: $(f \circ g)(x) = 2(3x - 1) + a = 6x - 2 + a$ and $(g \circ f)(x) = 3(2x + a) - 1 = 6x + 3a - 1$
+    ([[composicion-de-funciones|composition]]). Setting them equal, $-2 + a = 3a - 1$, so $a = -\dfrac{1}{2}$.

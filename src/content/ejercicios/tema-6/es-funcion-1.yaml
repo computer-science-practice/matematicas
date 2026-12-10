@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion
+- grafica-de-una-funcion
+enunciado:
+  es: ¿Cuál de estas relaciones entre $x$ e $y$ define $y$ como función de $x$?
+  en: Which of these relations between $x$ and $y$ defines $y$ as a function of $x$?
+opciones:
+- texto:
+    es: La relación $y = x^2 - 3$
+    en: The relation $y = x^2 - 3$
+  correcta: true
+  porque:
+    es: 'Es función: cada $x$ da un solo valor de $y$.'
+    en: 'It is a function: each $x$ gives a single value of $y$.'
+- texto:
+    es: La relación $x^2 + y^2 = 16$
+    en: The relation $x^2 + y^2 = 16$
+  porque:
+    es: 'No es función: para $x = 0$, $y$ puede ser $4$ o $-4$.'
+    en: 'It is not a function: for $x = 0$, $y$ can be $4$ or $-4$.'
+- texto:
+    es: La relación $x = y^2$
+    en: The relation $x = y^2$
+  porque:
+    es: 'No es función: para $x = 4$, $y$ puede ser $2$ o $-2$.'
+    en: 'It is not a function: for $x = 4$, $y$ can be $2$ or $-2$.'
+pistas:
+- es: Una función asigna a cada $x$ un único valor de $y$. Busca un $x$ con dos valores de $y$.
+  en: A function assigns each $x$ a single value of $y$. Look for an $x$ with two values of $y$.
+explicacion:
+  es: 'Es [[funcion|función]] si cada $x$ tiene una sola imagen; si algún $x$ tiene dos, una recta vertical
+    cortaría la [[grafica-de-una-funcion|gráfica]] dos veces. Es función: cada $x$ da un solo valor de
+    $y$. No es función: para $x = 0$, $y$ puede ser $4$ o $-4$. No es función: para $x = 4$, $y$ puede
+    ser $2$ o $-2$.'
+  en: 'It is a [[funcion|function]] if each $x$ has a single image; if some $x$ had two, a vertical line
+    would cut the [[grafica-de-una-funcion|graph]] twice. It is a function: each $x$ gives a single value
+    of $y$. It is not a function: for $x = 0$, $y$ can be $4$ or $-4$. It is not a function: for $x =
+    4$, $y$ can be $2$ or $-2$.'

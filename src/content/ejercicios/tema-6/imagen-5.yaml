@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: Con $f(x) = 5 - 3x$, calcula $f(-\dfrac{2}{3})$.
+  en: With $f(x) = 5 - 3x$, find $f(-\dfrac{2}{3})$.
+respuesta:
+  valor: '7'
+pistas:
+- es: Sustituye $x$ por $\left(-\dfrac{2}{3}\right)$ en la fórmula.
+  en: Replace $x$ by $\left(-\dfrac{2}{3}\right)$ in the formula.
+explicacion:
+  es: 'La imagen de $-\dfrac{2}{3}$ es el valor de la [[funcion|función]] en ese punto: $f(-\dfrac{2}{3})
+    = 7$.'
+  en: 'The image of $-\dfrac{2}{3}$ is the value of the [[funcion|function]] at that point: $f(-\dfrac{2}{3})
+    = 7$.'

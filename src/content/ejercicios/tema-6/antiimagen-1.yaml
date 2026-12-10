@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: Con $f(x) = 3x - 1$, ¿qué valores de $x$ tienen imagen $11$?
+  en: With $f(x) = 3x - 1$, which values of $x$ have image $11$?
+respuesta:
+  soluciones:
+  - '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'Busca las antiimágenes: resuelve $f(x) = 11$.'
+  en: 'Find the preimages: solve $f(x) = 11$.'
+explicacion:
+  es: 'Las antiimágenes de $11$ son las soluciones de $3x - 1 = 11$, es decir, de $3x - 12 = 0$: $x =
+    4$. Una [[funcion|función]] puede tener varias antiimágenes para un mismo valor.'
+  en: 'The preimages of $11$ are the solutions of $3x - 1 = 11$, that is, of $3x - 12 = 0$: $x = 4$. A
+    [[funcion|function]] can have several preimages for the same value.'

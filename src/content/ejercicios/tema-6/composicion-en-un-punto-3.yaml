@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = 2x - 5$ y $g(x) = x^2$, calcula $f(f(4))$.
+  en: With $f(x) = 2x - 5$ and $g(x) = x^2$, find $f(f(4))$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Calcula primero lo de dentro y aplica la otra función al resultado.
+  en: First work out the inner part and apply the other function to the result.
+explicacion:
+  es: 'De dentro afuera ([[composicion-de-funciones|composición]]): $f(4) = 3$ y $f(3) = 1$.'
+  en: 'From the inside out ([[composicion-de-funciones|composition]]): $f(4) = 3$ and $f(3) = 1$.'

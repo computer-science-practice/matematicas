@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{2}{x^2 + 1}$.
+  en: Find the domain of $f(x) = \dfrac{2}{x^2 + 1}$.
+respuesta:
+  intervalo: (-inf; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Un cociente no existe donde el denominador vale $0$. ¿Puede anularse este?
+  en: A quotient does not exist where the denominator is $0$. Can this one be zero?
+explicacion:
+  es: El denominador, $x^2 + 1$, nunca vale $0$ (siempre es al menos $1$). Por tanto, $\operatorname{Dom}
+    f = \mathbb{R}$ ([[dominio]]).
+  en: The denominator, $x^2 + 1$, is never $0$ (it is always at least $1$). Therefore, $\operatorname{Dom}
+    f = \mathbb{R}$ ([[dominio|domain]]).

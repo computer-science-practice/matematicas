@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-funciones
+- dominio
+enunciado:
+  es: Con $f(x) = x + 3$ y $g(x) = x^2 - 1$, halla el dominio de $\dfrac{f}{g}$.
+  en: With $f(x) = x + 3$ and $g(x) = x^2 - 1$, find the domain of $\dfrac{f}{g}$.
+respuesta:
+  intervalo: (-inf; -1) U (-1; 1) U (1; inf)
+etiqueta:
+  es: $\operatorname{Dom} \dfrac{f}{g} =$
+  en: $\operatorname{Dom} \dfrac{f}{g} =$
+pistas:
+- es: El dominio de un cociente es la intersección de los dominios, quitando donde se anula el denominador.
+  en: The domain of a quotient is the intersection of the domains, removing where the denominator is zero.
+explicacion:
+  es: 'Los dos son polinomios, pero hay que quitar donde $g(x) = 0$: $x = \pm 1$. Queda $(-\infty, -1)
+    \cup (-1, 1) \cup (1, +\infty)$ ([[operaciones-con-funciones|operaciones con funciones]] y [[dominio]]).'
+  en: 'Both are polynomials, but you must remove where $g(x) = 0$: $x = \pm 1$. You get $(-\infty, -1)
+    \cup (-1, 1) \cup (1, +\infty)$ ([[operaciones-con-funciones|operations with functions]] and [[dominio|domain]]).'

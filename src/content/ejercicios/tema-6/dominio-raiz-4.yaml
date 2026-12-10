@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{-3x + 2}$.
+  en: Find the domain of $f(x) = \sqrt{-3x + 2}$.
+respuesta:
+  intervalo: (-inf; 2/3]
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Una raíz cuadrada solo existe si el radicando es mayor o igual que $0$.
+  en: A square root only exists if the radicand is greater than or equal to $0$.
+explicacion:
+  es: Hace falta $-3x + 2 \ge 0$, es decir, $x \le \frac{2}{3}$ (al dividir entre un negativo, la desigualdad
+    cambia de sentido). Por tanto, $\operatorname{Dom} f = (-\infty, \frac{2}{3}]$ ([[dominio]]).
+  en: You need $-3x + 2 \ge 0$, that is, $x \le \frac{2}{3}$ (dividing by a negative number reverses the
+    inequality). Therefore, $\operatorname{Dom} f = (-\infty, \frac{2}{3}]$ ([[dominio|domain]]).

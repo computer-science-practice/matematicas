@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = x^2 - 1$ y $g(x) = x + 2$, calcula $(f \circ g)(x)$ y simplifícala.
+  en: With $f(x) = x^2 - 1$ and $g(x) = x + 2$, find $(f \circ g)(x)$ and simplify it.
+respuesta:
+  valor: x^2 + 4x + 3
+variables:
+- x
+forma: expandida
+pistas:
+- es: En $f \circ g$ actúa primero la de la derecha.
+  en: In $f \circ g$ the one on the right acts first.
+- es: '$(f \circ g)(x) = f(x + 2)$: en la fórmula de fuera, cambia $x$ por la de dentro, entre paréntesis.'
+  en: '$(f \circ g)(x) = f(x + 2)$: in the outer formula, replace $x$ by the inner one, in brackets.'
+explicacion:
+  es: Por la [[composicion-de-funciones|composición de funciones]], $(f \circ g)(x) = f(x + 2) = (x +
+    2)^2 - 1 = x^2 + 4x + 3$.
+  en: By [[composicion-de-funciones|function composition]], $(f \circ g)(x) = f(x + 2) = (x + 2)^2 - 1
+    = x^2 + 4x + 3$.

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+enunciado:
+  es: Halla el recorrido de $f(x) = \sqrt{x - 2} - 1$.
+  en: Find the range of $f(x) = \sqrt{x - 2} - 1$.
+respuesta:
+  intervalo: '[-1; inf)'
+etiqueta:
+  es: $\operatorname{Im} f =$
+  en: $\operatorname{Im} f =$
+pistas:
+- es: Una raíz cuadrada nunca es negativa, y puede ser tan grande como se quiera.
+  en: A square root is never negative, and it can be as large as you like.
+explicacion:
+  es: Una raíz cuadrada toma todos los valores de $[0, +\infty)$; al restar $1$, todo baja una unidad.
+    El [[recorrido]] es $[-1, +\infty)$.
+  en: A square root takes every value in $[0, +\infty)$; subtracting $1$ moves everything down by one.
+    The [[recorrido|range]] is $[-1, +\infty)$.

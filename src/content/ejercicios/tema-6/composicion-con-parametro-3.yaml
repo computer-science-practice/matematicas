@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = ax + 1$ y $g(x) = x - 2$, ¿qué valor de $a$ cumple $(f \circ g)(x) = (g \circ f)(x)$?
+  en: With $f(x) = ax + 1$ and $g(x) = x - 2$, which value of $a$ satisfies $(f \circ g)(x) = (g \circ
+    f)(x)$?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Calcula las dos composiciones dejando $a$ como letra.
+  en: Work out both compositions leaving $a$ as a letter.
+- es: Iguálalas y resuelve la ecuación en $a$.
+  en: Set them equal and solve the equation in $a$.
+explicacion:
+  es: $(f \circ g)(x) = a(x - 2) + 1 = ax - 2a + 1$ y $(g \circ f)(x) = ax + 1 - 2 = ax - 1$ ([[composicion-de-funciones|composición]]).
+    Igualando, $-2a + 1 = -1$, de donde $a = 1$.
+  en: $(f \circ g)(x) = a(x - 2) + 1 = ax - 2a + 1$ and $(g \circ f)(x) = ax + 1 - 2 = ax - 1$ ([[composicion-de-funciones|composition]]).
+    Setting them equal, $-2a + 1 = -1$, so $a = 1$.

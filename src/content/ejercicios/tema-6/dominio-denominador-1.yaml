@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{3}{x - 5}$.
+  en: Find the domain of $f(x) = \dfrac{3}{x - 5}$.
+respuesta:
+  intervalo: (-inf; 5) U (5; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Un cociente no existe donde el denominador vale $0$.
+  en: A quotient does not exist where the denominator is $0$.
+explicacion:
+  es: El denominador se anula si $x - 5 = 0$, es decir, en $x = 5$. Por tanto, $\operatorname{Dom} f =
+    \mathbb{R} \setminus \{5\} = (-\infty, 5) \cup (5, +\infty)$ ([[dominio]]).
+  en: The denominator is zero when $x - 5 = 0$, that is, at $x = 5$. Therefore, $\operatorname{Dom} f
+    = \mathbb{R} \setminus \{5\} = (-\infty, 5) \cup (5, +\infty)$ ([[dominio|domain]]).

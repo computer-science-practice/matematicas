@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{2}{x^2 - 5x + 6}$.
+  en: Find the domain of $f(x) = \dfrac{2}{x^2 - 5x + 6}$.
+respuesta:
+  intervalo: (-inf; 2) U (2; 3) U (3; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Resuelve la ecuación «denominador $= 0$» y quita sus soluciones.
+  en: Solve the equation "denominator $= 0$" and remove its solutions.
+explicacion:
+  es: 'El denominador se anula si $x^2 - 5x + 6 = 0$: $x = 2$ y $x = 3$. Por tanto, $\operatorname{Dom}
+    f = \mathbb{R} \setminus \{2, 3\} = (-\infty, 2) \cup (2, 3) \cup (3, +\infty)$ ([[dominio]]).'
+  en: 'The denominator is zero when $x^2 - 5x + 6 = 0$: $x = 2$ and $x = 3$. Therefore, $\operatorname{Dom}
+    f = \mathbb{R} \setminus \{2, 3\} = (-\infty, 2) \cup (2, 3) \cup (3, +\infty)$ ([[dominio|domain]]).'

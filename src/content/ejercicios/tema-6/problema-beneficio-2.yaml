@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- operaciones-con-funciones
+- cortes-con-los-ejes
+enunciado:
+  es: Una panadería ingresa $I(x) = 3x$ euros por $x$ barras, y su coste es $C(x) = \dfrac{x^2}{50} +
+    100$ euros. ¿Con cuántas unidades el beneficio es exactamente $0$?
+  en: A bakery earns $I(x) = 3x$ euros for $x$ loaves, and its cost is $C(x) = \dfrac{x^2}{50} + 100$
+    euros. For how many units is the profit exactly $0$?
+respuesta:
+  soluciones:
+  - '50'
+  - '100'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: El beneficio es la resta $B(x) = I(x) - C(x)$.
+  en: The profit is the difference $B(x) = I(x) - C(x)$.
+- es: $B(x) = -\frac{1}{50}x^2 + 3x - 100$. Busca sus ceros.
+  en: $B(x) = -\frac{1}{50}x^2 + 3x - 100$. Find its zeros.
+explicacion:
+  es: '$B(x) = I(x) - C(x) = -\frac{1}{50}x^2 + 3x - 100$ ([[operaciones-con-funciones|operaciones con
+    funciones]]). Sus [[cortes-con-los-ejes|ceros]] son $x = 50$ y $x = 100$: con esas cantidades no se
+    gana ni se pierde, y entre ellas hay beneficio.'
+  en: '$B(x) = I(x) - C(x) = -\frac{1}{50}x^2 + 3x - 100$ ([[operaciones-con-funciones|operations with
+    functions]]). Its [[cortes-con-los-ejes|zeros]] are $x = 50$ and $x = 100$: at those quantities there
+    is no gain or loss, and between them there is a profit.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{\sqrt{x + 3}}{x^2 - 1}$.
+  en: Find the domain of $f(x) = \dfrac{\sqrt{x + 3}}{x^2 - 1}$.
+respuesta:
+  intervalo: '[-3; -1) U (-1; 1) U (1; inf)'
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Escribe todas las condiciones. Para un cociente bajo una raíz, estudia el signo de numerador y denominador
+    por tramos.
+  en: Write down every condition. For a quotient under a root, study the sign of numerator and denominator
+    part by part.
+explicacion:
+  es: Hace falta $x \ge -3$ por la raíz y $x^2 - 1 \ne 0$, es decir, $x \ne \pm 1$. Por tanto, $\operatorname{Dom}
+    f = [-3, -1) \cup (-1, 1) \cup (1, +\infty)$ ([[dominio]]).
+  en: You need $x \ge -3$ for the root and $x^2 - 1 \ne 0$, that is, $x \ne \pm 1$. Therefore, $\operatorname{Dom}
+    f = [-3, -1) \cup (-1, 1) \cup (1, +\infty)$ ([[dominio|domain]]).

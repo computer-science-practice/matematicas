@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+enunciado:
+  es: Halla el recorrido de $f(x) = x^2 + 4$.
+  en: Find the range of $f(x) = x^2 + 4$.
+respuesta:
+  intervalo: '[4; inf)'
+etiqueta:
+  es: $\operatorname{Im} f =$
+  en: $\operatorname{Im} f =$
+pistas:
+- es: ¿Cuál es el valor más pequeño de $x^2$?
+  en: What is the smallest value of $x^2$?
+explicacion:
+  es: $x^2$ toma todos los valores de $[0, +\infty)$, así que $x^2 + 4$ toma todos los de $[4, +\infty)$.
+    El [[recorrido]] es $[4, +\infty)$.
+  en: $x^2$ takes every value in $[0, +\infty)$, so $x^2 + 4$ takes every value in $[4, +\infty)$. The
+    [[recorrido|range]] is $[4, +\infty)$.

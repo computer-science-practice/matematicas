@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = 2x - 1$ y $g(x) = x^2 + 3$, calcula $(g \circ f)(x)$ y simplifícala.
+  en: With $f(x) = 2x - 1$ and $g(x) = x^2 + 3$, find $(g \circ f)(x)$ and simplify it.
+respuesta:
+  valor: 4x^2 - 4x + 4
+variables:
+- x
+forma: expandida
+pistas:
+- es: En $g \circ f$ actúa primero la de la derecha.
+  en: In $g \circ f$ the one on the right acts first.
+- es: '$(g \circ f)(x) = g(2x - 1)$: en la fórmula de fuera, cambia $x$ por la de dentro, entre paréntesis.'
+  en: '$(g \circ f)(x) = g(2x - 1)$: in the outer formula, replace $x$ by the inner one, in brackets.'
+explicacion:
+  es: Por la [[composicion-de-funciones|composición de funciones]], $(g \circ f)(x) = g(2x - 1) = (2x
+    - 1)^2 + 3 = 4x^2 - 4x + 4$.
+  en: By [[composicion-de-funciones|function composition]], $(g \circ f)(x) = g(2x - 1) = (2x - 1)^2 +
+    3 = 4x^2 - 4x + 4$.

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = \dfrac{x + 1}{2}$ y $g(x) = x^3$, calcula $g(f(-3))$.
+  en: With $f(x) = \dfrac{x + 1}{2}$ and $g(x) = x^3$, find $g(f(-3))$.
+respuesta:
+  valor: '-1'
+pistas:
+- es: Calcula primero lo de dentro y aplica la otra función al resultado.
+  en: First work out the inner part and apply the other function to the result.
+explicacion:
+  es: 'De dentro afuera ([[composicion-de-funciones|composición]]): $f(-3) = -1$ y $g(-1) = -1$.'
+  en: 'From the inside out ([[composicion-de-funciones|composition]]): $f(-3) = -1$ and $g(-1) = -1$.'

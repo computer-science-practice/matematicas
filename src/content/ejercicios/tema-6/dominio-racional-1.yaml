@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{x + 1}{x^2 - 9}$.
+  en: Find the domain of $f(x) = \dfrac{x + 1}{x^2 - 9}$.
+respuesta:
+  intervalo: (-inf; -3) U (-3; 3) U (3; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Resuelve la ecuación «denominador $= 0$» y quita sus soluciones.
+  en: Solve the equation "denominator $= 0$" and remove its solutions.
+explicacion:
+  es: 'El denominador se anula si $x^2 - 9 = 0$: $x = -3$ y $x = 3$. Por tanto, $\operatorname{Dom} f
+    = \mathbb{R} \setminus \{-3, 3\} = (-\infty, -3) \cup (-3, 3) \cup (3, +\infty)$ ([[dominio]]).'
+  en: 'The denominator is zero when $x^2 - 9 = 0$: $x = -3$ and $x = 3$. Therefore, $\operatorname{Dom}
+    f = \mathbb{R} \setminus \{-3, 3\} = (-\infty, -3) \cup (-3, 3) \cup (3, +\infty)$ ([[dominio|domain]]).'

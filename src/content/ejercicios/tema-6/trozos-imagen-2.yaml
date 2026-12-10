@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-definida-a-trozos
+enunciado:
+  es: Con $f(x) = \begin{cases} 2x + 1 & \text{si } x < 1 \\ x^2 - 3 & \text{si } x \ge 1 \end{cases}$,
+    calcula $f(-3)$.
+  en: With $f(x) = \begin{cases} 2x + 1 & \text{if } x < 1 \\ x^2 - 3 & \text{if } x \ge 1 \end{cases}$,
+    find $f(-3)$.
+respuesta:
+  valor: '-5'
+pistas:
+- es: Primero mira en qué trozo está el valor de $x$ (cuidado con los extremos).
+  en: First check which piece the value of $x$ is in (careful with the endpoints).
+explicacion:
+  es: 'Como $x = -3$ cumple $x < 1$, se usa $2x + 1$: $f(-3) = -5$ ([[funcion-definida-a-trozos|función
+    definida a trozos]]).'
+  en: 'Since $x = -3$ satisfies $x < 1$, use $2x + 1$: $f(-3) = -5$ ([[funcion-definida-a-trozos|piecewise
+    function]]).'

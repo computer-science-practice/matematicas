@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: Con $f(x) = x^2 - 2x$, ¿qué valores de $x$ tienen imagen $8$?
+  en: With $f(x) = x^2 - 2x$, which values of $x$ have image $8$?
+respuesta:
+  soluciones:
+  - '-2'
+  - '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'Busca las antiimágenes: resuelve $f(x) = 8$.'
+  en: 'Find the preimages: solve $f(x) = 8$.'
+explicacion:
+  es: 'Las antiimágenes de $8$ son las soluciones de $x^2 - 2x = 8$, es decir, de $x^2 - 2x - 8 = 0$:
+    $x = -2$ y $x = 4$. Una [[funcion|función]] puede tener varias antiimágenes para un mismo valor.'
+  en: 'The preimages of $8$ are the solutions of $x^2 - 2x = 8$, that is, of $x^2 - 2x - 8 = 0$: $x =
+    -2$ and $x = 4$. A [[funcion|function]] can have several preimages for the same value.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-funciones
+enunciado:
+  es: Con $f(x) = 2x + 1$ y $g(x) = x - 3$, calcula $(f \cdot g)(x)$ y simplifícala.
+  en: With $f(x) = 2x + 1$ and $g(x) = x - 3$, find $(f \cdot g)(x)$ and simplify it.
+respuesta:
+  valor: 2x^2 - 5x - 3
+variables:
+- x
+forma: expandida
+pistas:
+- es: '$(f \cdot g)(x) = f(x) \cdot g(x)$: se opera con las fórmulas.'
+  en: '$(f \cdot g)(x) = f(x) \cdot g(x)$: work with the formulas.'
+explicacion:
+  es: 'Las [[operaciones-con-funciones|operaciones con funciones]] se hacen punto a punto: $(f \cdot g)(x)
+    = (2x + 1) \cdot (x - 3) = 2x^2 - 5x - 3$.'
+  en: '[[operaciones-con-funciones|Operations with functions]] are done point by point: $(f \cdot g)(x)
+    = (2x + 1) \cdot (x - 3) = 2x^2 - 5x - 3$.'

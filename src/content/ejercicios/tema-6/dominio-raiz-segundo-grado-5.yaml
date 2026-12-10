@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{2x^2 - 8x}$.
+  en: Find the domain of $f(x) = \sqrt{2x^2 - 8x}$.
+respuesta:
+  intervalo: (-inf; 0] U [4; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: 'El radicando tiene que ser mayor o igual que $0$: resuelve la inecuación de segundo grado.'
+  en: 'The radicand must be greater than or equal to $0$: solve the quadratic inequality.'
+explicacion:
+  es: 'Hace falta $2x^2 - 8x \ge 0$, una inecuación de segundo grado: sus raíces son $0$ y $4$ y se cumple
+    fuera de las raíces (incluidas). Por tanto, $\operatorname{Dom} f = (-\infty, 0] \cup [4, +\infty)$
+    ([[dominio]]).'
+  en: 'You need $2x^2 - 8x \ge 0$, a quadratic inequality: its roots are $0$ and $4$ and it holds outside
+    the roots (included). Therefore, $\operatorname{Dom} f = (-\infty, 0] \cup [4, +\infty)$ ([[dominio|domain]]).'

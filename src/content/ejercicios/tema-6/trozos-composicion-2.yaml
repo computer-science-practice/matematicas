@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-definida-a-trozos
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = \begin{cases} 5 & \text{si } x \le -2 \\ 1 - x & \text{si } -2 < x < 3 \\ x^2 & \text{si
+    } x \ge 3 \end{cases}$, calcula $f(f(-4))$.
+  en: With $f(x) = \begin{cases} 5 & \text{if } x \le -2 \\ 1 - x & \text{if } -2 < x < 3 \\ x^2 & \text{if
+    } x \ge 3 \end{cases}$, find $f(f(-4))$.
+respuesta:
+  valor: '25'
+pistas:
+- es: De dentro afuera, y en cada paso mira de nuevo en qué trozo cae el valor.
+  en: From the inside out, and at each step check again which piece the value falls in.
+explicacion:
+  es: 'Paso a paso, eligiendo el trozo cada vez ([[funcion-definida-a-trozos|función definida a trozos]]):
+    $f(-4) = 5$ y $f(5) = 25$.'
+  en: 'Step by step, choosing the piece each time ([[funcion-definida-a-trozos|piecewise function]]):
+    $f(-4) = 5$ and $f(5) = 25$.'

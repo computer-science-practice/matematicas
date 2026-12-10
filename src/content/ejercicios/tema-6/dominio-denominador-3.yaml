@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{x}{x + 7}$.
+  en: Find the domain of $f(x) = \dfrac{x}{x + 7}$.
+respuesta:
+  intervalo: (-inf; -7) U (-7; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Un cociente no existe donde el denominador vale $0$.
+  en: A quotient does not exist where the denominator is $0$.
+explicacion:
+  es: El denominador se anula si $x + 7 = 0$, es decir, en $x = -7$. Por tanto, $\operatorname{Dom} f
+    = \mathbb{R} \setminus \{-7\} = (-\infty, -7) \cup (-7, +\infty)$ ([[dominio]]).
+  en: The denominator is zero when $x + 7 = 0$, that is, at $x = -7$. Therefore, $\operatorname{Dom} f
+    = \mathbb{R} \setminus \{-7\} = (-\infty, -7) \cup (-7, +\infty)$ ([[dominio|domain]]).

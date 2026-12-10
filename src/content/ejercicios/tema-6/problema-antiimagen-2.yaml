@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion
+enunciado:
+  es: Una piedra se lanza hacia arriba y su altura, en metros, a los $t$ segundos es $h(t) = 20t - 5t^2$.
+    ¿En qué instante, además de $t = 0$, vuelve al suelo?
+  en: A stone is thrown upwards and its height in metres after $t$ seconds is $h(t) = 20t - 5t^2$. At
+    what moment, apart from $t = 0$, does it hit the ground again?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $t =$ (s)
+  en: $t =$ (s)
+pistas:
+- es: 'Es una antiimagen: iguala la función al valor que te dan y resuelve.'
+  en: 'It is a preimage: set the function equal to the given value and solve.'
+explicacion:
+  es: '$20t - 5t^2 = 0$ da $5t(4 - t) = 0$: $t = 0$ (la salida) o $t = 4$ s. Es buscar la antiimagen de
+    un valor de la [[funcion|función]]; el contexto obliga a quedarse con valores positivos.'
+  en: '$20t - 5t^2 = 0$ gives $5t(4 - t) = 0$: $t = 0$ (the start) or $t = 4$ s. It means finding the
+    preimage of a value of the [[funcion|function]]; the context only allows positive values.'

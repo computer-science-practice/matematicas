@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+enunciado:
+  es: Halla el recorrido de $f(x) = |x| + 2$.
+  en: Find the range of $f(x) = |x| + 2$.
+respuesta:
+  intervalo: '[2; inf)'
+etiqueta:
+  es: $\operatorname{Im} f =$
+  en: $\operatorname{Im} f =$
+pistas:
+- es: El valor absoluto nunca es negativo.
+  en: The absolute value is never negative.
+explicacion:
+  es: $|x|$ toma todos los valores de $[0, +\infty)$; al sumar $2$, sube dos unidades. El [[recorrido]]
+    es $[2, +\infty)$.
+  en: $|x|$ takes every value in $[0, +\infty)$; adding $2$ moves it up by two. The [[recorrido|range]]
+    is $[2, +\infty)$.

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: Con $f(x) = x^3 - 4x$, calcula $f(\dfrac{1}{2})$.
+  en: With $f(x) = x^3 - 4x$, find $f(\dfrac{1}{2})$.
+respuesta:
+  valor: -15/8
+pistas:
+- es: Sustituye $x$ por $\dfrac{1}{2}$ en la fórmula.
+  en: Replace $x$ by $\dfrac{1}{2}$ in the formula.
+explicacion:
+  es: 'La imagen de $\dfrac{1}{2}$ es el valor de la [[funcion|función]] en ese punto: $f(\dfrac{1}{2})
+    = -\dfrac{15}{8}$.'
+  en: 'The image of $\dfrac{1}{2}$ is the value of the [[funcion|function]] at that point: $f(\dfrac{1}{2})
+    = -\dfrac{15}{8}$.'

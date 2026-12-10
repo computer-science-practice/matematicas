@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{x + 2}{2x + 3}$.
+  en: Find the domain of $f(x) = \dfrac{x + 2}{2x + 3}$.
+respuesta:
+  intervalo: (-inf; -3/2) U (-3/2; inf)
+etiqueta:
+  es: $\operatorname{Dom} f =$
+  en: $\operatorname{Dom} f =$
+pistas:
+- es: Un cociente no existe donde el denominador vale $0$.
+  en: A quotient does not exist where the denominator is $0$.
+explicacion:
+  es: El denominador se anula si $2x + 3 = 0$, es decir, en $x = -\dfrac{3}{2}$. Por tanto, $\operatorname{Dom}
+    f = \mathbb{R} \setminus \{-\frac{3}{2}\} = (-\infty, -\frac{3}{2}) \cup (-\frac{3}{2}, +\infty)$
+    ([[dominio]]).
+  en: The denominator is zero when $2x + 3 = 0$, that is, at $x = -\dfrac{3}{2}$. Therefore, $\operatorname{Dom}
+    f = \mathbb{R} \setminus \{-\frac{3}{2}\} = (-\infty, -\frac{3}{2}) \cup (-\frac{3}{2}, +\infty)$
+    ([[dominio|domain]]).

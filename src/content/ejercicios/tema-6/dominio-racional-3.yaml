@@ -11,7 +11,7 @@ etiqueta:
   es: $\operatorname{Dom} f =$
   en: $\operatorname{Dom} f =$
 pistas:
-- es: Resuelve la ecuación «denominador $= 0$» y quita sus soluciones.
+- es: Resuelve la ecuación "denominador $= 0$" y quita sus soluciones.
   en: Solve the equation "denominator $= 0$" and remove its solutions.
 explicacion:
   es: 'El denominador se anula si $2x^2 - x - 1 = 0$: $x = -\dfrac{1}{2}$ y $x = 1$. Por tanto, $\operatorname{Dom}

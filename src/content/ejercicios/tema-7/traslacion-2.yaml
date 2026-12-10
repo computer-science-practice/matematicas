@@ -33,7 +33,7 @@ opciones:
     en: Subtracting $3$ from every value moves the graph down.
 pistas:
 - es: Si el número se suma o resta fuera, el movimiento es vertical; si va dentro, con la $x$, es horizontal
-    y «al revés».
+    y "al revés".
   en: If the number is added or subtracted outside, the shift is vertical; if it is inside, with $x$,
     it is horizontal and goes "the other way".
 explicacion:

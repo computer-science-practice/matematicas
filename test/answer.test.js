@@ -89,7 +89,7 @@ test('formas', () => {
 	assert.equal(result(negative, '-x^3 - x^3 + 6'), 'form');
 });
 
-test('varias soluciones: en cualquier orden y con «No tiene solución»', () => {
+test('varias soluciones: en cualquier orden y con "No tiene solución"', () => {
 	const exercise = { respuesta: { soluciones: ['2', '-3'] } };
 	for (const text of ['2; -3', '-3; 2', '2, -3', '-3 ; 2 ; 2']) assert.equal(result(exercise, text), 'correct', text);
 	assert.deepEqual(checkAnswer(exercise, { text: '2' }), { result: 'incorrect', reason: 'missing' });

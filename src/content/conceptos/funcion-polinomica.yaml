@@ -1,7 +1,7 @@
 nombre: { es: "Función polinómica", en: "Polynomial function" }
 tipo: definicion
 definicion:
-  es: 'Una función cuya fórmula es un polinomio. Su gráfica es una curva continua y suave con, como mucho, tantos cortes con el eje $X$ como su grado y tantos «pliegues» (máximos y mínimos) como el grado menos uno. El grado y el signo del coeficiente principal deciden hacia dónde van las ramas.'
+  es: 'Una función cuya fórmula es un polinomio. Su gráfica es una curva continua y suave con, como mucho, tantos cortes con el eje $X$ como su grado y tantos "pliegues" (máximos y mínimos) como el grado menos uno. El grado y el signo del coeficiente principal deciden hacia dónde van las ramas.'
   en: 'A function whose formula is a polynomial. Its graph is a continuous, smooth curve with at most as many $x$-intercepts as its degree and as many turning points (maxima and minima) as the degree minus one. The degree and the sign of the leading coefficient decide where the ends go.'
 ejemplo:
   es: '$f(x) = x^3 - 2x^2 - x + 2 = (x + 1)(x - 1)(x - 2)$ corta al eje $X$ en $-1$, $1$ y $2$, viene de abajo por la izquierda y se va arriba por la derecha.'

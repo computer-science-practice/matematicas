@@ -1,7 +1,7 @@
 nombre: { es: "Composición de funciones", en: "Function composition" }
 tipo: definicion
 definicion:
-  es: 'Aplicar una función y, al resultado, otra. $g \circ f$ (se lee «$g$ compuesta con $f$») es $g(f(x))$: primero actúa $f$ y después $g$. En general, $g \circ f \ne f \circ g$.'
+  es: 'Aplicar una función y, al resultado, otra. $g \circ f$ (se lee "$g$ compuesta con $f$") es $g(f(x))$: primero actúa $f$ y después $g$. En general, $g \circ f \ne f \circ g$.'
   en: 'Applying one function and then another to the result. $g \circ f$ (read “$g$ composed with $f$”) is $g(f(x))$: $f$ acts first and then $g$. In general, $g \circ f \ne f \circ g$.'
 formula: '$(g \circ f)(x) = g(f(x))$'
 ejemplo:

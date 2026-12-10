@@ -1,6 +1,6 @@
 // @ts-check
-// Formas que puede pedir un ejercicio además del valor: «escribe el resultado como fracción
-// irreducible», «simplifica la raíz», «en notación científica»… Se miran en el árbol de lo que
+// Formas que puede pedir un ejercicio además del valor: "escribe el resultado como fracción
+// irreducible", "simplifica la raíz", "en notación científica"… Se miran en el árbol de lo que
 // ha escrito el alumno (motor de la calculadora de toolkit), no en el texto.
 
 /** @typedef {import('@computer-science-practice/toolkit/calculator').Node} Node */
@@ -412,6 +412,6 @@ export function matchesForm(node, form) {
 		case 'simplificada':
 			return isSimplifiedFraction(node);
 		default:
-			throw new Error(`Forma desconocida: «${form}».`);
+			throw new Error(`Forma desconocida: "${form}".`);
 	}
 }

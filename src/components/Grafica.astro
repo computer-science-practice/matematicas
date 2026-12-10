@@ -51,7 +51,7 @@ const {
 } = Astro.props;
 
 const lang = Astro.currentLocale === 'en' ? 'en' : 'es';
-const where = `la gráfica «${descripcion}»`;
+const where = `la gráfica "${descripcion}"`;
 
 // Escala: la misma unidad en los dos ejes salvo que la gráfica quede demasiado alta o baja.
 const margen = 28;

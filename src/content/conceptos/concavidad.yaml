@@ -9,5 +9,5 @@ ejemplo:
 alias: { es: ["concavidad", "convexidad", "cóncava", "convexa", "punto de inflexión", "curvatura"], en: ["concave", "convex", "concave up", "concave down", "inflection point", "curvature"] }
 relacionados: [monotonia-y-extremos, estudio-de-una-funcion]
 errores:
-  - es: 'Fiarse de las palabras «cóncava» y «convexa»: cada libro las usa al revés. Es más seguro decir hacia arriba ($\cup$) o hacia abajo ($\cap$).'
+  - es: 'Fiarse de las palabras "cóncava" y "convexa": cada libro las usa al revés. Es más seguro decir hacia arriba ($\cup$) o hacia abajo ($\cap$).'
     en: 'Relying on the words “concave” and “convex”: books use them in opposite ways. It is safer to say upwards ($\cup$) or downwards ($\cap$).'

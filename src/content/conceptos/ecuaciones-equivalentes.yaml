@@ -4,8 +4,8 @@ definicion:
   es: 'Ecuaciones con las mismas soluciones. Se pasa de una a otra sumando o restando lo mismo a los dos miembros, o multiplicándolos o dividiéndolos por el mismo número distinto de $0$.'
   en: 'Equations with the same solutions. You go from one to another by adding or subtracting the same thing on both sides, or multiplying or dividing both by the same non-zero number.'
 ejemplo:
-  es: '$2x + 1 = 7 \;\Rightarrow\; 2x = 6 \;\Rightarrow\; x = 3$: las tres son equivalentes. «Pasar restando» es restar a los dos miembros.'
-  en: '$2x + 1 = 7 \;\Rightarrow\; 2x = 6 \;\Rightarrow\; x = 3$: all three are equivalent. «Moving a term across» is subtracting it from both sides.'
+  es: '$2x + 1 = 7 \;\Rightarrow\; 2x = 6 \;\Rightarrow\; x = 3$: las tres son equivalentes. "Pasar restando" es restar a los dos miembros.'
+  en: '$2x + 1 = 7 \;\Rightarrow\; 2x = 6 \;\Rightarrow\; x = 3$: all three are equivalent. "Moving a term across" is subtracting it from both sides.'
 alias: { es: ["transposición", "pasar de un miembro a otro"], en: ["transposing", "moving terms across"] }
 relacionados: [ecuacion, ecuacion-de-primer-grado]
 errores:

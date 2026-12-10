@@ -11,9 +11,9 @@ variables:
 - x
 constante: true
 pistas:
-- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+- es: Busca una función "de dentro" cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
     $u = $ esa función.
-  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+  en: Look for an "inner" function whose derivative appears as a factor (up to a number) and substitute
     $u = $ that function.
 explicacion:
   es: 'Con $u = x^2 + 1$, $x\,dx = \dfrac{du}{2}$: $\dfrac{1}{2}\int u^{1/2}\,du = \dfrac{1}{2} \cdot

@@ -11,9 +11,9 @@ variables:
 - x
 constante: true
 pistas:
-- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+- es: Busca una función "de dentro" cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
     $u = $ esa función.
-  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+  en: Look for an "inner" function whose derivative appears as a factor (up to a number) and substitute
     $u = $ that function.
 explicacion:
   es: Con $u = x^2 + x$, $du = (2x + 1)\,dx$ y queda $\int u^3\,du = \dfrac{u^4}{4}$. Por tanto, $\displaystyle\int

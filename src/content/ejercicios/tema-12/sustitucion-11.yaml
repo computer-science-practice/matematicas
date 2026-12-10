@@ -11,9 +11,9 @@ variables:
 - x
 constante: true
 pistas:
-- es: Busca una función «de dentro» cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
+- es: Busca una función "de dentro" cuya derivada aparezca multiplicando (salvo un número) y haz el cambio
     $u = $ esa función.
-  en: Look for an «inner» function whose derivative appears as a factor (up to a number) and substitute
+  en: Look for an "inner" function whose derivative appears as a factor (up to a number) and substitute
     $u = $ that function.
 explicacion:
   es: 'Con $u = \ln x$, $du = \dfrac{dx}{x}$: $\int u\,du = \dfrac{u^2}{2}$. Por tanto, $\displaystyle\int

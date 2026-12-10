@@ -42,8 +42,8 @@ opciones:
     es: $3 - 5 = -2$ no es natural.
     en: $3 - 5 = -2$ is not natural.
 pistas:
-- es: Para ver que una afirmación «siempre» es falsa basta con un ejemplo en contra.
-  en: To show that an «always» statement is false, one counterexample is enough.
+- es: Para ver que una afirmación "siempre" es falsa basta con un ejemplo en contra.
+  en: To show that an "always" statement is false, one counterexample is enough.
 explicacion:
   es: 'Los conjuntos van uno dentro de otro, $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset
     \mathbb{R}$, pero no al revés: $\dfrac{1}{2}$ es racional sin ser entero y $\sqrt{2}$ es [[numero-real|real]]

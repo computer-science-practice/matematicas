@@ -10,7 +10,7 @@
 // Variantes (una por ejercicio):
 // - `valor`: una expresión.
 // - `soluciones`: varias, en cualquier orden, separadas por `;` (o por una coma y un espacio);
-//   sin soluciones, la casilla «No tiene solución».
+//   sin soluciones, la casilla "No tiene solución".
 // - `punto`: coordenadas en orden, con o sin paréntesis: `(1; -2)`.
 // - `intervalo`: intervalos unidos con `U` o `∪`: `(-inf; 2] U [3; +inf)`, `R`, `∅`.
 // - `matriz`: una casilla por elemento (`cells`, por filas). También se lee escrita en una línea,
@@ -197,8 +197,8 @@ export const variantOf = (/** @type {MathExercise} */ exercise) =>
 /**
  * Corrige una respuesta.
  * @param {MathExercise} exercise
- * @param {{ text?: string; none?: boolean; cells?: string[][] }} answer `none`: marcada «No tiene
- *   solución»; `cells`: las casillas de una matriz, por filas.
+ * @param {{ text?: string; none?: boolean; cells?: string[][] }} answer `none`: marcada "No tiene
+ *   solución"; `cells`: las casillas de una matriz, por filas.
  * @returns {Check}
  */
 export function checkAnswer(exercise, { text = '', none = false, cells }) {
@@ -339,7 +339,7 @@ export function readMatrixText(text) {
 }
 
 /**
- * Lee las casillas de una matriz; un error dice en cuál está («(fila, columna)»).
+ * Lee las casillas de una matriz; un error dice en cuál está ("(fila, columna)").
  * @param {string[][]} cells
  * @param {string[]} [variables]
  * @returns {Node[][]}
@@ -487,8 +487,8 @@ export function exerciseProblem(exercise) {
 						: (exercise.respuesta[variant] ?? []);
 		for (const text of texts) {
 			const node = read(text, variables);
-			if (variables.length === 0 && value(node) === null) return `«${text}» no se puede calcular.`;
-			if (exercise.forma && !matchesForm(node, exercise.forma)) return `«${text}» no tiene la forma «${exercise.forma}».`;
+			if (variables.length === 0 && value(node) === null) return `"${text}" no se puede calcular.`;
+			if (exercise.forma && !matchesForm(node, exercise.forma)) return `"${text}" no tiene la forma "${exercise.forma}".`;
 		}
 		if (variant === 'intervalo') readSet(exercise.respuesta.intervalo ?? '');
 		if (variant === 'punto' && texts.length < 2) return 'Un punto tiene al menos dos coordenadas.';

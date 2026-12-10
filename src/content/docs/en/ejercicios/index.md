@@ -13,5 +13,6 @@ the value of the answer and not by how it is written.
 
 1. [Numbers](tema-1/) · [exam](tema-1/examen/)
 2. [Equations and inequalities](tema-2/) · [exam](tema-2/examen/)
+3. [Systems of equations](tema-3/) · [exam](tema-3/examen/)
 
 The exercises for the other topics are coming soon.

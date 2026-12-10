@@ -83,6 +83,10 @@ test('formas', () => {
 	assert.equal(result(expanded, 'x^2 + xy + xy + y^2'), 'form');
 	assert.equal(result(expanded, '(x+y)^2'), 'form');
 	assert.equal(result(expanded, 'x^2 - 2xy + y^2'), 'incorrect', 'primero el valor');
+
+	const negative = value('-2(x^3 - 3)', { variables: ['x'], forma: 'expandida' });
+	assert.equal(result(negative, '-2x^3 + 6'), 'correct', 'el signo del primer coeficiente');
+	assert.equal(result(negative, '-x^3 - x^3 + 6'), 'form');
 });
 
 test('varias soluciones: en cualquier orden y con «No tiene solución»', () => {

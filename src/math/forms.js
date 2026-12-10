@@ -198,6 +198,8 @@ function monomial(/** @type {Node} */ node) {
 	/** @returns {boolean} */
 	const visit = (/** @type {Node} */ part) => {
 		if (part.type === 'num') return ++numbers <= 1;
+		// `-2x^3` se lee como `(-2)·x^3`: el signo va pegado al coeficiente.
+		if (part.type === 'neg' && part.arg.type === 'num') return ++numbers <= 1;
 		if (part.type === 'var') {
 			if (powers.has(part.name)) return false;
 			powers.set(part.name, 1);

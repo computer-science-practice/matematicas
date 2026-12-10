@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-segundo-grado
+- ecuacion
+enunciado:
+  es: En un triángulo rectángulo, un cateto mide $7$ cm más que el otro y la hipotenusa mide $13$ cm.
+    ¿Cuánto mide el cateto menor, en cm?
+  en: In a right triangle, one leg is $7$ cm longer than the other and the hypotenuse is $13$ cm. How
+    long is the shorter leg, in cm?
+respuesta:
+  valor: '5'
+pistas:
+- es: Por Pitágoras, $x^2 + (x + 7)^2 = 13^2$, es decir, $2x^2 + 14x - 120 = 0$.
+  en: By Pythagoras, $x^2 + (x + 7)^2 = 13^2$, that is, $2x^2 + 14x - 120 = 0$.
+- es: Resuelve la ecuación de segundo grado y quédate con la solución que tiene sentido en el problema.
+  en: Solve the quadratic equation and keep the solution that makes sense in the problem.
+explicacion:
+  es: 'Por Pitágoras, $x^2 + (x + 7)^2 = 13^2$, es decir, $2x^2 + 14x - 120 = 0$. Es una [[ecuacion-de-segundo-grado|ecuación
+    de segundo grado]], $2x^2 + 14x - 120 = 0$: $x = \dfrac{-14 \pm \sqrt{1156}}{4} = \dfrac{-14 \pm 34}{4}$,
+    con soluciones $x = -12$ y $x = 5$. La solución negativa no sirve para una medida, una edad o un número
+    positivo, así que la respuesta es $5$.'
+  en: 'By Pythagoras, $x^2 + (x + 7)^2 = 13^2$, that is, $2x^2 + 14x - 120 = 0$. It is a [[ecuacion-de-segundo-grado|quadratic
+    equation]], $2x^2 + 14x - 120 = 0$: $x = \dfrac{-14 \pm \sqrt{1156}}{4} = \dfrac{-14 \pm 34}{4}$,
+    with solutions $x = -12$ and $x = 5$. The negative solution is no good for a length, an age or a positive
+    number, so the answer is $5$.'

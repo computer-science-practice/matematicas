@@ -1,0 +1,36 @@
+tipo: test
+dificultad: media
+conceptos:
+- ecuacion
+- ecuacion-de-primer-grado
+enunciado:
+  es: ¿Cuántas soluciones tiene $2(x + 3) = 2x + 1$?
+  en: How many solutions does $2(x + 3) = 2x + 1$ have?
+opciones:
+- texto:
+    es: Una solución
+    en: One solution
+  porque:
+    es: 'Al simplificar desaparece la $x$: no puede tener una sola.'
+    en: 'Simplifying makes the $x$ disappear: it cannot have exactly one.'
+- texto:
+    es: Ninguna solución
+    en: No solutions
+  correcta: true
+  porque:
+    es: Ocurre cuando queda una igualdad falsa entre números.
+    en: That happens when a false equality between numbers is left.
+- texto:
+    es: Infinitas soluciones
+    en: Infinitely many solutions
+  porque:
+    es: Ocurre cuando queda una identidad, cierta para todo $x$.
+    en: That happens when an identity is left, true for every $x$.
+pistas:
+- es: Quita el paréntesis y pasa las $x$ a un lado. ¿Qué queda?
+  en: Remove the bracket and move the $x$ terms to one side. What is left?
+explicacion:
+  es: Al quitar el paréntesis, $2x + 6 = 2x + 1$, y al restar $2x$ queda $6 = 1$, que es falso. No tiene
+    ninguna solución. No es una [[ecuacion-de-primer-grado|ecuación de primer grado]] propiamente dicha.
+  en: Removing the bracket, $2x + 6 = 2x + 1$, and subtracting $2x$ leaves $6 = 1$, which is false. It
+    has no solutions. It is not really a [[ecuacion-de-primer-grado|linear equation]].

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x(x - 3) = 10$'
+  en: 'Solve: $x(x - 3) = 10$'
+respuesta:
+  soluciones:
+  - '-2'
+  - '5'
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: 'Se quitan paréntesis y se iguala a cero: $x^2 - 3x - 10 = 0$. $a = 1$, $b = -3$, $c = -10$, y $\Delta
+    = 49$.'
+  en: 'Remove brackets and set it equal to zero: $x^2 - 3x - 10 = 0$. $a = 1$, $b = -3$, $c = -10$, and
+    $\Delta = 49$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Se quitan paréntesis y se iguala
+    a cero: $x^2 - 3x - 10 = 0$. Con la fórmula general ($a = 1$, $b = -3$, $c = -10$): $x = \dfrac{3
+    \pm \sqrt{49}}{2} = \dfrac{3 \pm 7}{2}$. Las soluciones son $x = -2$ y $x = 5$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. Remove brackets and set it equal to zero:
+    $x^2 - 3x - 10 = 0$. With the quadratic formula ($a = 1$, $b = -3$, $c = -10$): $x = \dfrac{3 \pm
+    \sqrt{49}}{2} = \dfrac{3 \pm 7}{2}$. The solutions are $x = -2$ and $x = 5$.'

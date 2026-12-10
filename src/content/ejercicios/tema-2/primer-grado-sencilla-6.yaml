@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $6x - 1 = 2x + 2$'
+  en: 'Solve: $6x - 1 = 2x + 2$'
+respuesta:
+  valor: 3/4
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Deja las $x$ en un miembro y los números en el otro.
+  en: Leave the $x$ terms on one side and the numbers on the other.
+- es: 'Se agrupan las $x$ en un miembro y los números en el otro: $4x = 3$.'
+  en: 'Gather the $x$ terms on one side and the numbers on the other: $4x = 3$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se agrupan las $x$ en un miembro
+    y los números en el otro: $4x = 3$, así que $x = \dfrac{3}{4}$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Gather the $x$ terms on one side and the
+    numbers on the other: $4x = 3$, so $x = \dfrac{3}{4}$.'

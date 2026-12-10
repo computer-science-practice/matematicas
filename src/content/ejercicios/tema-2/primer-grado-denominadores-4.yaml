@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{3x}{4} - \dfrac{1}{2} = \dfrac{x}{3} + 2$'
+  en: 'Solve: $\dfrac{3x}{4} - \dfrac{1}{2} = \dfrac{x}{3} + 2$'
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita primero los denominadores multiplicando por su mínimo común múltiplo.
+  en: First clear the denominators by multiplying by their least common multiple.
+- es: 'Se multiplica todo por $\operatorname{mcm} = 12$ para quitar denominadores: $9x - 6 = 4x + 24$.'
+  en: 'Multiply everything by $\operatorname{lcm} = 12$ to clear denominators: $9x - 6 = 4x + 24$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se multiplica todo por $\operatorname{mcm}
+    = 12$ para quitar denominadores: $9x - 6 = 4x + 24$. Se agrupan las $x$ en un miembro y los números
+    en el otro: $5x = 30$, así que $x = 6$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Multiply everything by $\operatorname{lcm}
+    = 12$ to clear denominators: $9x - 6 = 4x + 24$. Gather the $x$ terms on one side and the numbers
+    on the other: $5x = 30$, so $x = 6$.'

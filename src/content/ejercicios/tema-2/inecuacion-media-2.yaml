@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuacion
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación y escribe la solución como intervalo: $\dfrac{x}{2} - 1 \le \dfrac{x}{3}$'
+  en: 'Solve the inequality and write the solution as an interval: $\dfrac{x}{2} - 1 \le \dfrac{x}{3}$'
+respuesta:
+  intervalo: (-inf; 6]
+pistas:
+- es: 'Se resuelve como una ecuación, con una diferencia: al multiplicar o dividir por un negativo, la
+    desigualdad cambia de sentido.'
+  en: 'Solve it like an equation, with one difference: multiplying or dividing by a negative number flips
+    the inequality.'
+- es: Se multiplica por $6$, que es positivo, así que la desigualdad no cambia.
+  en: Multiply by $6$, which is positive, so the inequality does not change.
+explicacion:
+  es: 'Es una [[inecuacion]] de primer grado. Se multiplica por $6$, que es positivo, así que la desigualdad
+    no cambia. Agrupando: $x \le 6$. La solución es el intervalo $(-\infty, 6]$, cerrado en $6$.'
+  en: 'It is a linear [[inecuacion|inequality]]. Multiply by $6$, which is positive, so the inequality
+    does not change. Grouping: $x \le 6$. The solution is the interval $(-\infty, 6]$, closed at $6$.'

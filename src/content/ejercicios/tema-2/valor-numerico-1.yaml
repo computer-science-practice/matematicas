@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- expresion-algebraica
+enunciado:
+  es: Calcula el valor numérico de $3x^2 - 2x + 1$ para $x = -2$.
+  en: Find the value of $3x^2 - 2x + 1$ when $x = -2$.
+respuesta:
+  valor: '17'
+pistas:
+- es: Sustituye cada letra por su valor, entre paréntesis si es negativo, y opera con la jerarquía de
+    siempre.
+  en: Replace each letter by its value, in brackets if it is negative, and work it out with the usual
+    order of operations.
+explicacion:
+  es: 'El valor numérico de la [[expresion-algebraica|expresión]] se obtiene sustituyendo: $3 \cdot (-2)^2
+    - 2 \cdot (-2) + 1 = 12 + 4 + 1 = 17$. Los paréntesis evitan errores de signo con los negativos.'
+  en: 'The value of the [[expresion-algebraica|expression]] comes from substituting: $3 \cdot (-2)^2 -
+    2 \cdot (-2) + 1 = 12 + 4 + 1 = 17$. Brackets avoid sign mistakes with negative values.'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discriminante
+- ecuacion-de-segundo-grado
+enunciado:
+  es: ¿Para qué valores de $k$ tiene $x^2 + kx + 9 = 0$ una solución doble?
+  en: For what values of $k$ does $x^2 + kx + 9 = 0$ have a double solution?
+respuesta:
+  soluciones:
+  - '-6'
+  - '6'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Solución doble significa discriminante igual a cero.
+  en: A double solution means the discriminant is zero.
+- es: 'Escribe $\Delta$ en función de $k$: sale otra ecuación, ahora en $k$.'
+  en: 'Write $\Delta$ in terms of $k$: you get another equation, now in $k$.'
+explicacion:
+  es: 'El [[discriminante]] tiene que ser $0$: $\Delta = k^2 - 36 = 0$, así que $k = \pm 6$. Hay dos valores
+    de $k$ que valen.'
+  en: 'The [[discriminante|discriminant]] has to be $0$: $\Delta = k^2 - 36 = 0$, so $k = \pm 6$. Two
+    values of $k$ work.'

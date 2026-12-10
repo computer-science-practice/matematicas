@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-primer-grado
+- ecuacion
+enunciado:
+  es: Lucía gasta $\dfrac{1}{3}$ de su dinero en un libro y $\dfrac{1}{4}$ en una entrada, y le quedan
+    $25$ euros. ¿Cuánto dinero tenía?
+  en: Lucía spends $\dfrac{1}{3}$ of her money on a book and $\dfrac{1}{4}$ on a ticket, and has $25$
+    euros left. How much money did she have?
+respuesta:
+  valor: '60'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si tenía $x$, le queda $x - \dfrac{x}{3} - \dfrac{x}{4}$.
+  en: If she had $x$, she has $x - \dfrac{x}{3} - \dfrac{x}{4}$ left.
+- es: 'Se multiplica todo por $\operatorname{mcm} = 12$ para quitar denominadores: $12x - 4x - 3x = 300$.'
+  en: 'Multiply everything by $\operatorname{lcm} = 12$ to clear denominators: $12x - 4x - 3x = 300$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se multiplica todo por $\operatorname{mcm}
+    = 12$ para quitar denominadores: $12x - 4x - 3x = 300$. Se simplifica cada miembro: $5x = 300$. Se
+    despeja la $x$: $x = 60$. Comprueba el resultado en el enunciado.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Multiply everything by $\operatorname{lcm}
+    = 12$ to clear denominators: $12x - 4x - 3x = 300$. Simplify each side: $5x = 300$. Solve for $x$:
+    $x = 60$. Check the result against the statement.'

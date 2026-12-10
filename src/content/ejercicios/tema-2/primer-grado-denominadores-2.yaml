@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{x - 2}{4} - \dfrac{2x + 1}{6} = 1$'
+  en: 'Solve: $\dfrac{x - 2}{4} - \dfrac{2x + 1}{6} = 1$'
+respuesta:
+  valor: '-20'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita primero los denominadores multiplicando por su mínimo común múltiplo.
+  en: First clear the denominators by multiplying by their least common multiple.
+- es: 'Se multiplica todo por $\operatorname{mcm} = 12$ para quitar denominadores: $3(x - 2) - 2(2x +
+    1) = 12$.'
+  en: 'Multiply everything by $\operatorname{lcm} = 12$ to clear denominators: $3(x - 2) - 2(2x + 1) =
+    12$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se multiplica todo por $\operatorname{mcm}
+    = 12$ para quitar denominadores: $3(x - 2) - 2(2x + 1) = 12$. Se quitan los paréntesis y se simplifica
+    cada miembro: $-x - 8 = 12$. Se agrupan las $x$ en un miembro y los números en el otro: $-x = 20$,
+    así que $x = -20$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Multiply everything by $\operatorname{lcm}
+    = 12$ to clear denominators: $3(x - 2) - 2(2x + 1) = 12$. Remove the brackets and simplify each side:
+    $-x - 8 = 12$. Gather the $x$ terms on one side and the numbers on the other: $-x = 20$, so $x = -20$.'

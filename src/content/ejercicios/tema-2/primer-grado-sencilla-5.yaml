@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $2x + 5 = -3x - 10$'
+  en: 'Solve: $2x + 5 = -3x - 10$'
+respuesta:
+  valor: '-3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Deja las $x$ en un miembro y los números en el otro.
+  en: Leave the $x$ terms on one side and the numbers on the other.
+- es: 'Se agrupan las $x$ en un miembro y los números en el otro: $5x = -15$.'
+  en: 'Gather the $x$ terms on one side and the numbers on the other: $5x = -15$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se agrupan las $x$ en un miembro
+    y los números en el otro: $5x = -15$, así que $x = -3$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Gather the $x$ terms on one side and the
+    numbers on the other: $5x = -15$, so $x = -3$.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion
+enunciado:
+  es: ¿Cuáles de estos valores son solución de $x^2 - x = 6$?
+  en: Which of these values are solutions of $x^2 - x = 6$?
+opciones:
+- texto:
+    es: El valor $x = 3$
+    en: The value $x = 3$
+  correcta: true
+  porque:
+    es: $9 - 3 = 6$. Sí.
+    en: $9 - 3 = 6$. Yes.
+- texto:
+    es: El valor $x = -2$
+    en: The value $x = -2$
+  correcta: true
+  porque:
+    es: $4 - (-2) = 6$. Sí.
+    en: $4 - (-2) = 6$. Yes.
+- texto:
+    es: El valor $x = 2$
+    en: The value $x = 2$
+  porque:
+    es: $4 - 2 = 2 \ne 6$.
+    en: $4 - 2 = 2 \ne 6$.
+- texto:
+    es: El valor $x = -3$
+    en: The value $x = -3$
+  porque:
+    es: $9 - (-3) = 12 \ne 6$.
+    en: $9 - (-3) = 12 \ne 6$.
+pistas:
+- es: Sustituye cada valor y mira si se cumple la igualdad.
+  en: Substitute each value and see whether the equality holds.
+explicacion:
+  es: 'Un valor es solución de la [[ecuacion]] si al sustituirlo la igualdad es cierta: $x = 3$ y $x =
+    -2$ lo son; $2$ y $-3$, no.'
+  en: 'A value is a solution of the [[ecuacion|equation]] if substituting it makes the equality true:
+    $x = 3$ and $x = -2$ are; $2$ and $-3$ are not.'

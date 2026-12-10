@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discriminante
+enunciado:
+  es: Sin resolverla, ¿cuántas soluciones reales tiene $3x^2 - 2x + 1 = 0$?
+  en: Without solving it, how many real solutions does $3x^2 - 2x + 1 = 0$ have?
+opciones:
+- texto:
+    es: Dos soluciones distintas
+    en: Two different solutions
+  porque:
+    es: Corresponde a $\Delta > 0$; aquí $\Delta = -8$.
+    en: That goes with $\Delta > 0$; here $\Delta = -8$.
+- texto:
+    es: Una solución doble
+    en: One double solution
+  porque:
+    es: Corresponde a $\Delta = 0$; aquí $\Delta = -8$.
+    en: That goes with $\Delta = 0$; here $\Delta = -8$.
+- texto:
+    es: Ninguna solución real
+    en: No real solutions
+  correcta: true
+  porque:
+    es: Corresponde a $\Delta < 0$; aquí $\Delta = -8$.
+    en: That goes with $\Delta < 0$; here $\Delta = -8$.
+pistas:
+- es: Calcula el discriminante, $\Delta = b^2 - 4ac$, y mira su signo.
+  en: Work out the discriminant, $\Delta = b^2 - 4ac$, and look at its sign.
+explicacion:
+  es: 'El [[discriminante]] es $\Delta = (-2)^2 - 4 \cdot 3 \cdot 1 = -8$, negativo: ninguna solución
+    real.'
+  en: 'The [[discriminante|discriminant]] is $\Delta = (-2)^2 - 4 \cdot 3 \cdot 1 = -8$, negative: no
+    real solutions.'

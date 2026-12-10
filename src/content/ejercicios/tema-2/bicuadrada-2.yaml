@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-bicuadrada
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^4 - 5x^2 - 36 = 0$'
+  en: 'Solve: $x^4 - 5x^2 - 36 = 0$'
+respuesta:
+  soluciones:
+  - '-3'
+  - '3'
+pistas:
+- es: 'Solo aparecen $x^4$, $x^2$ y números: haz el cambio $t = x^2$.'
+  en: 'Only $x^4$, $x^2$ and numbers appear: substitute $t = x^2$.'
+- es: Queda $t^2 - 5t - 36 = 0$, con soluciones $t = -4$ y $t = 9$. Ahora deshaz el cambio.
+  en: You get $t^2 - 5t - 36 = 0$, with solutions $t = -4$ and $t = 9$. Now undo the substitution.
+explicacion:
+  es: 'Es una [[ecuacion-bicuadrada|ecuación bicuadrada]]. Con $t = x^2$ queda $t^2 - 5t - 36 = 0$, de
+    [[ecuacion-de-segundo-grado|segundo grado]]: $t = \dfrac{5 \pm \sqrt{169}}{2} = \dfrac{5 \pm 13}{2}$,
+    es decir, $t = -4$ y $t = 9$. Al deshacer el cambio, $x^2 = -4$ no da ninguna $x$ real y $x^2 = 9$
+    da $x = \pm 3$. Soluciones: $-3$ y $3$.'
+  en: 'It is a [[ecuacion-bicuadrada|biquadratic equation]]. With $t = x^2$ you get $t^2 - 5t - 36 = 0$,
+    a [[ecuacion-de-segundo-grado|quadratic]]: $t = \dfrac{5 \pm \sqrt{169}}{2} = \dfrac{5 \pm 13}{2}$,
+    that is, $t = -4$ and $t = 9$. Undoing the substitution, $x^2 = -4$ gives no real $x$ and $x^2 = 9$
+    gives $x = \pm 3$. Solutions: $-3$ and $3$.'

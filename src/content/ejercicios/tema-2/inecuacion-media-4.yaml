@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuacion
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación y escribe la solución como intervalo: $\dfrac{x + 1}{3} \ge \dfrac{x - 1}{2}$'
+  en: 'Solve the inequality and write the solution as an interval: $\dfrac{x + 1}{3} \ge \dfrac{x - 1}{2}$'
+respuesta:
+  intervalo: (-inf; 5]
+pistas:
+- es: 'Se resuelve como una ecuación, con una diferencia: al multiplicar o dividir por un negativo, la
+    desigualdad cambia de sentido.'
+  en: 'Solve it like an equation, with one difference: multiplying or dividing by a negative number flips
+    the inequality.'
+- es: 'Agrupando: $-x \ge -5$.'
+  en: 'Grouping: $-x \ge -5$.'
+explicacion:
+  es: 'Es una [[inecuacion]] de primer grado. Se multiplica por $6$, que es positivo, así que la desigualdad
+    no cambia. Agrupando: $-x \ge -5$. Al dividir entre $-1$, negativo, la desigualdad cambia de sentido:
+    $x \le 5$. La solución es el intervalo $(-\infty, 5]$, cerrado en $5$.'
+  en: 'It is a linear [[inecuacion|inequality]]. Multiply by $6$, which is positive, so the inequality
+    does not change. Grouping: $-x \ge -5$. Dividing by $-1$, which is negative, flips the inequality:
+    $x \le 5$. The solution is the interval $(-\infty, 5]$, closed at $5$.'

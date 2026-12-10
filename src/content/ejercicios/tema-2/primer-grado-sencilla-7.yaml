@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{x}{3} = 4$'
+  en: 'Solve: $\dfrac{x}{3} = 4$'
+respuesta:
+  valor: '12'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita primero los denominadores multiplicando por su mínimo común múltiplo.
+  en: First clear the denominators by multiplying by their least common multiple.
+- es: 'Se multiplica todo por $\operatorname{mcm} = 3$ para quitar denominadores: $x = 12$.'
+  en: 'Multiply everything by $\operatorname{lcm} = 3$ to clear denominators: $x = 12$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se multiplica todo por $\operatorname{mcm}
+    = 3$ para quitar denominadores: $x = 12$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Multiply everything by $\operatorname{lcm}
+    = 3$ to clear denominators: $x = 12$.'

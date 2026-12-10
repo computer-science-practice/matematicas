@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-primer-grado
+- ecuacion
+enunciado:
+  es: En una hucha hay $30$ monedas, unas de $2$ euros y otras de $50$ céntimos, que suman $39$ euros.
+    ¿Cuántas monedas de $2$ euros hay?
+  en: A money box holds $30$ coins, some worth $2$ euros and the rest $50$ cents, adding up to $39$ euros.
+    How many $2$-euro coins are there?
+respuesta:
+  valor: '16'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si hay $x$ monedas de $2$ euros, hay $30 - x$ de $0{,}5$ euros.
+  en: If there are $x$ two-euro coins, there are $30 - x$ coins worth $0{,}5$ euros.
+- es: 'Se quitan los paréntesis y se simplifica cada miembro: $\frac{3}{2}x + 15 = 39$.'
+  en: 'Remove the brackets and simplify each side: $\frac{3}{2}x + 15 = 39$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se quitan los paréntesis y se simplifica
+    cada miembro: $\frac{3}{2}x + 15 = 39$. Se agrupan las $x$ en un miembro y los números en el otro:
+    $\frac{3}{2}x = 24$, así que $x = 16$. Comprueba el resultado en el enunciado.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Remove the brackets and simplify each side:
+    $\frac{3}{2}x + 15 = 39$. Gather the $x$ terms on one side and the numbers on the other: $\frac{3}{2}x
+    = 24$, so $x = 16$. Check the result against the statement.'

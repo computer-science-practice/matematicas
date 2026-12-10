@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- inecuacion-de-segundo-grado
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación: $x(x - 1) \ge 6$'
+  en: 'Solve the inequality: $x(x - 1) \ge 6$'
+respuesta:
+  intervalo: (-inf; -2] U [3; inf)
+pistas:
+- es: 'Primero se pasa todo a un miembro: $x^2 - x - 6 \ge 0$. Resuelve primero la ecuación igualando
+    a cero: sus soluciones parten la recta en trozos donde el signo no cambia.'
+  en: 'First move everything to one side: $x^2 - x - 6 \ge 0$. First solve the equation set equal to zero:
+    its solutions split the line into pieces where the sign does not change.'
+- es: Las raíces son $-2$ y $3$. Prueba un número de cada intervalo para ver el signo.
+  en: The roots are $-2$ and $3$. Test a number from each interval to see the sign.
+explicacion:
+  es: 'Primero se pasa todo a un miembro: $x^2 - x - 6 \ge 0$. Es una [[inecuacion-de-segundo-grado|inecuación
+    de segundo grado]]. Las soluciones de $x^2 - x - 6 = 0$ son $-2$ y $3$ ($x = \dfrac{1 \pm \sqrt{25}}{2}
+    = \dfrac{1 \pm 5}{2}$). Como el coeficiente de $x^2$ es positivo, la expresión es positiva fuera de
+    las raíces y negativa entre ellas. Se pide que sea positiva o cero: fuera de las raíces. Los extremos
+    entran porque la desigualdad no es estricta: $(-\infty, -2] \cup [3, +\infty)$.'
+  en: 'First move everything to one side: $x^2 - x - 6 \ge 0$. It is a [[inecuacion-de-segundo-grado|quadratic
+    inequality]]. The solutions of $x^2 - x - 6 = 0$ are $-2$ and $3$ ($x = \dfrac{1 \pm \sqrt{25}}{2}
+    = \dfrac{1 \pm 5}{2}$). Since the coefficient of $x^2$ is positive, the expression is positive outside
+    the roots and negative between them. It has to be positive or zero: outside the roots. The endpoints
+    are included because the inequality is not strict: $(-\infty, -2] \cup [3, +\infty)$.'

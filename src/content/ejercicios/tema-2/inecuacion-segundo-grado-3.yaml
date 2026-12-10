@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuacion-de-segundo-grado
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación: $-x^2 + 4x + 5 \ge 0$'
+  en: 'Solve the inequality: $-x^2 + 4x + 5 \ge 0$'
+respuesta:
+  intervalo: '[-1; 5]'
+pistas:
+- es: 'Resuelve primero la ecuación igualando a cero: sus soluciones parten la recta en trozos donde el
+    signo no cambia.'
+  en: 'First solve the equation set equal to zero: its solutions split the line into pieces where the
+    sign does not change.'
+- es: Las raíces son $-1$ y $5$. Prueba un número de cada intervalo para ver el signo.
+  en: The roots are $-1$ and $5$. Test a number from each interval to see the sign.
+explicacion:
+  es: 'Es una [[inecuacion-de-segundo-grado|inecuación de segundo grado]]. Las soluciones de $-x^2 + 4x
+    + 5 = 0$ son $-1$ y $5$ ($x = \dfrac{-4 \pm \sqrt{36}}{-2} = \dfrac{-4 \pm 6}{-2}$). Como el coeficiente
+    de $x^2$ es negativo, la expresión es negativa fuera de las raíces y positiva entre ellas. Se pide
+    que sea positiva o cero: entre las raíces. Los extremos entran porque la desigualdad no es estricta:
+    $[-1, 5]$.'
+  en: 'It is a [[inecuacion-de-segundo-grado|quadratic inequality]]. The solutions of $-x^2 + 4x + 5 =
+    0$ are $-1$ and $5$ ($x = \dfrac{-4 \pm \sqrt{36}}{-2} = \dfrac{-4 \pm 6}{-2}$). Since the coefficient
+    of $x^2$ is negative, the expression is negative outside the roots and positive between them. It has
+    to be positive or zero: between the roots. The endpoints are included because the inequality is not
+    strict: $[-1, 5]$.'

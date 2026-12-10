@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-bicuadrada
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $4x^4 - 17x^2 + 4 = 0$'
+  en: 'Solve: $4x^4 - 17x^2 + 4 = 0$'
+respuesta:
+  soluciones:
+  - '-2'
+  - -1/2
+  - 1/2
+  - '2'
+pistas:
+- es: 'Solo aparecen $x^4$, $x^2$ y números: haz el cambio $t = x^2$.'
+  en: 'Only $x^4$, $x^2$ and numbers appear: substitute $t = x^2$.'
+- es: Queda $4t^2 - 17t + 4 = 0$, con soluciones $t = \dfrac{1}{4}$ y $t = 4$. Ahora deshaz el cambio.
+  en: You get $4t^2 - 17t + 4 = 0$, with solutions $t = \dfrac{1}{4}$ and $t = 4$. Now undo the substitution.
+explicacion:
+  es: 'Es una [[ecuacion-bicuadrada|ecuación bicuadrada]]. Con $t = x^2$ queda $4t^2 - 17t + 4 = 0$, de
+    [[ecuacion-de-segundo-grado|segundo grado]]: $t = \dfrac{17 \pm \sqrt{225}}{8} = \dfrac{17 \pm 15}{8}$,
+    es decir, $t = \dfrac{1}{4}$ y $t = 4$. Al deshacer el cambio, $x^2 = \dfrac{1}{4}$ da $x = \pm \dfrac{1}{2}$
+    y $x^2 = 4$ da $x = \pm 2$. Soluciones: $-2$, $-\dfrac{1}{2}$, $\dfrac{1}{2}$ y $2$.'
+  en: 'It is a [[ecuacion-bicuadrada|biquadratic equation]]. With $t = x^2$ you get $4t^2 - 17t + 4 =
+    0$, a [[ecuacion-de-segundo-grado|quadratic]]: $t = \dfrac{17 \pm \sqrt{225}}{8} = \dfrac{17 \pm 15}{8}$,
+    that is, $t = \dfrac{1}{4}$ and $t = 4$. Undoing the substitution, $x^2 = \dfrac{1}{4}$ gives $x =
+    \pm \dfrac{1}{2}$ and $x^2 = 4$ gives $x = \pm 2$. Solutions: $-2$, $-\dfrac{1}{2}$, $\dfrac{1}{2}$
+    and $2$.'

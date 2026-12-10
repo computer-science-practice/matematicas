@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- expresion-algebraica
+enunciado:
+  es: 'Simplifica: $3(x^2 + 2) - (x^2 - x + 6)$'
+  en: 'Simplify: $3(x^2 + 2) - (x^2 - x + 6)$'
+respuesta:
+  valor: 2x^2 + x
+variables:
+- x
+forma: expandida
+pistas:
+- es: 'Quita los paréntesis (cuidado con el signo de delante) y junta los términos semejantes: los que
+    tienen la misma potencia de $x$.'
+  en: 'Remove the brackets (careful with the sign in front) and combine like terms: those with the same
+    power of $x$.'
+explicacion:
+  es: 'Se quitan paréntesis con la propiedad distributiva y se suman los términos semejantes de la [[expresion-algebraica|expresión]]:
+    queda $2x^2 + x$.'
+  en: 'Remove the brackets with the distributive property and add the like terms of the [[expresion-algebraica|expression]]:
+    $2x^2 + x$.'

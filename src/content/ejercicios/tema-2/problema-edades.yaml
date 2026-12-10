@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-primer-grado
+- ecuacion
+enunciado:
+  es: Una madre tiene $36$ años y su hijo $8$. ¿Dentro de cuántos años la edad de la madre será el triple
+    de la del hijo?
+  en: A mother is $36$ and her son is $8$. In how many years will the mother be three times as old as
+    her son?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si pasan $x$ años, la madre tendrá $36 + x$ y el hijo $8 + x$.
+  en: If $x$ years go by, the mother will be $36 + x$ and the son $8 + x$.
+- es: 'Se quitan los paréntesis y se simplifica cada miembro: $x + 36 = 3x + 24$.'
+  en: 'Remove the brackets and simplify each side: $x + 36 = 3x + 24$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se quitan los paréntesis y se simplifica
+    cada miembro: $x + 36 = 3x + 24$. Se agrupan las $x$ en un miembro y los números en el otro: $-2x
+    = -12$, así que $x = 6$. Comprueba el resultado en el enunciado.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Remove the brackets and simplify each side:
+    $x + 36 = 3x + 24$. Gather the $x$ terms on one side and the numbers on the other: $-2x = -12$, so
+    $x = 6$. Check the result against the statement.'

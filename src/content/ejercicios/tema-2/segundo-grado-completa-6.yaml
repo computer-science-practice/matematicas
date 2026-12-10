@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $2x^2 + 4x - 3 = 0$'
+  en: 'Solve: $2x^2 + 4x - 3 = 0$'
+respuesta:
+  soluciones:
+  - (-2 - raiz(10))/2
+  - (-2 + raiz(10))/2
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: $a = 2$, $b = 4$, $c = -3$, y $\Delta = 40$.
+  en: $a = 2$, $b = 4$, $c = -3$, and $\Delta = 40$.
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Con la fórmula general ($a = 2$,
+    $b = 4$, $c = -3$): $x = \dfrac{-4 \pm \sqrt{40}}{4} = \dfrac{-4 \pm 2\sqrt{10}}{4}$. Las soluciones
+    son $x = \dfrac{-2 - \sqrt{10}}{2}$ y $x = \dfrac{-2 + \sqrt{10}}{2}$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. With the quadratic formula ($a = 2$,
+    $b = 4$, $c = -3$): $x = \dfrac{-4 \pm \sqrt{40}}{4} = \dfrac{-4 \pm 2\sqrt{10}}{4}$. The solutions
+    are $x = \dfrac{-2 - \sqrt{10}}{2}$ and $x = \dfrac{-2 + \sqrt{10}}{2}$.'

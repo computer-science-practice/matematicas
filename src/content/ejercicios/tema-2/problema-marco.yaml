@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-segundo-grado
+- ecuacion
+enunciado:
+  es: Una foto de $10$ cm por $15$ cm se rodea de un marco del mismo ancho por todos lados, y el conjunto
+    ocupa $266$ cm². ¿Cuánto mide el ancho del marco, en cm?
+  en: A $10$ cm by $15$ cm photo is surrounded by a frame of equal width on every side, and the whole
+    thing covers $266$ cm². How wide is the frame, in cm?
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Con un ancho $x$, el conjunto mide $(10 + 2x)$ por $(15 + 2x)$: $(10 + 2x)(15 + 2x) = 266$, es
+    decir, $4x^2 + 50x - 116 = 0$.'
+  en: 'With width $x$, the whole thing is $(10 + 2x)$ by $(15 + 2x)$: $(10 + 2x)(15 + 2x) = 266$, that
+    is, $4x^2 + 50x - 116 = 0$.'
+- es: Resuelve la ecuación de segundo grado y quédate con la solución que tiene sentido en el problema.
+  en: Solve the quadratic equation and keep the solution that makes sense in the problem.
+explicacion:
+  es: 'Con un ancho $x$, el conjunto mide $(10 + 2x)$ por $(15 + 2x)$: $(10 + 2x)(15 + 2x) = 266$, es
+    decir, $4x^2 + 50x - 116 = 0$. Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]], $4x^2
+    + 50x - 116 = 0$: $x = \dfrac{-50 \pm \sqrt{4356}}{8} = \dfrac{-50 \pm 66}{8}$, con soluciones $x
+    = -\dfrac{29}{2}$ y $x = 2$. La solución negativa no sirve para una medida, una edad o un número positivo,
+    así que la respuesta es $2$.'
+  en: 'With width $x$, the whole thing is $(10 + 2x)$ by $(15 + 2x)$: $(10 + 2x)(15 + 2x) = 266$, that
+    is, $4x^2 + 50x - 116 = 0$. It is a [[ecuacion-de-segundo-grado|quadratic equation]], $4x^2 + 50x
+    - 116 = 0$: $x = \dfrac{-50 \pm \sqrt{4356}}{8} = \dfrac{-50 \pm 66}{8}$, with solutions $x = -\dfrac{29}{2}$
+    and $x = 2$. The negative solution is no good for a length, an age or a positive number, so the answer
+    is $2$.'

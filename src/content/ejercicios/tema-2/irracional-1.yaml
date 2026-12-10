@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-irracional
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $\sqrt{x + 7} = x + 1$'
+  en: 'Solve: $\sqrt{x + 7} = x + 1$'
+respuesta:
+  soluciones:
+  - '2'
+pistas:
+- es: 'La raíz ya está aislada: eleva los dos miembros al cuadrado.'
+  en: 'The root is already isolated: square both sides.'
+- es: Queda $x^2 + x - 6 = 0$. No olvides comprobar cada solución en la ecuación original.
+  en: You get $x^2 + x - 6 = 0$. Do not forget to check each solution in the original equation.
+explicacion:
+  es: 'Es una [[ecuacion-irracional|ecuación irracional]]. Al elevar al cuadrado, $x + 7 = (x + 1)^2$,
+    que queda $x^2 + x - 6 = 0$, con soluciones $x = -3$ y $x = 2$. Hay que comprobarlas en la original:
+    con $x = 2$ sí se cumple y con $x = -3$ no (el miembro de la derecha sale negativo). Solución: $x
+    = 2$.'
+  en: 'It is a [[ecuacion-irracional|radical equation]]. Squaring, $x + 7 = (x + 1)^2$, which becomes
+    $x^2 + x - 6 = 0$, with solutions $x = -3$ and $x = 2$. They must be checked in the original: $x =
+    2$ works and $x = -3$ does not (the right-hand side comes out negative). Solution: $x = 2$.'

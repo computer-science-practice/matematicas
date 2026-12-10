@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-segundo-grado
+- expresion-algebraica
+enunciado:
+  es: 'Resuelve: $x^2 - 7x = 0$'
+  en: 'Solve: $x^2 - 7x = 0$'
+respuesta:
+  soluciones:
+  - '0'
+  - '7'
+pistas:
+- es: 'Falta el término independiente: saca factor común $x$.'
+  en: 'There is no constant term: take out the common factor $x$.'
+- es: $x^2 - 7x = x(x - 7)$. Un producto vale $0$ si alguno de sus factores vale $0$.
+  en: $x^2 - 7x = x(x - 7)$. A product is $0$ if one of its factors is $0$.
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]] sin término independiente. Se saca
+    factor común: $x(x - 7) = 0$. O bien $x = 0$, o bien $x - 7 = 0$, que da $x = 7$. Dividir entre $x$
+    perdería la solución $x = 0$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]] with no constant term. Take out the common
+    factor: $x(x - 7) = 0$. Either $x = 0$ or $x - 7 = 0$, which gives $x = 7$. Dividing by $x$ would
+    lose the solution $x = 0$.'

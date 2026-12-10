@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $3(x - 2) = 2x + 5$'
+  en: 'Solve: $3(x - 2) = 2x + 5$'
+respuesta:
+  valor: '11'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita los paréntesis y deja las $x$ en un miembro y los números en el otro.
+  en: Remove the brackets and leave the $x$ terms on one side and the numbers on the other.
+- es: 'Se quitan los paréntesis y se simplifica cada miembro: $3x - 6 = 2x + 5$.'
+  en: 'Remove the brackets and simplify each side: $3x - 6 = 2x + 5$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se quitan los paréntesis y se simplifica
+    cada miembro: $3x - 6 = 2x + 5$. Se despeja la $x$: $x = 11$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Remove the brackets and simplify each side:
+    $3x - 6 = 2x + 5$. Solve for $x$: $x = 11$.'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-primer-grado
+- ecuacion
+enunciado:
+  es: Dos ciudades están a $300$ km. De cada una sale a la vez un coche hacia la otra, uno a $70$ km/h
+    y otro a $80$ km/h. ¿Cuántas horas tardan en cruzarse?
+  en: Two cities are $300$ km apart. A car leaves each one at the same time towards the other, one at
+    $70$ km/h and the other at $80$ km/h. How many hours until they pass each other?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: En $x$ horas, uno recorre $70x$ km y el otro $80x$ km; entre los dos, la distancia total.
+  en: In $x$ hours, one covers $70x$ km and the other $80x$ km; together, the whole distance.
+- es: 'Se simplifica cada miembro: $150x = 300$.'
+  en: 'Simplify each side: $150x = 300$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se simplifica cada miembro: $150x
+    = 300$. Se despeja la $x$: $x = 2$. Comprueba el resultado en el enunciado.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Simplify each side: $150x = 300$. Solve for
+    $x$: $x = 2$. Check the result against the statement.'

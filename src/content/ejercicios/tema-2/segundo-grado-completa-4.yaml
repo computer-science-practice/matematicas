@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $4x^2 + 4x + 1 = 0$'
+  en: 'Solve: $4x^2 + 4x + 1 = 0$'
+respuesta:
+  soluciones:
+  - -1/2
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: $a = 4$, $b = 4$, $c = 1$, y $\Delta = 0$.
+  en: $a = 4$, $b = 4$, $c = 1$, and $\Delta = 0$.
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Con la fórmula general ($a = 4$,
+    $b = 4$, $c = 1$), el [[discriminante]] vale $0$: $x = \dfrac{-4 \pm \sqrt{0}}{8} = -\dfrac{1}{2}$,
+    una solución doble.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. With the quadratic formula ($a = 4$,
+    $b = 4$, $c = 1$), the [[discriminante|discriminant]] is $0$: $x = \dfrac{-4 \pm \sqrt{0}}{8} = -\dfrac{1}{2}$,
+    a double solution.'

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- inecuacion-de-segundo-grado
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación: $-x^2 + 4x - 4 < 0$'
+  en: 'Solve the inequality: $-x^2 + 4x - 4 < 0$'
+respuesta:
+  intervalo: (-inf; 2) U (2; inf)
+pistas:
+- es: 'Resuelve primero la ecuación igualando a cero: sus soluciones parten la recta en trozos donde el
+    signo no cambia.'
+  en: 'First solve the equation set equal to zero: its solutions split the line into pieces where the
+    sign does not change.'
+- es: $-x^2 + 4x - 4 = 0$ tiene una sola solución, $x = 2$.
+  en: $-x^2 + 4x - 4 = 0$ has a single solution, $x = 2$.
+explicacion:
+  es: 'Es una [[inecuacion-de-segundo-grado|inecuación de segundo grado]]. $-x^2 + 4x - 4 = 0$ tiene una
+    solución doble, $x = 2$, así que la expresión tiene siempre el signo de $a$ (negativo) y solo vale
+    $0$ en $2$. Se pide que sea negativa: se cumple para todo $x$ salvo la raíz, donde vale $0$. Solución:
+    $(-\infty, 2) \cup (2, +\infty)$.'
+  en: 'It is a [[inecuacion-de-segundo-grado|quadratic inequality]]. $-x^2 + 4x - 4 = 0$ has a double
+    solution, $x = 2$, so the expression always has the sign of $a$ (negative) and is only $0$ at $2$.
+    It has to be negative: it holds for every $x$ except the root, where it is $0$. Solution: $(-\infty,
+    2) \cup (2, +\infty)$.'

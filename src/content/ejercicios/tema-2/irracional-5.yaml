@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-irracional
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $\sqrt{x + 10} = x - 2$'
+  en: 'Solve: $\sqrt{x + 10} = x - 2$'
+respuesta:
+  soluciones:
+  - '6'
+pistas:
+- es: 'La raíz ya está aislada: eleva los dos miembros al cuadrado.'
+  en: 'The root is already isolated: square both sides.'
+- es: Queda $x^2 - 5x - 6 = 0$. No olvides comprobar cada solución en la ecuación original.
+  en: You get $x^2 - 5x - 6 = 0$. Do not forget to check each solution in the original equation.
+explicacion:
+  es: 'Es una [[ecuacion-irracional|ecuación irracional]]. Al elevar al cuadrado, $x + 10 = (x - 2)^2$,
+    que queda $x^2 - 5x - 6 = 0$, con soluciones $x = -1$ y $x = 6$. Hay que comprobarlas en la original:
+    con $x = 6$ sí se cumple y con $x = -1$ no (el miembro de la derecha sale negativo). Solución: $x
+    = 6$.'
+  en: 'It is a [[ecuacion-irracional|radical equation]]. Squaring, $x + 10 = (x - 2)^2$, which becomes
+    $x^2 - 5x - 6 = 0$, with solutions $x = -1$ and $x = 6$. They must be checked in the original: $x
+    = 6$ works and $x = -1$ does not (the right-hand side comes out negative). Solution: $x = 6$.'

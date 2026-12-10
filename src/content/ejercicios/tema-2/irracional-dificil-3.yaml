@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-irracional
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $\sqrt{2x + 6} - 3 = x - 4$'
+  en: 'Solve: $\sqrt{2x + 6} - 3 = x - 4$'
+respuesta:
+  soluciones:
+  - '5'
+pistas:
+- es: Aísla la raíz en un miembro y eleva los dos miembros al cuadrado.
+  en: Isolate the root on one side and square both sides.
+- es: Queda $x^2 - 4x - 5 = 0$. No olvides comprobar cada solución en la ecuación original.
+  en: You get $x^2 - 4x - 5 = 0$. Do not forget to check each solution in the original equation.
+explicacion:
+  es: 'Es una [[ecuacion-irracional|ecuación irracional]]. Se aísla la raíz: $\sqrt{2x + 6} = x - 1$.
+    Al elevar al cuadrado, $2x + 6 = (x - 1)^2$, que queda $x^2 - 4x - 5 = 0$, con soluciones $x = -1$
+    y $x = 5$. Hay que comprobarlas en la original: con $x = 5$ sí se cumple y con $x = -1$ no (el miembro
+    de la derecha sale negativo). Solución: $x = 5$.'
+  en: 'It is a [[ecuacion-irracional|radical equation]]. Isolate the root: $\sqrt{2x + 6} = x - 1$. Squaring,
+    $2x + 6 = (x - 1)^2$, which becomes $x^2 - 4x - 5 = 0$, with solutions $x = -1$ and $x = 5$. They
+    must be checked in the original: $x = 5$ works and $x = -1$ does not (the right-hand side comes out
+    negative). Solution: $x = 5$.'

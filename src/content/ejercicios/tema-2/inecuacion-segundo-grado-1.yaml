@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuacion-de-segundo-grado
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación: $x^2 - 5x + 6 < 0$'
+  en: 'Solve the inequality: $x^2 - 5x + 6 < 0$'
+respuesta:
+  intervalo: (2; 3)
+pistas:
+- es: 'Resuelve primero la ecuación igualando a cero: sus soluciones parten la recta en trozos donde el
+    signo no cambia.'
+  en: 'First solve the equation set equal to zero: its solutions split the line into pieces where the
+    sign does not change.'
+- es: Las raíces son $2$ y $3$. Prueba un número de cada intervalo para ver el signo.
+  en: The roots are $2$ and $3$. Test a number from each interval to see the sign.
+explicacion:
+  es: 'Es una [[inecuacion-de-segundo-grado|inecuación de segundo grado]]. Las soluciones de $x^2 - 5x
+    + 6 = 0$ son $2$ y $3$ ($x = \dfrac{5 \pm \sqrt{1}}{2} = \dfrac{5 \pm 1}{2}$). Como el coeficiente
+    de $x^2$ es positivo, la expresión es positiva fuera de las raíces y negativa entre ellas. Se pide
+    que sea negativa: entre las raíces. Los extremos quedan fuera porque la desigualdad es estricta: $(2,
+    3)$.'
+  en: 'It is a [[inecuacion-de-segundo-grado|quadratic inequality]]. The solutions of $x^2 - 5x + 6 =
+    0$ are $2$ and $3$ ($x = \dfrac{5 \pm \sqrt{1}}{2} = \dfrac{5 \pm 1}{2}$). Since the coefficient of
+    $x^2$ is positive, the expression is positive outside the roots and negative between them. It has
+    to be negative: between the roots. The endpoints are left out because the inequality is strict: $(2,
+    3)$.'

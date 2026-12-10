@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-primer-grado
+- ecuacion
+enunciado:
+  es: Un rectángulo tiene $54$ cm de perímetro y su base mide $3$ cm más que el doble de la altura. ¿Cuánto
+    mide la altura, en cm?
+  en: A rectangle has a perimeter of $54$ cm and its base is $3$ cm more than twice its height. How tall
+    is it, in cm?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si la altura es $x$, la base es $2x + 3$ y el perímetro, $2x + 2(2x + 3)$.
+  en: If the height is $x$, the base is $2x + 3$ and the perimeter is $2x + 2(2x + 3)$.
+- es: 'Se quitan los paréntesis y se simplifica cada miembro: $6x + 6 = 54$.'
+  en: 'Remove the brackets and simplify each side: $6x + 6 = 54$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se quitan los paréntesis y se simplifica
+    cada miembro: $6x + 6 = 54$. Se agrupan las $x$ en un miembro y los números en el otro: $6x = 48$,
+    así que $x = 8$. Comprueba el resultado en el enunciado.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Remove the brackets and simplify each side:
+    $6x + 6 = 54$. Gather the $x$ terms on one side and the numbers on the other: $6x = 48$, so $x = 8$.
+    Check the result against the statement.'

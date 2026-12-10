@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-racional
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{1}{x - 1} + \dfrac{1}{x + 1} = 1$'
+  en: 'Solve: $\dfrac{1}{x - 1} + \dfrac{1}{x + 1} = 1$'
+respuesta:
+  soluciones:
+  - 1 - raiz(2)
+  - 1 + raiz(2)
+pistas:
+- es: Multiplica los dos miembros por el mínimo común múltiplo de los denominadores, $(x - 1)(x + 1)$.
+  en: Multiply both sides by the least common multiple of the denominators, $(x - 1)(x + 1)$.
+- es: Queda $x^2 - 2x - 1 = 0$. Al final, descarta las soluciones que anulen algún denominador.
+  en: You get $x^2 - 2x - 1 = 0$. At the end, discard any solution that makes a denominator zero.
+explicacion:
+  es: Es una [[ecuacion-racional|ecuación racional]]. Al multiplicar por $(x - 1)(x + 1)$ y pasar todo
+    a un miembro queda $x^2 - 2x - 1 = 0$, con soluciones $x = 1 - \sqrt{2}$ y $x = 1 + \sqrt{2}$ ($x
+    = \dfrac{2 \pm \sqrt{8}}{2} = \dfrac{2 \pm 2\sqrt{2}}{2}$). Ninguna anula un denominador, así que
+    valen todas.
+  en: It is a [[ecuacion-racional|rational equation]]. Multiplying by $(x - 1)(x + 1)$ and moving everything
+    to one side gives $x^2 - 2x - 1 = 0$, with solutions $x = 1 - \sqrt{2}$ and $x = 1 + \sqrt{2}$ ($x
+    = \dfrac{2 \pm \sqrt{8}}{2} = \dfrac{2 \pm 2\sqrt{2}}{2}$). None of them makes a denominator zero,
+    so they are all valid.

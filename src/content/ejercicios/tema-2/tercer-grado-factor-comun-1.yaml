@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-segundo-grado
+- expresion-algebraica
+enunciado:
+  es: 'Resuelve: $x^3 - 5x^2 + 6x = 0$'
+  en: 'Solve: $x^3 - 5x^2 + 6x = 0$'
+respuesta:
+  soluciones:
+  - '0'
+  - '2'
+  - '3'
+pistas:
+- es: 'No hay término independiente: saca factor común $x$.'
+  en: 'There is no constant term: take out the common factor $x$.'
+- es: '$x(x^2 - 5x + 6) = 0$: o $x = 0$, o el paréntesis vale $0$.'
+  en: '$x(x^2 - 5x + 6) = 0$: either $x = 0$ or the bracket is $0$.'
+explicacion:
+  es: 'Se saca factor común ([[expresion-algebraica|expresiones algebraicas]]): $x(x^2 - 5x + 6) = 0$.
+    Un producto es $0$ si algún factor lo es: $x = 0$, o bien $x^2 - 5x + 6 = 0$, una [[ecuacion-de-segundo-grado|ecuación
+    de segundo grado]] con soluciones $x = 2$ y $x = 3$. En total, $0$, $2$ y $3$.'
+  en: 'Take out the common factor ([[expresion-algebraica|algebraic expressions]]): $x(x^2 - 5x + 6) =
+    0$. A product is $0$ if one factor is: $x = 0$, or $x^2 - 5x + 6 = 0$, a [[ecuacion-de-segundo-grado|quadratic
+    equation]] with solutions $x = 2$ and $x = 3$. Altogether, $0$, $2$ and $3$.'

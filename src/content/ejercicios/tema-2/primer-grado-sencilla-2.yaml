@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $5x + 2 = 2x + 14$'
+  en: 'Solve: $5x + 2 = 2x + 14$'
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Deja las $x$ en un miembro y los números en el otro.
+  en: Leave the $x$ terms on one side and the numbers on the other.
+- es: 'Se agrupan las $x$ en un miembro y los números en el otro: $3x = 12$.'
+  en: 'Gather the $x$ terms on one side and the numbers on the other: $3x = 12$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se agrupan las $x$ en un miembro
+    y los números en el otro: $3x = 12$, así que $x = 4$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Gather the $x$ terms on one side and the
+    numbers on the other: $3x = 12$, so $x = 4$.'

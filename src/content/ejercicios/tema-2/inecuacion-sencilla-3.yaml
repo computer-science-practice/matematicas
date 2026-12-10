@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- inecuacion
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación y escribe la solución como intervalo: $5x \ge 2x + 9$'
+  en: 'Solve the inequality and write the solution as an interval: $5x \ge 2x + 9$'
+respuesta:
+  intervalo: '[3; inf)'
+pistas:
+- es: 'Se resuelve como una ecuación, con una diferencia: al multiplicar o dividir por un negativo, la
+    desigualdad cambia de sentido.'
+  en: 'Solve it like an equation, with one difference: multiplying or dividing by a negative number flips
+    the inequality.'
+- es: 'Agrupando: $3x \ge 9$.'
+  en: 'Grouping: $3x \ge 9$.'
+explicacion:
+  es: 'Es una [[inecuacion]] de primer grado. Agrupando: $3x \ge 9$. Al dividir entre $3$, positivo, queda
+    $x \ge 3$. La solución es el intervalo $[3, +\infty)$, cerrado en $3$.'
+  en: 'It is a linear [[inecuacion|inequality]]. Grouping: $3x \ge 9$. Dividing by $3$, which is positive,
+    gives $x \ge 3$. The solution is the interval $[3, +\infty)$, closed at $3$.'

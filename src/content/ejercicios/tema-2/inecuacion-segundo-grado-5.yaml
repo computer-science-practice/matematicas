@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuacion-de-segundo-grado
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación: $2x^2 - 3x - 2 \le 0$'
+  en: 'Solve the inequality: $2x^2 - 3x - 2 \le 0$'
+respuesta:
+  intervalo: '[-1/2; 2]'
+pistas:
+- es: 'Resuelve primero la ecuación igualando a cero: sus soluciones parten la recta en trozos donde el
+    signo no cambia.'
+  en: 'First solve the equation set equal to zero: its solutions split the line into pieces where the
+    sign does not change.'
+- es: Las raíces son $-\dfrac{1}{2}$ y $2$. Prueba un número de cada intervalo para ver el signo.
+  en: The roots are $-\dfrac{1}{2}$ and $2$. Test a number from each interval to see the sign.
+explicacion:
+  es: 'Es una [[inecuacion-de-segundo-grado|inecuación de segundo grado]]. Las soluciones de $2x^2 - 3x
+    - 2 = 0$ son $-\dfrac{1}{2}$ y $2$ ($x = \dfrac{3 \pm \sqrt{25}}{4} = \dfrac{3 \pm 5}{4}$). Como el
+    coeficiente de $x^2$ es positivo, la expresión es positiva fuera de las raíces y negativa entre ellas.
+    Se pide que sea negativa o cero: entre las raíces. Los extremos entran porque la desigualdad no es
+    estricta: $[-\dfrac{1}{2}, 2]$.'
+  en: 'It is a [[inecuacion-de-segundo-grado|quadratic inequality]]. The solutions of $2x^2 - 3x - 2 =
+    0$ are $-\dfrac{1}{2}$ and $2$ ($x = \dfrac{3 \pm \sqrt{25}}{4} = \dfrac{3 \pm 5}{4}$). Since the
+    coefficient of $x^2$ is positive, the expression is positive outside the roots and negative between
+    them. It has to be negative or zero: between the roots. The endpoints are included because the inequality
+    is not strict: $[-\dfrac{1}{2}, 2]$.'

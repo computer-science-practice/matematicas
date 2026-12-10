@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-segundo-grado
+- ecuacion
+enunciado:
+  es: El producto de dos números naturales consecutivos es $132$. ¿Cuál es el menor?
+  en: The product of two consecutive natural numbers is $132$. Which is the smaller one?
+respuesta:
+  valor: '11'
+pistas:
+- es: 'Si el menor es $x$, el otro es $x + 1$: $x(x + 1) = 132$.'
+  en: 'If the smaller is $x$, the other is $x + 1$: $x(x + 1) = 132$.'
+- es: Resuelve la ecuación de segundo grado y quédate con la solución que tiene sentido en el problema.
+  en: Solve the quadratic equation and keep the solution that makes sense in the problem.
+explicacion:
+  es: 'Si el menor es $x$, el otro es $x + 1$: $x(x + 1) = 132$. Es una [[ecuacion-de-segundo-grado|ecuación
+    de segundo grado]], $x^2 + x - 132 = 0$: $x = \dfrac{-1 \pm \sqrt{529}}{2} = \dfrac{-1 \pm 23}{2}$,
+    con soluciones $x = -12$ y $x = 11$. La solución negativa no sirve para una medida, una edad o un
+    número positivo, así que la respuesta es $11$.'
+  en: 'If the smaller is $x$, the other is $x + 1$: $x(x + 1) = 132$. It is a [[ecuacion-de-segundo-grado|quadratic
+    equation]], $x^2 + x - 132 = 0$: $x = \dfrac{-1 \pm \sqrt{529}}{2} = \dfrac{-1 \pm 23}{2}$, with solutions
+    $x = -12$ and $x = 11$. The negative solution is no good for a length, an age or a positive number,
+    so the answer is $11$.'

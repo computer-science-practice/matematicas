@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-racional
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{2}{x} - \dfrac{1}{x - 2} = -1$'
+  en: 'Solve: $\dfrac{2}{x} - \dfrac{1}{x - 2} = -1$'
+respuesta:
+  soluciones:
+  - (1 - raiz(17))/2
+  - (1 + raiz(17))/2
+pistas:
+- es: Multiplica los dos miembros por el mínimo común múltiplo de los denominadores, $x(x - 2)$.
+  en: Multiply both sides by the least common multiple of the denominators, $x(x - 2)$.
+- es: Queda $x^2 - x - 4 = 0$. Al final, descarta las soluciones que anulen algún denominador.
+  en: You get $x^2 - x - 4 = 0$. At the end, discard any solution that makes a denominator zero.
+explicacion:
+  es: Es una [[ecuacion-racional|ecuación racional]]. Al multiplicar por $x(x - 2)$ y pasar todo a un
+    miembro queda $x^2 - x - 4 = 0$, con soluciones $x = \dfrac{1 - \sqrt{17}}{2}$ y $x = \dfrac{1 + \sqrt{17}}{2}$
+    ($x = \dfrac{1 \pm \sqrt{17}}{2}$). Ninguna anula un denominador, así que valen todas.
+  en: It is a [[ecuacion-racional|rational equation]]. Multiplying by $x(x - 2)$ and moving everything
+    to one side gives $x^2 - x - 4 = 0$, with solutions $x = \dfrac{1 - \sqrt{17}}{2}$ and $x = \dfrac{1
+    + \sqrt{17}}{2}$ ($x = \dfrac{1 \pm \sqrt{17}}{2}$). None of them makes a denominator zero, so they
+    are all valid.

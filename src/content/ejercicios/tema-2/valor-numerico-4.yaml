@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- expresion-algebraica
+enunciado:
+  es: Calcula el valor numérico de $-x^2 + xy$ para $x = 3$ y $y = 2$.
+  en: Find the value of $-x^2 + xy$ when $x = 3$ and $y = 2$.
+respuesta:
+  valor: '-3'
+pistas:
+- es: Sustituye cada letra por su valor, entre paréntesis si es negativo, y opera con la jerarquía de
+    siempre.
+  en: Replace each letter by its value, in brackets if it is negative, and work it out with the usual
+    order of operations.
+explicacion:
+  es: 'El valor numérico de la [[expresion-algebraica|expresión]] se obtiene sustituyendo: $-3^2 + 3 \cdot
+    2 = -9 + 6 = -3$. Los paréntesis evitan errores de signo con los negativos.'
+  en: 'The value of the [[expresion-algebraica|expression]] comes from substituting: $-3^2 + 3 \cdot 2
+    = -9 + 6 = -3$. Brackets avoid sign mistakes with negative values.'

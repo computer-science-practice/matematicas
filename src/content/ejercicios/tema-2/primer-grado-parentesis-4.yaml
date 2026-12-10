@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $-2(3x - 1) = 4x - 8$'
+  en: 'Solve: $-2(3x - 1) = 4x - 8$'
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita los paréntesis y deja las $x$ en un miembro y los números en el otro.
+  en: Remove the brackets and leave the $x$ terms on one side and the numbers on the other.
+- es: 'Se quitan los paréntesis y se simplifica cada miembro: $-6x + 2 = 4x - 8$.'
+  en: 'Remove the brackets and simplify each side: $-6x + 2 = 4x - 8$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se quitan los paréntesis y se simplifica
+    cada miembro: $-6x + 2 = 4x - 8$. Se agrupan las $x$ en un miembro y los números en el otro: $-10x
+    = -10$, así que $x = 1$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Remove the brackets and simplify each side:
+    $-6x + 2 = 4x - 8$. Gather the $x$ terms on one side and the numbers on the other: $-10x = -10$, so
+    $x = 1$.'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-segundo-grado
+- ecuacion
+enunciado:
+  es: Si al cuadrado de un número positivo se le suma su triple, se obtiene $70$. ¿Qué número es?
+  en: Adding three times a positive number to its square gives $70$. What is the number?
+respuesta:
+  valor: '7'
+pistas:
+- es: 'Si el número es $x$: $x^2 + 3x = 70$.'
+  en: 'If the number is $x$: $x^2 + 3x = 70$.'
+- es: Resuelve la ecuación de segundo grado y quédate con la solución que tiene sentido en el problema.
+  en: Solve the quadratic equation and keep the solution that makes sense in the problem.
+explicacion:
+  es: 'Si el número es $x$: $x^2 + 3x = 70$. Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]],
+    $x^2 + 3x - 70 = 0$: $x = \dfrac{-3 \pm \sqrt{289}}{2} = \dfrac{-3 \pm 17}{2}$, con soluciones $x
+    = -10$ y $x = 7$. La solución negativa no sirve para una medida, una edad o un número positivo, así
+    que la respuesta es $7$.'
+  en: 'If the number is $x$: $x^2 + 3x = 70$. It is a [[ecuacion-de-segundo-grado|quadratic equation]],
+    $x^2 + 3x - 70 = 0$: $x = \dfrac{-3 \pm \sqrt{289}}{2} = \dfrac{-3 \pm 17}{2}$, with solutions $x
+    = -10$ and $x = 7$. The negative solution is no good for a length, an age or a positive number, so
+    the answer is $7$.'

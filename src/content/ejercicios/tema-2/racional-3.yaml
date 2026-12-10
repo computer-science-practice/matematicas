@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-racional
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{6}{x} - \dfrac{1}{x + 1} = 1$'
+  en: 'Solve: $\dfrac{6}{x} - \dfrac{1}{x + 1} = 1$'
+respuesta:
+  soluciones:
+  - 2 - raiz(10)
+  - 2 + raiz(10)
+pistas:
+- es: Multiplica los dos miembros por el mínimo común múltiplo de los denominadores, $x(x + 1)$.
+  en: Multiply both sides by the least common multiple of the denominators, $x(x + 1)$.
+- es: Queda $x^2 - 4x - 6 = 0$. Al final, descarta las soluciones que anulen algún denominador.
+  en: You get $x^2 - 4x - 6 = 0$. At the end, discard any solution that makes a denominator zero.
+explicacion:
+  es: Es una [[ecuacion-racional|ecuación racional]]. Al multiplicar por $x(x + 1)$ y pasar todo a un
+    miembro queda $x^2 - 4x - 6 = 0$, con soluciones $x = 2 - \sqrt{10}$ y $x = 2 + \sqrt{10}$ ($x = \dfrac{4
+    \pm \sqrt{40}}{2} = \dfrac{4 \pm 2\sqrt{10}}{2}$). Ninguna anula un denominador, así que valen todas.
+  en: It is a [[ecuacion-racional|rational equation]]. Multiplying by $x(x + 1)$ and moving everything
+    to one side gives $x^2 - 4x - 6 = 0$, with solutions $x = 2 - \sqrt{10}$ and $x = 2 + \sqrt{10}$ ($x
+    = \dfrac{4 \pm \sqrt{40}}{2} = \dfrac{4 \pm 2\sqrt{10}}{2}$). None of them makes a denominator zero,
+    so they are all valid.

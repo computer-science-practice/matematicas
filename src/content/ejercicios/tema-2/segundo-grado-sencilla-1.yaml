@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^2 - 7x + 12 = 0$'
+  en: 'Solve: $x^2 - 7x + 12 = 0$'
+respuesta:
+  soluciones:
+  - '3'
+  - '4'
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: $a = 1$, $b = -7$, $c = 12$, y $\Delta = 1$.
+  en: $a = 1$, $b = -7$, $c = 12$, and $\Delta = 1$.
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Con la fórmula general ($a = 1$,
+    $b = -7$, $c = 12$): $x = \dfrac{7 \pm \sqrt{1}}{2} = \dfrac{7 \pm 1}{2}$. Las soluciones son $x =
+    3$ y $x = 4$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. With the quadratic formula ($a = 1$,
+    $b = -7$, $c = 12$): $x = \dfrac{7 \pm \sqrt{1}}{2} = \dfrac{7 \pm 1}{2}$. The solutions are $x =
+    3$ and $x = 4$.'

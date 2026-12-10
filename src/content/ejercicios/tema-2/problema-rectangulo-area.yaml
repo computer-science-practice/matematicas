@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-segundo-grado
+- ecuacion
+enunciado:
+  es: Un rectángulo tiene $40$ m² de área y su base mide $3$ m más que la altura. ¿Cuánto mide la altura,
+    en m?
+  en: A rectangle has an area of $40$ m² and its base is $3$ m longer than its height. How tall is it,
+    in m?
+respuesta:
+  valor: '5'
+pistas:
+- es: 'Si la altura es $x$, la base es $x + 3$: $x(x + 3) = 40$.'
+  en: 'If the height is $x$, the base is $x + 3$: $x(x + 3) = 40$.'
+- es: Resuelve la ecuación de segundo grado y quédate con la solución que tiene sentido en el problema.
+  en: Solve the quadratic equation and keep the solution that makes sense in the problem.
+explicacion:
+  es: 'Si la altura es $x$, la base es $x + 3$: $x(x + 3) = 40$. Es una [[ecuacion-de-segundo-grado|ecuación
+    de segundo grado]], $x^2 + 3x - 40 = 0$: $x = \dfrac{-3 \pm \sqrt{169}}{2} = \dfrac{-3 \pm 13}{2}$,
+    con soluciones $x = -8$ y $x = 5$. La solución negativa no sirve para una medida, una edad o un número
+    positivo, así que la respuesta es $5$.'
+  en: 'If the height is $x$, the base is $x + 3$: $x(x + 3) = 40$. It is a [[ecuacion-de-segundo-grado|quadratic
+    equation]], $x^2 + 3x - 40 = 0$: $x = \dfrac{-3 \pm \sqrt{169}}{2} = \dfrac{-3 \pm 13}{2}$, with solutions
+    $x = -8$ and $x = 5$. The negative solution is no good for a length, an age or a positive number,
+    so the answer is $5$.'

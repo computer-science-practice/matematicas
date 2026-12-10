@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- inecuacion
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación y escribe la solución como intervalo: $-2x < 10$'
+  en: 'Solve the inequality and write the solution as an interval: $-2x < 10$'
+respuesta:
+  intervalo: (-5; inf)
+pistas:
+- es: 'Se resuelve como una ecuación, con una diferencia: al multiplicar o dividir por un negativo, la
+    desigualdad cambia de sentido.'
+  en: 'Solve it like an equation, with one difference: multiplying or dividing by a negative number flips
+    the inequality.'
+- es: 'Agrupando: $-2x < 10$.'
+  en: 'Grouping: $-2x < 10$.'
+explicacion:
+  es: 'Es una [[inecuacion]] de primer grado. Agrupando: $-2x < 10$. Al dividir entre $-2$, negativo,
+    la desigualdad cambia de sentido: $x > -5$. La solución es el intervalo $(-5, +\infty)$, abierto en
+    $-5$.'
+  en: 'It is a linear [[inecuacion|inequality]]. Grouping: $-2x < 10$. Dividing by $-2$, which is negative,
+    flips the inequality: $x > -5$. The solution is the interval $(-5, +\infty)$, open at $-5$.'

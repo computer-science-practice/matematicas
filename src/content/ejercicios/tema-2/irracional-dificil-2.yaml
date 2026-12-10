@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-irracional
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $2\sqrt{x + 4} = x + 4$'
+  en: 'Solve: $2\sqrt{x + 4} = x + 4$'
+respuesta:
+  soluciones:
+  - '-4'
+  - '0'
+pistas:
+- es: 'La raíz ya está aislada: eleva los dos miembros al cuadrado.'
+  en: 'The root is already isolated: square both sides.'
+- es: Queda $x^2 + 4x = 0$. No olvides comprobar cada solución en la ecuación original.
+  en: You get $x^2 + 4x = 0$. Do not forget to check each solution in the original equation.
+explicacion:
+  es: 'Es una [[ecuacion-irracional|ecuación irracional]]. Al elevar al cuadrado, $4(x + 4) = (x + 4)^2$,
+    que queda $x^2 + 4x = 0$, con soluciones $x = -4$ y $x = 0$. Hay que comprobarlas en la original:
+    con $x = -4$ sí se cumple y con $x = 0$ sí se cumple. Solución: $x = -4$ y $x = 0$.'
+  en: 'It is a [[ecuacion-irracional|radical equation]]. Squaring, $4(x + 4) = (x + 4)^2$, which becomes
+    $x^2 + 4x = 0$, with solutions $x = -4$ and $x = 0$. They must be checked in the original: $x = -4$
+    works and $x = 0$ works. Solution: $x = -4$ and $x = 0$.'

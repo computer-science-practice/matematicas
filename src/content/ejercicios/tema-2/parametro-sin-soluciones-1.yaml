@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discriminante
+- inecuacion
+enunciado:
+  es: ¿Para qué valores de $k$ la ecuación $x^2 + kx + 4 = 0$ no tenga soluciones reales? Escribe la respuesta
+    como intervalo o unión de intervalos.
+  en: For what values of $k$ does the equation $x^2 + kx + 4 = 0$ has no real solutions? Write the answer
+    as an interval or a union of intervals.
+respuesta:
+  intervalo: (-4; 4)
+pistas:
+- es: El número de soluciones depende del signo del discriminante.
+  en: The number of solutions depends on the sign of the discriminant.
+- es: 'Plantea la condición sobre $\Delta$: $\Delta = k^2 - 16 < 0$, es decir, $k^2 < 16$.'
+  en: 'Set up the condition on $\Delta$: $\Delta = k^2 - 16 < 0$, that is, $k^2 < 16$.'
+explicacion:
+  es: 'Con el [[discriminante]]: $\Delta = k^2 - 16 < 0$, es decir, $k^2 < 16$. Resolviendo esa [[inecuacion]],
+    $k \in (-4, 4)$.'
+  en: 'With the [[discriminante|discriminant]]: $\Delta = k^2 - 16 < 0$, that is, $k^2 < 16$. Solving
+    that [[inecuacion|inequality]], $k \in (-4, 4)$.'

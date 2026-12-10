@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discriminante
+- inecuacion
+enunciado:
+  es: ¿Para qué valores de $k$ la ecuación $kx^2 + 4x + 1 = 0$ tenga dos soluciones reales distintas?
+    Escribe la respuesta como intervalo o unión de intervalos.
+  en: For what values of $k$ does the equation $kx^2 + 4x + 1 = 0$ has two different real solutions? Write
+    the answer as an interval or a union of intervals.
+respuesta:
+  intervalo: (-inf; 0) U (0; 4)
+pistas:
+- es: El número de soluciones depende del signo del discriminante.
+  en: The number of solutions depends on the sign of the discriminant.
+- es: 'Plantea la condición sobre $\Delta$: para que sea de segundo grado, $k \ne 0$, y $\Delta = 16 -
+    4k > 0$, es decir, $k < 4$.'
+  en: 'Set up the condition on $\Delta$: for it to be quadratic, $k \ne 0$, and $\Delta = 16 - 4k > 0$,
+    that is, $k < 4$.'
+explicacion:
+  es: 'Con el [[discriminante]]: para que sea de segundo grado, $k \ne 0$, y $\Delta = 16 - 4k > 0$, es
+    decir, $k < 4$. Resolviendo esa [[inecuacion]], $k \in (-\infty, 0) \cup (0, 4)$.'
+  en: 'With the [[discriminante|discriminant]]: for it to be quadratic, $k \ne 0$, and $\Delta = 16 -
+    4k > 0$, that is, $k < 4$. Solving that [[inecuacion|inequality]], $k \in (-\infty, 0) \cup (0, 4)$.'

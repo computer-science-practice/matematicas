@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-irracional
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $\sqrt{x} + 6 = x$'
+  en: 'Solve: $\sqrt{x} + 6 = x$'
+respuesta:
+  soluciones:
+  - '9'
+pistas:
+- es: Aísla la raíz en un miembro y eleva los dos miembros al cuadrado.
+  en: Isolate the root on one side and square both sides.
+- es: Queda $x^2 - 13x + 36 = 0$. No olvides comprobar cada solución en la ecuación original.
+  en: You get $x^2 - 13x + 36 = 0$. Do not forget to check each solution in the original equation.
+explicacion:
+  es: 'Es una [[ecuacion-irracional|ecuación irracional]]. Se aísla la raíz: $\sqrt{x} = x - 6$. Al elevar
+    al cuadrado, $x = (x - 6)^2$, que queda $x^2 - 13x + 36 = 0$, con soluciones $x = 4$ y $x = 9$. Hay
+    que comprobarlas en la original: con $x = 9$ sí se cumple y con $x = 4$ no (el miembro de la derecha
+    sale negativo). Solución: $x = 9$.'
+  en: 'It is a [[ecuacion-irracional|radical equation]]. Isolate the root: $\sqrt{x} = x - 6$. Squaring,
+    $x = (x - 6)^2$, which becomes $x^2 - 13x + 36 = 0$, with solutions $x = 4$ and $x = 9$. They must
+    be checked in the original: $x = 9$ works and $x = 4$ does not (the right-hand side comes out negative).
+    Solution: $x = 9$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discriminante
+enunciado:
+  es: ¿Para qué valor de $c$ tiene $3x^2 + 12x + c = 0$ una única solución?
+  en: For what value of $c$ does $3x^2 + 12x + c = 0$ have exactly one solution?
+respuesta:
+  valor: '12'
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Una ecuación de segundo grado tiene una única solución (doble) cuando su discriminante vale $0$.
+  en: A quadratic equation has exactly one (double) solution when its discriminant is $0$.
+- es: $\Delta = 12^2 - 4 \cdot 3 \cdot c$. Iguálalo a $0$ y despeja $c$.
+  en: $\Delta = 12^2 - 4 \cdot 3 \cdot c$. Set it to $0$ and solve for $c$.
+explicacion:
+  es: El [[discriminante]] es $\Delta = 12^2 - 12c = 144 - 12c$, y vale $0$ si $c = 12$. Entonces la solución
+    doble es $x = -2$.
+  en: The [[discriminante|discriminant]] is $\Delta = 12^2 - 12c = 144 - 12c$, and it is $0$ when $c =
+    12$. Then the double solution is $x = -2$.

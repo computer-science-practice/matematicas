@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- inecuacion-de-segundo-grado
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación: $x^2 - 6x + 9 \le 0$'
+  en: 'Solve the inequality: $x^2 - 6x + 9 \le 0$'
+respuesta:
+  intervalo: '[3; 3]'
+pistas:
+- es: 'Resuelve primero la ecuación igualando a cero: sus soluciones parten la recta en trozos donde el
+    signo no cambia.'
+  en: 'First solve the equation set equal to zero: its solutions split the line into pieces where the
+    sign does not change.'
+- es: $x^2 - 6x + 9 = 0$ tiene una sola solución, $x = 3$.
+  en: $x^2 - 6x + 9 = 0$ has a single solution, $x = 3$.
+explicacion:
+  es: 'Es una [[inecuacion-de-segundo-grado|inecuación de segundo grado]]. $x^2 - 6x + 9 = 0$ tiene una
+    solución doble, $x = 3$, así que la expresión tiene siempre el signo de $a$ (positivo) y solo vale
+    $0$ en $3$. Se pide que sea negativa o cero: solo se cumple en la raíz, donde vale $0$. Solución:
+    $\{3\}$.'
+  en: 'It is a [[inecuacion-de-segundo-grado|quadratic inequality]]. $x^2 - 6x + 9 = 0$ has a double solution,
+    $x = 3$, so the expression always has the sign of $a$ (positive) and is only $0$ at $3$. It has to
+    be negative or zero: it only holds at the root, where it is $0$. Solution: $\{3\}$.'

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-bicuadrada
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^4 + x^2 - 12 = 0$'
+  en: 'Solve: $x^4 + x^2 - 12 = 0$'
+respuesta:
+  soluciones:
+  - -raiz(3)
+  - raiz(3)
+pistas:
+- es: 'Solo aparecen $x^4$, $x^2$ y números: haz el cambio $t = x^2$.'
+  en: 'Only $x^4$, $x^2$ and numbers appear: substitute $t = x^2$.'
+- es: Queda $t^2 + t - 12 = 0$, con soluciones $t = -4$ y $t = 3$. Ahora deshaz el cambio.
+  en: You get $t^2 + t - 12 = 0$, with solutions $t = -4$ and $t = 3$. Now undo the substitution.
+explicacion:
+  es: 'Es una [[ecuacion-bicuadrada|ecuación bicuadrada]]. Con $t = x^2$ queda $t^2 + t - 12 = 0$, de
+    [[ecuacion-de-segundo-grado|segundo grado]]: $t = \dfrac{-1 \pm \sqrt{49}}{2} = \dfrac{-1 \pm 7}{2}$,
+    es decir, $t = -4$ y $t = 3$. Al deshacer el cambio, $x^2 = -4$ no da ninguna $x$ real y $x^2 = 3$
+    da $x = \pm \sqrt{3}$. Soluciones: $-\sqrt{3}$ y $\sqrt{3}$.'
+  en: 'It is a [[ecuacion-bicuadrada|biquadratic equation]]. With $t = x^2$ you get $t^2 + t - 12 = 0$,
+    a [[ecuacion-de-segundo-grado|quadratic]]: $t = \dfrac{-1 \pm \sqrt{49}}{2} = \dfrac{-1 \pm 7}{2}$,
+    that is, $t = -4$ and $t = 3$. Undoing the substitution, $x^2 = -4$ gives no real $x$ and $x^2 = 3$
+    gives $x = \pm \sqrt{3}$. Solutions: $-\sqrt{3}$ and $\sqrt{3}$.'

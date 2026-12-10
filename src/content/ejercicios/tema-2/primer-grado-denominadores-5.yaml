@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{x + 3}{5} - \dfrac{x - 1}{2} = -1$'
+  en: 'Solve: $\dfrac{x + 3}{5} - \dfrac{x - 1}{2} = -1$'
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita primero los denominadores multiplicando por su mínimo común múltiplo.
+  en: First clear the denominators by multiplying by their least common multiple.
+- es: 'Se multiplica todo por $\operatorname{mcm} = 10$ para quitar denominadores: $2(x + 3) - 5(x - 1)
+    = -10$.'
+  en: 'Multiply everything by $\operatorname{lcm} = 10$ to clear denominators: $2(x + 3) - 5(x - 1) =
+    -10$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se multiplica todo por $\operatorname{mcm}
+    = 10$ para quitar denominadores: $2(x + 3) - 5(x - 1) = -10$. Se quitan los paréntesis y se simplifica
+    cada miembro: $-3x + 11 = -10$. Se agrupan las $x$ en un miembro y los números en el otro: $-3x =
+    -21$, así que $x = 7$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Multiply everything by $\operatorname{lcm}
+    = 10$ to clear denominators: $2(x + 3) - 5(x - 1) = -10$. Remove the brackets and simplify each side:
+    $-3x + 11 = -10$. Gather the $x$ terms on one side and the numbers on the other: $-3x = -21$, so $x
+    = 7$.'

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: Encuentra dos números cuya suma es $-1$ y cuyo producto es $-12$.
+  en: Find two numbers whose sum is $-1$ and whose product is $-12$.
+respuesta:
+  soluciones:
+  - '-4'
+  - '3'
+etiqueta:
+  es: Los dos números
+  en: The two numbers
+pistas:
+- es: Si dos números suman $s$ y multiplican $p$, son las soluciones de $x^2 - sx + p = 0$.
+  en: If two numbers add up to $s$ and multiply to $p$, they are the solutions of $x^2 - sx + p = 0$.
+- es: Resuelve $x^2 + x - 12 = 0$.
+  en: Solve $x^2 + x - 12 = 0$.
+explicacion:
+  es: 'Por la suma y el producto de las soluciones de una [[ecuacion-de-segundo-grado|ecuación de segundo
+    grado]], los números son las soluciones de $x^2 + x - 12 = 0$: $x = \dfrac{-1 \pm \sqrt{49}}{2} =
+    \dfrac{-1 \pm 7}{2}$, es decir, $-4$ y $3$. Comprobación: $-4 + 3 = -1$ y $-4 \cdot 3 = -12$.'
+  en: 'By the sum and product of the solutions of a [[ecuacion-de-segundo-grado|quadratic equation]],
+    the numbers are the solutions of $x^2 + x - 12 = 0$: $x = \dfrac{-1 \pm \sqrt{49}}{2} = \dfrac{-1
+    \pm 7}{2}$, that is, $-4$ and $3$. Check: $-4 + 3 = -1$ and $-4 \cdot 3 = -12$.'

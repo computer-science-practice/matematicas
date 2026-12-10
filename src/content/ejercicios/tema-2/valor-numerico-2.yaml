@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- expresion-algebraica
+enunciado:
+  es: Calcula el valor numérico de $2a - 3b^2$ para $a = 5$ y $b = -1$.
+  en: Find the value of $2a - 3b^2$ when $a = 5$ and $b = -1$.
+respuesta:
+  valor: '7'
+pistas:
+- es: Sustituye cada letra por su valor, entre paréntesis si es negativo, y opera con la jerarquía de
+    siempre.
+  en: Replace each letter by its value, in brackets if it is negative, and work it out with the usual
+    order of operations.
+explicacion:
+  es: 'El valor numérico de la [[expresion-algebraica|expresión]] se obtiene sustituyendo: $2 \cdot 5
+    - 3 \cdot (-1)^2 = 10 - 3 = 7$. Los paréntesis evitan errores de signo con los negativos.'
+  en: 'The value of the [[expresion-algebraica|expression]] comes from substituting: $2 \cdot 5 - 3 \cdot
+    (-1)^2 = 10 - 3 = 7$. Brackets avoid sign mistakes with negative values.'

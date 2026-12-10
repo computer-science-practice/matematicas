@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{x}{2} + \dfrac{x}{3} = 5$'
+  en: 'Solve: $\dfrac{x}{2} + \dfrac{x}{3} = 5$'
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita primero los denominadores multiplicando por su mínimo común múltiplo.
+  en: First clear the denominators by multiplying by their least common multiple.
+- es: 'Se multiplica todo por $\operatorname{mcm} = 6$ para quitar denominadores: $3x + 2x = 30$.'
+  en: 'Multiply everything by $\operatorname{lcm} = 6$ to clear denominators: $3x + 2x = 30$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se multiplica todo por $\operatorname{mcm}
+    = 6$ para quitar denominadores: $3x + 2x = 30$. Se simplifica cada miembro: $5x = 30$. Se despeja
+    la $x$: $x = 6$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Multiply everything by $\operatorname{lcm}
+    = 6$ to clear denominators: $3x + 2x = 30$. Simplify each side: $5x = 30$. Solve for $x$: $x = 6$.'

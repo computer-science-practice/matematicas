@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-bicuadrada
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^4 - 10x^2 + 9 = 0$'
+  en: 'Solve: $x^4 - 10x^2 + 9 = 0$'
+respuesta:
+  soluciones:
+  - '-3'
+  - '-1'
+  - '1'
+  - '3'
+pistas:
+- es: 'Solo aparecen $x^4$, $x^2$ y números: haz el cambio $t = x^2$.'
+  en: 'Only $x^4$, $x^2$ and numbers appear: substitute $t = x^2$.'
+- es: Queda $t^2 - 10t + 9 = 0$, con soluciones $t = 1$ y $t = 9$. Ahora deshaz el cambio.
+  en: You get $t^2 - 10t + 9 = 0$, with solutions $t = 1$ and $t = 9$. Now undo the substitution.
+explicacion:
+  es: 'Es una [[ecuacion-bicuadrada|ecuación bicuadrada]]. Con $t = x^2$ queda $t^2 - 10t + 9 = 0$, de
+    [[ecuacion-de-segundo-grado|segundo grado]]: $t = \dfrac{10 \pm \sqrt{64}}{2} = \dfrac{10 \pm 8}{2}$,
+    es decir, $t = 1$ y $t = 9$. Al deshacer el cambio, $x^2 = 1$ da $x = \pm 1$ y $x^2 = 9$ da $x = \pm
+    3$. Soluciones: $-3$, $-1$, $1$ y $3$.'
+  en: 'It is a [[ecuacion-bicuadrada|biquadratic equation]]. With $t = x^2$ you get $t^2 - 10t + 9 = 0$,
+    a [[ecuacion-de-segundo-grado|quadratic]]: $t = \dfrac{10 \pm \sqrt{64}}{2} = \dfrac{10 \pm 8}{2}$,
+    that is, $t = 1$ and $t = 9$. Undoing the substitution, $x^2 = 1$ gives $x = \pm 1$ and $x^2 = 9$
+    gives $x = \pm 3$. Solutions: $-3$, $-1$, $1$ and $3$.'

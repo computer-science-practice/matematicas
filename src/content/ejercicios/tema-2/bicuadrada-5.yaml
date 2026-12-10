@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-bicuadrada
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^4 - 8x^2 + 16 = 0$'
+  en: 'Solve: $x^4 - 8x^2 + 16 = 0$'
+respuesta:
+  soluciones:
+  - '-2'
+  - '2'
+pistas:
+- es: 'Solo aparecen $x^4$, $x^2$ y números: haz el cambio $t = x^2$.'
+  en: 'Only $x^4$, $x^2$ and numbers appear: substitute $t = x^2$.'
+- es: Queda $t^2 - 8t + 16 = 0$, con soluciones $t = 4$. Ahora deshaz el cambio.
+  en: You get $t^2 - 8t + 16 = 0$, with solutions $t = 4$. Now undo the substitution.
+explicacion:
+  es: 'Es una [[ecuacion-bicuadrada|ecuación bicuadrada]]. Con $t = x^2$ queda $t^2 - 8t + 16 = 0$, de
+    [[ecuacion-de-segundo-grado|segundo grado]]: $t = \dfrac{8 \pm \sqrt{0}}{2} = 4$, es decir, $t = 4$.
+    Al deshacer el cambio, $x^2 = 4$ da $x = \pm 2$. Soluciones: $-2$ y $2$.'
+  en: 'It is a [[ecuacion-bicuadrada|biquadratic equation]]. With $t = x^2$ you get $t^2 - 8t + 16 = 0$,
+    a [[ecuacion-de-segundo-grado|quadratic]]: $t = \dfrac{8 \pm \sqrt{0}}{2} = 4$, that is, $t = 4$.
+    Undoing the substitution, $x^2 = 4$ gives $x = \pm 2$. Solutions: $-2$ and $2$.'

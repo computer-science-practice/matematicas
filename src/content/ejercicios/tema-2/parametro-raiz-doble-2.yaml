@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discriminante
+- ecuacion-de-segundo-grado
+enunciado:
+  es: ¿Para qué valores de $k$ tiene $x^2 - 2kx + 3k = 0$ una solución doble?
+  en: For what values of $k$ does $x^2 - 2kx + 3k = 0$ have a double solution?
+respuesta:
+  soluciones:
+  - '0'
+  - '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Solución doble significa discriminante igual a cero.
+  en: A double solution means the discriminant is zero.
+- es: 'Escribe $\Delta$ en función de $k$: sale otra ecuación, ahora en $k$.'
+  en: 'Write $\Delta$ in terms of $k$: you get another equation, now in $k$.'
+explicacion:
+  es: 'El [[discriminante]] tiene que ser $0$: $\Delta = 4k^2 - 12k = 4k(k - 3) = 0$, así que $k = 0$
+    o $k = 3$. Hay dos valores de $k$ que valen.'
+  en: 'The [[discriminante|discriminant]] has to be $0$: $\Delta = 4k^2 - 12k = 4k(k - 3) = 0$, so $k
+    = 0$ or $k = 3$. Two values of $k$ work.'

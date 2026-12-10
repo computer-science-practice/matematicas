@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $3x^2 + 2 = x^2 + 5x$'
+  en: 'Solve: $3x^2 + 2 = x^2 + 5x$'
+respuesta:
+  soluciones:
+  - 1/2
+  - '2'
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: 'Se pasa todo a un miembro: $2x^2 - 5x + 2 = 0$. $a = 2$, $b = -5$, $c = 2$, y $\Delta = 9$.'
+  en: 'Move everything to one side: $2x^2 - 5x + 2 = 0$. $a = 2$, $b = -5$, $c = 2$, and $\Delta = 9$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Se pasa todo a un miembro: $2x^2
+    - 5x + 2 = 0$. Con la fórmula general ($a = 2$, $b = -5$, $c = 2$): $x = \dfrac{5 \pm \sqrt{9}}{4}
+    = \dfrac{5 \pm 3}{4}$. Las soluciones son $x = \dfrac{1}{2}$ y $x = 2$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. Move everything to one side: $2x^2 -
+    5x + 2 = 0$. With the quadratic formula ($a = 2$, $b = -5$, $c = 2$): $x = \dfrac{5 \pm \sqrt{9}}{4}
+    = \dfrac{5 \pm 3}{4}$. The solutions are $x = \dfrac{1}{2}$ and $x = 2$.'

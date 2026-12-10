@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $5(x - 1) - 2x + 3 = 2(x + 2)$'
+  en: 'Solve: $5(x - 1) - 2x + 3 = 2(x + 2)$'
+respuesta:
+  valor: '12'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita los paréntesis y deja las $x$ en un miembro y los números en el otro.
+  en: Remove the brackets and leave the $x$ terms on one side and the numbers on the other.
+- es: 'Se quitan los paréntesis y se simplifica cada miembro: $3x - 8 = 2x + 4$.'
+  en: 'Remove the brackets and simplify each side: $3x - 8 = 2x + 4$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se quitan los paréntesis y se simplifica
+    cada miembro: $3x - 8 = 2x + 4$. Se despeja la $x$: $x = 12$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Remove the brackets and simplify each side:
+    $3x - 8 = 2x + 4$. Solve for $x$: $x = 12$.'

@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuacion-de-segundo-grado
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación: $x^2 - 4x < 0$'
+  en: 'Solve the inequality: $x^2 - 4x < 0$'
+respuesta:
+  intervalo: (0; 4)
+pistas:
+- es: 'Resuelve primero la ecuación igualando a cero: sus soluciones parten la recta en trozos donde el
+    signo no cambia.'
+  en: 'First solve the equation set equal to zero: its solutions split the line into pieces where the
+    sign does not change.'
+- es: Las raíces son $0$ y $4$. Prueba un número de cada intervalo para ver el signo.
+  en: The roots are $0$ and $4$. Test a number from each interval to see the sign.
+explicacion:
+  es: 'Es una [[inecuacion-de-segundo-grado|inecuación de segundo grado]]. Las soluciones de $x^2 - 4x
+    = 0$ son $0$ y $4$ ($x = \dfrac{4 \pm \sqrt{16}}{2} = \dfrac{4 \pm 4}{2}$). Como el coeficiente de
+    $x^2$ es positivo, la expresión es positiva fuera de las raíces y negativa entre ellas. Se pide que
+    sea negativa: entre las raíces. Los extremos quedan fuera porque la desigualdad es estricta: $(0,
+    4)$.'
+  en: 'It is a [[inecuacion-de-segundo-grado|quadratic inequality]]. The solutions of $x^2 - 4x = 0$ are
+    $0$ and $4$ ($x = \dfrac{4 \pm \sqrt{16}}{2} = \dfrac{4 \pm 4}{2}$). Since the coefficient of $x^2$
+    is positive, the expression is positive outside the roots and negative between them. It has to be
+    negative: between the roots. The endpoints are left out because the inequality is strict: $(0, 4)$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^2 - 49 = 0$'
+  en: 'Solve: $x^2 - 49 = 0$'
+respuesta:
+  soluciones:
+  - '-7'
+  - '7'
+pistas:
+- es: 'No hace falta la fórmula general: falta el término en $x$.'
+  en: 'You do not need the quadratic formula: there is no $x$ term.'
+- es: Despeja $x^2$ y haz la raíz cuadrada. ¿Cuántos números tienen ese cuadrado?
+  en: Isolate $x^2$ and take the square root. How many numbers have that square?
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]] incompleta, sin término en $x$:
+    se despeja $x^2$ y se hace la raíz, con los dos signos. $x^2 = 49$, así que $x = \pm 7$. No hay que
+    olvidar la solución negativa.'
+  en: 'It is an incomplete [[ecuacion-de-segundo-grado|quadratic equation]], with no $x$ term: isolate
+    $x^2$ and take the root, with both signs. $x^2 = 49$, so $x = \pm 7$. Do not forget the negative solution.'

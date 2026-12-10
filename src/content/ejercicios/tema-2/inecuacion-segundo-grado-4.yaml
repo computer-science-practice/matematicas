@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuacion-de-segundo-grado
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación: $x^2 - 9 > 0$'
+  en: 'Solve the inequality: $x^2 - 9 > 0$'
+respuesta:
+  intervalo: (-inf; -3) U (3; inf)
+pistas:
+- es: 'Resuelve primero la ecuación igualando a cero: sus soluciones parten la recta en trozos donde el
+    signo no cambia.'
+  en: 'First solve the equation set equal to zero: its solutions split the line into pieces where the
+    sign does not change.'
+- es: Las raíces son $-3$ y $3$. Prueba un número de cada intervalo para ver el signo.
+  en: The roots are $-3$ and $3$. Test a number from each interval to see the sign.
+explicacion:
+  es: 'Es una [[inecuacion-de-segundo-grado|inecuación de segundo grado]]. Las soluciones de $x^2 - 9
+    = 0$ son $-3$ y $3$ ($x = \dfrac{0 \pm \sqrt{36}}{2} = \dfrac{0 \pm 6}{2}$). Como el coeficiente de
+    $x^2$ es positivo, la expresión es positiva fuera de las raíces y negativa entre ellas. Se pide que
+    sea positiva: fuera de las raíces. Los extremos quedan fuera porque la desigualdad es estricta: $(-\infty,
+    -3) \cup (3, +\infty)$.'
+  en: 'It is a [[inecuacion-de-segundo-grado|quadratic inequality]]. The solutions of $x^2 - 9 = 0$ are
+    $-3$ and $3$ ($x = \dfrac{0 \pm \sqrt{36}}{2} = \dfrac{0 \pm 6}{2}$). Since the coefficient of $x^2$
+    is positive, the expression is positive outside the roots and negative between them. It has to be
+    positive: outside the roots. The endpoints are left out because the inequality is strict: $(-\infty,
+    -3) \cup (3, +\infty)$.'

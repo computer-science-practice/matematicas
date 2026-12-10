@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuacion
+- intervalo
+enunciado:
+  es: 'Resuelve la inecuación y escribe la solución como intervalo: $3(x - 2) > 5x - 4$'
+  en: 'Solve the inequality and write the solution as an interval: $3(x - 2) > 5x - 4$'
+respuesta:
+  intervalo: (-inf; -1)
+pistas:
+- es: 'Se resuelve como una ecuación, con una diferencia: al multiplicar o dividir por un negativo, la
+    desigualdad cambia de sentido.'
+  en: 'Solve it like an equation, with one difference: multiplying or dividing by a negative number flips
+    the inequality.'
+- es: 'Agrupando: $-2x > 2$.'
+  en: 'Grouping: $-2x > 2$.'
+explicacion:
+  es: 'Es una [[inecuacion]] de primer grado. Agrupando: $-2x > 2$. Al dividir entre $-2$, negativo, la
+    desigualdad cambia de sentido: $x < -1$. La solución es el intervalo $(-\infty, -1)$, abierto en $-1$.'
+  en: 'It is a linear [[inecuacion|inequality]]. Grouping: $-2x > 2$. Dividing by $-2$, which is negative,
+    flips the inequality: $x < -1$. The solution is the interval $(-\infty, -1)$, open at $-1$.'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^2 - x - 20 = 0$'
+  en: 'Solve: $x^2 - x - 20 = 0$'
+respuesta:
+  soluciones:
+  - '-4'
+  - '5'
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: $a = 1$, $b = -1$, $c = -20$, y $\Delta = 81$.
+  en: $a = 1$, $b = -1$, $c = -20$, and $\Delta = 81$.
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Con la fórmula general ($a = 1$,
+    $b = -1$, $c = -20$): $x = \dfrac{1 \pm \sqrt{81}}{2} = \dfrac{1 \pm 9}{2}$. Las soluciones son $x
+    = -4$ y $x = 5$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. With the quadratic formula ($a = 1$,
+    $b = -1$, $c = -20$): $x = \dfrac{1 \pm \sqrt{81}}{2} = \dfrac{1 \pm 9}{2}$. The solutions are $x
+    = -4$ and $x = 5$.'

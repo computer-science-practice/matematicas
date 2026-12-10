@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-segundo-grado
+- ecuacion
+enunciado:
+  es: La edad de Pablo multiplicada por la que tendrá dentro de $4$ años da $252$. ¿Cuántos años tiene?
+  en: Pablo’s age multiplied by the age he will be in $4$ years gives $252$. How old is he?
+respuesta:
+  valor: '14'
+pistas:
+- es: Si tiene $x$ años, $x(x + 4) = 252$.
+  en: If he is $x$, $x(x + 4) = 252$.
+- es: Resuelve la ecuación de segundo grado y quédate con la solución que tiene sentido en el problema.
+  en: Solve the quadratic equation and keep the solution that makes sense in the problem.
+explicacion:
+  es: 'Si tiene $x$ años, $x(x + 4) = 252$. Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]],
+    $x^2 + 4x - 252 = 0$: $x = \dfrac{-4 \pm \sqrt{1024}}{2} = \dfrac{-4 \pm 32}{2}$, con soluciones $x
+    = -18$ y $x = 14$. La solución negativa no sirve para una medida, una edad o un número positivo, así
+    que la respuesta es $14$.'
+  en: 'If he is $x$, $x(x + 4) = 252$. It is a [[ecuacion-de-segundo-grado|quadratic equation]], $x^2
+    + 4x - 252 = 0$: $x = \dfrac{-4 \pm \sqrt{1024}}{2} = \dfrac{-4 \pm 32}{2}$, with solutions $x = -18$
+    and $x = 14$. The negative solution is no good for a length, an age or a positive number, so the answer
+    is $14$.'

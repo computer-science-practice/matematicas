@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $3x^2 + 5x - 2 = 0$'
+  en: 'Solve: $3x^2 + 5x - 2 = 0$'
+respuesta:
+  soluciones:
+  - '-2'
+  - 1/3
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: $a = 3$, $b = 5$, $c = -2$, y $\Delta = 49$.
+  en: $a = 3$, $b = 5$, $c = -2$, and $\Delta = 49$.
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Con la fórmula general ($a = 3$,
+    $b = 5$, $c = -2$): $x = \dfrac{-5 \pm \sqrt{49}}{6} = \dfrac{-5 \pm 7}{6}$. Las soluciones son $x
+    = -2$ y $x = \dfrac{1}{3}$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. With the quadratic formula ($a = 3$,
+    $b = 5$, $c = -2$): $x = \dfrac{-5 \pm \sqrt{49}}{6} = \dfrac{-5 \pm 7}{6}$. The solutions are $x
+    = -2$ and $x = \dfrac{1}{3}$.'

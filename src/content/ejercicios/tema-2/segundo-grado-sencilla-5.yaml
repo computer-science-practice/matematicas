@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $x^2 + 8x + 15 = 0$'
+  en: 'Solve: $x^2 + 8x + 15 = 0$'
+respuesta:
+  soluciones:
+  - '-5'
+  - '-3'
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: $a = 1$, $b = 8$, $c = 15$, y $\Delta = 4$.
+  en: $a = 1$, $b = 8$, $c = 15$, and $\Delta = 4$.
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Con la fórmula general ($a = 1$,
+    $b = 8$, $c = 15$): $x = \dfrac{-8 \pm \sqrt{4}}{2} = \dfrac{-8 \pm 2}{2}$. Las soluciones son $x
+    = -5$ y $x = -3$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. With the quadratic formula ($a = 1$,
+    $b = 8$, $c = 15$): $x = \dfrac{-8 \pm \sqrt{4}}{2} = \dfrac{-8 \pm 2}{2}$. The solutions are $x =
+    -5$ and $x = -3$.'

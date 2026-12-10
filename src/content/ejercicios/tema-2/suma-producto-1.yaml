@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: Encuentra dos números cuya suma es $13$ y cuyo producto es $40$.
+  en: Find two numbers whose sum is $13$ and whose product is $40$.
+respuesta:
+  soluciones:
+  - '5'
+  - '8'
+etiqueta:
+  es: Los dos números
+  en: The two numbers
+pistas:
+- es: Si dos números suman $s$ y multiplican $p$, son las soluciones de $x^2 - sx + p = 0$.
+  en: If two numbers add up to $s$ and multiply to $p$, they are the solutions of $x^2 - sx + p = 0$.
+- es: Resuelve $x^2 - 13x + 40 = 0$.
+  en: Solve $x^2 - 13x + 40 = 0$.
+explicacion:
+  es: 'Por la suma y el producto de las soluciones de una [[ecuacion-de-segundo-grado|ecuación de segundo
+    grado]], los números son las soluciones de $x^2 - 13x + 40 = 0$: $x = \dfrac{13 \pm \sqrt{9}}{2} =
+    \dfrac{13 \pm 3}{2}$, es decir, $5$ y $8$. Comprobación: $5 + 8 = 13$ y $5 \cdot 8 = 40$.'
+  en: 'By the sum and product of the solutions of a [[ecuacion-de-segundo-grado|quadratic equation]],
+    the numbers are the solutions of $x^2 - 13x + 40 = 0$: $x = \dfrac{13 \pm \sqrt{9}}{2} = \dfrac{13
+    \pm 3}{2}$, that is, $5$ and $8$. Check: $5 + 8 = 13$ and $5 \cdot 8 = 40$.'

@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-primer-grado
+enunciado:
+  es: 'Resuelve: $\dfrac{3x - 2}{4} - \dfrac{x - 1}{6} = \dfrac{x + 1}{3} - \dfrac{1}{2}$'
+  en: 'Solve: $\dfrac{3x - 2}{4} - \dfrac{x - 1}{6} = \dfrac{x + 1}{3} - \dfrac{1}{2}$'
+respuesta:
+  valor: 2/3
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Quita primero los denominadores multiplicando por su mínimo común múltiplo.
+  en: First clear the denominators by multiplying by their least common multiple.
+- es: 'Se multiplica todo por $\operatorname{mcm} = 12$ para quitar denominadores: $3(3x - 2) - 2(x -
+    1) = 4(x + 1) - 6$.'
+  en: 'Multiply everything by $\operatorname{lcm} = 12$ to clear denominators: $3(3x - 2) - 2(x - 1) =
+    4(x + 1) - 6$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se multiplica todo por $\operatorname{mcm}
+    = 12$ para quitar denominadores: $3(3x - 2) - 2(x - 1) = 4(x + 1) - 6$. Se quitan los paréntesis y
+    se simplifica cada miembro: $7x - 4 = 4x - 2$. Se agrupan las $x$ en un miembro y los números en el
+    otro: $3x = 2$, así que $x = \dfrac{2}{3}$.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Multiply everything by $\operatorname{lcm}
+    = 12$ to clear denominators: $3(3x - 2) - 2(x - 1) = 4(x + 1) - 6$. Remove the brackets and simplify
+    each side: $7x - 4 = 4x - 2$. Gather the $x$ terms on one side and the numbers on the other: $3x =
+    2$, so $x = \dfrac{2}{3}$.'

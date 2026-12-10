@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-de-primer-grado
+- ecuacion
+enunciado:
+  es: La suma de tres números enteros consecutivos es $96$. ¿Cuál es el menor de ellos?
+  en: The sum of three consecutive integers is $96$. What is the smallest of them?
+respuesta:
+  valor: '31'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si el menor es $x$, los otros son $x + 1$ y $x + 2$.
+  en: If the smallest is $x$, the others are $x + 1$ and $x + 2$.
+- es: 'Se simplifica cada miembro: $3x + 3 = 96$.'
+  en: 'Simplify each side: $3x + 3 = 96$.'
+explicacion:
+  es: 'Es una [[ecuacion-de-primer-grado|ecuación de primer grado]]. Se simplifica cada miembro: $3x +
+    3 = 96$. Se agrupan las $x$ en un miembro y los números en el otro: $3x = 93$, así que $x = 31$. Comprueba
+    el resultado en el enunciado.'
+  en: 'It is a [[ecuacion-de-primer-grado|linear equation]]. Simplify each side: $3x + 3 = 96$. Gather
+    the $x$ terms on one side and the numbers on the other: $3x = 93$, so $x = 31$. Check the result against
+    the statement.'

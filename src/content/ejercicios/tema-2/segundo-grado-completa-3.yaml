@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-de-segundo-grado
+enunciado:
+  es: 'Resuelve: $6x^2 - x - 1 = 0$'
+  en: 'Solve: $6x^2 - x - 1 = 0$'
+respuesta:
+  soluciones:
+  - -1/3
+  - 1/2
+pistas:
+- es: Iguala a cero y aplica la fórmula general $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+  en: Set it equal to zero and use the quadratic formula $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+- es: $a = 6$, $b = -1$, $c = -1$, y $\Delta = 25$.
+  en: $a = 6$, $b = -1$, $c = -1$, and $\Delta = 25$.
+explicacion:
+  es: 'Es una [[ecuacion-de-segundo-grado|ecuación de segundo grado]]. Con la fórmula general ($a = 6$,
+    $b = -1$, $c = -1$): $x = \dfrac{1 \pm \sqrt{25}}{12} = \dfrac{1 \pm 5}{12}$. Las soluciones son $x
+    = -\dfrac{1}{3}$ y $x = \dfrac{1}{2}$.'
+  en: 'It is a [[ecuacion-de-segundo-grado|quadratic equation]]. With the quadratic formula ($a = 6$,
+    $b = -1$, $c = -1$): $x = \dfrac{1 \pm \sqrt{25}}{12} = \dfrac{1 \pm 5}{12}$. The solutions are $x
+    = -\dfrac{1}{3}$ and $x = \dfrac{1}{2}$.'

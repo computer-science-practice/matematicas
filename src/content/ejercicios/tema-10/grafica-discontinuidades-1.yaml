@@ -1,0 +1,61 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+- discontinuidad
+enunciado:
+  es: 'La gráfica es la de una función $f$ definida en todo $\mathbb{R}$ (puntos vacíos: no son de la
+    gráfica; llenos: sí). ¿En qué valores de $x$ es discontinua?'
+  en: The graph is that of a function $f$ defined on all of $\mathbb{R}$ (hollow points are not on the
+    graph; filled ones are). At which values of $x$ is it discontinuous?
+figura:
+  grafica:
+    descripcion:
+      es: A la izquierda de x = −1, una recta decreciente que llega al punto vacío (−1, 1). Desde el punto
+        lleno (−1, 2), una parábola con el vértice en (1, −2) que pasa por el punto vacío (2, −1) y sigue
+        subiendo; además, un punto lleno aparte en (2, 1).
+      en: Left of x = −1, a decreasing line that reaches the hollow point (−1, 1). From the filled point
+        (−1, 2), a parabola with its vertex at (1, −2) that goes through the hollow point (2, −1) and
+        keeps rising; also, a separate filled point at (2, 1).
+    x:
+    - -4
+    - 4
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: -x
+      hasta: -1
+      color: 0
+    - f: (x - 1)^2 - 2
+      desde: -1
+      color: 0
+    puntos:
+    - x: -1
+      y: 1
+      abierto: true
+    - x: -1
+      y: 2
+    - x: 2
+      y: -1
+      abierto: true
+    - x: 2
+      y: 1
+respuesta:
+  soluciones:
+  - '-1'
+  - '2'
+pistas:
+- es: Busca dónde hay que levantar el lápiz para dibujarla.
+  en: Find where you have to lift the pencil to draw it.
+- es: En un punto, $f$ es continua si el límite existe y coincide con el valor.
+  en: At a point, $f$ is continuous if the limit exists and equals the value.
+explicacion:
+  es: 'En $x = -1$ hay un salto: por la izquierda se acerca a $1$ y por la derecha, a $2$; no hay límite.
+    En $x = 2$ el límite es $-1$ (punto vacío), pero $f(2) = 1$: discontinuidad evitable. En el resto
+    se dibuja sin levantar el lápiz. Es discontinua en $x = -1$ y $x = 2$. Ver [[continuidad]] y [[discontinuidad|tipos
+    de discontinuidad]].'
+  en: 'At $x = -1$ there is a jump: from the left it approaches $1$ and from the right, $2$; there is
+    no limit. At $x = 2$ the limit is $-1$ (hollow point), but $f(2) = 1$: removable discontinuity. Elsewhere
+    it is drawn without lifting the pencil. It is discontinuous at $x = -1$ and $x = 2$. See [[continuidad|continuity]]
+    and [[discontinuidad|types of discontinuity]].'

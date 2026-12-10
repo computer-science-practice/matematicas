@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite
+enunciado:
+  es: La gráfica es la de una función $f$. ¿Cuánto vale $\lim_{x \to 0} f(x)$?
+  en: The graph is that of a function $f$. What is $\lim_{x \to 0} f(x)$?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia abajo con el vértice en (0, 1) dibujado como punto vacío, y un punto
+        lleno aparte en (0, 3).
+      en: Downward parabola with its vertex at (0, 1) drawn as a hollow point, and a separate filled point
+        at (0, 3).
+    x:
+    - -3
+    - 3
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: 1 - x^2/2
+    puntos:
+    - x: 0
+      y: 1
+      abierto: true
+    - x: 0
+      y: 3
+respuesta:
+  valor: '1'
+pistas:
+- es: Mira a qué altura se acerca la curva por los dos lados de $x = 0$, no dónde está el punto lleno.
+  en: Look at the height the curve approaches on both sides of $x = 0$, not where the filled point is.
+explicacion:
+  es: Por la izquierda y por la derecha la curva se acerca a $y = 1$ (el punto vacío), así que $\lim_{x
+    \to 0} f(x) = 1$, aunque $f(0) = 3$. El [[limite]] no depende del valor en el punto.
+  en: From the left and from the right the curve gets close to $y = 1$ (the hollow point), so $\lim_{x
+    \to 0} f(x) = 1$, even though $f(0) = 3$. The [[limite|limit]] does not depend on the value at the
+    point.

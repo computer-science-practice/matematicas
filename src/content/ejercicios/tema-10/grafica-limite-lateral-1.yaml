@@ -1,0 +1,46 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: La gráfica es la de una función $f$ definida a trozos. ¿Cuánto vale $\lim_{x \to 1^-} f(x)$?
+  en: The graph is that of a piecewise function $f$. What is $\lim_{x \to 1^-} f(x)$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos trozos de recta: a la izquierda de x = 1, una creciente que llega al punto vacío (1, 2);
+        desde x = 1, una decreciente que empieza en el punto lleno (1, 3).'
+      en: 'Two line pieces: left of x = 1, an increasing one that reaches the hollow point (1, 2); from
+        x = 1, a decreasing one that starts at the filled point (1, 3).'
+    x:
+    - -2
+    - 5
+    y:
+    - -1
+    - 5
+    curvas:
+    - f: x + 1
+      hasta: 1
+      color: 0
+    - f: 4 - x
+      desde: 1
+      color: 0
+    puntos:
+    - x: 1
+      y: 2
+      abierto: true
+    - x: 1
+      y: 3
+      abierto: false
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Acércate a $x = 1$ por la izquierda, por el trozo de ese lado: ¿a qué altura llega?'
+  en: 'Approach $x = 1$ from the left, along the piece on that side: what height does it reach?'
+explicacion:
+  es: 'Al acercarse a $x = 1$ por la izquierda, la gráfica se acerca a $y = 2$: $\lim_{x \to 1^-} f(x)
+    = 2$. Por el otro lado se acerca a $3$; el punto lleno dice que $f(1) = 3$, pero eso no cambia los
+    [[limites-laterales|límites laterales]].'
+  en: 'Approaching $x = 1$ from the left, the graph gets close to $y = 2$: $\lim_{x \to 1^-} f(x) = 2$.
+    From the other side it gets close to $3$; the filled point says that $f(1) = 3$, but that does not
+    change the [[limites-laterales|one-sided limits]].'

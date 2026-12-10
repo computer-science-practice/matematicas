@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-en-el-infinito
+- asintota
+enunciado:
+  es: La gráfica es la de $f(x) = \dfrac{x + 1}{x - 2}$, con sus asíntotas en discontinua. ¿Cuánto vale
+    $\lim_{x \to +\infty} f(x)$?
+  en: The graph is that of $f(x) = \dfrac{x + 1}{x - 2}$, with its asymptotes dashed. What is $\lim_{x
+    \to +\infty} f(x)$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Hipérbola con asíntota vertical x = 2 y asíntota horizontal y = 1: a la derecha de x = 2 baja
+        desde arriba hacia y = 1; a la izquierda sube desde y = 1 hacia abajo del todo.'
+      en: 'Hyperbola with vertical asymptote x = 2 and horizontal asymptote y = 1: right of x = 2 it falls
+        from the top towards y = 1; left of it it goes from y = 1 down without bound.'
+    x:
+    - -4
+    - 7
+    y:
+    - -4
+    - 6
+    curvas:
+    - f: (x + 1)/(x - 2)
+    verticales:
+    - 2
+    horizontales:
+    - 1
+respuesta:
+  valor: '1'
+pistas:
+- es: Hacia la derecha, la curva se pega a una recta horizontal.
+  en: To the right, the curve gets close to a horizontal line.
+explicacion:
+  es: 'Hacia la derecha la curva se acerca a la [[asintota|asíntota]] horizontal $y = 1$: $\lim_{x \to
+    +\infty} f(x) = 1$. Con el cálculo: el cociente de los términos de mayor grado es $\frac{x}{x} = 1$.'
+  en: 'To the right the curve gets close to the horizontal [[asintota|asymptote]] $y = 1$: $\lim_{x \to
+    +\infty} f(x) = 1$. By calculation: the quotient of the leading terms is $\frac{x}{x} = 1$.'

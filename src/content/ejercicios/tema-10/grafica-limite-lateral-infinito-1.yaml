@@ -1,0 +1,63 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-laterales
+- asintota
+enunciado:
+  es: La gráfica es la de $f(x) = \dfrac{x + 1}{x - 2}$. ¿Qué vale $\lim_{x \to 2^-} f(x)$?
+  en: The graph is that of $f(x) = \dfrac{x + 1}{x - 2}$. What is $\lim_{x \to 2^-} f(x)$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Hipérbola con asíntota vertical x = 2 y asíntota horizontal y = 1: a la derecha de x = 2 baja
+        desde arriba hacia y = 1; a la izquierda baja sin fin al acercarse a x = 2.'
+      en: 'Hyperbola with vertical asymptote x = 2 and horizontal asymptote y = 1: right of x = 2 it falls
+        from the top towards y = 1; on the left it falls without bound near x = 2.'
+    x:
+    - -4
+    - 7
+    y:
+    - -4
+    - 6
+    curvas:
+    - f: (x + 1)/(x - 2)
+    verticales:
+    - 2
+    horizontales:
+    - 1
+opciones:
+- texto:
+    es: Tiende a $+\infty$
+    en: It tends to $+\infty$
+  porque:
+    es: 'No: eso pasa por la derecha de $x = 2$.'
+    en: 'No: that happens on the right of $x = 2$.'
+- texto:
+    es: Vale $1$, la asíntota horizontal
+    en: It is $1$, the horizontal asymptote
+  porque:
+    es: 'No: $y = 1$ es el límite en el infinito, no cerca de $x = 2$.'
+    en: 'No: $y = 1$ is the limit at infinity, not near $x = 2$.'
+- texto:
+    es: Tiende a $-\infty$
+    en: It tends to $-\infty$
+  correcta: true
+  porque:
+    es: 'Sí: a la izquierda de $x = 2$ la curva baja sin fin pegada a la asíntota.'
+    en: 'Yes: left of $x = 2$ the curve falls without bound next to the asymptote.'
+- texto:
+    es: Vale $0$ porque $f(2)$ no existe
+    en: It is $0$ because $f(2)$ does not exist
+  porque:
+    es: 'No: que $f(2)$ no exista no hace que el límite sea $0$.'
+    en: 'No: $f(2)$ not existing does not make the limit $0$.'
+pistas:
+- es: Mira la rama que queda a la izquierda de la asíntota $x = 2$.
+  en: Look at the branch to the left of the asymptote $x = 2$.
+explicacion:
+  es: 'Cerca de $x = 2$ por la izquierda, el numerador se acerca a $3$ y el denominador a $0$ con valores
+    negativos: $\lim_{x \to 2^-} f(x) = -\infty$. En la gráfica, la rama izquierda baja sin fin junto
+    a la [[asintota|asíntota]] vertical. Son los [[limites-laterales|límites laterales]].'
+  en: 'Near $x = 2$ from the left, the numerator approaches $3$ and the denominator $0$ through negative
+    values: $\lim_{x \to 2^-} f(x) = -\infty$. On the graph, the left branch falls without bound next
+    to the vertical [[asintota|asymptote]]. They are the [[limites-laterales|one-sided limits]].'

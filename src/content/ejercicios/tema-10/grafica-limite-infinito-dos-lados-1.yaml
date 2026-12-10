@@ -1,0 +1,63 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-laterales
+- asintota
+enunciado:
+  es: La gráfica es la de una función $f$ con una asíntota vertical en $x = 1$. ¿Qué le pasa a $f$ cerca
+    de $x = 1$?
+  en: The graph is that of a function $f$ with a vertical asymptote at $x = 1$. What happens to $f$ near
+    $x = 1$?
+figura:
+  grafica:
+    descripcion:
+      es: Curva con dos ramas por encima del eje X, a cada lado de la asíntota vertical x = 1; las dos
+        suben sin fin junto a ella y se acercan a y = 0 lejos.
+      en: Curve with two branches above the X axis, on each side of the vertical asymptote x = 1; both
+        rise without bound next to it and approach y = 0 far away.
+    x:
+    - -3
+    - 5
+    y:
+    - -1
+    - 5
+    curvas:
+    - f: 1/(x - 1)^2
+    verticales:
+    - 1
+opciones:
+- texto:
+    es: Tiende a $+\infty$ por los dos lados
+    en: It tends to $+\infty$ from both sides
+  correcta: true
+  porque:
+    es: 'Sí: las dos ramas suben sin fin junto a $x = 1$.'
+    en: 'Yes: both branches rise without bound next to $x = 1$.'
+- texto:
+    es: Tiende a $+\infty$ por la derecha y a $-\infty$ por la izquierda
+    en: It tends to $+\infty$ from the right and to $-\infty$ from the left
+  porque:
+    es: 'No: por la izquierda la rama también sube.'
+    en: 'No: from the left the branch also rises.'
+- texto:
+    es: Tiende a $0$, que es su asíntota horizontal
+    en: It tends to $0$, its horizontal asymptote
+  porque:
+    es: 'No: $y = 0$ es el límite en el infinito, no cerca de $x = 1$.'
+    en: 'No: $y = 0$ is the limit at infinity, not near $x = 1$.'
+- texto:
+    es: Vale $1$
+    en: It is $1$
+  porque:
+    es: 'No: $x = 1$ es donde está la asíntota; la función no existe ahí.'
+    en: 'No: $x = 1$ is where the asymptote is; the function does not exist there.'
+pistas:
+- es: Mira las dos ramas, a cada lado de la recta discontinua.
+  en: Look at both branches, on each side of the dashed line.
+explicacion:
+  es: 'Las dos ramas suben sin fin al acercarse a $x = 1$: $\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x)
+    = +\infty$. Por eso $x = 1$ es una [[asintota|asíntota]] vertical. Son los [[limites-laterales|límites
+    laterales]].'
+  en: 'Both branches rise without bound as they approach $x = 1$: $\lim_{x \to 1^-} f(x) = \lim_{x \to
+    1^+} f(x) = +\infty$. That is why $x = 1$ is a vertical [[asintota|asymptote]]. They are the [[limites-laterales|one-sided
+    limits]].'

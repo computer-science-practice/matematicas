@@ -1,0 +1,112 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-en-el-infinito
+enunciado:
+  es: ¿Cuál puede ser la gráfica de una función con $\lim_{x \to +\infty} f(x) = 2$ y $\lim_{x \to -\infty}
+    f(x) = 0$?
+  en: Which can be the graph of a function with $\lim_{x \to +\infty} f(x) = 2$ and $\lim_{x \to -\infty}
+    f(x) = 0$?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Curva decreciente en forma de S que se acerca a y = 2 por la izquierda y a y = 0 por la derecha.
+        en: Decreasing S-shaped curve that approaches y = 2 on the left and y = 0 on the right.
+      x:
+      - -6
+      - 6
+      y:
+      - -2
+      - 4
+      curvas:
+      - f: 2/(1 + e^x)
+      horizontales:
+      - 2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: los límites están al revés: $2$ por la izquierda y $0$ por la derecha.'
+    en: 'No: the limits are the other way round: $2$ on the left and $0$ on the right.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Curva creciente en forma de S que se acerca a y = 0 por la izquierda y a y = 2 por la derecha,
+          pasando por (0, 1).
+        en: Increasing S-shaped curve that approaches y = 0 on the left and y = 2 on the right, through
+          (0, 1).
+      x:
+      - -6
+      - 6
+      y:
+      - -2
+      - 4
+      curvas:
+      - f: 2/(1 + e^(-x))
+      horizontales:
+      - 2
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: por la derecha se acerca a $2$ y por la izquierda, a $0$.'
+    en: 'Yes: on the right it approaches $2$ and on the left, $0$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Curva exponencial creciente que se acerca a y = 0 por la izquierda y sube sin fin por la derecha.
+        en: Increasing exponential curve that approaches y = 0 on the left and rises without bound on
+          the right.
+      x:
+      - -6
+      - 6
+      y:
+      - -2
+      - 4
+      curvas:
+      - f: e^x
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: por la derecha crece sin fin; su límite en $+\infty$ es $+\infty$.'
+    en: 'No: on the right it grows without bound; its limit at $+\infty$ is $+\infty$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva en forma de campana con máximo en (0, 2) que se acerca a y = 0 por los dos lados.
+        en: Bell-shaped curve with a maximum at (0, 2) that approaches y = 0 on both sides.
+      x:
+      - -6
+      - 6
+      y:
+      - -2
+      - 4
+      curvas:
+      - f: 2/(1 + x^2)
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: tiende a $0$ por los dos lados.'
+    en: 'No: it tends to $0$ on both sides.'
+pistas:
+- es: Mira a qué altura se acerca la curva al ir muy a la derecha y muy a la izquierda.
+  en: Look at the height the curve approaches far to the right and far to the left.
+explicacion:
+  es: '$\lim_{x \to +\infty} f(x) = 2$: hacia la derecha se pega a $y = 2$. $\lim_{x \to -\infty} f(x)
+    = 0$: hacia la izquierda se pega a $y = 0$. Solo la B lo cumple. Son los [[limites-en-el-infinito|límites
+    en el infinito]].'
+  en: '$\lim_{x \to +\infty} f(x) = 2$: to the right it gets close to $y = 2$. $\lim_{x \to -\infty} f(x)
+    = 0$: to the left it gets close to $y = 0$. Only B does. They are the [[limites-en-el-infinito|limits
+    at infinity]].'

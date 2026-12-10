@@ -1,0 +1,46 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota
+enunciado:
+  es: La gráfica es la de $f(x) = \dfrac{x^2 + 1}{x}$; la recta discontinua inclinada es su asíntota oblicua.
+    Escribe su ecuación.
+  en: The graph is that of $f(x) = \dfrac{x^2 + 1}{x}$; the slanted dashed line is its oblique asymptote.
+    Write its equation.
+figura:
+  grafica:
+    descripcion:
+      es: 'Curva con dos ramas a cada lado de la asíntota vertical x = 0: la de la derecha tiene un mínimo
+        en (1, 2) y la de la izquierda un máximo en (−1, −2); lejos, las dos se pegan a la recta discontinua
+        que pasa por el origen y por (2, 2).'
+      en: 'Curve with two branches on each side of the vertical asymptote x = 0: the right one has a minimum
+        at (1, 2) and the left one a maximum at (−1, −2); far away, both get close to the dashed line
+        through the origin and (2, 2).'
+    x:
+    - -5
+    - 5
+    y:
+    - -5
+    - 5
+    curvas:
+    - f: (x^2 + 1)/x
+    - f: x
+      color: 1
+      discontinua: true
+respuesta:
+  valor: x
+variables:
+- x
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: 'Lee dos puntos de la recta discontinua; o divide: $\frac{x^2 + 1}{x} = x + \frac{1}{x}$.'
+  en: 'Read two points of the dashed line; or divide: $\frac{x^2 + 1}{x} = x + \frac{1}{x}$.'
+explicacion:
+  es: 'La recta pasa por $(0, 0)$ y $(2, 2)$: es $y = x$. Se confirma dividiendo: $f(x) = x + \frac{1}{x}$,
+    y $\frac{1}{x} \to 0$ cuando $x \to \pm\infty$, así que la curva se pega a $y = x$. Es una [[asintota|asíntota]]
+    oblicua.'
+  en: 'The line goes through $(0, 0)$ and $(2, 2)$: it is $y = x$. Dividing confirms it: $f(x) = x + \frac{1}{x}$,
+    and $\frac{1}{x} \to 0$ as $x \to \pm\infty$, so the curve gets close to $y = x$. It is an oblique
+    [[asintota|asymptote]].'

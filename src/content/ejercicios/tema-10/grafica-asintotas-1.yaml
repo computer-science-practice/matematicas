@@ -1,0 +1,124 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asintota
+enunciado:
+  es: ¿Cuál es la gráfica de $f(x) = \dfrac{2x}{x + 1}$? Las rectas discontinuas son sus asíntotas.
+  en: Which is the graph of $f(x) = \dfrac{2x}{x + 1}$? The dashed lines are its asymptotes.
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Hipérbola que pasa por el origen, con asíntota vertical x = 1 y asíntota horizontal y = 2.
+        en: Hyperbola through the origin, with vertical asymptote x = 1 and horizontal asymptote y = 2.
+      x:
+      - -5
+      - 4
+      y:
+      - -4
+      - 6
+      curvas:
+      - f: 2x/(x - 1)
+      verticales:
+      - 1
+      horizontales:
+      - 2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: su asíntota vertical es $x = 1$; el denominador $x + 1$ se anula en $x = -1$.'
+    en: 'No: its vertical asymptote is $x = 1$; the denominator $x + 1$ vanishes at $x = -1$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Hipérbola que pasa por el origen, con asíntota vertical x = −1 y asíntota horizontal y = 1.
+        en: Hyperbola through the origin, with vertical asymptote x = −1 and horizontal asymptote y =
+          1.
+      x:
+      - -5
+      - 4
+      y:
+      - -4
+      - 6
+      curvas:
+      - f: x/(x + 1)
+      verticales:
+      - -1
+      horizontales:
+      - 1
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: su asíntota horizontal es $y = 1$, y la de $f$ es $y = \frac{2}{1} = 2$.'
+    en: 'No: its horizontal asymptote is $y = 1$, and that of $f$ is $y = \frac{2}{1} = 2$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: Hipérbola que pasa por el origen, con asíntota vertical x = −1 y asíntota horizontal y = −2.
+        en: Hyperbola through the origin, with vertical asymptote x = −1 and horizontal asymptote y =
+          −2.
+      x:
+      - -5
+      - 4
+      y:
+      - -4
+      - 6
+      curvas:
+      - f: -2x/(x + 1)
+      verticales:
+      - -1
+      horizontales:
+      - -2
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'No: su asíntota horizontal es $y = -2$.'
+    en: 'No: its horizontal asymptote is $y = -2$.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Hipérbola que pasa por el origen, con asíntota vertical x = −1 y asíntota horizontal y = 2.
+        en: Hyperbola through the origin, with vertical asymptote x = −1 and horizontal asymptote y =
+          2.
+      x:
+      - -5
+      - 4
+      y:
+      - -4
+      - 6
+      curvas:
+      - f: 2x/(x + 1)
+      verticales:
+      - -1
+      horizontales:
+      - 2
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Sí: asíntota vertical $x = -1$, horizontal $y = 2$ y pasa por el origen.'
+    en: 'Yes: vertical asymptote $x = -1$, horizontal $y = 2$ and it goes through the origin.'
+pistas:
+- es: La asíntota vertical está donde se anula el denominador; la horizontal, en el límite cuando $x \to
+    \pm\infty$.
+  en: The vertical asymptote is where the denominator vanishes; the horizontal one, at the limit as $x
+    \to \pm\infty$.
+explicacion:
+  es: 'El denominador se anula en $x = -1$ (el numerador no): [[asintota|asíntota]] vertical $x = -1$.
+    Además $\lim_{x \to +\infty} \frac{2x}{x + 1} = 2$: asíntota horizontal $y = 2$. Y $f(0) = 0$. Es
+    la gráfica D.'
+  en: 'The denominator vanishes at $x = -1$ (the numerator does not): vertical [[asintota|asymptote]]
+    $x = -1$. Also $\lim_{x \to +\infty} \frac{2x}{x + 1} = 2$: horizontal asymptote $y = 2$. And $f(0)
+    = 0$. It is graph D.'

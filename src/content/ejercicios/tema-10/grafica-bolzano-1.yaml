@@ -1,0 +1,128 @@
+tipo: test
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: ¿En cuál de estas funciones no se puede aplicar el teorema de Bolzano en el intervalo $[0, 3]$ (marcado
+    con rectas discontinuas)?
+  en: For which of these functions can Bolzano's theorem not be applied on the interval $[0, 3]$ (marked
+    with dashed lines)?
+opciones:
+- texto:
+    es: Gráfica A
+    en: Graph A
+  figura:
+    grafica:
+      descripcion:
+        es: Recta creciente de (0, −1) a (3, 2) que corta el eje X en x = 1.
+        en: Increasing line from (0, −1) to (3, 2) that crosses the X axis at x = 1.
+      x:
+      - -1
+      - 4
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x - 1
+      verticales:
+      - 0
+      - 3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'Sí se puede: es continua y $f(0) < 0 < f(3)$.'
+    en: 'It can: it is continuous and $f(0) < 0 < f(3)$.'
+- texto:
+    es: Gráfica B
+    en: Graph B
+  figura:
+    grafica:
+      descripcion:
+        es: Parábola decreciente en [0, 3] de (0, 2) a (3, −2,5), que corta el eje X en x = 2.
+        en: Parabola decreasing on [0, 3] from (0, 2) to (3, −2.5), crossing the X axis at x = 2.
+      x:
+      - -1
+      - 4
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: 2 - x^2/2
+      verticales:
+      - 0
+      - 3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'Sí se puede: es continua y $f(0) > 0 > f(3)$.'
+    en: 'It can: it is continuous and $f(0) > 0 > f(3)$.'
+- texto:
+    es: Gráfica C
+    en: Graph C
+  figura:
+    grafica:
+      descripcion:
+        es: 'Dos trozos de recta con un salto en x = 1,5: de (0, −2) a (1,5, −0,5) y de (1,5, 1,5) a (3,
+          3); no cruza el eje X.'
+        en: 'Two line pieces with a jump at x = 1.5: from (0, −2) to (1.5, −0.5) and from (1.5, 1.5) to
+          (3, 3); it does not cross the X axis.'
+      x:
+      - -1
+      - 4
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: x - 2
+        hasta: 1.5
+        color: 0
+      - f: x
+        desde: 1.5
+        color: 0
+      verticales:
+      - 0
+      - 3
+      compacta: true
+      ancho: 300
+  correcta: true
+  porque:
+    es: 'Esta no: cambia de signo, pero da un salto en $x = 1{,}5$; no es continua en $[0, 3]$ y, de hecho,
+      no corta el eje $X$.'
+    en: 'This one cannot: it changes sign, but it jumps at $x = 1.5$; it is not continuous on $[0, 3]$
+      and, in fact, it does not cross the $X$ axis.'
+- texto:
+    es: Gráfica D
+    en: Graph D
+  figura:
+    grafica:
+      descripcion:
+        es: Curva continua que empieza en (0, −2,675), sube sin llegar al eje, baja y vuelve a subir hasta
+          (3, 1,075), cortando el eje X una vez.
+        en: Continuous curve that starts at (0, −2.675), rises without reaching the axis, falls and rises
+          again to (3, 1.075), crossing the X axis once.
+      x:
+      - -1
+      - 4
+      y:
+      - -3
+      - 3
+      curvas:
+      - f: (x - 0.5)(x - 1.5)(x - 2.5) - 0.8
+      verticales:
+      - 0
+      - 3
+      compacta: true
+      ancho: 300
+  porque:
+    es: 'Sí se puede: es continua y $f(0) < 0 < f(3)$.'
+    en: 'It can: it is continuous and $f(0) < 0 < f(3)$.'
+pistas:
+- es: 'Bolzano pide dos cosas: que $f$ sea continua en $[0, 3]$ y que $f(0)$ y $f(3)$ tengan signos distintos.'
+  en: 'Bolzano requires two things: $f$ continuous on $[0, 3]$ and $f(0)$ and $f(3)$ with different signs.'
+explicacion:
+  es: 'Las cuatro cambian de signo entre $x = 0$ y $x = 3$, pero la C da un salto: no es [[continuidad|continua]]
+    en $[0, 3]$ y el teorema no se puede aplicar (de hecho, salta por encima del eje $X$ sin cortarlo).
+    En las otras sí, y cada una corta el eje $X$ dentro del intervalo.'
+  en: 'All four change sign between $x = 0$ and $x = 3$, but C jumps: it is not [[continuidad|continuous]]
+    on $[0, 3]$ and the theorem cannot be applied (in fact, it jumps over the $X$ axis without crossing
+    it). The others can, and each crosses the $X$ axis inside the interval.'

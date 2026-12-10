@@ -1,0 +1,46 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: La gráfica es la de una función $f$ definida a trozos. ¿Cuánto vale $\lim_{x \to 2^+} f(x)$?
+  en: The graph is that of a piecewise function $f$. What is $\lim_{x \to 2^+} f(x)$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos trozos: hasta x = 2, una parábola que llega al punto lleno (2, 4); a la derecha de x =
+        2, una recta creciente que empieza en el punto vacío (2, 1).'
+      en: 'Two pieces: up to x = 2, a parabola that reaches the filled point (2, 4); right of x = 2, an
+        increasing line that starts at the hollow point (2, 1).'
+    x:
+    - -2
+    - 5
+    y:
+    - -1
+    - 5
+    curvas:
+    - f: x^2
+      hasta: 2
+      color: 0
+    - f: x - 1
+      desde: 2
+      color: 0
+    puntos:
+    - x: 2
+      y: 4
+      abierto: false
+    - x: 2
+      y: 1
+      abierto: true
+respuesta:
+  valor: '1'
+pistas:
+- es: 'Acércate a $x = 2$ por la derecha, por el trozo de ese lado: ¿a qué altura llega?'
+  en: 'Approach $x = 2$ from the right, along the piece on that side: what height does it reach?'
+explicacion:
+  es: 'Al acercarse a $x = 2$ por la derecha, la gráfica se acerca a $y = 1$: $\lim_{x \to 2^+} f(x) =
+    1$. Por el otro lado se acerca a $4$; el punto lleno dice que $f(2) = 4$, pero eso no cambia los [[limites-laterales|límites
+    laterales]].'
+  en: 'Approaching $x = 2$ from the right, the graph gets close to $y = 1$: $\lim_{x \to 2^+} f(x) = 1$.
+    From the other side it gets close to $4$; the filled point says that $f(2) = 4$, but that does not
+    change the [[limites-laterales|one-sided limits]].'

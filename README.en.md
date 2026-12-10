@@ -59,7 +59,9 @@ The shared configuration, header, footer, formulas and deployment come from the 
 
 ## Deployment
 
-Every push to `main` builds and publishes the site to GitHub Pages automatically.
+Changes go in through pull requests: `main` is protected and only what passes the tests, the build
+and the site checks, which run automatically on every pull request, can be merged. Every merge into
+`main` publishes the site to GitHub Pages automatically.
 
 ## Licence
 

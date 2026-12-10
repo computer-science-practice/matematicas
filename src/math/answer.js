@@ -13,8 +13,9 @@
 //   sin soluciones, la casilla «No tiene solución».
 // - `punto`: coordenadas en orden, con o sin paréntesis: `(1; -2)`.
 // - `intervalo`: intervalos unidos con `U` o `∪`: `(-inf; 2] U [3; +inf)`, `R`, `∅`.
-// - `matriz`: por filas; los elementos, separados por una coma y un espacio, y las filas, por `;`:
-//   `1, 2; 3, 4`. Puede ir entre paréntesis o corchetes.
+// - `matriz`: una casilla por elemento (`cells`, por filas). También se lee escrita en una línea,
+//   por filas, con los elementos separados por una coma y un espacio y las filas por `;`:
+//   `1, 2; 3, 4` (así la usan las pruebas y el generador).
 
 import { CalculatorError, evaluateTree, parse } from '@computer-science-practice/toolkit/calculator';
 import { FORMS, matchesForm } from './forms.js';
@@ -166,10 +167,11 @@ export const variantOf = (/** @type {MathExercise} */ exercise) =>
 /**
  * Corrige una respuesta.
  * @param {MathExercise} exercise
- * @param {{ text: string; none?: boolean }} answer `none`: marcada «No tiene solución».
+ * @param {{ text?: string; none?: boolean; cells?: string[][] }} answer `none`: marcada «No tiene
+ *   solución»; `cells`: las casillas de una matriz, por filas.
  * @returns {Check}
  */
-export function checkAnswer(exercise, { text, none = false }) {
+export function checkAnswer(exercise, { text = '', none = false, cells }) {
 	const variables = exercise.variables ?? [];
 	const variant = variantOf(exercise);
 	try {
@@ -183,7 +185,7 @@ export function checkAnswer(exercise, { text, none = false }) {
 			case 'intervalo':
 				return sameSet(readSet(exercise.respuesta.intervalo ?? ''), readSet(text)) ? { result: 'correct' } : { result: 'incorrect' };
 			case 'matriz':
-				return checkMatrix(exercise, text);
+				return checkMatrix(exercise, cells ?? readMatrixText(text));
 		}
 	} catch (error) {
 		if (error instanceof AnswerError) return { result: 'error', code: error.code, detail: error.detail, item: error.item };
@@ -290,17 +292,27 @@ function unwrapBrackets(/** @type {string} */ text) {
 }
 
 /**
- * Lee una matriz escrita por filas: `1, 2; 3, 4`. Todas las filas tienen que tener los mismos
- * elementos; un error dice en qué casilla está («(fila, columna)»).
+ * Parte una matriz escrita por filas, `1, 2; 3, 4`, en sus casillas. Todas las filas tienen que
+ * tener los mismos elementos.
  * @param {string} text
+ * @returns {string[][]}
+ */
+export function readMatrixText(text) {
+	if (!text.trim()) throw new AnswerError('empty');
+	const rows = rowTexts(unwrapBrackets(text)).map((row) => splitList(row));
+	if (rows.some((row) => row.length !== rows[0].length)) throw new AnswerError('rows');
+	return rows;
+}
+
+/**
+ * Lee las casillas de una matriz; un error dice en cuál está («(fila, columna)»).
+ * @param {string[][]} cells
  * @param {string[]} [variables]
  * @returns {Node[][]}
  */
-export function readMatrix(text, variables = []) {
-	if (!text.trim()) throw new AnswerError('empty');
-	const inner = unwrapBrackets(text);
-	const rows = rowTexts(inner).map((row, r) =>
-		splitList(row).map((cell, c) => {
+export function readMatrix(cells, variables = []) {
+	return cells.map((row, r) =>
+		row.map((cell, c) => {
 			try {
 				return read(cell, variables);
 			} catch (error) {
@@ -309,8 +321,6 @@ export function readMatrix(text, variables = []) {
 			}
 		}),
 	);
-	if (rows.some((row) => row.length !== rows[0].length)) throw new AnswerError('rows');
-	return rows;
 }
 
 /** Las filas: el texto partido por los `;` de primer nivel. */
@@ -333,13 +343,13 @@ function rowTexts(/** @type {string} */ text) {
 
 /**
  * @param {MathExercise} exercise
- * @param {string} text
+ * @param {string[][]} cells
  * @returns {Check}
  */
-function checkMatrix(exercise, text) {
+function checkMatrix(exercise, cells) {
 	const variables = exercise.variables ?? [];
 	const expected = (exercise.respuesta.matriz ?? []).map((row) => row.map((cell) => read(cell, variables)));
-	const given = readMatrix(text, variables);
+	const given = readMatrix(cells, variables);
 	if (given.length !== expected.length || given[0].length !== expected[0].length) {
 		throw new AnswerError('dimension', `${expected.length} × ${expected[0].length}`);
 	}

@@ -4,7 +4,7 @@
 // calculadora (toolkit), así que lo que se ve es exactamente lo que se ha leído: los paréntesis
 // que sobran no salen y los que hacen falta se ponen.
 
-import { read, readMatrix, readSet, splitList, unwrap } from './answer.js';
+import { read, readMatrix, readMatrixText, readSet, splitList, unwrap } from './answer.js';
 
 /** @typedef {import('@computer-science-practice/toolkit/calculator').Node} Node */
 
@@ -179,8 +179,19 @@ export function previewLatex(text, variant, variables = []) {
 				.join(' \\cup ');
 		}
 		case 'matriz':
-			return `\\begin{pmatrix} ${readMatrix(text, variables)
-				.map((row) => row.map(toLatex).join(' & '))
-				.join(' \\\\ ')} \\end{pmatrix}`;
+			return matrixLatex(readMatrixText(text), variables);
 	}
+}
+
+/**
+ * Vista previa de una matriz a partir de sus casillas; las vacías salen como un cuadradito.
+ * Lanza `AnswerError` (con la casilla) si alguna no se lee.
+ * @param {string[][]} cells
+ * @param {string[]} [variables]
+ */
+export function matrixLatex(cells, variables = []) {
+	const filled = cells.map((row) => row.map((cell) => (cell.trim() ? cell : '0')));
+	const nodes = readMatrix(filled, variables);
+	const body = nodes.map((row, r) => row.map((node, c) => (cells[r][c].trim() ? toLatex(node) : '\\square')).join(' & ')).join(' \\\\ ');
+	return `\\begin{pmatrix} ${body} \\end{pmatrix}`;
 }

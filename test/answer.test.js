@@ -118,6 +118,9 @@ test('matriz: por filas, elemento a elemento', () => {
 	assert.equal(checkAnswer(exercise, { text: '1, -2, 1/2, 0' }).code, 'dimension');
 	assert.equal(checkAnswer(exercise, { text: '1, -2; 1/2' }).code, 'rows');
 	assert.deepEqual(checkAnswer(exercise, { text: '1, -2; 1/, 0' }), { result: 'error', code: 'syntax', detail: undefined, item: '(2, 1)' });
+	assert.equal(checkAnswer(exercise, { cells: [['1', '-2'], ['0,5', '0']] }).result, 'correct', 'casillas');
+	assert.equal(checkAnswer(exercise, { cells: [['1', '-2'], ['1', '0']] }).result, 'incorrect');
+	assert.equal(checkAnswer(exercise, { cells: [['1', '-2'], ['', '0']] }).item, '(2, 1)', 'casilla vacía');
 	assert.equal(exerciseProblem({ respuesta: { matriz: [['1', '2'], ['3']] } }) !== null, true, 'filas desiguales');
 	assert.equal(exerciseProblem({ respuesta: { matriz: [['1', '2'], ['3', '4']] } }), null);
 });

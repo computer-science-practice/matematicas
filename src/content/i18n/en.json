@@ -51,10 +51,8 @@
   "matematicas.answer.error.order": "The left endpoint must be smaller than the right one: «{detail}».",
   "matematicas.answer.error.size": "The point has {detail} coordinates.",
   "matematicas.answer.label.matriz": "Matrix",
-  "matematicas.answer.symbol.nextElement": "Next element",
-  "matematicas.answer.symbol.nextRow": "Next row",
-  "matematicas.answer.help.matriz": "Row by row: the elements separated with a comma and a space, and the rows with ;. For example, 1, 2; 3, 4 is the matrix with rows (1 2) and (3 4).",
+  "matematicas.answer.help.matriz": "Write each entry in its box, as in any answer: 3/4, -2, raiz(2)…",
   "matematicas.answer.error.rows": "Every row must have the same number of elements.",
   "matematicas.answer.error.dimension": "The matrix must be {detail}.",
-  "matematicas.answer.cell": "Entry {item} (row, column): "
+  "matematicas.answer.cellLabel": "Row {row}, column {column}"
 }

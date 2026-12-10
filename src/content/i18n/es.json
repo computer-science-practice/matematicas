@@ -51,10 +51,8 @@
   "matematicas.answer.error.order": "El extremo de la izquierda tiene que ser menor que el de la derecha: «{detail}».",
   "matematicas.answer.error.size": "El punto tiene {detail} coordenadas.",
   "matematicas.answer.label.matriz": "Matriz",
-  "matematicas.answer.symbol.nextElement": "Siguiente elemento",
-  "matematicas.answer.symbol.nextRow": "Siguiente fila",
-  "matematicas.answer.help.matriz": "Por filas: los elementos separados con una coma y un espacio, y las filas con ;. Por ejemplo, 1, 2; 3, 4 es la matriz de filas (1 2) y (3 4).",
+  "matematicas.answer.help.matriz": "Escribe cada elemento en su casilla, como en una respuesta: 3/4, -2, raiz(2)…",
   "matematicas.answer.error.rows": "Todas las filas tienen que tener el mismo número de elementos.",
   "matematicas.answer.error.dimension": "La matriz tiene que ser de {detail}.",
-  "matematicas.answer.cell": "Casilla {item} (fila, columna): "
+  "matematicas.answer.cellLabel": "Fila {row}, columna {column}"
 }

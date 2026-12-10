@@ -1,0 +1,13 @@
+nombre: { es: "Función inyectiva", en: "Injective function" }
+tipo: definicion
+definicion:
+  es: 'Una función $f\colon A \to B$ en la que valores distintos de $x$ tienen siempre imágenes distintas: si $x_1 \ne x_2$, entonces $f(x_1) \ne f(x_2)$. Cada valor de $B$ tiene como mucho una antiimagen.'
+  en: 'A function $f\colon A \to B$ in which different values of $x$ always have different images: if $x_1 \ne x_2$, then $f(x_1) \ne f(x_2)$. Each value of $B$ has at most one preimage.'
+ejemplo:
+  es: '$f(x) = 2x + 1$ es inyectiva en $\mathbb{R}$. $g(x) = x^2$ no lo es, porque $g(3) = g(-3) = 9$; si se restringe a $[0, +\infty)$, sí.'
+  en: '$f(x) = 2x + 1$ is injective on $\mathbb{R}$. $g(x) = x^2$ is not, because $g(3) = g(-3) = 9$; restricted to $[0, +\infty)$, it is.'
+alias: { es: ["inyectiva", "funciones inyectivas", "aplicación inyectiva", "inyectividad"], en: ["injective", "one-to-one function", "one-to-one", "injectivity"] }
+relacionados: [funcion-sobreyectiva, funcion-biyectiva, funcion-inversa]
+errores:
+  - es: 'Comprobar la inyectividad con unos pocos valores: para ver que no lo es basta un par con la misma imagen, pero para ver que lo es hay que razonarlo para todos.'
+    en: 'Checking injectivity with a few values: one pair with the same image is enough to show it is not, but to show it is you have to reason for all of them.'

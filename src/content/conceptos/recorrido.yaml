@@ -6,7 +6,7 @@ definicion:
 ejemplo:
   es: 'El recorrido de $f(x) = x^2 + 1$ es $[1, +\infty)$: nunca baja de $1$.'
   en: 'The range of $f(x) = x^2 + 1$ is $[1, +\infty)$: it never goes below $1$.'
-alias: { es: ["imagen de una función", "rango de una función", "conjunto imagen", "acotada", "función acotada"], en: ["image of a function", "codomain", "bounded function"] }
+alias: { es: ["imagen de una función", "rango de una función", "conjunto imagen", "acotada", "función acotada"], en: ["image of a function", "bounded function"] }
 relacionados: [dominio, funcion]
 errores:
   - es: 'Confundir dominio y recorrido: el dominio está en el eje $X$ y el recorrido en el eje $Y$.'

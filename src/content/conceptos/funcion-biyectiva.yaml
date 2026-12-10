@@ -1,0 +1,13 @@
+nombre: { es: "Función biyectiva", en: "Bijective function" }
+tipo: definicion
+definicion:
+  es: 'Una función $f\colon A \to B$ que es inyectiva y sobreyectiva a la vez: cada valor de $B$ tiene exactamente una antiimagen en $A$. Son justo las funciones que tienen inversa $f^{-1}\colon B \to A$.'
+  en: 'A function $f\colon A \to B$ that is both injective and surjective: each value of $B$ has exactly one preimage in $A$. They are exactly the functions that have an inverse $f^{-1}\colon B \to A$.'
+ejemplo:
+  es: '$g(x) = x^2$ es biyectiva de $[0, +\infty)$ en $[0, +\infty)$, y su inversa es $\sqrt{x}$. De $\mathbb{R}$ en $\mathbb{R}$ no es ni inyectiva ni sobreyectiva.'
+  en: '$g(x) = x^2$ is bijective from $[0, +\infty)$ to $[0, +\infty)$, and its inverse is $\sqrt{x}$. From $\mathbb{R}$ to $\mathbb{R}$ it is neither injective nor surjective.'
+alias: { es: ["biyectiva", "biyección", "funciones biyectivas", "aplicación biyectiva", "correspondencia biunívoca"], en: ["bijective", "bijection", "one-to-one correspondence"] }
+relacionados: [funcion-inyectiva, funcion-sobreyectiva, funcion-inversa]
+errores:
+  - es: 'Darla por biyectiva porque es inyectiva: si el recorrido no es todo el conjunto de llegada, no lo es.'
+    en: 'Taking it to be bijective because it is injective: if the range is not the whole codomain, it is not.'

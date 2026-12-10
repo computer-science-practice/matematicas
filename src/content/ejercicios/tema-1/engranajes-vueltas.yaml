@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- minimo-comun-multiplo
+enunciado:
+  es: 'Dos ruedas dentadas engranan: una tiene $24$ dientes y la otra $36$. Se marca el par de dientes
+    que se tocan. ¿Cuántos dientes tienen que pasar por el punto de contacto hasta que esos dos dientes
+    vuelvan a tocarse?'
+  en: 'Two gear wheels mesh: one has $24$ teeth and the other $36$. The pair of teeth in contact is marked.
+    How many teeth must pass the contact point until those two teeth touch again?'
+respuesta:
+  valor: '72'
+pistas:
+- es: La primera rueda vuelve a su diente marcado cada $24$ dientes; la segunda, cada $36$.
+  en: The first wheel returns to its marked tooth every $24$ teeth; the second, every $36$.
+- es: Se busca un múltiplo común, el más pequeño de $24$ y $36$.
+  en: You are looking for a common multiple, the smallest of $24$ and $36$.
+explicacion:
+  es: 'Lo que se busca es un múltiplo común, el más pequeño: el [[minimo-comun-multiplo|mínimo común múltiplo]].
+    $24 = 2^3 \cdot 3$ y $36 = 2^2 \cdot 3^2$, así que sale $72$. Comprobación: $72$ dientes: la primera
+    rueda da $3$ vueltas y la segunda $2$.'
+  en: 'What you want is a common multiple, the smallest: the [[minimo-comun-multiplo|least common multiple]].
+    $24 = 2^3 \cdot 3$ and $36 = 2^2 \cdot 3^2$, so it comes to $72$. Check: $72$ teeth: the first wheel
+    turns $3$ times and the second $2$.'

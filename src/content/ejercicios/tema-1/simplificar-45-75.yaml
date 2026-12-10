@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- fraccion-irreducible
+enunciado:
+  es: Simplifica $\dfrac{45}{75}$ hasta la fracción irreducible.
+  en: Simplify $\dfrac{45}{75}$ to its lowest terms.
+respuesta:
+  valor: 3/5
+forma: fraccion
+pistas:
+- es: Busca un número que divida a la vez al numerador y al denominador.
+  en: Look for a number that divides both the numerator and the denominator.
+- es: 'El máximo común divisor de $45$ y $75$ es $15$: divide los dos entre él.'
+  en: 'The greatest common divisor of $45$ and $75$ is $15$: divide both by it.'
+explicacion:
+  es: '$\operatorname{mcd}(45, 75) = 15$. Al dividir numerador y denominador entre $15$ queda $\dfrac{3}{5}$,
+    que ya es [[fraccion-irreducible|irreducible]]: $3$ y $5$ no tienen divisores comunes.'
+  en: '$\gcd(45, 75) = 15$. Dividing numerator and denominator by $15$ gives $\dfrac{3}{5}$, which is
+    already [[fraccion-irreducible|irreducible]]: $3$ and $5$ have no common divisors.'

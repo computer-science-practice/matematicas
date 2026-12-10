@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- notacion-cientifica
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Calcula y da el resultado en notación científica: $(8 \cdot 10^{4}) : (2 \cdot 10^{-3})$'
+  en: 'Work out and give the result in scientific notation: $(8 \cdot 10^{4}) : (2 \cdot 10^{-3})$'
+respuesta:
+  valor: 4·10^7
+forma: cientifica
+pistas:
+- es: 'Agrupa las cifras por un lado y las potencias de $10$ por otro: se dividen las cifras y se restan
+    los exponentes.'
+  en: 'Group the numbers on one side and the powers of $10$ on the other: divide the numbers and subtract
+    the exponents.'
+- es: Sale $4 \cdot 10^{7}$.
+  en: You get $4 \cdot 10^{7}$.
+explicacion:
+  es: 'En [[notacion-cientifica|notación científica]], se dividen las cifras y se restan los exponentes:
+    $4 \cdot 10^{7}$. Ya tiene una sola cifra entera.'
+  en: 'In [[notacion-cientifica|scientific notation]], divide the numbers and subtract the exponents:
+    $4 \cdot 10^{7}$. It already has a single digit before the comma.'

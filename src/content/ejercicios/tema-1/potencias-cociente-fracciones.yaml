@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-las-potencias
+- potencia
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\left(\dfrac{1}{5}\right)^{-2} : 5^3$'
+  en: 'Work out and give the result as an irreducible fraction: $\left(\dfrac{1}{5}\right)^{-2} : 5^3$'
+respuesta:
+  valor: 1/5
+forma: fraccion
+pistas:
+- es: 'Un exponente negativo indica la inversa: $a^{-n} = \dfrac{1}{a^n}$, y $\left(\dfrac{a}{b}\right)^{-n}
+    = \left(\dfrac{b}{a}\right)^n$.'
+  en: 'A negative exponent means the reciprocal: $a^{-n} = \dfrac{1}{a^n}$, and $\left(\dfrac{a}{b}\right)^{-n}
+    = \left(\dfrac{b}{a}\right)^n$.'
+- es: '$\left(\dfrac{1}{5}\right)^{-2} = 5^2$, así que $5^2 : 5^3 = 5^{-1}$.'
+  en: '$\left(\dfrac{1}{5}\right)^{-2} = 5^2$, so $5^2 : 5^3 = 5^{-1}$.'
+explicacion:
+  es: 'Con las [[propiedades-de-las-potencias|propiedades de las potencias]]: $\left(\dfrac{1}{5}\right)^{-2}
+    = 5^2$, así que $5^2 : 5^3 = 5^{-1} = \dfrac{1}{5}$.'
+  en: 'With the [[propiedades-de-las-potencias|properties of powers]]: $\left(\dfrac{1}{5}\right)^{-2}
+    = 5^2$, so $5^2 : 5^3 = 5^{-1} = \dfrac{1}{5}$.'

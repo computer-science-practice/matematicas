@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- potencia
+enunciado:
+  es: Calcula $4^{-2}$ y da el resultado como fracción.
+  en: Work out $4^{-2}$ and give the result as a fraction.
+respuesta:
+  valor: 1/16
+forma: fraccion
+pistas:
+- es: 'Un exponente negativo no hace negativo el resultado: indica la inversa.'
+  en: 'A negative exponent does not make the result negative: it means the reciprocal.'
+explicacion:
+  es: Por la definición de [[potencia]] con exponente negativo, $4^{-2} = \dfrac{1}{4^2} = \dfrac{1}{16}$.
+    No es $-16$ ni $-8$.
+  en: By the definition of a [[potencia|power]] with a negative exponent, $4^{-2} = \dfrac{1}{4^2} = \dfrac{1}{16}$.
+    It is not $-16$ or $-8$.

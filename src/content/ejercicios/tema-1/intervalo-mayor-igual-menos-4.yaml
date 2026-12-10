@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo
+enunciado:
+  es: Escribe como intervalo el conjunto de los números reales $x$ que cumplen $x \ge -4$.
+  en: Write as an interval the set of real numbers $x$ such that $x \ge -4$.
+respuesta:
+  intervalo: '[-4; inf)'
+pistas:
+- es: ¿Hacia qué lado de la recta se extiende el conjunto? ¿Está incluido el extremo?
+  en: Which way along the line does the set go? Is the endpoint included?
+explicacion:
+  es: 'El $-4$ está incluido ($\ge$): corchete. Por la derecha no hay fin: $+\infty$, que siempre va con
+    paréntesis. El [[intervalo]] es $[-4, +\infty)$.'
+  en: '$-4$ is included ($\ge$): bracket. On the right there is no end: $+\infty$, which always takes
+    a parenthesis. The [[intervalo|interval]] is $[-4, +\infty)$.'

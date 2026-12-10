@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Escribe como una sola potencia de exponente fraccionario: $\sqrt[3]{5^2}$'
+  en: 'Write as a single power with a fractional exponent: $\sqrt[3]{5^2}$'
+respuesta:
+  valor: 5^(2/3)
+forma: potencia
+pistas:
+- es: 'Una raíz es una potencia de exponente fraccionario: $\sqrt[n]{a^m} = a^{m/n}$.'
+  en: 'A root is a power with a fractional exponent: $\sqrt[n]{a^m} = a^{m/n}$.'
+explicacion:
+  es: Como [[raiz]] y potencia son lo mismo, $\sqrt[n]{a^m} = a^{m/n}$, con $n = 3$ y $m = 2$. Queda $5^{2/3}$.
+  en: Since a [[raiz|root]] and a power are the same thing, $\sqrt[n]{a^m} = a^{m/n}$, with $n = 3$ and
+    $m = 2$. That gives $5^{2/3}$.

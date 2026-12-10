@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-las-potencias
+- potencia
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\left(\dfrac{3}{2}\right)^{-3}$'
+  en: 'Work out and give the result as an irreducible fraction: $\left(\dfrac{3}{2}\right)^{-3}$'
+respuesta:
+  valor: 8/27
+forma: fraccion
+pistas:
+- es: 'Un exponente negativo indica la inversa: $a^{-n} = \dfrac{1}{a^n}$, y $\left(\dfrac{a}{b}\right)^{-n}
+    = \left(\dfrac{b}{a}\right)^n$.'
+  en: 'A negative exponent means the reciprocal: $a^{-n} = \dfrac{1}{a^n}$, and $\left(\dfrac{a}{b}\right)^{-n}
+    = \left(\dfrac{b}{a}\right)^n$.'
+- es: $\left(\dfrac{3}{2}\right)^{-3} = \left(\dfrac{2}{3}\right)^3 = \dfrac{2^3}{3^3}$.
+  en: $\left(\dfrac{3}{2}\right)^{-3} = \left(\dfrac{2}{3}\right)^3 = \dfrac{2^3}{3^3}$.
+explicacion:
+  es: 'Con las [[propiedades-de-las-potencias|propiedades de las potencias]]: $\left(\dfrac{3}{2}\right)^{-3}
+    = \left(\dfrac{2}{3}\right)^3 = \dfrac{2^3}{3^3} = \dfrac{8}{27}$.'
+  en: 'With the [[propiedades-de-las-potencias|properties of powers]]: $\left(\dfrac{3}{2}\right)^{-3}
+    = \left(\dfrac{2}{3}\right)^3 = \dfrac{2^3}{3^3} = \dfrac{8}{27}$.'

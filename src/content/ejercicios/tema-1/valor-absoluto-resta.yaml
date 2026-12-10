@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valor-absoluto
+enunciado:
+  es: 'Calcula: $|-9| - |4|$'
+  en: 'Work out: $|-9| - |4|$'
+respuesta:
+  valor: '5'
+pistas:
+- es: El valor absoluto de un número es el número sin su signo.
+  en: The absolute value of a number is the number without its sign.
+explicacion:
+  es: 'El [[valor-absoluto|valor absoluto]] quita el signo: $|-9| = 9$ y $|4| = 4$. Entonces $9 - 4 =
+    5$.'
+  en: 'The [[valor-absoluto|absolute value]] drops the sign: $|-9| = 9$ and $|4| = 4$. Then $9 - 4 = 5$.'

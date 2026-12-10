@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-real
+- numero-irracional
+enunciado:
+  es: Marca todos los conjuntos a los que pertenece el número $\dfrac{\pi}{2}$.
+  en: Tick every set the number $\dfrac{\pi}{2}$ belongs to.
+opciones:
+- texto:
+    es: $\mathbb{N}$ (naturales)
+    en: $\mathbb{N}$ (natural numbers)
+  porque:
+    es: No es un número entero de contar.
+    en: It is not a whole counting number.
+- texto:
+    es: $\mathbb{Z}$ (enteros)
+    en: $\mathbb{Z}$ (integers)
+  porque:
+    es: 'Está entre dos enteros: no es entero.'
+    en: 'It lies between two integers: it is not an integer.'
+- texto:
+    es: $\mathbb{Q}$ (racionales)
+    en: $\mathbb{Q}$ (rational numbers)
+  porque:
+    es: 'Sus decimales no se acaban ni se repiten: no se puede escribir como fracción.'
+    en: 'Its decimals neither end nor repeat: it cannot be written as a fraction.'
+- texto:
+    es: $\mathbb{R}$ (reales)
+    en: $\mathbb{R}$ (real numbers)
+  correcta: true
+  porque:
+    es: Todos los números con los que trabajamos son reales.
+    en: Every number we work with is real.
+pistas:
+- es: Simplifica primero el número y busca el conjunto más pequeño al que pertenece.
+  en: Simplify the number first and look for the smallest set it belongs to.
+- es: 'Los conjuntos van uno dentro de otro: $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset
+    \mathbb{R}$. Si está en uno, está en todos los que lo contienen.'
+  en: 'The sets sit one inside another: $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$.
+    If it is in one, it is in every set that contains it.'
+explicacion:
+  es: '$\pi$ es irracional, y la mitad de un irracional también lo es: $\dfrac{\pi}{2} = 1{,}5707\dots$
+    Es irracional (no racional): de los cuatro conjuntos, solo está en $\mathbb{R}$.'
+  en: '$\pi$ is irrational, and half of an irrational number is irrational too: $\dfrac{\pi}{2} = 1{,}5707\dots$
+    It is irrational (not rational): of the four sets, it is only in $\mathbb{R}$.'

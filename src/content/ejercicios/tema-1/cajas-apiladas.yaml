@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- minimo-comun-multiplo
+enunciado:
+  es: Se apilan cajas de $12$ cm de alto en una columna y de $16$ cm en otra, al lado. ¿A qué altura,
+    en cm, coinciden por primera vez las partes de arriba de las dos columnas?
+  en: Boxes $12$ cm tall are stacked in one column and boxes $16$ cm tall in another, next to it. At what
+    height, in cm, do the tops of the two columns first line up?
+respuesta:
+  valor: '48'
+pistas:
+- es: La altura de cada columna es siempre un múltiplo de la altura de sus cajas.
+  en: The height of each column is always a multiple of the height of its boxes.
+- es: Se busca un múltiplo común, el más pequeño de $12$ y $16$.
+  en: You are looking for a common multiple, the smallest of $12$ and $16$.
+explicacion:
+  es: 'Lo que se busca es un múltiplo común, el más pequeño: el [[minimo-comun-multiplo|mínimo común múltiplo]].
+    $12 = 2^2 \cdot 3$ y $16 = 2^4$, así que sale $48$. Comprobación: $48$ cm: $4$ cajas en la primera
+    columna y $3$ en la segunda.'
+  en: 'What you want is a common multiple, the smallest: the [[minimo-comun-multiplo|least common multiple]].
+    $12 = 2^2 \cdot 3$ and $16 = 2^4$, so it comes to $48$. Check: $48$ cm: $4$ boxes in the first column
+    and $3$ in the second.'

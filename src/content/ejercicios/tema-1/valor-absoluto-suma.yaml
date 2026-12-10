@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valor-absoluto
+enunciado:
+  es: 'Calcula: $|3 - 11| + |-2|$'
+  en: 'Work out: $|3 - 11| + |-2|$'
+respuesta:
+  valor: '10'
+pistas:
+- es: Opera primero lo que hay dentro de las barras.
+  en: Work out what is inside the bars first.
+- es: $3 - 11 = -8$, así que $|3 - 11| = |-8| = 8$.
+  en: $3 - 11 = -8$, so $|3 - 11| = |-8| = 8$.
+explicacion:
+  es: 'Primero lo de dentro: $3 - 11 = -8$. El [[valor-absoluto|valor absoluto]] quita el signo: $|-8|
+    = 8$ y $|-2| = 2$. Total: $8 + 2 = 10$.'
+  en: 'Inside first: $3 - 11 = -8$. The [[valor-absoluto|absolute value]] drops the sign: $|-8| = 8$ and
+    $|-2| = 2$. Total: $8 + 2 = 10$.'

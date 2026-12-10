@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- numero-racional
+enunciado:
+  es: Escribe $0{,}\overline{9}$ como fracción y simplifica todo lo posible.
+  en: Write $0{,}\overline{9}$ as a fraction and simplify as far as possible.
+respuesta:
+  valor: '1'
+forma: fraccion
+pistas:
+- es: Aplica la regla de los periódicos sin miedo, aunque el resultado sorprenda.
+  en: Apply the rule for repeating decimals without fear, even if the result is surprising.
+explicacion:
+  es: 'Por la regla de los [[numero-racional|decimales periódicos]]: $0{,}\overline{9} = \dfrac{9 - 0}{9}
+    = 1$. También con el truco: si $x = 0{,}\overline{9}$, entonces $10x - x = 9{,}\overline{9} - 0{,}\overline{9}
+    = 9$, y $x = 1$. Son dos formas de escribir el mismo número.'
+  en: 'By the rule for [[numero-racional|repeating decimals]]: $0{,}\overline{9} = \dfrac{9 - 0}{9} =
+    1$. Also with the trick: if $x = 0{,}\overline{9}$, then $10x - x = 9{,}\overline{9} - 0{,}\overline{9}
+    = 9$, so $x = 1$. They are two ways of writing the same number.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- identidades-notables
+enunciado:
+  es: 'Desarrolla: $(x - 4)(x + 4)$'
+  en: 'Expand: $(x - 4)(x + 4)$'
+respuesta:
+  valor: x^2 - 16
+variables:
+- x
+forma: expandida
+pistas:
+- es: ¿Qué identidad notable tiene esta forma?
+  en: Which special product has this shape?
+explicacion:
+  es: 'Con las [[identidades-notables|identidades notables]]: es una suma por diferencia, $(a + b)(a -
+    b) = a^2 - b^2$, con $a = x$ y $b = 4$: $x^2 - 16$.'
+  en: 'With the [[identidades-notables|special products]]: it is a sum times a difference, $(a + b)(a
+    - b) = a^2 - b^2$, with $a = x$ and $b = 4$: $x^2 - 16$.'

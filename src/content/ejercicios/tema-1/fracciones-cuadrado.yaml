@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-fracciones
+- jerarquia-de-operaciones
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\left(\dfrac{2}{3}\right)^2 - \dfrac{1}{6}
+    : 3$'
+  en: 'Work out and give the result as an irreducible fraction: $\left(\dfrac{2}{3}\right)^2 - \dfrac{1}{6}
+    : 3$'
+respuesta:
+  valor: 7/18
+forma: fraccion
+pistas:
+- es: '¿Qué operación va primero según la jerarquía: paréntesis, potencias, productos y divisiones, sumas
+    y restas?'
+  en: 'Which operation comes first by priority: brackets, powers, products and divisions, sums and differences?'
+- es: 'Primero la potencia, $\left(\dfrac{2}{3}\right)^2 = \dfrac{4}{9}$, y la división, $\dfrac{1}{6}
+    : 3 = \dfrac{1}{18}$. Después, $\dfrac{4}{9} - \dfrac{1}{18} = \dfrac{8}{18} - \dfrac{1}{18}$.'
+  en: 'First the power, $\left(\dfrac{2}{3}\right)^2 = \dfrac{4}{9}$, and the division, $\dfrac{1}{6}
+    : 3 = \dfrac{1}{18}$. Then $\dfrac{4}{9} - \dfrac{1}{18} = \dfrac{8}{18} - \dfrac{1}{18}$.'
+explicacion:
+  es: 'Por la [[jerarquia-de-operaciones|jerarquía de las operaciones]], primero la potencia, $\left(\dfrac{2}{3}\right)^2
+    = \dfrac{4}{9}$, y la división, $\dfrac{1}{6} : 3 = \dfrac{1}{18}$. Después, $\dfrac{4}{9} - \dfrac{1}{18}
+    = \dfrac{8}{18} - \dfrac{1}{18} = \dfrac{7}{18}$, ya [[fraccion-irreducible|irreducible]].'
+  en: 'By the [[jerarquia-de-operaciones|order of operations]], first the power, $\left(\dfrac{2}{3}\right)^2
+    = \dfrac{4}{9}$, and the division, $\dfrac{1}{6} : 3 = \dfrac{1}{18}$. Then $\dfrac{4}{9} - \dfrac{1}{18}
+    = \dfrac{8}{18} - \dfrac{1}{18} = \dfrac{7}{18}$, already [[fraccion-irreducible|irreducible]].'

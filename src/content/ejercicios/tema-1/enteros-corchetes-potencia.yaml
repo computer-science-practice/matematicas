@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- jerarquia-de-operaciones
+- regla-de-los-signos
+enunciado:
+  es: 'Calcula: $(-2)^3 - [4 - (1 - 3)^2] : 2$'
+  en: 'Work out: $(-2)^3 - [4 - (1 - 3)^2] : 2$'
+respuesta:
+  valor: '-8'
+pistas:
+- es: 'Sigue la jerarquía: paréntesis, potencias, productos y divisiones, y al final sumas y restas.'
+  en: 'Follow the order: brackets, powers, products and divisions, and finally sums and differences.'
+- es: '$(1 - 3)^2 = (-2)^2 = 4$, así que el corchete vale $4 - 4 = 0$, y $(-2)^3 = -8$. Queda $-8 - 0
+    : 2 = -8 - 0$.'
+  en: '$(1 - 3)^2 = (-2)^2 = 4$, así que el corchete vale $4 - 4 = 0$, and $(-2)^3 = -8$. That leaves
+    $-8 - 0 : 2 = -8 - 0$.'
+explicacion:
+  es: 'Con la [[jerarquia-de-operaciones|jerarquía de las operaciones]] y la [[regla-de-los-signos|regla
+    de los signos]]: $(1 - 3)^2 = (-2)^2 = 4$, así que el corchete vale $4 - 4 = 0$, y $(-2)^3 = -8$.
+    Queda $-8 - 0 : 2 = -8 - 0 = -8$.'
+  en: 'With the [[jerarquia-de-operaciones|order of operations]] and the [[regla-de-los-signos|rule of
+    signs]]: $(1 - 3)^2 = (-2)^2 = 4$, así que el corchete vale $4 - 4 = 0$, and $(-2)^3 = -8$. That leaves
+    $-8 - 0 : 2 = -8 - 0 = -8$.'

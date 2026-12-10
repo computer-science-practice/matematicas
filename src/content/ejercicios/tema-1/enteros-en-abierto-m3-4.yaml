@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo
+- numero-entero
+enunciado:
+  es: ¿Cuántos números enteros hay en el intervalo $(-3, 4]$?
+  en: How many integers are there in the interval $(-3, 4]$?
+respuesta:
+  valor: '7'
+pistas:
+- es: Mira primero si cada extremo está incluido (corchete) o no (paréntesis).
+  en: First check whether each endpoint is included (bracket) or not (parenthesis).
+- es: El $-3$ no está y el $4$ está.
+  en: $-3$ is out and $4$ is in.
+explicacion:
+  es: 'En el [[intervalo]] $(-3, 4]$ el $-3$ queda fuera y el $4$ está incluido. Los enteros son $-2$,
+    $-1$, $0$, $1$, $2$, $3$, $4$: $7$ en total. (El intervalo tiene infinitos números reales, pero solo
+    esos enteros.)'
+  en: 'In the [[intervalo|interval]] $(-3, 4]$, $-3$ is left out and $4$ is included. The integers are
+    $-2$, $-1$, $0$, $1$, $2$, $3$, $4$: $7$ in all. (The interval holds infinitely many real numbers,
+    but only those integers.)'

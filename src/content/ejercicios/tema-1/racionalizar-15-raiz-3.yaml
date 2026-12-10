@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- racionalizar
+enunciado:
+  es: 'Racionaliza y simplifica: $\dfrac{15}{\sqrt{3}}$'
+  en: 'Rationalise and simplify: $\dfrac{15}{\sqrt{3}}$'
+respuesta:
+  valor: 5raiz(3)
+forma: radical
+pistas:
+- es: Multiplica arriba y abajo por la raíz del denominador.
+  en: Multiply top and bottom by the root in the denominator.
+- es: Abajo queda $\sqrt{3} \cdot \sqrt{3} = 3$. Después simplifica la fracción.
+  en: The bottom becomes $\sqrt{3} \cdot \sqrt{3} = 3$. Then simplify the fraction.
+explicacion:
+  es: 'Para [[racionalizar]], se multiplica arriba y abajo por $\sqrt{3}$: $\dfrac{15\sqrt{3}}{\sqrt{3}\sqrt{3}}
+    = \dfrac{15\sqrt{3}}{3} = 5\sqrt{3}$.'
+  en: 'To [[racionalizar|rationalise]], multiply top and bottom by $\sqrt{3}$: $\dfrac{15\sqrt{3}}{\sqrt{3}\sqrt{3}}
+    = \dfrac{15\sqrt{3}}{3} = 5\sqrt{3}$.'

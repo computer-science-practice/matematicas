@@ -1,0 +1,53 @@
+tipo: test
+dificultad: media
+conceptos:
+- numero-real
+- numero-entero
+- numero-racional
+enunciado:
+  es: ¿Cuáles de estas afirmaciones son ciertas?
+  en: Which of these statements are true?
+opciones:
+- texto:
+    es: Todo número entero es racional.
+    en: Every integer is rational.
+  correcta: true
+  porque:
+    es: 'Basta con ponerle denominador $1$: $-5 = \dfrac{-5}{1}$.'
+    en: 'Just give it denominator $1$: $-5 = \dfrac{-5}{1}$.'
+- texto:
+    es: Todo número racional es entero.
+    en: Every rational number is an integer.
+  porque:
+    es: $\dfrac{1}{2}$ es racional y no es entero.
+    en: $\dfrac{1}{2}$ is rational and not an integer.
+- texto:
+    es: Hay números reales que no son racionales.
+    en: There are real numbers that are not rational.
+  correcta: true
+  porque:
+    es: Los irracionales, como $\sqrt{2}$ o $\pi$.
+    en: The irrational numbers, like $\sqrt{2}$ or $\pi$.
+- texto:
+    es: La suma de dos naturales es siempre natural.
+    en: The sum of two natural numbers is always natural.
+  correcta: true
+  porque:
+    es: Sumar dos números de contar da otro número de contar.
+    en: Adding two counting numbers gives another counting number.
+- texto:
+    es: La resta de dos naturales es siempre natural.
+    en: The difference of two natural numbers is always natural.
+  porque:
+    es: $3 - 5 = -2$ no es natural.
+    en: $3 - 5 = -2$ is not natural.
+pistas:
+- es: Para ver que una afirmación «siempre» es falsa basta con un ejemplo en contra.
+  en: To show that an «always» statement is false, one counterexample is enough.
+explicacion:
+  es: 'Los conjuntos van uno dentro de otro, $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset
+    \mathbb{R}$, pero no al revés: $\dfrac{1}{2}$ es racional sin ser entero y $\sqrt{2}$ es [[numero-real|real]]
+    sin ser racional. La suma de naturales es natural; la resta no siempre: $3 - 5 = -2$.'
+  en: 'The sets sit one inside another, $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$,
+    but not the other way round: $\dfrac{1}{2}$ is rational but not an integer and $\sqrt{2}$ is [[numero-real|real]]
+    but not rational. The sum of natural numbers is natural; the difference is not always: $3 - 5 = -2$.'

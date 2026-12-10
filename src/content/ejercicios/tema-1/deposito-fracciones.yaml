@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- operaciones-con-fracciones
+enunciado:
+  es: Un depósito está lleno. Por la mañana se gastan $\dfrac{2}{5}$ del agua y por la tarde $\dfrac{1}{3}$
+    de lo que quedaba. ¿Qué fracción del depósito queda al final del día?
+  en: A tank is full. In the morning $\dfrac{2}{5}$ of the water is used and in the afternoon $\dfrac{1}{3}$
+    of what was left. What fraction of the tank is left at the end of the day?
+respuesta:
+  valor: 2/5
+forma: fraccion
+pistas:
+- es: Después de la mañana quedan $\dfrac{3}{5}$. ¿Cuánto es $\dfrac{1}{3}$ de $\dfrac{3}{5}$?
+  en: After the morning $\dfrac{3}{5}$ is left. How much is $\dfrac{1}{3}$ of $\dfrac{3}{5}$?
+explicacion:
+  es: 'Tras la mañana queda $1 - \dfrac{2}{5} = \dfrac{3}{5}$. Por la tarde se gasta $\dfrac{1}{3} \cdot
+    \dfrac{3}{5} = \dfrac{1}{5}$. Queda $\dfrac{3}{5} - \dfrac{1}{5} = \dfrac{2}{5}$ del depósito. El
+    error típico es restar $\dfrac{2}{5} + \dfrac{1}{3}$ del total: el tercio es de lo que quedaba, no
+    del depósito. Son [[operaciones-con-fracciones|operaciones con fracciones]].'
+  en: 'After the morning $1 - \dfrac{2}{5} = \dfrac{3}{5}$ is left. In the afternoon $\dfrac{1}{3} \cdot
+    \dfrac{3}{5} = \dfrac{1}{5}$ is used. That leaves $\dfrac{3}{5} - \dfrac{1}{5} = \dfrac{2}{5}$ of
+    the tank. The usual mistake is to take $\dfrac{2}{5} + \dfrac{1}{3}$ off the total: the third is of
+    what was left, not of the tank. These are [[operaciones-con-fracciones|operations with fractions]].'

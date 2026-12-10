@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- jerarquia-de-operaciones
+- regla-de-los-signos
+enunciado:
+  es: 'Calcula: $7 \cdot (-2) - (-15) : 5 + 1$'
+  en: 'Work out: $7 \cdot (-2) - (-15) : 5 + 1$'
+respuesta:
+  valor: '-10'
+pistas:
+- es: 'Sigue la jerarquía: paréntesis, potencias, productos y divisiones, y al final sumas y restas.'
+  en: 'Follow the order: brackets, powers, products and divisions, and finally sums and differences.'
+- es: '$7 \cdot (-2) = -14$ y $(-15) : 5 = -3$. Queda $-14 - (-3) + 1 = -14 + 3 + 1$.'
+  en: '$7 \cdot (-2) = -14$ and $(-15) : 5 = -3$. That leaves $-14 - (-3) + 1 = -14 + 3 + 1$.'
+explicacion:
+  es: 'Con la [[jerarquia-de-operaciones|jerarquía de las operaciones]] y la [[regla-de-los-signos|regla
+    de los signos]]: $7 \cdot (-2) = -14$ y $(-15) : 5 = -3$. Queda $-14 - (-3) + 1 = -14 + 3 + 1 = -10$.'
+  en: 'With the [[jerarquia-de-operaciones|order of operations]] and the [[regla-de-los-signos|rule of
+    signs]]: $7 \cdot (-2) = -14$ and $(-15) : 5 = -3$. That leaves $-14 - (-3) + 1 = -14 + 3 + 1 = -10$.'

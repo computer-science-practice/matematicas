@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- racionalizar
+enunciado:
+  es: 'Racionaliza y simplifica: $\dfrac{10}{\sqrt{5}}$'
+  en: 'Rationalise and simplify: $\dfrac{10}{\sqrt{5}}$'
+respuesta:
+  valor: 2raiz(5)
+forma: radical
+pistas:
+- es: Multiplica arriba y abajo por la raíz del denominador.
+  en: Multiply top and bottom by the root in the denominator.
+- es: Abajo queda $\sqrt{5} \cdot \sqrt{5} = 5$. Después simplifica la fracción.
+  en: The bottom becomes $\sqrt{5} \cdot \sqrt{5} = 5$. Then simplify the fraction.
+explicacion:
+  es: 'Para [[racionalizar]], se multiplica arriba y abajo por $\sqrt{5}$: $\dfrac{10\sqrt{5}}{\sqrt{5}\sqrt{5}}
+    = \dfrac{10\sqrt{5}}{5} = 2\sqrt{5}$.'
+  en: 'To [[racionalizar|rationalise]], multiply top and bottom by $\sqrt{5}$: $\dfrac{10\sqrt{5}}{\sqrt{5}\sqrt{5}}
+    = \dfrac{10\sqrt{5}}{5} = 2\sqrt{5}$.'

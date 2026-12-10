@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-real
+- numero-irracional
+enunciado:
+  es: Marca todos los conjuntos a los que pertenece el número $\sqrt{8}$.
+  en: Tick every set the number $\sqrt{8}$ belongs to.
+opciones:
+- texto:
+    es: $\mathbb{N}$ (naturales)
+    en: $\mathbb{N}$ (natural numbers)
+  porque:
+    es: No es un número entero de contar.
+    en: It is not a whole counting number.
+- texto:
+    es: $\mathbb{Z}$ (enteros)
+    en: $\mathbb{Z}$ (integers)
+  porque:
+    es: 'Está entre dos enteros: no es entero.'
+    en: 'It lies between two integers: it is not an integer.'
+- texto:
+    es: $\mathbb{Q}$ (racionales)
+    en: $\mathbb{Q}$ (rational numbers)
+  porque:
+    es: 'Sus decimales no se acaban ni se repiten: no se puede escribir como fracción.'
+    en: 'Its decimals neither end nor repeat: it cannot be written as a fraction.'
+- texto:
+    es: $\mathbb{R}$ (reales)
+    en: $\mathbb{R}$ (real numbers)
+  correcta: true
+  porque:
+    es: Todos los números con los que trabajamos son reales.
+    en: Every number we work with is real.
+pistas:
+- es: Simplifica primero el número y busca el conjunto más pequeño al que pertenece.
+  en: Simplify the number first and look for the smallest set it belongs to.
+- es: 'Los conjuntos van uno dentro de otro: $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset
+    \mathbb{R}$. Si está en uno, está en todos los que lo contienen.'
+  en: 'The sets sit one inside another: $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$.
+    If it is in one, it is in every set that contains it.'
+explicacion:
+  es: '$8$ no es un cuadrado perfecto ($2^2 = 4$, $3^2 = 9$), así que $\sqrt{8} = 2\sqrt{2} = 2{,}828\dots$
+    tiene infinitos decimales sin periodo. Es irracional (no racional): de los cuatro conjuntos, solo
+    está en $\mathbb{R}$.'
+  en: '$8$ is not a perfect square ($2^2 = 4$, $3^2 = 9$), so $\sqrt{8} = 2\sqrt{2} = 2{,}828\dots$ has
+    infinitely many decimals with no repeating block. It is irrational (not rational): of the four sets,
+    it is only in $\mathbb{R}$.'

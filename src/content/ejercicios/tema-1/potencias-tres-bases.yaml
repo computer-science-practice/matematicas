@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-las-potencias
+- potencia
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\dfrac{3^{-2} \cdot 3^5}{3^4}$'
+  en: 'Work out and give the result as an irreducible fraction: $\dfrac{3^{-2} \cdot 3^5}{3^4}$'
+respuesta:
+  valor: 6004799503160661/18014398509481984
+forma: fraccion
+pistas:
+- es: 'Un exponente negativo indica la inversa: $a^{-n} = \dfrac{1}{a^n}$, y $\left(\dfrac{a}{b}\right)^{-n}
+    = \left(\dfrac{b}{a}\right)^n$.'
+  en: 'A negative exponent means the reciprocal: $a^{-n} = \dfrac{1}{a^n}$, and $\left(\dfrac{a}{b}\right)^{-n}
+    = \left(\dfrac{b}{a}\right)^n$.'
+- es: 'Arriba $3^{-2 + 5} = 3^3$, y $3^3 : 3^4 = 3^{-1}$.'
+  en: 'On top $3^{-2 + 5} = 3^3$, and $3^3 : 3^4 = 3^{-1}$.'
+explicacion:
+  es: 'Con las [[propiedades-de-las-potencias|propiedades de las potencias]]: arriba $3^{-2 + 5} = 3^3$,
+    y $3^3 : 3^4 = 3^{-1} = \dfrac{6004799503160661}{18014398509481984}$.'
+  en: 'With the [[propiedades-de-las-potencias|properties of powers]]: on top $3^{-2 + 5} = 3^3$, and
+    $3^3 : 3^4 = 3^{-1} = \dfrac{6004799503160661}{18014398509481984}$.'

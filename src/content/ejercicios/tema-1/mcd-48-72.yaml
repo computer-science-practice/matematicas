@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- maximo-comun-divisor
+enunciado:
+  es: Calcula el máximo común divisor de $48$ y $72$.
+  en: Find the greatest common divisor of $48$ and $72$.
+respuesta:
+  valor: '24'
+pistas:
+- es: Descompón los dos números en factores primos.
+  en: Break both numbers down into prime factors.
+- es: $48 = 2^4 \cdot 3$ y $72 = 2^3 \cdot 3^2$. Quédate con los factores comunes, con el menor exponente.
+  en: $48 = 2^4 \cdot 3$ and $72 = 2^3 \cdot 3^2$. Keep the common factors, with the smallest exponent.
+explicacion:
+  es: '$48 = 2^4 \cdot 3$ y $72 = 2^3 \cdot 3^2$. El [[maximo-comun-divisor|máximo común divisor]] es
+    el producto de los factores comunes con el menor exponente: $2^3 \cdot 3 = 24$.'
+  en: '$48 = 2^4 \cdot 3$ and $72 = 2^3 \cdot 3^2$. The [[maximo-comun-divisor|greatest common divisor]]
+    is the product of the common factors with the smallest exponent: $2^3 \cdot 3 = 24$.'

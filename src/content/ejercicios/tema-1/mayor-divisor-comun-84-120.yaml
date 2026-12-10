@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- maximo-comun-divisor
+enunciado:
+  es: Se quieren repartir $84$ caramelos de fresa y $120$ de limón en bolsas iguales, con el mismo número
+    de caramelos de cada sabor en todas y sin que sobre ninguno. ¿Cuántas bolsas, como máximo, se pueden
+    hacer?
+  en: You want to share $84$ strawberry sweets and $120$ lemon sweets into identical bags, with the same
+    number of each flavour in every bag and none left over. What is the largest number of bags you can
+    make?
+respuesta:
+  valor: '12'
+pistas:
+- es: El número de bolsas tiene que dividir a $84$ y a $120$ a la vez. Y se busca el mayor.
+  en: The number of bags has to divide both $84$ and $120$. And you want the largest one.
+- es: $84 = 2^2 \cdot 3 \cdot 7$ y $120 = 2^3 \cdot 3 \cdot 5$.
+  en: $84 = 2^2 \cdot 3 \cdot 7$ and $120 = 2^3 \cdot 3 \cdot 5$.
+explicacion:
+  es: 'El número de bolsas es un divisor común de $84$ y $120$, y el mayor es el [[maximo-comun-divisor|máximo
+    común divisor]]: $84 = 2^2 \cdot 3 \cdot 7$, $120 = 2^3 \cdot 3 \cdot 5$, así que $\operatorname{mcd}
+    = 2^2 \cdot 3 = 12$ bolsas, cada una con $7$ de fresa y $10$ de limón.'
+  en: 'The number of bags is a common divisor of $84$ and $120$, and the largest is the [[maximo-comun-divisor|greatest
+    common divisor]]: $84 = 2^2 \cdot 3 \cdot 7$, $120 = 2^3 \cdot 3 \cdot 5$, so $\gcd = 2^2 \cdot 3
+    = 12$ bags, each with $7$ strawberry and $10$ lemon.'

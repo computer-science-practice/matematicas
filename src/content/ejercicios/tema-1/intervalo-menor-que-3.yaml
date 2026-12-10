@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo
+enunciado:
+  es: Escribe como intervalo el conjunto de los números reales $x$ que cumplen $x < 3$.
+  en: Write as an interval the set of real numbers $x$ such that $x < 3$.
+respuesta:
+  intervalo: (-inf; 3)
+pistas:
+- es: ¿Hacia qué lado de la recta se extiende el conjunto? ¿Está incluido el extremo?
+  en: Which way along the line does the set go? Is the endpoint included?
+explicacion:
+  es: 'Valen todos los números menores que $3$, sin fin por la izquierda: $-\infty$. El $3$ no está ($<$):
+    paréntesis. El [[intervalo]] es $(-\infty, 3)$.'
+  en: 'Every number below $3$ works, with no end on the left: $-\infty$. $3$ is not included ($<$): parenthesis.
+    The [[intervalo|interval]] is $(-\infty, 3)$.'

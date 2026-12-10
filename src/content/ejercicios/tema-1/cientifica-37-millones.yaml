@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Escribe $37\,000\,000$ en notación científica.
+  en: Write $37\,000\,000$ in scientific notation.
+respuesta:
+  valor: 3,7·10^7
+forma: cientifica
+pistas:
+- es: Deja una sola cifra distinta de cero delante de la coma. ¿Cuántos lugares se mueve la coma?
+  en: Leave a single non-zero digit before the comma. How many places does the comma move?
+- es: 'La coma se mueve $7$ lugares a la izquierda: el exponente es $7$.'
+  en: 'The comma moves $7$ places to the left: the exponent is $7$.'
+explicacion:
+  es: 'En [[notacion-cientifica|notación científica]] queda una sola cifra distinta de cero delante de
+    la coma: $3{,}7$. La coma se ha movido $7$ lugares a la izquierda, así que el exponente es $7$ (número
+    grande, exponente positivo): $3{,}7 \cdot 10^{7}$.'
+  en: 'In [[notacion-cientifica|scientific notation]] there is a single non-zero digit before the comma:
+    $3{,}7$. The comma moved $7$ places to the left, so the exponent is $7$ (a large number, positive
+    exponent): $3{,}7 \cdot 10^{7}$.'

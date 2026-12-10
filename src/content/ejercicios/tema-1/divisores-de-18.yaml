@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- divisor
+enunciado:
+  es: Escribe todos los divisores de $18$.
+  en: Write down all the divisors of $18$.
+respuesta:
+  soluciones:
+  - '1'
+  - '2'
+  - '3'
+  - '6'
+  - '9'
+  - '18'
+etiqueta:
+  es: Divisores
+  en: Divisors
+pistas:
+- es: Busca las parejas de números que multiplicados dan $18$, empezando por $1 \cdot 18$.
+  en: Look for the pairs of numbers whose product is $18$, starting with $1 \cdot 18$.
+- es: Las parejas son $1 \cdot 18$, $2 \cdot 9$, $3 \cdot 6$. Cada número de cada pareja es un divisor.
+  en: The pairs are $1 \cdot 18$, $2 \cdot 9$, $3 \cdot 6$. Every number in every pair is a divisor.
+explicacion:
+  es: 'Un [[divisor]] de $18$ es un número que lo divide de forma exacta. Saliendo por parejas, $1 \cdot
+    18$, $2 \cdot 9$, $3 \cdot 6$, se obtienen todos: $1$, $2$, $3$, $6$, $9$, $18$.'
+  en: 'A [[divisor]] of $18$ is a number that divides it exactly. Working in pairs, $1 \cdot 18$, $2 \cdot
+    9$, $3 \cdot 6$, you get them all: $1$, $2$, $3$, $6$, $9$, $18$.'

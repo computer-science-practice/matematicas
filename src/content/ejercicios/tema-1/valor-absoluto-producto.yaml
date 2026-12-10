@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valor-absoluto
+- jerarquia-de-operaciones
+enunciado:
+  es: 'Calcula: $-|{-5}| \cdot |2 - 6| + |{-3}|^2$'
+  en: 'Work out: $-|{-5}| \cdot |2 - 6| + |{-3}|^2$'
+respuesta:
+  valor: '-11'
+pistas:
+- es: 'El signo de fuera de las barras no desaparece: solo se quita el de dentro.'
+  en: 'The sign outside the bars does not go away: only the one inside is dropped.'
+- es: $|{-5}| = 5$, $|2 - 6| = 4$ y $|{-3}|^2 = 3^2 = 9$. Queda $-5 \cdot 4 + 9$.
+  en: $|{-5}| = 5$, $|2 - 6| = 4$ and $|{-3}|^2 = 3^2 = 9$. That leaves $-5 \cdot 4 + 9$.
+explicacion:
+  es: 'Primero cada [[valor-absoluto|valor absoluto]]: $|{-5}| = 5$, $|2 - 6| = |{-4}| = 4$ y $|{-3}|^2
+    = 9$. El menos de delante se queda: $-5 \cdot 4 + 9 = -20 + 9 = -11$.'
+  en: 'First each [[valor-absoluto|absolute value]]: $|{-5}| = 5$, $|2 - 6| = |{-4}| = 4$ and $|{-3}|^2
+    = 9$. The minus in front stays: $-5 \cdot 4 + 9 = -20 + 9 = -11$.'

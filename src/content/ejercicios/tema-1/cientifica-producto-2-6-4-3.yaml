@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- notacion-cientifica
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Calcula y da el resultado en notación científica: $(2 \cdot 10^{6}) \cdot (4 \cdot 10^{3})$'
+  en: 'Work out and give the result in scientific notation: $(2 \cdot 10^{6}) \cdot (4 \cdot 10^{3})$'
+respuesta:
+  valor: 8·10^9
+forma: cientifica
+pistas:
+- es: 'Agrupa las cifras por un lado y las potencias de $10$ por otro: se multiplican las cifras y se
+    suman los exponentes.'
+  en: 'Group the numbers on one side and the powers of $10$ on the other: multiply the numbers and add
+    the exponents.'
+- es: Sale $8 \cdot 10^{9}$.
+  en: You get $8 \cdot 10^{9}$.
+explicacion:
+  es: 'En [[notacion-cientifica|notación científica]], se multiplican las cifras y se suman los exponentes:
+    $8 \cdot 10^{9}$. Ya tiene una sola cifra entera.'
+  en: 'In [[notacion-cientifica|scientific notation]], multiply the numbers and add the exponents: $8
+    \cdot 10^{9}$. It already has a single digit before the comma.'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- notacion-cientifica
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Calcula y da el resultado en notación científica: $(6 \cdot 10^{5}) \cdot (5 \cdot 10^{-8})$'
+  en: 'Work out and give the result in scientific notation: $(6 \cdot 10^{5}) \cdot (5 \cdot 10^{-8})$'
+respuesta:
+  valor: 3·10^(-2)
+forma: cientifica
+pistas:
+- es: 'Agrupa las cifras por un lado y las potencias de $10$ por otro: se multiplican las cifras y se
+    suman los exponentes.'
+  en: 'Group the numbers on one side and the powers of $10$ on the other: multiply the numbers and add
+    the exponents.'
+- es: Sale $30 \cdot 10^{-3}$. Reajusta para que quede una sola cifra entera.
+  en: You get $30 \cdot 10^{-3}$. Readjust so there is a single digit before the comma.
+explicacion:
+  es: 'En [[notacion-cientifica|notación científica]], se multiplican las cifras y se suman los exponentes:
+    $30 \cdot 10^{-3}$. Para que quede una sola cifra entera, se reajusta: $3 \cdot 10^{-2}$.'
+  en: 'In [[notacion-cientifica|scientific notation]], multiply the numbers and add the exponents: $30
+    \cdot 10^{-3}$. To leave a single digit before the comma, readjust: $3 \cdot 10^{-2}$.'

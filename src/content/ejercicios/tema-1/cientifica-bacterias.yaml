@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Una bacteria mide unos $2 \cdot 10^{-6}$ m de largo. ¿Cuántas bacterias puestas en fila hacen falta
+    para cubrir $3$ cm? Da el resultado en notación científica.
+  en: A bacterium is about $2 \cdot 10^{-6}$ m long. How many bacteria placed in a row are needed to cover
+    $3$ cm? Give the result in scientific notation.
+respuesta:
+  valor: 1,5·10^4
+forma: cientifica
+pistas:
+- es: Pasa primero los $3$ cm a metros, para que las dos medidas tengan la misma unidad.
+  en: First convert the $3$ cm into metres, so both lengths have the same unit.
+- es: $3$ cm $= 3 \cdot 10^{-2}$ m. Divide entre $2 \cdot 10^{-6}$.
+  en: $3$ cm $= 3 \cdot 10^{-2}$ m. Divide by $2 \cdot 10^{-6}$.
+explicacion:
+  es: $3$ cm $= 3 \cdot 10^{-2}$ m. El número de bacterias es $\dfrac{3 \cdot 10^{-2}}{2 \cdot 10^{-6}}
+    = 1{,}5 \cdot 10^{-2 - (-6)} = 1{,}5 \cdot 10^4$, es decir, $15\,000$ ([[notacion-cientifica|notación
+    científica]]).
+  en: $3$ cm $= 3 \cdot 10^{-2}$ m. The number of bacteria is $\dfrac{3 \cdot 10^{-2}}{2 \cdot 10^{-6}}
+    = 1{,}5 \cdot 10^{-2 - (-6)} = 1{,}5 \cdot 10^4$, that is, $15\,000$ ([[notacion-cientifica|scientific
+    notation]]).

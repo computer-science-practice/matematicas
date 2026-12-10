@@ -1,0 +1,55 @@
+tipo: test
+dificultad: media
+conceptos:
+- numero-racional
+- numero-irracional
+enunciado:
+  es: Marca todos los números racionales.
+  en: Tick every rational number.
+opciones:
+- texto:
+    es: El número $\sqrt{\dfrac{9}{16}}$
+    en: The number $\sqrt{\dfrac{9}{16}}$
+  correcta: true
+  porque:
+    es: $= \dfrac{3}{4}$.
+    en: $= \dfrac{3}{4}$.
+- texto:
+    es: El número $2^{-3}$
+    en: The number $2^{-3}$
+  correcta: true
+  porque:
+    es: $= \dfrac{1}{8}$.
+    en: $= \dfrac{1}{8}$.
+- texto:
+    es: El número $\sqrt{12}$
+    en: The number $\sqrt{12}$
+  porque:
+    es: '$= 2\sqrt{3}$, irracional: $12$ no es un cuadrado perfecto.'
+    en: '$= 2\sqrt{3}$, irrational: $12$ is not a perfect square.'
+- texto:
+    es: El número $1{,}2\overline{34}$
+    en: The number $1{,}2\overline{34}$
+  correcta: true
+  porque:
+    es: 'Decimal periódico: es una fracción.'
+    en: 'Repeating decimal: it is a fraction.'
+- texto:
+    es: El número $\pi + 1$
+    en: The number $\pi + 1$
+  porque:
+    es: Sumar un racional a un irracional da un irracional.
+    en: Adding a rational number to an irrational one gives an irrational number.
+pistas:
+- es: Simplifica cada número antes de decidir.
+  en: Simplify each number before deciding.
+- es: Las raíces de cuadrados perfectos, las potencias de exponente negativo y los decimales periódicos
+    son fracciones.
+  en: Roots of perfect squares, powers with negative exponents and repeating decimals are fractions.
+explicacion:
+  es: Son [[numero-racional|racionales]] $\sqrt{\dfrac{9}{16}} = \dfrac{3}{4}$, $2^{-3} = \dfrac{1}{8}$
+    y el periódico $1{,}2\overline{34}$. Son [[numero-irracional|irracionales]] $\sqrt{12} = 2\sqrt{3}$
+    y $\pi + 1$.
+  en: The [[numero-racional|rational]] ones are $\sqrt{\dfrac{9}{16}} = \dfrac{3}{4}$, $2^{-3} = \dfrac{1}{8}$
+    and the repeating $1{,}2\overline{34}$. The [[numero-irracional|irrational]] ones are $\sqrt{12} =
+    2\sqrt{3}$ and $\pi + 1$.

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- notacion-cientifica
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Calcula y da el resultado en notación científica: $4{,}2 \cdot 10^{5} + 3{,}5 \cdot 10^{4}$'
+  en: 'Work out and give the result in scientific notation: $4{,}2 \cdot 10^{5} + 3{,}5 \cdot 10^{4}$'
+respuesta:
+  valor: 4,55·10^5
+forma: cientifica
+pistas:
+- es: 'Para sumar no se pueden sumar los exponentes: hay que tener la misma potencia de $10$ en los dos.'
+  en: 'To add, you cannot add the exponents: both need the same power of $10$.'
+- es: $3{,}5 \cdot 10^4 = 0{,}35 \cdot 10^5$.
+  en: $3{,}5 \cdot 10^4 = 0{,}35 \cdot 10^5$.
+explicacion:
+  es: 'Se escriben los dos con la misma potencia de $10$: $3{,}5 \cdot 10^4 = 0{,}35 \cdot 10^5$. Ahora
+    se suman las cifras: $(4{,}2 + 0{,}35) \cdot 10^5 = 4{,}55 \cdot 10^5$, ya en [[notacion-cientifica|notación
+    científica]]. Sumar $4{,}2 + 3{,}5$ sería un error.'
+  en: 'Write both with the same power of $10$: $3{,}5 \cdot 10^4 = 0{,}35 \cdot 10^5$. Now add the numbers:
+    $(4{,}2 + 0{,}35) \cdot 10^5 = 4{,}55 \cdot 10^5$, already in [[notacion-cientifica|scientific notation]].
+    Adding $4{,}2 + 3{,}5$ would be a mistake.'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- maximo-comun-divisor
+enunciado:
+  es: Tenemos dos cuerdas de $96$ m y $156$ m. Queremos cortarlas en trozos todos iguales, lo más largos
+    posible y sin que sobre nada. ¿Cuánto mide cada trozo, en metros?
+  en: We have two ropes, $96$ m and $156$ m long. We want to cut them into pieces that are all the same
+    length, as long as possible, with nothing left over. How long is each piece, in metres?
+respuesta:
+  valor: '12'
+pistas:
+- es: La longitud de cada trozo tiene que dividir a las dos longitudes.
+  en: The length of each piece has to divide both lengths.
+- es: Se busca un divisor común, el mayor posible de $96$ y $156$.
+  en: You are looking for a common divisor, the largest possible of $96$ and $156$.
+explicacion:
+  es: 'Lo que se busca es un divisor común, el mayor posible: el [[maximo-comun-divisor|máximo común divisor]].
+    $96 = 2^5 \cdot 3$ y $156 = 2^2 \cdot 3 \cdot 13$, así que sale $12$. Comprobación: trozos de $12$
+    m: $8$ de la primera cuerda y $13$ de la segunda.'
+  en: 'What you want is a common divisor, the largest possible: the [[maximo-comun-divisor|greatest common
+    divisor]]. $96 = 2^5 \cdot 3$ and $156 = 2^2 \cdot 3 \cdot 13$, so it comes to $12$. Check: pieces
+    of $12$ m: $8$ from the first rope and $13$ from the second.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- valor-absoluto
+- intervalo
+enunciado:
+  es: Escribe como intervalo el conjunto de los números reales cuya distancia a $2$ es como mucho $5$.
+  en: Write as an interval the set of real numbers whose distance to $2$ is at most $5$.
+respuesta:
+  intervalo: '[-3; 7]'
+pistas:
+- es: Sitúa el $2$ en la recta real y muévete $5$ hacia cada lado.
+  en: Place $2$ on the real line and move $5$ to each side.
+- es: ¿Los extremos están a una distancia que cumple la condición?
+  en: Are the endpoints at a distance that meets the condition?
+explicacion:
+  es: 'La distancia de $x$ a $2$ es el [[valor-absoluto|valor absoluto]] $|x - 2|$. Los números a distancia
+    como mucho $5$ van de $2 - 5 = -3$ a $2 + 5 = 7$. Los extremos están justo a distancia $5$, así que
+    entran: el [[intervalo]] es cerrado, $[-3, 7]$.'
+  en: 'The distance from $x$ to $2$ is the [[valor-absoluto|absolute value]] $|x - 2|$. The numbers at
+    distance at most $5$ run from $2 - 5 = -3$ to $2 + 5 = 7$. The endpoints are exactly $5$ away, so
+    they are included: the [[intervalo|interval]] is closed, $[-3, 7]$.'

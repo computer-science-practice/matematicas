@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- numero-entero
+- numero-real
+enunciado:
+  es: Marca todos los números que son enteros.
+  en: Tick every number that is an integer.
+opciones:
+- texto:
+    es: El número $\dfrac{-22}{-11}$
+    en: The number $\dfrac{-22}{-11}$
+  correcta: true
+  porque:
+    es: $= 2$.
+    en: $= 2$.
+- texto:
+    es: El número $-\dfrac{9}{4}$
+    en: The number $-\dfrac{9}{4}$
+  porque:
+    es: $= -2{,}25$, entre $-3$ y $-2$.
+    en: $= -2{,}25$, between $-3$ and $-2$.
+- texto:
+    es: El número $\sqrt[3]{-8}$
+    en: The number $\sqrt[3]{-8}$
+  correcta: true
+  porque:
+    es: $= -2$, porque $(-2)^3 = -8$.
+    en: $= -2$, because $(-2)^3 = -8$.
+- texto:
+    es: El número $(-1)^{7}$
+    en: The number $(-1)^{7}$
+  correcta: true
+  porque:
+    es: '$= -1$: exponente impar.'
+    en: '$= -1$: odd exponent.'
+- texto:
+    es: El número $\sqrt{0{,}25}$
+    en: The number $\sqrt{0{,}25}$
+  porque:
+    es: $= 0{,}5$.
+    en: $= 0{,}5$.
+pistas:
+- es: Calcula cada uno y mira si da un número sin decimales.
+  en: Work each one out and see whether it has no decimals.
+explicacion:
+  es: $\dfrac{-22}{-11} = 2$, $\sqrt[3]{-8} = -2$ y $(-1)^7 = -1$ son [[numero-entero|enteros]]. $-\dfrac{9}{4}
+    = -2{,}25$ y $\sqrt{0{,}25} = 0{,}5$ no lo son, aunque son racionales.
+  en: $\dfrac{-22}{-11} = 2$, $\sqrt[3]{-8} = -2$ and $(-1)^7 = -1$ are [[numero-entero|integers]]. $-\dfrac{9}{4}
+    = -2{,}25$ and $\sqrt{0{,}25} = 0{,}5$ are not, although they are rational.

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-las-potencias
+- numero-primo
+enunciado:
+  es: 'Simplifica y da el resultado como fracción irreducible: $\dfrac{15^{-2} \cdot 5^3}{3^{-3} \cdot
+    5^2}$'
+  en: 'Simplify and give the result as an irreducible fraction: $\dfrac{15^{-2} \cdot 5^3}{3^{-3} \cdot
+    5^2}$'
+respuesta:
+  valor: 1351079888211149/2251799813685248
+forma: fraccion
+pistas:
+- es: Las bases no son iguales, pero todas se pueden escribir con factores primos.
+  en: The bases are not equal, but they can all be written with prime factors.
+- es: Después junta las potencias de cada primo y resta los exponentes del denominador.
+  en: Then gather the powers of each prime and subtract the exponents in the denominator.
+explicacion:
+  es: 'Se descompone cada base en factores primos y se aplican las [[propiedades-de-las-potencias|propiedades
+    de las potencias]]: $15^{-2} = 3^{-2} \cdot 5^{-2}$: arriba $3^{-2} \cdot 5^{1}$, y al dividir entre
+    $3^{-3} \cdot 5^2$ queda $3^{1} \cdot 5^{-1} = \dfrac{3}{5}$.'
+  en: 'Break each base into prime factors and apply the [[propiedades-de-las-potencias|properties of powers]]:
+    $15^{-2} = 3^{-2} \cdot 5^{-2}$: on top $3^{-2} \cdot 5^{1}$, and al dividir entre $3^{-3} \cdot 5^2$
+    leaves $3^{1} \cdot 5^{-1} = \dfrac{3}{5}$.'

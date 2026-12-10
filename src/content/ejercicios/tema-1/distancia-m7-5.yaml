@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valor-absoluto
+- recta-real
+enunciado:
+  es: Calcula la distancia entre $-7$ y $5$ en la recta real.
+  en: Find the distance between $-7$ and $5$ on the real line.
+respuesta:
+  valor: '12'
+pistas:
+- es: La distancia entre $a$ y $b$ es $|a - b|$.
+  en: The distance between $a$ and $b$ is $|a - b|$.
+explicacion:
+  es: 'La distancia es el [[valor-absoluto|valor absoluto]] de la diferencia: $|-7 - 5| = |-12| = 12$.
+    Da igual el orden: $|5 - (-7)|$ vale lo mismo.'
+  en: 'The distance is the [[valor-absoluto|absolute value]] of the difference: $|-7 - 5| = |-12| = 12$.
+    The order does not matter: $|5 - (-7)|$ is the same.'

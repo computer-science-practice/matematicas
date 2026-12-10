@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- minimo-comun-multiplo
+enunciado:
+  es: Un faro da un destello cada $15$ segundos y otro cada $18$. Si acaban de destellar a la vez, ¿cuántos
+    segundos pasarán hasta que vuelvan a hacerlo juntos?
+  en: One lighthouse flashes every $15$ seconds and another every $18$. If they have just flashed together,
+    how many seconds until they flash together again?
+respuesta:
+  valor: '90'
+pistas:
+- es: Cada faro destella en los múltiplos de su tiempo.
+  en: Each lighthouse flashes at the multiples of its time.
+- es: Se busca un múltiplo común, el más pequeño de $15$ y $18$.
+  en: You are looking for a common multiple, the smallest of $15$ and $18$.
+explicacion:
+  es: 'Lo que se busca es un múltiplo común, el más pequeño: el [[minimo-comun-multiplo|mínimo común múltiplo]].
+    $15 = 3 \cdot 5$ y $18 = 2 \cdot 3^2$, así que sale $90$. Comprobación: $90$ s: el primero ha destellado
+    $6$ veces y el segundo $5$.'
+  en: 'What you want is a common multiple, the smallest: the [[minimo-comun-multiplo|least common multiple]].
+    $15 = 3 \cdot 5$ and $18 = 2 \cdot 3^2$, so it comes to $90$. Check: $90$ s: the first has flashed
+    $6$ times and the second $5$.'

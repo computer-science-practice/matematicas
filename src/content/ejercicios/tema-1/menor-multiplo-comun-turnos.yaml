@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- minimo-comun-multiplo
+enunciado:
+  es: Ana va a nadar cada $4$ días y Luis cada $6$. Hoy han coincidido en la piscina. ¿Dentro de cuántos
+    días volverán a coincidir por primera vez?
+  en: Ana goes swimming every $4$ days and Luis every $6$. Today they met at the pool. In how many days
+    will they first meet there again?
+respuesta:
+  valor: '12'
+pistas:
+- es: Ana va los días múltiplos de $4$ y Luis los múltiplos de $6$.
+  en: Ana goes on the multiples of $4$ and Luis on the multiples of $6$.
+explicacion:
+  es: 'Coinciden en los múltiplos comunes de $4$ y $6$; la primera vez, en el [[minimo-comun-multiplo|mínimo
+    común múltiplo]]: $4 = 2^2$, $6 = 2 \cdot 3$, $\operatorname{mcm} = 2^2 \cdot 3 = 12$ días.'
+  en: 'They meet on the common multiples of $4$ and $6$; the first time, on the [[minimo-comun-multiplo|least
+    common multiple]]: $4 = 2^2$, $6 = 2 \cdot 3$, $\operatorname{lcm} = 2^2 \cdot 3 = 12$ days.'

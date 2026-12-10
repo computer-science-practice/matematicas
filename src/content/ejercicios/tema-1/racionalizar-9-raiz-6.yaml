@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- racionalizar
+enunciado:
+  es: 'Racionaliza y simplifica: $\dfrac{9}{\sqrt{6}}$'
+  en: 'Rationalise and simplify: $\dfrac{9}{\sqrt{6}}$'
+respuesta:
+  valor: 3raiz(6)/2
+forma: radical
+pistas:
+- es: Multiplica arriba y abajo por la raíz del denominador.
+  en: Multiply top and bottom by the root in the denominator.
+- es: Abajo queda $\sqrt{6} \cdot \sqrt{6} = 6$. Después simplifica la fracción.
+  en: The bottom becomes $\sqrt{6} \cdot \sqrt{6} = 6$. Then simplify the fraction.
+explicacion:
+  es: 'Para [[racionalizar]], se multiplica arriba y abajo por $\sqrt{6}$: $\dfrac{9\sqrt{6}}{\sqrt{6}\sqrt{6}}
+    = \dfrac{9\sqrt{6}}{6} = \dfrac{3\sqrt{6}}{2}$.'
+  en: 'To [[racionalizar|rationalise]], multiply top and bottom by $\sqrt{6}$: $\dfrac{9\sqrt{6}}{\sqrt{6}\sqrt{6}}
+    = \dfrac{9\sqrt{6}}{6} = \dfrac{3\sqrt{6}}{2}$.'

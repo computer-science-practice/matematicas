@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- identidades-notables
+- raiz
+enunciado:
+  es: 'Calcula y simplifica: $(\sqrt{3} - 1)^2 + 2\sqrt{3}$'
+  en: 'Work out and simplify: $(\sqrt{3} - 1)^2 + 2\sqrt{3}$'
+respuesta:
+  valor: '4'
+forma: radical
+pistas:
+- es: 'No multipliques término a término: busca la forma de una identidad notable.'
+  en: 'Do not multiply term by term: look for the shape of a special product.'
+- es: Recuerda que $(\sqrt{a})^2 = a$.
+  en: Remember that $(\sqrt{a})^2 = a$.
+explicacion:
+  es: 'Con las [[identidades-notables|identidades notables]]: $(\sqrt{3} - 1)^2 = 3 - 2\sqrt{3} + 1 =
+    4 - 2\sqrt{3}$. Al sumar $2\sqrt{3}$, las raíces se anulan: $4$.'
+  en: 'With the [[identidades-notables|special products]]: $(\sqrt{3} - 1)^2 = 3 - 2\sqrt{3} + 1 = 4 -
+    2\sqrt{3}$. Adding $2\sqrt{3}$ cancels the roots: $4$.'

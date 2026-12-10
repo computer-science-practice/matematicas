@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- raiz
+enunciado:
+  es: Simplifica $\sqrt{50}$ extrayendo factores.
+  en: Simplify $\sqrt{50}$ by taking factors out.
+respuesta:
+  valor: 5raiz(2)
+forma: radical
+pistas:
+- es: Busca el mayor cuadrado perfecto que divide a $50$.
+  en: Look for the largest perfect square that divides $50$.
+- es: $50 = 25 \cdot 2$, y $25 = 5^2$.
+  en: $50 = 25 \cdot 2$, and $25 = 5^2$.
+explicacion:
+  es: $50 = 2 \cdot 5^2 = 25 \cdot 2$. Como $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$, la [[raiz]]
+    queda $\sqrt{25} \cdot \sqrt{2} = 5\sqrt{2}$.
+  en: $50 = 2 \cdot 5^2 = 25 \cdot 2$. Since $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$, the [[raiz|root]]
+    becomes $\sqrt{25} \cdot \sqrt{2} = 5\sqrt{2}$.

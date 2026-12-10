@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- racionalizar
+- identidades-notables
+enunciado:
+  es: 'Racionaliza y simplifica: $\dfrac{3}{\sqrt{5} - \sqrt{2}}$'
+  en: 'Rationalise and simplify: $\dfrac{3}{\sqrt{5} - \sqrt{2}}$'
+respuesta:
+  valor: raiz(5) + raiz(2)
+forma: radical
+pistas:
+- es: Multiplicar solo por $\sqrt{5}$ no quita todas las raíces de abajo. ¿Qué expresión, multiplicada
+    por $\sqrt{5} - \sqrt{2}$, da un número sin raíces?
+  en: Multiplying by $\sqrt{5}$ alone does not clear every root below. What expression, multiplied by
+    $\sqrt{5} - \sqrt{2}$, gives a number with no roots?
+- es: 'Multiplica arriba y abajo por el conjugado, $\sqrt{5} + \sqrt{2}$: abajo queda una suma por diferencia,
+    $5 - 2 = 3$.'
+  en: 'Multiply top and bottom by the conjugate, $\sqrt{5} + \sqrt{2}$: the bottom becomes a sum times
+    a difference, $5 - 2 = 3$.'
+explicacion:
+  es: 'Se multiplica por el conjugado para usar la [[identidades-notables|identidad]] $(a + b)(a - b)
+    = a^2 - b^2$ y [[racionalizar]]: $\dfrac{3(\sqrt{5} + \sqrt{2})}{(\sqrt{5} - \sqrt{2})(\sqrt{5} +
+    \sqrt{2})} = \dfrac{3(\sqrt{5} + \sqrt{2})}{5 - 2} = \sqrt{5} + \sqrt{2}$.'
+  en: 'Multiply by the conjugate to use the [[identidades-notables|identity]] $(a + b)(a - b) = a^2 -
+    b^2$ and [[racionalizar|rationalise]]: $\dfrac{3(\sqrt{5} + \sqrt{2})}{(\sqrt{5} - \sqrt{2})(\sqrt{5}
+    + \sqrt{2})} = \dfrac{3(\sqrt{5} + \sqrt{2})}{5 - 2} = \sqrt{5} + \sqrt{2}$.'

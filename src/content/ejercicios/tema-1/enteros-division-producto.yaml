@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-los-signos
+- jerarquia-de-operaciones
+enunciado:
+  es: 'Calcula: $(-24) : (+6) \cdot (-2)$'
+  en: 'Work out: $(-24) : (+6) \cdot (-2)$'
+respuesta:
+  valor: '8'
+pistas:
+- es: 'La división y el producto tienen la misma jerarquía: ¿en qué orden se hacen?'
+  en: 'Division and multiplication have the same priority: in what order are they done?'
+- es: 'De izquierda a derecha: primero $(-24) : (+6) = -4$, después $(-4) \cdot (-2)$.'
+  en: 'From left to right: first $(-24) : (+6) = -4$, then $(-4) \cdot (-2)$.'
+explicacion:
+  es: 'Divisiones y productos van de izquierda a derecha ([[jerarquia-de-operaciones|jerarquía de las
+    operaciones]]). Con la [[regla-de-los-signos|regla de los signos]]: $(-24) : (+6) = -4$ y $(-4) \cdot
+    (-2) = 8$. Si se hiciera antes el producto, saldría $(-24) : (-12) = 2$, que está mal.'
+  en: 'Divisions and products go from left to right ([[jerarquia-de-operaciones|order of operations]]).
+    With the [[regla-de-los-signos|rule of signs]]: $(-24) : (+6) = -4$ and $(-4) \cdot (-2) = 8$. Doing
+    the product first would give $(-24) : (-12) = 2$, which is wrong.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- fraccion-irreducible
+enunciado:
+  es: Simplifica $\dfrac{60}{108}$ hasta la fracción irreducible.
+  en: Simplify $\dfrac{60}{108}$ to its lowest terms.
+respuesta:
+  valor: 5/9
+forma: fraccion
+pistas:
+- es: Busca un número que divida a la vez al numerador y al denominador.
+  en: Look for a number that divides both the numerator and the denominator.
+- es: 'El máximo común divisor de $60$ y $108$ es $12$: divide los dos entre él.'
+  en: 'The greatest common divisor of $60$ and $108$ is $12$: divide both by it.'
+explicacion:
+  es: '$\operatorname{mcd}(60, 108) = 12$. Al dividir numerador y denominador entre $12$ queda $\dfrac{5}{9}$,
+    que ya es [[fraccion-irreducible|irreducible]]: $5$ y $9$ no tienen divisores comunes.'
+  en: '$\gcd(60, 108) = 12$. Dividing numerator and denominator by $12$ gives $\dfrac{5}{9}$, which is
+    already [[fraccion-irreducible|irreducible]]: $5$ and $9$ have no common divisors.'

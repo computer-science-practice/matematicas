@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- maximo-comun-divisor
+enunciado:
+  es: En un instituto hay $72$ alumnos de primero y $90$ de segundo. Se quieren formar equipos con el
+    mismo número de alumnos, todos del mismo curso, sin que sobre nadie y lo más grandes posible. ¿Cuántos
+    alumnos tendrá cada equipo?
+  en: A school has $72$ first-year and $90$ second-year students. Teams are to be formed with the same
+    number of students, all from the same year, with nobody left over and as large as possible. How many
+    students will each team have?
+respuesta:
+  valor: '18'
+pistas:
+- es: El tamaño del equipo tiene que dividir a $72$ y a $90$.
+  en: The team size has to divide both $72$ and $90$.
+- es: Se busca un divisor común, el mayor posible de $72$ y $90$.
+  en: You are looking for a common divisor, the largest possible of $72$ and $90$.
+explicacion:
+  es: 'Lo que se busca es un divisor común, el mayor posible: el [[maximo-comun-divisor|máximo común divisor]].
+    $72 = 2^3 \cdot 3^2$ y $90 = 2 \cdot 3^2 \cdot 5$, así que sale $18$. Comprobación: equipos de $18$:
+    $4$ de primero y $5$ de segundo.'
+  en: 'What you want is a common divisor, the largest possible: the [[maximo-comun-divisor|greatest common
+    divisor]]. $72 = 2^3 \cdot 3^2$ and $90 = 2 \cdot 3^2 \cdot 5$, so it comes to $18$. Check: teams
+    of $18$: $4$ from first year and $5$ from second year.'

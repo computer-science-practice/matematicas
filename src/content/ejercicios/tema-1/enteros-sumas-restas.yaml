@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-entero
+enunciado:
+  es: 'Calcula: $-8 + 3 - (-6) - 4$'
+  en: 'Work out: $-8 + 3 - (-6) - 4$'
+respuesta:
+  valor: '-3'
+pistas:
+- es: 'Restar un número es sumar su opuesto: ¿en qué se convierte $-(-6)$?'
+  en: 'Subtracting a number is adding its opposite: what does $-(-6)$ become?'
+- es: '$-(-6) = +6$. Queda $-8 + 3 + 6 - 4$: suma por un lado los positivos y por otro los negativos.'
+  en: '$-(-6) = +6$. That leaves $-8 + 3 + 6 - 4$: add the positives on one side and the negatives on
+    the other.'
+explicacion:
+  es: 'Con [[numero-entero|enteros]], restar es sumar el opuesto: $-(-6) = +6$. Queda $-8 + 3 + 6 - 4$.
+    Los positivos suman $9$ y los negativos $-12$, así que el resultado es $9 - 12 = -3$.'
+  en: 'With [[numero-entero|integers]], subtracting is adding the opposite: $-(-6) = +6$. That leaves
+    $-8 + 3 + 6 - 4$. The positives add up to $9$ and the negatives to $-12$, so the result is $9 - 12
+    = -3$.'

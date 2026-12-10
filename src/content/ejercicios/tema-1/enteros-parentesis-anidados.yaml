@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- jerarquia-de-operaciones
+- regla-de-los-signos
+enunciado:
+  es: 'Calcula: $5 - [3 - (2 - 7)] \cdot 2$'
+  en: 'Work out: $5 - [3 - (2 - 7)] \cdot 2$'
+respuesta:
+  valor: '-11'
+pistas:
+- es: 'Sigue la jerarquía: paréntesis, potencias, productos y divisiones, y al final sumas y restas.'
+  en: 'Follow the order: brackets, powers, products and divisions, and finally sums and differences.'
+- es: 'De dentro afuera: $2 - 7 = -5$, $3 - (-5) = 8$. Queda $5 - 8 \cdot 2 = 5 - 16$.'
+  en: 'From the inside out: $2 - 7 = -5$, $3 - (-5) = 8$. That leaves $5 - 8 \cdot 2 = 5 - 16$.'
+explicacion:
+  es: 'Con la [[jerarquia-de-operaciones|jerarquía de las operaciones]] y la [[regla-de-los-signos|regla
+    de los signos]]: de dentro afuera: $2 - 7 = -5$, $3 - (-5) = 8$. Queda $5 - 8 \cdot 2 = 5 - 16 = -11$.'
+  en: 'With the [[jerarquia-de-operaciones|order of operations]] and the [[regla-de-los-signos|rule of
+    signs]]: from the inside out: $2 - 7 = -5$, $3 - (-5) = 8$. That leaves $5 - 8 \cdot 2 = 5 - 16 =
+    -11$.'

@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-real
+- numero-entero
+enunciado:
+  es: Marca todos los conjuntos a los que pertenece el número $-\sqrt{25}$.
+  en: Tick every set the number $-\sqrt{25}$ belongs to.
+opciones:
+- texto:
+    es: $\mathbb{N}$ (naturales)
+    en: $\mathbb{N}$ (natural numbers)
+  porque:
+    es: Es negativo, y los naturales son $1, 2, 3, \dots$
+    en: It is negative, and the natural numbers are $1, 2, 3, \dots$
+- texto:
+    es: $\mathbb{Z}$ (enteros)
+    en: $\mathbb{Z}$ (integers)
+  correcta: true
+  porque:
+    es: 'Es un entero: un natural, el $0$ o el opuesto de un natural.'
+    en: 'It is an integer: a natural number, $0$ or the opposite of a natural number.'
+- texto:
+    es: $\mathbb{Q}$ (racionales)
+    en: $\mathbb{Q}$ (rational numbers)
+  correcta: true
+  porque:
+    es: Se puede escribir como fracción de enteros.
+    en: It can be written as a fraction of integers.
+- texto:
+    es: $\mathbb{R}$ (reales)
+    en: $\mathbb{R}$ (real numbers)
+  correcta: true
+  porque:
+    es: Todos los números con los que trabajamos son reales.
+    en: Every number we work with is real.
+pistas:
+- es: Simplifica primero el número y busca el conjunto más pequeño al que pertenece.
+  en: Simplify the number first and look for the smallest set it belongs to.
+- es: 'Los conjuntos van uno dentro de otro: $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset
+    \mathbb{R}$. Si está en uno, está en todos los que lo contienen.'
+  en: 'The sets sit one inside another: $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$.
+    If it is in one, it is in every set that contains it.'
+explicacion:
+  es: $-\sqrt{25} = -5$. Es entero, y como los [[numero-real|conjuntos de números]] van uno dentro de
+    otro, pertenece a $\mathbb{Z}$, $\mathbb{Q}$ y $\mathbb{R}$.
+  en: $-\sqrt{25} = -5$. It is an integer, and since the [[numero-real|sets of numbers]] sit one inside
+    another, it belongs to $\mathbb{Z}$, $\mathbb{Q}$ and $\mathbb{R}$.

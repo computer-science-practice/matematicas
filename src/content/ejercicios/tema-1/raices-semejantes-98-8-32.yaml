@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz
+enunciado:
+  es: 'Simplifica: $\sqrt{98} - 2\sqrt{8} + \sqrt{32}$'
+  en: 'Simplify: $\sqrt{98} - 2\sqrt{8} + \sqrt{32}$'
+respuesta:
+  valor: 7raiz(2)
+forma: radical
+pistas:
+- es: Solo se pueden sumar raíces iguales. Extrae factores de cada una para ver si lo son.
+  en: Only equal roots can be added. Take factors out of each one to see whether they are.
+- es: $\sqrt{98} = 7\sqrt{2}$, $\sqrt{8} = 2\sqrt{2}$, $\sqrt{32} = 4\sqrt{2}$.
+  en: $\sqrt{98} = 7\sqrt{2}$, $\sqrt{8} = 2\sqrt{2}$, $\sqrt{32} = 4\sqrt{2}$.
+explicacion:
+  es: 'Se extraen factores de cada [[raiz]]: $\sqrt{98} = 7\sqrt{2}$, $\sqrt{8} = 2\sqrt{2}$, $\sqrt{32}
+    = 4\sqrt{2}$. Queda $7\sqrt{2} - 4\sqrt{2} + 4\sqrt{2}$, y como todas son $\sqrt{2}$, se suman los
+    coeficientes: $7\sqrt{2}$.'
+  en: 'Take factors out of each [[raiz|root]]: $\sqrt{98} = 7\sqrt{2}$, $\sqrt{8} = 2\sqrt{2}$, $\sqrt{32}
+    = 4\sqrt{2}$. That leaves $7\sqrt{2} - 4\sqrt{2} + 4\sqrt{2}$, and since they are all $\sqrt{2}$,
+    add the coefficients: $7\sqrt{2}$.'

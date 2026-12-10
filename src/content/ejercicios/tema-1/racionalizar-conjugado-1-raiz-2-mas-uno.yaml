@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- racionalizar
+- identidades-notables
+enunciado:
+  es: 'Racionaliza y simplifica: $\dfrac{1}{\sqrt{2} + 1}$'
+  en: 'Rationalise and simplify: $\dfrac{1}{\sqrt{2} + 1}$'
+respuesta:
+  valor: raiz(2) - 1
+forma: radical
+pistas:
+- es: Multiplicar solo por $\sqrt{2}$ no quita todas las raíces de abajo. ¿Qué expresión, multiplicada
+    por $\sqrt{2} + 1$, da un número sin raíces?
+  en: Multiplying by $\sqrt{2}$ alone does not clear every root below. What expression, multiplied by
+    $\sqrt{2} + 1$, gives a number with no roots?
+- es: 'Multiplica arriba y abajo por el conjugado, $\sqrt{2} - 1$: abajo queda una suma por diferencia,
+    $2 - 1 = 1$.'
+  en: 'Multiply top and bottom by the conjugate, $\sqrt{2} - 1$: the bottom becomes a sum times a difference,
+    $2 - 1 = 1$.'
+explicacion:
+  es: 'Se multiplica por el conjugado para usar la [[identidades-notables|identidad]] $(a + b)(a - b)
+    = a^2 - b^2$ y [[racionalizar]]: $\dfrac{1(\sqrt{2} - 1)}{(\sqrt{2} + 1)(\sqrt{2} - 1)} = \dfrac{1(\sqrt{2}
+    - 1)}{2 - 1} = \sqrt{2} - 1$.'
+  en: 'Multiply by the conjugate to use the [[identidades-notables|identity]] $(a + b)(a - b) = a^2 -
+    b^2$ and [[racionalizar|rationalise]]: $\dfrac{1(\sqrt{2} - 1)}{(\sqrt{2} + 1)(\sqrt{2} - 1)} = \dfrac{1(\sqrt{2}
+    - 1)}{2 - 1} = \sqrt{2} - 1$.'

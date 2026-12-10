@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Una ciudad de $3{,}2 \cdot 10^6$ habitantes consume $1{,}6 \cdot 10^8$ litros de agua al día. ¿Cuántos
+    litros consume cada habitante al día, de media? Da el resultado en notación científica.
+  en: A city of $3{,}2 \cdot 10^6$ people uses $1{,}6 \cdot 10^8$ litres of water a day. How many litres
+    does each person use a day, on average? Give the result in scientific notation.
+respuesta:
+  valor: 5·10^1
+forma: cientifica
+pistas:
+- es: 'Reparte el total entre los habitantes: es una división.'
+  en: 'Share the total among the people: it is a division.'
+- es: $\dfrac{1{,}6}{3{,}2} = 0{,}5$ y $10^{8 - 6} = 10^2$. Reajusta.
+  en: $\dfrac{1{,}6}{3{,}2} = 0{,}5$ and $10^{8 - 6} = 10^2$. Readjust.
+explicacion:
+  es: '$\dfrac{1{,}6 \cdot 10^8}{3{,}2 \cdot 10^6} = 0{,}5 \cdot 10^2$. Para que la cifra entera no sea
+    $0$ se reajusta ([[notacion-cientifica|notación científica]]): $5 \cdot 10^1$, es decir, $50$ litros.'
+  en: '$\dfrac{1{,}6 \cdot 10^8}{3{,}2 \cdot 10^6} = 0{,}5 \cdot 10^2$. So that the leading digit is not
+    $0$, readjust ([[notacion-cientifica|scientific notation]]): $5 \cdot 10^1$, that is, $50$ litres.'

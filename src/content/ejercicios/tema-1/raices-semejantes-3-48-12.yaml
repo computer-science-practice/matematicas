@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz
+enunciado:
+  es: 'Simplifica: $3\sqrt{3} + \sqrt{48} - \sqrt{12}$'
+  en: 'Simplify: $3\sqrt{3} + \sqrt{48} - \sqrt{12}$'
+respuesta:
+  valor: 5raiz(3)
+forma: radical
+pistas:
+- es: Solo se pueden sumar raíces iguales. Extrae factores de cada una para ver si lo son.
+  en: Only equal roots can be added. Take factors out of each one to see whether they are.
+- es: $\sqrt{48} = 4\sqrt{3}$, $\sqrt{12} = 2\sqrt{3}$.
+  en: $\sqrt{48} = 4\sqrt{3}$, $\sqrt{12} = 2\sqrt{3}$.
+explicacion:
+  es: 'Se extraen factores de cada [[raiz]]: $\sqrt{48} = 4\sqrt{3}$, $\sqrt{12} = 2\sqrt{3}$. Queda $3\sqrt{3}
+    + 4\sqrt{3} - 2\sqrt{3}$, y como todas son $\sqrt{3}$, se suman los coeficientes: $5\sqrt{3}$.'
+  en: 'Take factors out of each [[raiz|root]]: $\sqrt{48} = 4\sqrt{3}$, $\sqrt{12} = 2\sqrt{3}$. That
+    leaves $3\sqrt{3} + 4\sqrt{3} - 2\sqrt{3}$, and since they are all $\sqrt{3}$, add the coefficients:
+    $5\sqrt{3}$.'

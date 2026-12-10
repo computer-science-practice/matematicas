@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- maximo-comun-divisor
+enunciado:
+  es: Se quiere cubrir el suelo de una habitación de $360$ cm por $240$ cm con baldosas cuadradas iguales,
+    lo más grandes posible y sin cortar ninguna. ¿Cuánto mide el lado de cada baldosa, en cm?
+  en: A $360$ cm by $240$ cm floor is to be covered with identical square tiles, as large as possible
+    and without cutting any. How long is the side of each tile, in cm?
+respuesta:
+  valor: '120'
+pistas:
+- es: El lado tiene que caber un número exacto de veces a lo largo y a lo ancho.
+  en: The side has to fit an exact number of times along the length and the width.
+- es: Se busca un divisor común, el mayor posible de $360$ y $240$.
+  en: You are looking for a common divisor, the largest possible of $360$ and $240$.
+explicacion:
+  es: 'Lo que se busca es un divisor común, el mayor posible: el [[maximo-comun-divisor|máximo común divisor]].
+    $360 = 2^3 \cdot 3^2 \cdot 5$ y $240 = 2^4 \cdot 3 \cdot 5$, así que sale $120$. Comprobación: baldosas
+    de $120$ cm: caben $3$ a lo largo y $2$ a lo ancho.'
+  en: 'What you want is a common divisor, the largest possible: the [[maximo-comun-divisor|greatest common
+    divisor]]. $360 = 2^3 \cdot 3^2 \cdot 5$ and $240 = 2^4 \cdot 3 \cdot 5$, so it comes to $120$. Check:
+    tiles of $120$ cm: $3$ fit along the length and $2$ across the width.'

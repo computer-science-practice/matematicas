@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-fracciones
+- jerarquia-de-operaciones
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\dfrac{2}{5} + \dfrac{3}{10} : \dfrac{3}{4}$'
+  en: 'Work out and give the result as an irreducible fraction: $\dfrac{2}{5} + \dfrac{3}{10} : \dfrac{3}{4}$'
+respuesta:
+  valor: 4/5
+forma: fraccion
+pistas:
+- es: '¿Qué operación va primero según la jerarquía: paréntesis, potencias, productos y divisiones, sumas
+    y restas?'
+  en: 'Which operation comes first by priority: brackets, powers, products and divisions, sums and differences?'
+- es: 'La división va antes: $\dfrac{3}{10} : \dfrac{3}{4} = \dfrac{3 \cdot 4}{10 \cdot 3} = \dfrac{2}{5}$.
+    Después, $\dfrac{2}{5} + \dfrac{2}{5}$.'
+  en: 'The division goes first: $\dfrac{3}{10} : \dfrac{3}{4} = \dfrac{3 \cdot 4}{10 \cdot 3} = \dfrac{2}{5}$.
+    Then $\dfrac{2}{5} + \dfrac{2}{5}$.'
+explicacion:
+  es: 'Por la [[jerarquia-de-operaciones|jerarquía de las operaciones]], la división va antes: $\dfrac{3}{10}
+    : \dfrac{3}{4} = \dfrac{3 \cdot 4}{10 \cdot 3} = \dfrac{2}{5}$. Después, $\dfrac{2}{5} + \dfrac{2}{5}
+    = \dfrac{4}{5}$, ya [[fraccion-irreducible|irreducible]].'
+  en: 'By the [[jerarquia-de-operaciones|order of operations]], the division goes first: $\dfrac{3}{10}
+    : \dfrac{3}{4} = \dfrac{3 \cdot 4}{10 \cdot 3} = \dfrac{2}{5}$. Then $\dfrac{2}{5} + \dfrac{2}{5}
+    = \dfrac{4}{5}$, already [[fraccion-irreducible|irreducible]].'

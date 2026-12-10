@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-irracional
+- numero-racional
+enunciado:
+  es: ¿Cuál de estos números es irracional?
+  en: Which of these numbers is irrational?
+opciones:
+- texto:
+    es: El número $3{,}14$
+    en: The number $3{,}14$
+  porque:
+    es: 'Es un decimal exacto, $\dfrac{314}{100}$: una aproximación de $\pi$, no $\pi$.'
+    en: 'It is a terminating decimal, $\dfrac{314}{100}$: an approximation of $\pi$, not $\pi$.'
+- texto:
+    es: El número $\dfrac{22}{7}$
+    en: The number $\dfrac{22}{7}$
+  porque:
+    es: Es una fracción, así que es racional, aunque se parezca a $\pi$.
+    en: It is a fraction, so it is rational, even though it is close to $\pi$.
+- texto:
+    es: El número $\pi$
+    en: The number $\pi$
+  correcta: true
+  porque:
+    es: Sus decimales, $3{,}14159\dots$, no se acaban ni se repiten.
+    en: Its decimals, $3{,}14159\dots$, neither end nor repeat.
+- texto:
+    es: El número $\sqrt{\dfrac{4}{9}}$
+    en: The number $\sqrt{\dfrac{4}{9}}$
+  porque:
+    es: $\sqrt{\dfrac{4}{9}} = \dfrac{2}{3}$, racional.
+    en: $\sqrt{\dfrac{4}{9}} = \dfrac{2}{3}$, rational.
+pistas:
+- es: 'Que un número se parezca a $\pi$ no lo hace irracional: mira si se puede escribir como fracción.'
+  en: 'Being close to $\pi$ does not make a number irrational: check whether it can be written as a fraction.'
+explicacion:
+  es: $3{,}14$ y $\dfrac{22}{7}$ son aproximaciones de $\pi$, pero las dos son fracciones. $\sqrt{\dfrac{4}{9}}
+    = \dfrac{2}{3}$ también es racional. Solo $\pi$ es [[numero-irracional|irracional]].
+  en: $3{,}14$ and $\dfrac{22}{7}$ are approximations of $\pi$, but both are fractions. $\sqrt{\dfrac{4}{9}}
+    = \dfrac{2}{3}$ is rational too. Only $\pi$ is [[numero-irracional|irrational]].

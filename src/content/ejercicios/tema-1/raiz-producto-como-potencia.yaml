@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Escribe como una sola potencia de exponente fraccionario: $\sqrt{2} \cdot \sqrt[3]{2}$'
+  en: 'Write as a single power with a fractional exponent: $\sqrt{2} \cdot \sqrt[3]{2}$'
+respuesta:
+  valor: 2^(5/6)
+forma: potencia
+pistas:
+- es: 'Una raíz es una potencia de exponente fraccionario: $\sqrt[n]{a^m} = a^{m/n}$.'
+  en: 'A root is a power with a fractional exponent: $\sqrt[n]{a^m} = a^{m/n}$.'
+explicacion:
+  es: 'Como [[raiz]] y potencia son lo mismo, $\sqrt{2} = 2^{1/2}$ y $\sqrt[3]{2} = 2^{1/3}$; al multiplicar
+    se suman los exponentes: $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{5}{6}$. Queda $2^{5/6}$.'
+  en: 'Since a [[raiz|root]] and a power are the same thing, $\sqrt{2} = 2^{1/2}$ and $\sqrt[3]{2} = 2^{1/3}$;
+    multiplying adds the exponents: $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{5}{6}$. That gives $2^{5/6}$.'

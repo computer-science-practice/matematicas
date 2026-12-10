@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- jerarquia-de-operaciones
+- operaciones-con-fracciones
+- potencia
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\left(-\dfrac{2}{3}\right)^2 : \dfrac{8}{9}
+    - \left(1 - \dfrac{1}{4}\right)^{-1}$'
+  en: 'Work out and give the result as an irreducible fraction: $\left(-\dfrac{2}{3}\right)^2 : \dfrac{8}{9}
+    - \left(1 - \dfrac{1}{4}\right)^{-1}$'
+respuesta:
+  valor: -5/6
+forma: fraccion
+pistas:
+- es: Ve por partes siguiendo la jerarquía; en una fracción grande, calcula por separado el numerador
+    y el denominador.
+  en: Go step by step following the order of operations; in a big fraction, work out the numerator and
+    the denominator separately.
+- es: 'Cuidado con los exponentes negativos: dan la inversa, no un número negativo.'
+  en: 'Careful with negative exponents: they give the reciprocal, not a negative number.'
+explicacion:
+  es: 'Por la [[jerarquia-de-operaciones|jerarquía de las operaciones]]: $\left(-\dfrac{2}{3}\right)^2
+    = \dfrac{4}{9}$ y $\dfrac{4}{9} : \dfrac{8}{9} = \dfrac{1}{2}$; $\left(\dfrac{3}{4}\right)^{-1} =
+    \dfrac{4}{3}$. Queda $\dfrac{1}{2} - \dfrac{4}{3} = -\dfrac{5}{6}$.'
+  en: 'By the [[jerarquia-de-operaciones|order of operations]]: $\left(-\dfrac{2}{3}\right)^2 = \dfrac{4}{9}$
+    and $\dfrac{4}{9} : \dfrac{8}{9} = \dfrac{1}{2}$; $\left(\dfrac{3}{4}\right)^{-1} = \dfrac{4}{3}$.
+    That leaves $\dfrac{1}{2} - \dfrac{4}{3} = -\dfrac{5}{6}$.'

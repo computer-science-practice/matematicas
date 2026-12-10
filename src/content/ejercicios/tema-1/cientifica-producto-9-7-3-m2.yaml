@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- notacion-cientifica
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Calcula y da el resultado en notación científica: $(9 \cdot 10^{7}) \cdot (3 \cdot 10^{-2})$'
+  en: 'Work out and give the result in scientific notation: $(9 \cdot 10^{7}) \cdot (3 \cdot 10^{-2})$'
+respuesta:
+  valor: 2,7·10^6
+forma: cientifica
+pistas:
+- es: 'Agrupa las cifras por un lado y las potencias de $10$ por otro: se multiplican las cifras y se
+    suman los exponentes.'
+  en: 'Group the numbers on one side and the powers of $10$ on the other: multiply the numbers and add
+    the exponents.'
+- es: Sale $27 \cdot 10^{5}$. Reajusta para que quede una sola cifra entera.
+  en: You get $27 \cdot 10^{5}$. Readjust so there is a single digit before the comma.
+explicacion:
+  es: 'En [[notacion-cientifica|notación científica]], se multiplican las cifras y se suman los exponentes:
+    $27 \cdot 10^{5}$. Para que quede una sola cifra entera, se reajusta: $2{,}7 \cdot 10^{6}$.'
+  en: 'In [[notacion-cientifica|scientific notation]], multiply the numbers and add the exponents: $27
+    \cdot 10^{5}$. To leave a single digit before the comma, readjust: $2{,}7 \cdot 10^{6}$.'

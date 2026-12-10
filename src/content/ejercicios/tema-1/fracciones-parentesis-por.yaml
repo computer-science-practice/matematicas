@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-fracciones
+- jerarquia-de-operaciones
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\left(\dfrac{1}{3} + \dfrac{1}{4}\right)
+    \cdot \dfrac{6}{7}$'
+  en: 'Work out and give the result as an irreducible fraction: $\left(\dfrac{1}{3} + \dfrac{1}{4}\right)
+    \cdot \dfrac{6}{7}$'
+respuesta:
+  valor: 1/2
+forma: fraccion
+pistas:
+- es: '¿Qué operación va primero según la jerarquía: paréntesis, potencias, productos y divisiones, sumas
+    y restas?'
+  en: 'Which operation comes first by priority: brackets, powers, products and divisions, sums and differences?'
+- es: 'Primero el paréntesis: $\dfrac{1}{3} + \dfrac{1}{4} = \dfrac{4}{12} + \dfrac{3}{12} = \dfrac{7}{12}$.
+    Después, $\dfrac{7}{12} \cdot \dfrac{6}{7} = \dfrac{42}{84}$.'
+  en: 'Brackets first: $\dfrac{1}{3} + \dfrac{1}{4} = \dfrac{4}{12} + \dfrac{3}{12} = \dfrac{7}{12}$.
+    Then $\dfrac{7}{12} \cdot \dfrac{6}{7} = \dfrac{42}{84}$.'
+explicacion:
+  es: 'Por la [[jerarquia-de-operaciones|jerarquía de las operaciones]], primero el paréntesis: $\dfrac{1}{3}
+    + \dfrac{1}{4} = \dfrac{4}{12} + \dfrac{3}{12} = \dfrac{7}{12}$. Después, $\dfrac{7}{12} \cdot \dfrac{6}{7}
+    = \dfrac{42}{84} = \dfrac{1}{2}$, ya [[fraccion-irreducible|irreducible]].'
+  en: 'By the [[jerarquia-de-operaciones|order of operations]], brackets first: $\dfrac{1}{3} + \dfrac{1}{4}
+    = \dfrac{4}{12} + \dfrac{3}{12} = \dfrac{7}{12}$. Then $\dfrac{7}{12} \cdot \dfrac{6}{7} = \dfrac{42}{84}
+    = \dfrac{1}{2}$, already [[fraccion-irreducible|irreducible]].'

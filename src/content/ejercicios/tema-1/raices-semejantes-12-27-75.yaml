@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz
+enunciado:
+  es: 'Simplifica: $2\sqrt{12} - \sqrt{27} + \sqrt{75}$'
+  en: 'Simplify: $2\sqrt{12} - \sqrt{27} + \sqrt{75}$'
+respuesta:
+  valor: 6raiz(3)
+forma: radical
+pistas:
+- es: Solo se pueden sumar raíces iguales. Extrae factores de cada una para ver si lo son.
+  en: Only equal roots can be added. Take factors out of each one to see whether they are.
+- es: $\sqrt{12} = 2\sqrt{3}$, $\sqrt{27} = 3\sqrt{3}$, $\sqrt{75} = 5\sqrt{3}$.
+  en: $\sqrt{12} = 2\sqrt{3}$, $\sqrt{27} = 3\sqrt{3}$, $\sqrt{75} = 5\sqrt{3}$.
+explicacion:
+  es: 'Se extraen factores de cada [[raiz]]: $\sqrt{12} = 2\sqrt{3}$, $\sqrt{27} = 3\sqrt{3}$, $\sqrt{75}
+    = 5\sqrt{3}$. Queda $4\sqrt{3} - 3\sqrt{3} + 5\sqrt{3}$, y como todas son $\sqrt{3}$, se suman los
+    coeficientes: $6\sqrt{3}$.'
+  en: 'Take factors out of each [[raiz|root]]: $\sqrt{12} = 2\sqrt{3}$, $\sqrt{27} = 3\sqrt{3}$, $\sqrt{75}
+    = 5\sqrt{3}$. That leaves $4\sqrt{3} - 3\sqrt{3} + 5\sqrt{3}$, and since they are all $\sqrt{3}$,
+    add the coefficients: $6\sqrt{3}$.'

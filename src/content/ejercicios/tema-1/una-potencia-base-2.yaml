@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-las-potencias
+enunciado:
+  es: 'Escribe como una sola potencia: $2^4 \cdot 2^3 : 2^5$'
+  en: 'Write as a single power: $2^4 \cdot 2^3 : 2^5$'
+respuesta:
+  valor: 2^2
+forma: potencia
+pistas:
+- es: 'Misma base: al multiplicar se suman los exponentes y al dividir se restan.'
+  en: 'Same base: multiplying adds the exponents and dividing subtracts them.'
+explicacion:
+  es: 'Con las [[propiedades-de-las-potencias|propiedades de las potencias]]: $2^{4 + 3 - 5} = 2^2$, que
+    vale $4$.'
+  en: 'With the [[propiedades-de-las-potencias|properties of powers]]: $2^{4 + 3 - 5} = 2^2$, which equals
+    $4$.'

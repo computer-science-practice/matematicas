@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- minimo-comun-multiplo
+enunciado:
+  es: Calcula el mínimo común múltiplo de $12$ y $20$.
+  en: Find the least common multiple of $12$ and $20$.
+respuesta:
+  valor: '60'
+pistas:
+- es: Descompón los dos números en factores primos.
+  en: Break both numbers down into prime factors.
+- es: $12 = 2^2 \cdot 3$ y $20 = 2^2 \cdot 5$. Ahora se toman todos los factores, comunes y no comunes,
+    con el mayor exponente.
+  en: $12 = 2^2 \cdot 3$ and $20 = 2^2 \cdot 5$. Now take every factor, common or not, with the largest
+    exponent.
+explicacion:
+  es: '$12 = 2^2 \cdot 3$ y $20 = 2^2 \cdot 5$. El [[minimo-comun-multiplo|mínimo común múltiplo]] lleva
+    todos los factores con el mayor exponente: $2^2 \cdot 3 \cdot 5 = 60$. Comprobación: $60 = 12 \cdot
+    5 = 20 \cdot 3$.'
+  en: '$12 = 2^2 \cdot 3$ and $20 = 2^2 \cdot 5$. The [[minimo-comun-multiplo|least common multiple]]
+    takes every factor with the largest exponent: $2^2 \cdot 3 \cdot 5 = 60$. Check: $60 = 12 \cdot 5
+    = 20 \cdot 3$.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- raiz
+enunciado:
+  es: Simplifica $\sqrt{72}$ extrayendo factores.
+  en: Simplify $\sqrt{72}$ by taking factors out.
+respuesta:
+  valor: 6raiz(2)
+forma: radical
+pistas:
+- es: Busca el mayor cuadrado perfecto que divide a $72$.
+  en: Look for the largest perfect square that divides $72$.
+- es: $72 = 36 \cdot 2$, y $36 = 6^2$.
+  en: $72 = 36 \cdot 2$, and $36 = 6^2$.
+explicacion:
+  es: $72 = 2^3 \cdot 3^2 = 36 \cdot 2$. Como $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$, la [[raiz]]
+    queda $\sqrt{36} \cdot \sqrt{2} = 6\sqrt{2}$.
+  en: $72 = 2^3 \cdot 3^2 = 36 \cdot 2$. Since $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$, the [[raiz|root]]
+    becomes $\sqrt{36} \cdot \sqrt{2} = 6\sqrt{2}$.

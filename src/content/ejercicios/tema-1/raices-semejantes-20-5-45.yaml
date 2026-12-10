@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raiz
+enunciado:
+  es: 'Simplifica: $\sqrt{20} + 3\sqrt{5} - \sqrt{45}$'
+  en: 'Simplify: $\sqrt{20} + 3\sqrt{5} - \sqrt{45}$'
+respuesta:
+  valor: 2raiz(5)
+forma: radical
+pistas:
+- es: Solo se pueden sumar raíces iguales. Extrae factores de cada una para ver si lo son.
+  en: Only equal roots can be added. Take factors out of each one to see whether they are.
+- es: $\sqrt{20} = 2\sqrt{5}$, $\sqrt{45} = 3\sqrt{5}$.
+  en: $\sqrt{20} = 2\sqrt{5}$, $\sqrt{45} = 3\sqrt{5}$.
+explicacion:
+  es: 'Se extraen factores de cada [[raiz]]: $\sqrt{20} = 2\sqrt{5}$, $\sqrt{45} = 3\sqrt{5}$. Queda $2\sqrt{5}
+    + 3\sqrt{5} - 3\sqrt{5}$, y como todas son $\sqrt{5}$, se suman los coeficientes: $2\sqrt{5}$.'
+  en: 'Take factors out of each [[raiz|root]]: $\sqrt{20} = 2\sqrt{5}$, $\sqrt{45} = 3\sqrt{5}$. That
+    leaves $2\sqrt{5} + 3\sqrt{5} - 3\sqrt{5}$, and since they are all $\sqrt{5}$, add the coefficients:
+    $2\sqrt{5}$.'

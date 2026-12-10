@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-fracciones
+- jerarquia-de-operaciones
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\dfrac{3}{4} - \dfrac{1}{2} \cdot \dfrac{5}{3}$'
+  en: 'Work out and give the result as an irreducible fraction: $\dfrac{3}{4} - \dfrac{1}{2} \cdot \dfrac{5}{3}$'
+respuesta:
+  valor: -1/12
+forma: fraccion
+pistas:
+- es: '¿Qué operación va primero según la jerarquía: paréntesis, potencias, productos y divisiones, sumas
+    y restas?'
+  en: 'Which operation comes first by priority: brackets, powers, products and divisions, sums and differences?'
+- es: 'El producto va antes: $\dfrac{1}{2} \cdot \dfrac{5}{3} = \dfrac{5}{6}$. Después, $\dfrac{3}{4}
+    - \dfrac{5}{6} = \dfrac{9}{12} - \dfrac{10}{12}$.'
+  en: 'The product goes first: $\dfrac{1}{2} \cdot \dfrac{5}{3} = \dfrac{5}{6}$. Then $\dfrac{3}{4} -
+    \dfrac{5}{6} = \dfrac{9}{12} - \dfrac{10}{12}$.'
+explicacion:
+  es: 'Por la [[jerarquia-de-operaciones|jerarquía de las operaciones]], el producto va antes: $\dfrac{1}{2}
+    \cdot \dfrac{5}{3} = \dfrac{5}{6}$. Después, $\dfrac{3}{4} - \dfrac{5}{6} = \dfrac{9}{12} - \dfrac{10}{12}
+    = -\dfrac{1}{12}$, ya [[fraccion-irreducible|irreducible]].'
+  en: 'By the [[jerarquia-de-operaciones|order of operations]], the product goes first: $\dfrac{1}{2}
+    \cdot \dfrac{5}{3} = \dfrac{5}{6}$. Then $\dfrac{3}{4} - \dfrac{5}{6} = \dfrac{9}{12} - \dfrac{10}{12}
+    = -\dfrac{1}{12}$, already [[fraccion-irreducible|irreducible]].'

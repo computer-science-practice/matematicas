@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-irracional
+enunciado:
+  es: ¿Cuál de estos números es irracional?
+  en: Which of these numbers is irrational?
+opciones:
+- texto:
+    es: El número $\sqrt{9}$
+    en: The number $\sqrt{9}$
+  porque:
+    es: $\sqrt{9} = 3$, un natural.
+    en: $\sqrt{9} = 3$, a natural number.
+- texto:
+    es: El número $1{,}25$
+    en: The number $1{,}25$
+  porque:
+    es: 'Decimal exacto: $\dfrac{5}{4}$.'
+    en: 'Terminating decimal: $\dfrac{5}{4}$.'
+- texto:
+    es: El número $0{,}\overline{3}$
+    en: The number $0{,}\overline{3}$
+  porque:
+    es: 'Decimal periódico: $\dfrac{1}{3}$.'
+    en: 'Repeating decimal: $\dfrac{1}{3}$.'
+- texto:
+    es: El número $\sqrt{5}$
+    en: The number $\sqrt{5}$
+  correcta: true
+  porque:
+    es: '$5$ no es un cuadrado perfecto: $\sqrt{5} = 2{,}236\dots$ no acaba ni se repite.'
+    en: '$5$ is not a perfect square: $\sqrt{5} = 2{,}236\dots$ neither ends nor repeats.'
+pistas:
+- es: Un número es racional si su decimal es exacto o periódico.
+  en: A number is rational if its decimal terminates or repeats.
+- es: La raíz cuadrada de un natural que no es un cuadrado perfecto es irracional.
+  en: The square root of a natural number that is not a perfect square is irrational.
+explicacion:
+  es: 'Los tres primeros son racionales: $\sqrt{9} = 3$, $1{,}25 = \dfrac{5}{4}$ y $0{,}\overline{3} =
+    \dfrac{1}{3}$. En cambio, $\sqrt{5}$ es [[numero-irracional|irracional]]: $5$ no es el cuadrado de
+    ningún natural.'
+  en: 'The first three are rational: $\sqrt{9} = 3$, $1{,}25 = \dfrac{5}{4}$ and $0{,}\overline{3} = \dfrac{1}{3}$.
+    On the other hand, $\sqrt{5}$ is [[numero-irracional|irrational]]: $5$ is not the square of any natural
+    number.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-fracciones
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $\dfrac{3}{5} - \dfrac{7}{10}$'
+  en: 'Work out and give the result as an irreducible fraction: $\dfrac{3}{5} - \dfrac{7}{10}$'
+respuesta:
+  valor: -1/10
+forma: fraccion
+pistas:
+- es: Para sumar o restar fracciones hace falta el mismo denominador.
+  en: To add or subtract fractions they need the same denominator.
+- es: 'El denominador común es $\operatorname{mcm}(5, 10) = 10$: $\dfrac{3}{5} = \dfrac{6}{10}$ y $\dfrac{7}{10}
+    = \dfrac{7}{10}$.'
+  en: 'The common denominator is $\operatorname{lcm}(5, 10) = 10$: $\dfrac{3}{5} = \dfrac{6}{10}$ and
+    $\dfrac{7}{10} = \dfrac{7}{10}$.'
+explicacion:
+  es: 'Se reducen a común denominador, $10$, y se opera con los numeradores ([[operaciones-con-fracciones|operaciones
+    con fracciones]]): $\dfrac{6}{10} - \dfrac{7}{10} = \dfrac{6 - 7}{10} = -\dfrac{1}{10}$.'
+  en: 'Bring them to a common denominator, $10$, and operate on the numerators ([[operaciones-con-fracciones|operations
+    with fractions]]): $\dfrac{6}{10} - \dfrac{7}{10} = \dfrac{6 - 7}{10} = -\dfrac{1}{10}$.'

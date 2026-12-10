@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- minimo-comun-multiplo
+enunciado:
+  es: Calcula el mínimo común múltiplo de $15$ y $25$.
+  en: Find the least common multiple of $15$ and $25$.
+respuesta:
+  valor: '75'
+pistas:
+- es: Descompón los dos números en factores primos.
+  en: Break both numbers down into prime factors.
+- es: $15 = 3 \cdot 5$ y $25 = 5^2$. Ahora se toman todos los factores, comunes y no comunes, con el mayor
+    exponente.
+  en: $15 = 3 \cdot 5$ and $25 = 5^2$. Now take every factor, common or not, with the largest exponent.
+explicacion:
+  es: '$15 = 3 \cdot 5$ y $25 = 5^2$. El [[minimo-comun-multiplo|mínimo común múltiplo]] lleva todos los
+    factores con el mayor exponente: $3 \cdot 5^2 = 75$. Comprobación: $75 = 15 \cdot 5 = 25 \cdot 3$.'
+  en: '$15 = 3 \cdot 5$ and $25 = 5^2$. The [[minimo-comun-multiplo|least common multiple]] takes every
+    factor with the largest exponent: $3 \cdot 5^2 = 75$. Check: $75 = 15 \cdot 5 = 25 \cdot 3$.'

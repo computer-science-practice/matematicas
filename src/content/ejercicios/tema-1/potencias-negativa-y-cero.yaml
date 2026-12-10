@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-las-potencias
+- potencia
+enunciado:
+  es: 'Calcula y da el resultado como fracción irreducible: $7^0 - 2^{-2} + \left(\dfrac{1}{2}\right)^{-1}$'
+  en: 'Work out and give the result as an irreducible fraction: $7^0 - 2^{-2} + \left(\dfrac{1}{2}\right)^{-1}$'
+respuesta:
+  valor: 11/4
+forma: fraccion
+pistas:
+- es: 'Un exponente negativo indica la inversa: $a^{-n} = \dfrac{1}{a^n}$, y $\left(\dfrac{a}{b}\right)^{-n}
+    = \left(\dfrac{b}{a}\right)^n$.'
+  en: 'A negative exponent means the reciprocal: $a^{-n} = \dfrac{1}{a^n}$, and $\left(\dfrac{a}{b}\right)^{-n}
+    = \left(\dfrac{b}{a}\right)^n$.'
+- es: $7^0 = 1$, $2^{-2} = \dfrac{1}{4}$ y $\left(\dfrac{1}{2}\right)^{-1} = 2$. Queda $1 - \dfrac{1}{4}
+    + 2$.
+  en: $7^0 = 1$, $2^{-2} = \dfrac{1}{4}$ and $\left(\dfrac{1}{2}\right)^{-1} = 2$. That leaves $1 - \dfrac{1}{4}
+    + 2$.
+explicacion:
+  es: 'Con las [[propiedades-de-las-potencias|propiedades de las potencias]]: $7^0 = 1$, $2^{-2} = \dfrac{1}{4}$
+    y $\left(\dfrac{1}{2}\right)^{-1} = 2$. Queda $1 - \dfrac{1}{4} + 2 = \dfrac{11}{4}$.'
+  en: 'With the [[propiedades-de-las-potencias|properties of powers]]: $7^0 = 1$, $2^{-2} = \dfrac{1}{4}$
+    and $\left(\dfrac{1}{2}\right)^{-1} = 2$. That leaves $1 - \dfrac{1}{4} + 2 = \dfrac{11}{4}$.'

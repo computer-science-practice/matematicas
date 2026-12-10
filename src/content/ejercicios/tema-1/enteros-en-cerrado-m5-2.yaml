@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo
+- numero-entero
+enunciado:
+  es: ¿Cuántos números enteros hay en el intervalo $[-5, 2)$?
+  en: How many integers are there in the interval $[-5, 2)$?
+respuesta:
+  valor: '7'
+pistas:
+- es: Mira primero si cada extremo está incluido (corchete) o no (paréntesis).
+  en: First check whether each endpoint is included (bracket) or not (parenthesis).
+- es: El $-5$ está y el $2$ no está.
+  en: $-5$ is in and $2$ is out.
+explicacion:
+  es: 'En el [[intervalo]] $[-5, 2)$ el $-5$ está incluido y el $2$ queda fuera. Los enteros son $-5$,
+    $-4$, $-3$, $-2$, $-1$, $0$, $1$: $7$ en total. (El intervalo tiene infinitos números reales, pero
+    solo esos enteros.)'
+  en: 'In the [[intervalo|interval]] $[-5, 2)$, $-5$ is included and $2$ is left out. The integers are
+    $-5$, $-4$, $-3$, $-2$, $-1$, $0$, $1$: $7$ in all. (The interval holds infinitely many real numbers,
+    but only those integers.)'

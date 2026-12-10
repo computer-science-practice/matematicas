@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- maximo-comun-divisor
+enunciado:
+  es: Calcula el máximo común divisor de $126$ y $180$.
+  en: Find the greatest common divisor of $126$ and $180$.
+respuesta:
+  valor: '18'
+pistas:
+- es: Descompón los dos números en factores primos.
+  en: Break both numbers down into prime factors.
+- es: $126 = 2 \cdot 3^2 \cdot 7$ y $180 = 2^2 \cdot 3^2 \cdot 5$. Quédate con los factores comunes, con
+    el menor exponente.
+  en: $126 = 2 \cdot 3^2 \cdot 7$ and $180 = 2^2 \cdot 3^2 \cdot 5$. Keep the common factors, with the
+    smallest exponent.
+explicacion:
+  es: '$126 = 2 \cdot 3^2 \cdot 7$ y $180 = 2^2 \cdot 3^2 \cdot 5$. El [[maximo-comun-divisor|máximo común
+    divisor]] es el producto de los factores comunes con el menor exponente: $2 \cdot 3^2 = 18$.'
+  en: '$126 = 2 \cdot 3^2 \cdot 7$ and $180 = 2^2 \cdot 3^2 \cdot 5$. The [[maximo-comun-divisor|greatest
+    common divisor]] is the product of the common factors with the smallest exponent: $2 \cdot 3^2 = 18$.'

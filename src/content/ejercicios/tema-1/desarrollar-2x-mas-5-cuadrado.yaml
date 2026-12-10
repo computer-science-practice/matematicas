@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidades-notables
+enunciado:
+  es: 'Desarrolla: $(2x + 5)^2$'
+  en: 'Expand: $(2x + 5)^2$'
+respuesta:
+  valor: 4x^2 + 20x + 25
+variables:
+- x
+forma: expandida
+pistas:
+- es: ¿Es el cuadrado de una suma, el de una diferencia o una suma por diferencia?
+  en: Is it the square of a sum, the square of a difference or a sum times a difference?
+- es: Identifica $a$ y $b$ y no olvides el doble producto si lo hay.
+  en: Identify $a$ and $b$, and do not forget the double product if there is one.
+explicacion:
+  es: 'Es una [[identidades-notables|identidad notable]]: cuadrado de una suma con $a = 2x$ y $b = 5$:
+    $(2x)^2 + 2 \cdot 2x \cdot 5 + 5^2 = 4x^2 + 20x + 25$.'
+  en: 'It is a [[identidades-notables|special product]]: square of a sum with $a = 2x$ and $b = 5$: $(2x)^2
+    + 2 \cdot 2x \cdot 5 + 5^2 = 4x^2 + 20x + 25$.'

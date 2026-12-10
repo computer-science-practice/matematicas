@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-las-potencias
+- numero-primo
+enunciado:
+  es: 'Simplifica y da el resultado como fracción irreducible: $\dfrac{6^3 \cdot 9}{4 \cdot 3^5}$'
+  en: 'Simplify and give the result as an irreducible fraction: $\dfrac{6^3 \cdot 9}{4 \cdot 3^5}$'
+respuesta:
+  valor: '2'
+forma: fraccion
+pistas:
+- es: Las bases no son iguales, pero todas se pueden escribir con factores primos.
+  en: The bases are not equal, but they can all be written with prime factors.
+- es: Después junta las potencias de cada primo y resta los exponentes del denominador.
+  en: Then gather the powers of each prime and subtract the exponents in the denominator.
+explicacion:
+  es: 'Se descompone cada base en factores primos y se aplican las [[propiedades-de-las-potencias|propiedades
+    de las potencias]]: $6^3 = 2^3 \cdot 3^3$, $9 = 3^2$ y $4 = 2^2$: $\dfrac{2^3 \cdot 3^5}{2^2 \cdot
+    3^5} = 2$.'
+  en: 'Break each base into prime factors and apply the [[propiedades-de-las-potencias|properties of powers]]:
+    $6^3 = 2^3 \cdot 3^3$, $9 = 3^2$ and $4 = 2^2$: $\dfrac{2^3 \cdot 3^5}{2^2 \cdot 3^5} = 2$.'

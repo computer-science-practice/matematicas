@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-primo
+enunciado:
+  es: ¿Cuál de estos números es primo?
+  en: Which of these numbers is prime?
+opciones:
+- texto:
+    es: El número $51$
+    en: The number $51$
+  porque:
+    es: $51 = 3 \cdot 17$ (sus cifras suman $6$, múltiplo de $3$).
+    en: $51 = 3 \cdot 17$ (its digits add up to $6$, a multiple of $3$).
+- texto:
+    es: El número $57$
+    en: The number $57$
+  porque:
+    es: $57 = 3 \cdot 19$.
+    en: $57 = 3 \cdot 19$.
+- texto:
+    es: El número $59$
+    en: The number $59$
+  correcta: true
+  porque:
+    es: 'No es divisible entre $2$, $3$, $5$ ni $7$, y $8^2 = 64 > 59$: es primo.'
+    en: 'It is not divisible by $2$, $3$, $5$ or $7$, and $8^2 = 64 > 59$: it is prime.'
+- texto:
+    es: El número $91$
+    en: The number $91$
+  porque:
+    es: $91 = 7 \cdot 13$.
+    en: $91 = 7 \cdot 13$.
+pistas:
+- es: Prueba a dividir entre los primos $2$, $3$, $5$ y $7$.
+  en: Try dividing by the primes $2$, $3$, $5$ and $7$.
+- es: 'Basta con probar los primos cuyo cuadrado no pasa del número: para números menores que $100$, hasta
+    el $7$.'
+  en: 'You only need the primes whose square does not exceed the number: for numbers below $100$, up to
+    $7$.'
+explicacion:
+  es: '$51 = 3 \cdot 17$, $57 = 3 \cdot 19$ y $91 = 7 \cdot 13$ tienen más divisores que el $1$ y ellos
+    mismos. $59$ no es divisible entre $2$, $3$, $5$ ni $7$, y como $8^2 = 64$ ya pasa de $59$, no hace
+    falta probar más: es [[numero-primo|primo]].'
+  en: '$51 = 3 \cdot 17$, $57 = 3 \cdot 19$ and $91 = 7 \cdot 13$ have more divisors than $1$ and themselves.
+    $59$ is not divisible by $2$, $3$, $5$ or $7$, and since $8^2 = 64$ is already above $59$, there is
+    nothing else to try: it is [[numero-primo|prime]].'

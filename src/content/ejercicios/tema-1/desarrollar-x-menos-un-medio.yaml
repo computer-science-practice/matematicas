@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- identidades-notables
+enunciado:
+  es: 'Desarrolla: $\left(x - \dfrac{1}{2}\right)^2$'
+  en: 'Expand: $\left(x - \dfrac{1}{2}\right)^2$'
+respuesta:
+  valor: x^2 - x + 1/4
+variables:
+- x
+forma: expandida
+pistas:
+- es: ¿Es el cuadrado de una suma, el de una diferencia o una suma por diferencia?
+  en: Is it the square of a sum, the square of a difference or a sum times a difference?
+- es: Identifica $a$ y $b$ y no olvides el doble producto si lo hay.
+  en: Identify $a$ and $b$, and do not forget the double product if there is one.
+explicacion:
+  es: 'Es una [[identidades-notables|identidad notable]]: cuadrado de una diferencia con $a = x$ y $b
+    = \dfrac{1}{2}$: $x^2 - 2 \cdot x \cdot \dfrac{1}{2} + \dfrac{1}{4} = x^2 - x + \dfrac{1}{4}$.'
+  en: 'It is a [[identidades-notables|special product]]: square of a difference with $a = x$ and $b =
+    \dfrac{1}{2}$: $x^2 - 2 \cdot x \cdot \dfrac{1}{2} + \dfrac{1}{4} = x^2 - x + \dfrac{1}{4}$.'

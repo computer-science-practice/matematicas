@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-racional
+- fraccion-irreducible
+enunciado:
+  es: Escribe $0{,}\overline{45}$ como fracción irreducible.
+  en: Write $0{,}\overline{45}$ as an irreducible fraction.
+respuesta:
+  valor: 5/11
+forma: fraccion
+pistas:
+- es: 'Numerador: el número sin coma hasta el final del primer periodo, menos el número sin coma hasta
+    antes del periodo.'
+  en: 'Numerator: the number without the comma up to the end of the first repeating block, minus the number
+    without the comma up to just before it.'
+- es: 'Denominador: un $9$ por cada cifra del periodo (2) y un $0$ por cada cifra decimal antes del periodo
+    (0): $99$.'
+  en: 'Denominator: a $9$ for each digit of the repeating block (2) and a $0$ for each decimal digit before
+    it (0): $99$.'
+explicacion:
+  es: 'Por la regla de los [[numero-racional|decimales periódicos]]: $\dfrac{45 - 0}{99} = \dfrac{45}{99}
+    = \dfrac{5}{11}$, ya simplificada.'
+  en: 'By the rule for [[numero-racional|repeating decimals]]: $\dfrac{45 - 0}{99} = \dfrac{45}{99} =
+    \dfrac{5}{11}$, already simplified.'

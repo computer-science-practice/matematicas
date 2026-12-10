@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- operaciones-con-fracciones
+enunciado:
+  es: En una clase, $\dfrac{3}{4}$ de los alumnos aprueban el examen y, de los que aprueban, $\dfrac{2}{9}$
+    sacan sobresaliente. ¿Qué fracción de la clase saca sobresaliente?
+  en: In a class, $\dfrac{3}{4}$ of the students pass the exam and, of those who pass, $\dfrac{2}{9}$
+    get top marks. What fraction of the class gets top marks?
+respuesta:
+  valor: 1/6
+forma: fraccion
+pistas:
+- es: «Una fracción de otra fracción» se calcula multiplicando.
+  en: «A fraction of a fraction» is worked out by multiplying.
+explicacion:
+  es: 'Son $\dfrac{2}{9}$ de $\dfrac{3}{4}$ de la clase: $\dfrac{2}{9} \cdot \dfrac{3}{4} = \dfrac{6}{36}
+    = \dfrac{1}{6}$. Son [[operaciones-con-fracciones|operaciones con fracciones]].'
+  en: 'It is $\dfrac{2}{9}$ of $\dfrac{3}{4}$ of the class: $\dfrac{2}{9} \cdot \dfrac{3}{4} = \dfrac{6}{36}
+    = \dfrac{1}{6}$. These are [[operaciones-con-fracciones|operations with fractions]].'

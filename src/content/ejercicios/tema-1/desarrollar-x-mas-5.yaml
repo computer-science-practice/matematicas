@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- identidades-notables
+enunciado:
+  es: 'Desarrolla: $(x + 5)^2$'
+  en: 'Expand: $(x + 5)^2$'
+respuesta:
+  valor: x^2 + 10x + 25
+variables:
+- x
+forma: expandida
+pistas:
+- es: ¿Qué identidad notable tiene esta forma?
+  en: Which special product has this shape?
+explicacion:
+  es: 'Con las [[identidades-notables|identidades notables]]: es el cuadrado de una suma, $(a + b)^2 =
+    a^2 + 2ab + b^2$, con $a = x$ y $b = 5$: $x^2 + 2 \cdot x \cdot 5 + 5^2 = x^2 + 10x + 25$.'
+  en: 'With the [[identidades-notables|special products]]: it is the square of a sum, $(a + b)^2 = a^2
+    + 2ab + b^2$, with $a = x$ and $b = 5$: $x^2 + 2 \cdot x \cdot 5 + 5^2 = x^2 + 10x + 25$.'

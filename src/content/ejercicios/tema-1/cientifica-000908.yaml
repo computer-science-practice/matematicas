@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Escribe $0{,}00908$ en notación científica.
+  en: Write $0{,}00908$ in scientific notation.
+respuesta:
+  valor: 9,08·10^(-3)
+forma: cientifica
+pistas:
+- es: Deja una sola cifra distinta de cero delante de la coma. ¿Cuántos lugares se mueve la coma?
+  en: Leave a single non-zero digit before the comma. How many places does the comma move?
+- es: 'La coma se mueve $3$ lugares a la derecha: el exponente es $-3$.'
+  en: 'The comma moves $3$ places to the right: the exponent is $-3$.'
+explicacion:
+  es: 'En [[notacion-cientifica|notación científica]] queda una sola cifra distinta de cero delante de
+    la coma: $9{,}08$. La coma se ha movido $3$ lugares a la derecha, así que el exponente es $-3$ (número
+    pequeño, exponente negativo): $9{,}08 \cdot 10^{-3}$.'
+  en: 'In [[notacion-cientifica|scientific notation]] there is a single non-zero digit before the comma:
+    $9{,}08$. The comma moved $3$ places to the right, so the exponent is $-3$ (a small number, negative
+    exponent): $9{,}08 \cdot 10^{-3}$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- operaciones-con-fracciones
+enunciado:
+  es: Marta lee un libro de $360$ páginas. El primer día lee $\dfrac{1}{6}$ del libro y el segundo $\dfrac{3}{10}$
+    de lo que le faltaba. ¿Cuántas páginas le quedan por leer?
+  en: Marta is reading a $360$-page book. On the first day she reads $\dfrac{1}{6}$ of the book and on
+    the second $\dfrac{3}{10}$ of what she had left. How many pages does she still have to read?
+respuesta:
+  valor: '210'
+pistas:
+- es: El primer día lee $\dfrac{1}{6}$ de $360$. Calcula cuántas le faltan antes de pasar al segundo día.
+  en: On the first day she reads $\dfrac{1}{6}$ of $360$. Work out how many are left before moving on
+    to the second day.
+explicacion:
+  es: 'El primer día lee $\dfrac{1}{6} \cdot 360 = 60$ páginas y le faltan $300$. El segundo, $\dfrac{3}{10}
+    \cdot 300 = 90$. Le quedan $300 - 90 = 210$ páginas. De otra forma: $360 \cdot \dfrac{5}{6} \cdot
+    \dfrac{7}{10} = 210$. Son [[operaciones-con-fracciones|operaciones con fracciones]].'
+  en: 'On the first day she reads $\dfrac{1}{6} \cdot 360 = 60$ pages, leaving $300$. On the second, $\dfrac{3}{10}
+    \cdot 300 = 90$. She has $300 - 90 = 210$ pages left. Another way: $360 \cdot \dfrac{5}{6} \cdot \dfrac{7}{10}
+    = 210$. These are [[operaciones-con-fracciones|operations with fractions]].'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- maximo-comun-divisor
+enunciado:
+  es: Calcula el máximo común divisor de $45$ y $75$.
+  en: Find the greatest common divisor of $45$ and $75$.
+respuesta:
+  valor: '15'
+pistas:
+- es: Descompón los dos números en factores primos.
+  en: Break both numbers down into prime factors.
+- es: $45 = 3^2 \cdot 5$ y $75 = 3 \cdot 5^2$. Quédate con los factores comunes, con el menor exponente.
+  en: $45 = 3^2 \cdot 5$ and $75 = 3 \cdot 5^2$. Keep the common factors, with the smallest exponent.
+explicacion:
+  es: '$45 = 3^2 \cdot 5$ y $75 = 3 \cdot 5^2$. El [[maximo-comun-divisor|máximo común divisor]] es el
+    producto de los factores comunes con el menor exponente: $3 \cdot 5 = 15$.'
+  en: '$45 = 3^2 \cdot 5$ and $75 = 3 \cdot 5^2$. The [[maximo-comun-divisor|greatest common divisor]]
+    is the product of the common factors with the smallest exponent: $3 \cdot 5 = 15$.'

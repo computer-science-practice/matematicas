@@ -72,6 +72,10 @@ $$
 
 - [[intervalo|Intervalo]]: corchete, extremo incluido; paréntesis, excluido. $\infty$ siempre con
   paréntesis. Contiene infinitos números, no solo enteros.
+- [[truncamiento|Truncar]]: cortar y quitar las cifras que siguen. [[redondeo|Redondear]]: si la
+  primera cifra que se quita es $5$ o más, sube la última; error como mucho media unidad del
+  último orden. $\frac{2}{3} \approx 0{,}66$ truncado y $0{,}67$ redondeado.
+- [[error-de-una-aproximacion|Error]]: absoluto $|x - a|$; relativo $\frac{|x - a|}{|x|}$, en %.
 - [[notacion-cientifica|Notación científica]]: $a \cdot 10^n$ con $1 \le \lvert a \rvert < 10$.
   $0{,}00072 = 7{,}2 \cdot 10^{-4}$.
 - [[identidades-notables|Identidades notables]]:

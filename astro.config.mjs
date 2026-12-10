@@ -3,6 +3,10 @@ import { defineSubject } from '@computer-science-practice/toolkit';
 
 export default defineSubject({
 	slug: 'matematicas',
+	exerciseTypes: {
+		matematica: './src/components/exercises/MathAnswer.astro',
+	},
+	calculator: true,
 	parts: [
 		{ label: { es: 'Números y álgebra', en: 'Numbers and algebra' }, topics: [1, 2, 3, 4, 5] },
 		{ label: { es: 'Funciones', en: 'Functions' }, topics: [6, 7, 8, 9] },

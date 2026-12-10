@@ -16,7 +16,8 @@ refresques la memoria a tu ritmo.
   abren una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
 - **Ejercicios**: unos 140 por tema, de nivel fácil, medio y difícil, con pistas y corrección al
-  momento por lo que vale la respuesta. Cada tema tiene además un examen.
+  momento por lo que vale la respuesta. Desde el tema 6, también con gráficas: leerlas o
+  elegir la que corresponde a una función. Cada tema tiene además un examen.
 - **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
   elijas, sin saber de cuál es cada una.
 - **Recursos**: en preparación.

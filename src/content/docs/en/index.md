@@ -16,7 +16,8 @@ memory at your own pace.
   small popup with the definition, without leaving the page.
 - **Summary**: each topic on one page, for review.
 - **Exercises**: about 140 per topic, easy, intermediate and hard, with hints and instant
-  marking by the value of the answer. Each topic also has an exam.
+  marking by the value of the answer. From topic 6 on, also with graphs: reading them or
+  choosing the one that matches a function. Each topic also has an exam.
 - **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
   choose, without knowing which topic each one comes from.
 - **Resources**: coming soon.

@@ -174,3 +174,13 @@ test('forma simplificada: sin factores comunes arriba y abajo', () => {
 	assert.equal(f('(x^2-4)/(x^2+2x)'), false);
 	assert.equal(f('(2x-4)/(x-2)'), false);
 });
+
+test('primitivas: vale cualquiera que se diferencie en una constante, con C o sin ella', () => {
+	const exercise = value('x^3 - 2x^2 + C', { variables: ['x'], constante: true });
+	for (const text of ['x^3 - 2x^2 + C', 'x^3 - 2x^2', 'x^3 - 2x^2 + 7', 'x^2(x - 2) + c', 'x^3 - 2x^2 + 5 + C']) assert.equal(result(exercise, text), 'correct', text);
+	assert.equal(result(exercise, 'x^3 - 2x + C'), 'incorrect');
+	assert.equal(result(exercise, '3x^2 - 4x'), 'incorrect', 'la derivada no es la primitiva');
+	assert.equal(result(value('ln(x) + C', { variables: ['x'], constante: true }), 'ln(abs(x)) + C'), 'correct', 'donde las dos existen');
+	assert.equal(exerciseProblem({ respuesta: { valor: 'x^2 + C' }, variables: ['x'], constante: true }), null);
+	assert.notEqual(exerciseProblem({ respuesta: { valor: 'x^2 + C' }, variables: ['x'] }), null, 'sin constante, la C no se lee');
+});

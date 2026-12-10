@@ -11,6 +11,7 @@
 //     matriz: [["1", "2"], ["3", "4"]]
 //   variables: [x]        # si la respuesta es una expresión con variables
 //   forma: fraccion       # si se pide una forma (ver src/math/forms.js)
+//   constante: true       # primitivas: vale cualquiera que se diferencie en una constante (con C o sin ella)
 //   etiqueta: { es: "$x =$", en: "$x =$" }   # lo que va delante del campo (opcional)
 //
 // La respuesta se lee y se comprueba su forma al compilar: un error detiene la compilación.
@@ -37,6 +38,7 @@ export const mathExercise = z
 			.strict(),
 		variables: z.array(z.string().regex(/^[a-z]$/)).default([]),
 		forma: z.enum(FORMS).optional(),
+		constante: z.boolean().optional(),
 		etiqueta: text.optional(),
 	})
 	.strict()

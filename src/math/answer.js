@@ -111,6 +111,30 @@ export function equivalent(expected, given, variables = []) {
 }
 
 /**
+ * Dos primitivas: su diferencia es la misma en todos los puntos (con la constante `C` a 0).
+ * @param {Node} expected
+ * @param {Node} given
+ * @param {string[]} variables
+ */
+export function sameUpToConstant(expected, given, variables) {
+	const next = random();
+	let difference = null;
+	let agreed = 0;
+	for (let attempt = 0; attempt < 200 && agreed < 12; attempt++) {
+		const spread = attempt % 3 === 0 ? 1 : 5;
+		const values = { ...Object.fromEntries(variables.map((name) => [name, (next() * 2 - 1) * spread])), c: 0 };
+		const a = value(expected, values);
+		if (a === null) continue;
+		const b = value(given, values);
+		if (b === null) return false;
+		if (difference === null) difference = b - a;
+		else if (Math.abs(b - a - difference) > 1e-9 * Math.max(1, Math.abs(a), Math.abs(b))) return false;
+		agreed++;
+	}
+	return agreed >= 6;
+}
+
+/**
  * Parte una lista: por `;` si hay alguno; si no, por las comas que no están entre dos cifras
  * (`2, 5` son dos elementos; `2,5` es un decimal). Solo en el primer nivel de paréntesis.
  * @param {string} text
@@ -158,7 +182,13 @@ function topLevel(/** @type {string} */ text) {
  * @property {{ valor?: string; soluciones?: string[]; punto?: string[]; intervalo?: string; matriz?: string[][] }} respuesta
  * @property {string[]} [variables]
  * @property {string} [forma]
+ * @property {boolean} [constante] La respuesta es una primitiva: vale cualquiera que se diferencie
+ *   en una constante, escrita o no con `C`.
  */
+
+/** Variables con las que se lee la respuesta: con `constante`, también la `C` (en minúscula). */
+export const answerVariables = (/** @type {MathExercise} */ exercise) =>
+	exercise.constante ? [...(exercise.variables ?? []), 'c'] : (exercise.variables ?? []);
 
 /** Variante de un ejercicio. */
 export const variantOf = (/** @type {MathExercise} */ exercise) =>
@@ -177,6 +207,10 @@ export function checkAnswer(exercise, { text = '', none = false, cells }) {
 	try {
 		switch (variant) {
 			case 'valor':
+				if (exercise.constante) {
+					const names = answerVariables(exercise);
+					return sameUpToConstant(read(exercise.respuesta.valor ?? '', names), read(text, names), variables) ? { result: 'correct' } : { result: 'incorrect' };
+				}
 				return checkValue(read(exercise.respuesta.valor ?? '', variables), read(text, variables), variables, exercise.forma);
 			case 'soluciones':
 				return checkSolutions(exercise, text, none);
@@ -437,7 +471,7 @@ export function sameSet(/** @type {Interval[]} */ a, /** @type {Interval[]} */ b
  * @returns {string | null}
  */
 export function exerciseProblem(exercise) {
-	const variables = exercise.variables ?? [];
+	const variables = answerVariables(exercise);
 	const variant = variantOf(exercise);
 	const given = VARIANTS.filter((name) => exercise.respuesta[name] !== undefined);
 	if (given.length !== 1) return `La respuesta tiene que tener una sola variante (${VARIANTS.join(', ')}).`;

@@ -53,6 +53,7 @@ const symbols = [
 		: []),
 	...(variant !== 'valor' && !matrix ? [{ insert: '; ', label: 'separator', show: ';' }] : []),
 	...exercise.variables.map((name: string) => ({ insert: name, label: null, show: name })),
+	...(exercise.constante ? [{ insert: 'C', label: null, show: 'C' }] : []),
 ];
 
 const messageKeys = [
@@ -66,7 +67,7 @@ const messageKeys = [
 	),
 ];
 const messages = Object.fromEntries(messageKeys.map((key) => [key, t(`matematicas.answer.${key}`)]));
-const data = { respuesta: exercise.respuesta, variables: exercise.variables, forma: exercise.forma };
+const data = { respuesta: exercise.respuesta, variables: exercise.variables, forma: exercise.forma, constante: exercise.constante };
 ---
 
 <matematicas-answer
@@ -166,7 +167,7 @@ const data = { respuesta: exercise.respuesta, variables: exercise.variables, for
 </matematicas-answer>
 
 <script>
-	import { AnswerError, checkAnswer, type MathExercise } from '../../math/answer.js';
+	import { AnswerError, answerVariables, checkAnswer, type MathExercise } from '../../math/answer.js';
 	import { matrixLatex, previewLatex } from '../../math/latex.js';
 
 	type Katex = typeof import('katex').default;
@@ -270,7 +271,7 @@ const data = { respuesta: exercise.respuesta, variables: exercise.variables, for
 			}
 			let tex: string;
 			try {
-				const variables = this.exercise.variables ?? [];
+				const variables = answerVariables(this.exercise);
 				tex = this.columns ? matrixLatex(this.cells(), variables) : previewLatex(this.input.value, this.variant, variables);
 			} catch (error) {
 				if (!(error instanceof AnswerError)) throw error;

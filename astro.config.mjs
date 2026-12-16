@@ -6,7 +6,7 @@ export default defineSubject({
 	exerciseTypes: {
 		matematica: './src/components/exercises/MathAnswer.astro',
 	},
-	figures: './src/math/figuras.js',
+	figures: '@computer-science-practice/toolkit/figures',
 	calculator: true,
 	parts: [
 		{ label: { es: 'Números y álgebra', en: 'Numbers and algebra' }, topics: [1, 2, 3, 4, 5] },
@@ -14,7 +14,7 @@ export default defineSubject({
 		{ label: { es: 'Cálculo', en: 'Calculus' }, topics: [10, 11, 12] },
 	],
 	name: { es: 'Matemáticas para la Ingeniería', en: 'Mathematics for Engineering' },
-	starlight: { customCss: ['./src/styles/matematicas.css', './src/styles/grafica.css'] },
+	starlight: { customCss: ['./src/styles/matematicas.css', '@computer-science-practice/toolkit/styles/figures.css'] },
 	description: {
 		es: 'Repaso de las matemáticas básicas de la carrera: números, ecuaciones, matrices, funciones, derivadas e integrales.',
 		en: 'A refresher of the basic mathematics of the degree: numbers, equations, matrices, functions, derivatives and integrals.',

@@ -1,6 +1,6 @@
 import { defineCollection } from 'astro:content';
-import { docsLoader, i18nLoader } from '@astrojs/starlight/loaders';
-import { docsSchema, i18nSchema } from '@astrojs/starlight/schema';
+import { docsLoader } from '@astrojs/starlight/loaders';
+import { docsSchema } from '@astrojs/starlight/schema';
 import { conceptSchema, conceptsLoader } from '@computer-science-practice/toolkit/concepts';
 import {
 	exerciseSchema,
@@ -8,12 +8,10 @@ import {
 	topicSchema,
 	topicsLoader,
 } from '@computer-science-practice/toolkit/exercises';
-import { mathExercise } from './exercises/math.js';
+import { mathExercise } from '@computer-science-practice/toolkit/math/exercise.js';
 
 export const collections = {
 	docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
-	// Textos propios de la interfaz de Matemáticas (respuesta de los ejercicios).
-	i18n: defineCollection({ loader: i18nLoader(), schema: i18nSchema() }),
 	// Fichas de concepto: un YAML por concepto en src/content/conceptos/.
 	conceptos: defineCollection({ loader: conceptsLoader(), schema: conceptSchema }),
 	// Ejercicios: un YAML por ejercicio en src/content/ejercicios/<tema>/.

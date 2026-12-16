@@ -18,6 +18,8 @@ memory at your own pace.
 - **Exercises**: about 140 per topic, easy, intermediate and hard, with hints and instant
   marking by the value of the answer. From topic 6 on, also with graphs: reading them or
   choosing the one that matches a function. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
 - **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
   choose, without knowing which topic each one comes from.
 - **[Resources](recursos/)**: videos, open books and external tools.

@@ -18,6 +18,8 @@ refresques la memoria a tu ritmo.
 - **Ejercicios**: unos 140 por tema, de nivel fácil, medio y difícil, con pistas y corrección al
   momento por lo que vale la respuesta. Desde el tema 6, también con gráficas: leerlas o
   elegir la que corresponde a una función. Cada tema tiene además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
 - **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
   elijas, sin saber de cuál es cada una.
 - **[Recursos](recursos/)**: vídeos, libros abiertos y herramientas externas.

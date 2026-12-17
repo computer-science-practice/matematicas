@@ -5,7 +5,7 @@ conceptos:
 - ecuacion
 enunciado:
   es: La edad de Pablo multiplicada por la que tendrá dentro de $4$ años da $252$. ¿Cuántos años tiene?
-  en: Pablo’s age multiplied by the age he will be in $4$ years gives $252$. How old is he?
+  en: Pablo's age multiplied by the age he will be in $4$ years gives $252$. How old is he?
 respuesta:
   valor: '14'
 pistas:

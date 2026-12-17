@@ -6,7 +6,7 @@ conceptos:
 enunciado:
   es: 'Resuelve por la regla de Cramer: $\begin{cases} 2x - y + z = 3 \\ x + 3y - 2z = 0 \\ y + z = 2
     \end{cases}$'
-  en: 'Solve using Cramer’s rule: $\begin{cases} 2x - y + z = 3 \\ x + 3y - 2z = 0 \\ y + z = 2 \end{cases}$'
+  en: 'Solve using Cramer''s rule: $\begin{cases} 2x - y + z = 3 \\ x + 3y - 2z = 0 \\ y + z = 2 \end{cases}$'
 respuesta:
   punto:
   - 13/12
@@ -24,6 +24,6 @@ explicacion:
   es: 'Es un sistema de Cramer porque $|A| = 12 \ne 0$. Con la [[regla-de-cramer|regla de Cramer]] (cada
     determinante por Sarrus): $x = \dfrac{13}{12} = \dfrac{13}{12}$, $y = \dfrac{7}{12} = \dfrac{7}{12}$,
     $z = \dfrac{17}{12} = \dfrac{17}{12}$.'
-  en: 'It is a Cramer system because $|A| = 12 \ne 0$. With [[regla-de-cramer|Cramer’s rule]] (each determinant
+  en: 'It is a Cramer system because $|A| = 12 \ne 0$. With [[regla-de-cramer|Cramer''s rule]] (each determinant
     by Sarrus): $x = \dfrac{13}{12} = \dfrac{13}{12}$, $y = \dfrac{7}{12} = \dfrac{7}{12}$, $z = \dfrac{17}{12}
     = \dfrac{17}{12}$.'

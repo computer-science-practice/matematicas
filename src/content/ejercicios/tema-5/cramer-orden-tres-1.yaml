@@ -6,7 +6,7 @@ conceptos:
 enunciado:
   es: 'Resuelve por la regla de Cramer: $\begin{cases} 2x + y - z = 1 \\ x - y + z = 2 \\ 3x + 2y + 2z
     = 11 \end{cases}$'
-  en: 'Solve using Cramer’s rule: $\begin{cases} 2x + y - z = 1 \\ x - y + z = 2 \\ 3x + 2y + 2z = 11
+  en: 'Solve using Cramer''s rule: $\begin{cases} 2x + y - z = 1 \\ x - y + z = 2 \\ 3x + 2y + 2z = 11
     \end{cases}$'
 respuesta:
   punto:
@@ -25,6 +25,6 @@ explicacion:
   es: 'Es un sistema de Cramer porque $|A| = -12 \ne 0$. Con la [[regla-de-cramer|regla de Cramer]] (cada
     determinante por Sarrus): $x = \dfrac{-12}{-12} = 1$, $y = \dfrac{-18}{-12} = \dfrac{3}{2}$, $z =
     \dfrac{-30}{-12} = \dfrac{5}{2}$.'
-  en: 'It is a Cramer system because $|A| = -12 \ne 0$. With [[regla-de-cramer|Cramer’s rule]] (each determinant
+  en: 'It is a Cramer system because $|A| = -12 \ne 0$. With [[regla-de-cramer|Cramer''s rule]] (each determinant
     by Sarrus): $x = \dfrac{-12}{-12} = 1$, $y = \dfrac{-18}{-12} = \dfrac{3}{2}$, $z = \dfrac{-30}{-12}
     = \dfrac{5}{2}$.'

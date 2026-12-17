@@ -18,6 +18,6 @@ explicacion:
   es: 'Por el [[teorema-del-resto|teorema del resto]], $p(2) = -8 + 8m = 0$, así que $m = 1$. Comprobación
     con la [[regla-de-ruffini|regla de Ruffini]]: $\begin{array}{r|rrrr} & 1 & 0 & -7 & 6 \\ 2 &  & 2
     & 4 & -6 \\ \hline & 1 & 2 & -3 & 0\end{array}$, resto $0$.'
-  en: 'By the [[teorema-del-resto|remainder theorem]], $p(2) = -8 + 8m = 0$, so $m = 1$. Check with [[regla-de-ruffini|Ruffini’s
+  en: 'By the [[teorema-del-resto|remainder theorem]], $p(2) = -8 + 8m = 0$, so $m = 1$. Check with [[regla-de-ruffini|Ruffini''s
     rule]]: $\begin{array}{r|rrrr} & 1 & 0 & -7 & 6 \\ 2 &  & 2 & 4 & -6 \\ \hline & 1 & 2 & -3 & 0\end{array}$,
     remainder $0$.'

@@ -5,7 +5,7 @@ conceptos:
 - determinante
 enunciado:
   es: 'Resuelve por la regla de Cramer: $\begin{cases} 3x - 2y = 7 \\ 4x + y = 2 \end{cases}$'
-  en: 'Solve using Cramer’s rule: $\begin{cases} 3x - 2y = 7 \\ 4x + y = 2 \end{cases}$'
+  en: 'Solve using Cramer''s rule: $\begin{cases} 3x - 2y = 7 \\ 4x + y = 2 \end{cases}$'
 respuesta:
   punto:
   - '1'
@@ -22,5 +22,5 @@ pistas:
 explicacion:
   es: 'Con la [[regla-de-cramer|regla de Cramer]] y $|A| = 11$: $x = \dfrac{\begin{vmatrix} 7 & -2 \\
     2 & 1 \end{vmatrix}}{11} = 1$, $y = \dfrac{\begin{vmatrix} 3 & 7 \\ 4 & 2 \end{vmatrix}}{11} = -2$.'
-  en: 'With [[regla-de-cramer|Cramer’s rule]] and $|A| = 11$: $x = \dfrac{\begin{vmatrix} 7 & -2 \\ 2
+  en: 'With [[regla-de-cramer|Cramer''s rule]] and $|A| = 11$: $x = \dfrac{\begin{vmatrix} 7 & -2 \\ 2
     & 1 \end{vmatrix}}{11} = 1$, $y = \dfrac{\begin{vmatrix} 3 & 7 \\ 4 & 2 \end{vmatrix}}{11} = -2$.'

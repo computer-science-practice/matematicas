@@ -22,7 +22,7 @@ explicacion:
     & 1 & 1 & -11 & -3 \\ 3 &  & 3 & 12 & 3 \\ \hline & 1 & 4 & 1 & 0\end{array}$, así que $x^3 + x^2
     - 11x - 3 = (x - 3)(x^2 + 4x + 1)$. El segundo factor da $x = \dfrac{-4 \pm \sqrt{12}}{2} = \dfrac{-4
     \pm 2\sqrt{3}}{2}$. Soluciones: $x = -2 - \sqrt{3}$, $x = -2 + \sqrt{3}$ y $x = 3$.'
-  en: '$3$ is a [[raiz-de-un-polinomio|root]]: with [[regla-de-ruffini|Ruffini’s rule]], $\begin{array}{r|rrrr}
+  en: '$3$ is a [[raiz-de-un-polinomio|root]]: with [[regla-de-ruffini|Ruffini''s rule]], $\begin{array}{r|rrrr}
     & 1 & 1 & -11 & -3 \\ 3 &  & 3 & 12 & 3 \\ \hline & 1 & 4 & 1 & 0\end{array}$, so $x^3 + x^2 - 11x
     - 3 = (x - 3)(x^2 + 4x + 1)$. The second factor gives $x = \dfrac{-4 \pm \sqrt{12}}{2} = \dfrac{-4
     \pm 2\sqrt{3}}{2}$. Solutions: $x = -2 - \sqrt{3}$, $x = -2 + \sqrt{3}$ and $x = 3$.'

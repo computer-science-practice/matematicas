@@ -17,7 +17,7 @@ etiqueta:
   en: $(x, y) =$
 pistas:
 - es: 'Llama $x$ a la edad de Carlos e $y$ a la de su hija: $x = 3y$ y $x + 10 = 2(y + 10)$.'
-  en: 'Let $x$ be Carlos’s age and $y$ his daughter’s: $x = 3y$ and $x + 10 = 2(y + 10)$.'
+  en: 'Let $x$ be Carlos''s age and $y$ his daughter''s: $x = 3y$ and $x + 10 = 2(y + 10)$.'
 - es: Despeja $x$ en la primera ecuación, donde tiene coeficiente $1$, y sustitúyela en la otra.
   en: Solve the first equation for $x$, which has coefficient $1$, and substitute into the other.
 explicacion:
@@ -26,7 +26,7 @@ explicacion:
     de sustitución]]: de la primera ecuación se despeja $x = 3y$. Se sustituye en la segunda: $(3y) -
     2y = 10$, que da $y = 10$. Volviendo a la expresión despejada, $x = 30$. La solución es $(x, y) =
     (30, 10)$.'
-  en: 'Let $x$ be Carlos’s age and $y$ his daughter’s: $x = 3y$ and $x + 10 = 2(y + 10)$. This gives the
+  en: 'Let $x$ be Carlos''s age and $y$ his daughter''s: $x = 3y$ and $x + 10 = 2(y + 10)$. This gives the
     system $\begin{cases} x - 3y = 0 \\ x - 2y = 10 \end{cases}$. By the [[metodo-de-sustitucion|substitution
     method]]: from the first equation, $x = 3y$. Substitute into the second: $(3y) - 2y = 10$, which gives
     $y = 10$. Going back to the rearranged equation, $x = 30$. The solution is $(x, y) = (30, 10)$.'

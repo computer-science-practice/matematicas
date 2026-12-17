@@ -12,7 +12,7 @@ import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro
 Integration is the reverse of differentiation. If you know the velocity of a moving object at every
 instant, integrating gives the distance it has travelled; if you know the flow into a tank, you get
 the accumulated volume. Geometrically, the integral measures **areas**, and from there volumes,
-work, masses and many other quantities obtained by “adding up” small contributions.
+work, masses and many other quantities obtained by "adding up" small contributions.
 
 ## Antiderivatives
 
@@ -32,7 +32,7 @@ $$
 \int 2x\,dx = x^2 + C.
 $$
 
-The symbol $\int$ is an elongated S (for “sum”), $f(x)$ is the **integrand**, $dx$ indicates the
+The symbol $\int$ is an elongated S (for "sum"), $f(x)$ is the **integrand**, $dx$ indicates the
 variable and $C$ is the **constant of integration**, which can be any number.
 
 An integral can always be **checked by differentiating**: if differentiating the result gives the
@@ -87,7 +87,7 @@ The chain rule says that $\bigl(F(g(x))\bigr)' = F'(g(x)) \cdot g'(x)$. In rever
 contains a function $g(x)$ **and its derivative as a factor**, you can integrate with a **change of
 variable**:
 
-1. Call the “inner” function $u = g(x)$.
+1. Call the "inner" function $u = g(x)$.
 2. Differentiate: $du = g'(x)\,dx$.
 3. Substitute everything, $dx$ included, so that the integral only involves $u$.
 4. Integrate and undo the substitution.
@@ -180,7 +180,7 @@ $$
 The numbers $a$ and $b$ are the **limits of integration**. Unlike the indefinite integral, the result
 is **a number**.
 
-If the function is negative, the rectangles lie below the axis and their “areas” count as negative.
+If the function is negative, the rectangles lie below the axis and their "areas" count as negative.
 That is why the definite integral is a **signed area**: what lies above the axis adds and what lies
 below subtracts.
 
@@ -287,7 +287,7 @@ If the curves cross several times, split at the intersection points, just as wit
 
 If the graph of $f$ on $[a, b]$ rotates about the $x$-axis, it generates a **solid of revolution**,
 like a vase on a lathe. Each cross-section perpendicular to the axis is a circle of radius $f(x)$
-and area $\pi f(x)^2$, and the volume is the “sum” of all of them:
+and area $\pi f(x)^2$, and the volume is the "sum" of all of them:
 
 $$
 V = \pi \int_a^b f(x)^2\,dx.

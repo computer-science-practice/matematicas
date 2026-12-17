@@ -6,7 +6,7 @@ conceptos:
 enunciado:
   es: 'Resuelve por la regla de Cramer: $\begin{cases} 3x + 2z = 4 \\ x + y - z = 0 \\ 2x - y + z = 1
     \end{cases}$'
-  en: 'Solve using Cramer’s rule: $\begin{cases} 3x + 2z = 4 \\ x + y - z = 0 \\ 2x - y + z = 1 \end{cases}$'
+  en: 'Solve using Cramer''s rule: $\begin{cases} 3x + 2z = 4 \\ x + y - z = 0 \\ 2x - y + z = 1 \end{cases}$'
 respuesta:
   punto:
   - 1/3
@@ -24,6 +24,6 @@ explicacion:
   es: 'Es un sistema de Cramer porque $|A| = -6 \ne 0$. Con la [[regla-de-cramer|regla de Cramer]] (cada
     determinante por Sarrus): $x = \dfrac{-2}{-6} = \dfrac{1}{3}$, $y = \dfrac{-7}{-6} = \dfrac{7}{6}$,
     $z = \dfrac{-9}{-6} = \dfrac{3}{2}$.'
-  en: 'It is a Cramer system because $|A| = -6 \ne 0$. With [[regla-de-cramer|Cramer’s rule]] (each determinant
+  en: 'It is a Cramer system because $|A| = -6 \ne 0$. With [[regla-de-cramer|Cramer''s rule]] (each determinant
     by Sarrus): $x = \dfrac{-2}{-6} = \dfrac{1}{3}$, $y = \dfrac{-7}{-6} = \dfrac{7}{6}$, $z = \dfrac{-9}{-6}
     = \dfrac{3}{2}$.'

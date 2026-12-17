@@ -16,5 +16,5 @@ pistas:
 explicacion:
   es: 'Con la misma base, se suman los exponentes de los factores y se resta el del divisor ([[propiedades-de-las-potencias|propiedades
     de las potencias]]): $3^{5 + (-2) - 4} = 3^{-1}$, que vale $\dfrac{1}{3}$.'
-  en: 'With the same base, add the exponents of the factors and subtract the divisor’s ([[propiedades-de-las-potencias|properties
+  en: 'With the same base, add the exponents of the factors and subtract the divisor''s ([[propiedades-de-las-potencias|properties
     of powers]]): $3^{5 + (-2) - 4} = 3^{-1}$, which equals $\dfrac{1}{3}$.'
